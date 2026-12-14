@@ -377,11 +377,16 @@ class CatalogReleaseCraftingTest {
 
     var simulator = workbench.simulator(item);
     var exalt = simulator.apply(item, WorkbenchCurrency.EXALTED, Set.of(), new Random(1));
-    assertThat(exalt.applied()).isFalse();
-    assertThat(exalt.reason()).contains("1.0 values unconfirmed");
-    assertThat(exalt.state()).isEqualTo(item);
+    assertThat(exalt.applied()).isTrue();
+    assertThat(exalt.state().installedAugments()).isEqualTo(item.installedAugments());
     assertThat(simulator.recipePlan(item, WorkbenchCurrency.EXALTED, Set.of()).branches())
-        .isEmpty();
+        .isNotEmpty();
+    assertThat(
+            simulator
+                .automaticIdentity()
+                .fixedTargets()
+                .get(WorkbenchCurrency.LESSER_ESSENCE_SORCERY))
+        .containsExactly("ordinary:1.0:wands:MoreSpellDamageOnWeapon2");
     assertThat(
             simulator
                 .apply(item, WorkbenchCurrency.ARCANISTS_ETCHER, Set.of(), new Random(1))
@@ -412,8 +417,7 @@ class CatalogReleaseCraftingTest {
                 .contentType(MediaType.APPLICATION_JSON)
                 .content(json.writeValueAsString(Map.of("state", item, "action", "EXALTED"))))
         .andExpect(status().isOk())
-        .andExpect(jsonPath("$.applied").value(false))
-        .andExpect(jsonPath("$.reason").value("Unavailable · 1.0 values unconfirmed"));
+        .andExpect(jsonPath("$.applied").value(true));
     for (var flux : List.of("CHILLING_FLUX", "BLAZING_FLUX", "CRACKLING_FLUX", "VOID_FLUX"))
       mvc.perform(
               post(apply)
@@ -426,39 +430,7 @@ class CatalogReleaseCraftingTest {
     var availability =
         json.readTree(getClass().getResourceAsStream("/catalog/release-availability.json"));
     var tiers = availability.required("pendingModifierTiers");
-    var pendingTier =
-        tiers
-            .required("rows")
-            .get(tiers.required("byBase").required(item.baseItemId()).asInt())
-            .get(0);
-    assertThat(pendingTier.required("min").isNull()).isTrue();
-    assertThat(pendingTier.required("max").isNull()).isTrue();
-    assertThat(pendingTier.required("weight").isNull()).isTrue();
-    var pendingGoal =
-        new GoalFilter(
-            1,
-            goal.catalogVersion(),
-            goal.general(),
-            List.of(
-                new GoalFilter.Group(
-                    "pending",
-                    GoalFilter.Type.AND,
-                    false,
-                    null,
-                    List.of(
-                        new GoalFilter.Entry(
-                            "pending",
-                            "EXPLICIT/" + pendingTier.required("id").asText(),
-                            "PERCENT",
-                            new GoalFilter.Range(java.math.BigDecimal.ONE, null),
-                            null,
-                            false)))));
-    mvc.perform(
-            post(support)
-                .contentType(MediaType.APPLICATION_JSON)
-                .content(json.writeValueAsString(Map.of("item", item, "goal", pendingGoal))))
-        .andExpect(status().isUnprocessableEntity())
-        .andExpect(jsonPath("$.issues[?(@.code == 'CATALOG_DATA_UNCONFIRMED')]").isNotEmpty());
+    assertThat(tiers.required("byBase").has(item.baseItemId())).isFalse();
     for (var start : List.of(base, item))
       mvc.perform(
               post(support)

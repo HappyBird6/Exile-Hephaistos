@@ -1,15 +1,15 @@
 {
   "metadata": {
     "snapshotId": "poe2db-ravenous-staff-20261005-b9c1ac1b2470d308",
-    "retrievedAt": "2026-10-05T10:01:10.724Z",
-    "sourceUrl": "https://poe2db.tw/us/Staves",
-    "weightPolicy": "POE2DB_AS_PUBLISHED",
-    "rawSha256": "7ce7affc1221a4c85728d160ebd3f506d9771e89f3e7c2a6759e640f92373fac",
+    "retrievedAt": "2026-12-14T02:04:10+00:00",
+    "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+    "weightPolicy": "VERIFIED_1_0_ORDINARY_WEIGHTS",
+    "rawSha256": "09268d88d4bb78234c99e82315b553966eeda50c419840d875e1a01911d2c951",
     "detailsSha256": "ed57ab3ea4f40d1639120806dbf4b30a05722b54b68a5e3b19d148ff4350b204",
-    "prefixCount": 53,
-    "suffixCount": 69,
-    "prefixWeight": 32950,
-    "suffixWeight": 54000
+    "prefixCount": 152,
+    "suffixCount": 100,
+    "prefixWeight": 42150,
+    "suffixWeight": 66000
   },
   "base": {
     "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff14",
@@ -597,7 +597,7 @@
         "IncreaseSocketedGemLevel"
       ],
       "requiredItemLevel": 5,
-      "weight": 200,
+      "weight": 0,
       "tier": 7,
       "text": "+2 to Level of all Spell Skills",
       "stats": [
@@ -609,7 +609,8 @@
       ],
       "tags": [
         "caster",
-        "gem"
+        "gem",
+        "retired_1_0"
       ],
       "sourceUrl": "https://pathofexile2.com/community/post/683"
     },
@@ -622,7 +623,7 @@
         "IncreaseSocketedGemLevel"
       ],
       "requiredItemLevel": 25,
-      "weight": 150,
+      "weight": 0,
       "tier": 5,
       "text": "+3 to Level of all Spell Skills",
       "stats": [
@@ -634,7 +635,8 @@
       ],
       "tags": [
         "caster",
-        "gem"
+        "gem",
+        "retired_1_0"
       ],
       "sourceUrl": "https://pathofexile2.com/community/post/683"
     },
@@ -647,7 +649,7 @@
         "IncreaseSocketedGemLevel"
       ],
       "requiredItemLevel": 55,
-      "weight": 100,
+      "weight": 0,
       "tier": 3,
       "text": "+4 to Level of all Spell Skills",
       "stats": [
@@ -659,7 +661,8 @@
       ],
       "tags": [
         "caster",
-        "gem"
+        "gem",
+        "retired_1_0"
       ],
       "sourceUrl": "https://pathofexile2.com/community/post/683"
     },
@@ -672,7 +675,7 @@
         "IncreaseSocketedGemLevel"
       ],
       "requiredItemLevel": 2,
-      "weight": 1000,
+      "weight": 0,
       "tier": 8,
       "text": "+1 to Level of all Fire Spell Skills",
       "stats": [
@@ -686,7 +689,8 @@
         "elemental",
         "fire",
         "caster",
-        "gem"
+        "gem",
+        "retired_1_0"
       ],
       "sourceUrl": "https://pathofexile2.com/community/post/683"
     },
@@ -699,7 +703,7 @@
         "IncreaseSocketedGemLevel"
       ],
       "requiredItemLevel": 18,
-      "weight": 750,
+      "weight": 0,
       "tier": 6,
       "text": "+2 to Level of all Fire Spell Skills",
       "stats": [
@@ -713,7 +717,8 @@
         "elemental",
         "fire",
         "caster",
-        "gem"
+        "gem",
+        "retired_1_0"
       ],
       "sourceUrl": "https://pathofexile2.com/community/post/683"
     },
@@ -726,7 +731,7 @@
         "IncreaseSocketedGemLevel"
       ],
       "requiredItemLevel": 36,
-      "weight": 500,
+      "weight": 0,
       "tier": 4,
       "text": "+(3—4) to Level of all Fire Spell Skills",
       "stats": [
@@ -740,7 +745,8 @@
         "elemental",
         "fire",
         "caster",
-        "gem"
+        "gem",
+        "retired_1_0"
       ],
       "sourceUrl": "https://pathofexile2.com/community/post/683"
     },
@@ -753,7 +759,7 @@
         "IncreaseSocketedGemLevel"
       ],
       "requiredItemLevel": 55,
-      "weight": 250,
+      "weight": 0,
       "tier": 3,
       "text": "+(5—6) to Level of all Fire Spell Skills",
       "stats": [
@@ -767,7 +773,8 @@
         "elemental",
         "fire",
         "caster",
-        "gem"
+        "gem",
+        "retired_1_0"
       ],
       "sourceUrl": "https://pathofexile2.com/community/post/683"
     },
@@ -780,7 +787,7 @@
         "IncreaseSocketedGemLevel"
       ],
       "requiredItemLevel": 2,
-      "weight": 1000,
+      "weight": 0,
       "tier": 8,
       "text": "+1 to Level of all Cold Spell Skills",
       "stats": [
@@ -794,7 +801,8 @@
         "elemental",
         "cold",
         "caster",
-        "gem"
+        "gem",
+        "retired_1_0"
       ],
       "sourceUrl": "https://pathofexile2.com/community/post/683"
     },
@@ -807,7 +815,7 @@
         "IncreaseSocketedGemLevel"
       ],
       "requiredItemLevel": 18,
-      "weight": 750,
+      "weight": 0,
       "tier": 6,
       "text": "+2 to Level of all Cold Spell Skills",
       "stats": [
@@ -821,7 +829,8 @@
         "elemental",
         "cold",
         "caster",
-        "gem"
+        "gem",
+        "retired_1_0"
       ],
       "sourceUrl": "https://pathofexile2.com/community/post/683"
     },
@@ -834,7 +843,7 @@
         "IncreaseSocketedGemLevel"
       ],
       "requiredItemLevel": 36,
-      "weight": 500,
+      "weight": 0,
       "tier": 4,
       "text": "+(3—4) to Level of all Cold Spell Skills",
       "stats": [
@@ -848,7 +857,8 @@
         "elemental",
         "cold",
         "caster",
-        "gem"
+        "gem",
+        "retired_1_0"
       ],
       "sourceUrl": "https://pathofexile2.com/community/post/683"
     },
@@ -861,7 +871,7 @@
         "IncreaseSocketedGemLevel"
       ],
       "requiredItemLevel": 55,
-      "weight": 250,
+      "weight": 0,
       "tier": 3,
       "text": "+(5—6) to Level of all Cold Spell Skills",
       "stats": [
@@ -875,7 +885,8 @@
         "elemental",
         "cold",
         "caster",
-        "gem"
+        "gem",
+        "retired_1_0"
       ],
       "sourceUrl": "https://pathofexile2.com/community/post/683"
     },
@@ -888,7 +899,7 @@
         "IncreaseSocketedGemLevel"
       ],
       "requiredItemLevel": 2,
-      "weight": 1000,
+      "weight": 0,
       "tier": 8,
       "text": "+1 to Level of all Lightning Spell Skills",
       "stats": [
@@ -902,7 +913,8 @@
         "elemental",
         "lightning",
         "caster",
-        "gem"
+        "gem",
+        "retired_1_0"
       ],
       "sourceUrl": "https://pathofexile2.com/community/post/683"
     },
@@ -915,7 +927,7 @@
         "IncreaseSocketedGemLevel"
       ],
       "requiredItemLevel": 18,
-      "weight": 750,
+      "weight": 0,
       "tier": 6,
       "text": "+2 to Level of all Lightning Spell Skills",
       "stats": [
@@ -929,7 +941,8 @@
         "elemental",
         "lightning",
         "caster",
-        "gem"
+        "gem",
+        "retired_1_0"
       ],
       "sourceUrl": "https://pathofexile2.com/community/post/683"
     },
@@ -942,7 +955,7 @@
         "IncreaseSocketedGemLevel"
       ],
       "requiredItemLevel": 36,
-      "weight": 500,
+      "weight": 0,
       "tier": 4,
       "text": "+(3—4) to Level of all Lightning Spell Skills",
       "stats": [
@@ -956,7 +969,8 @@
         "elemental",
         "lightning",
         "caster",
-        "gem"
+        "gem",
+        "retired_1_0"
       ],
       "sourceUrl": "https://pathofexile2.com/community/post/683"
     },
@@ -969,7 +983,7 @@
         "IncreaseSocketedGemLevel"
       ],
       "requiredItemLevel": 55,
-      "weight": 250,
+      "weight": 0,
       "tier": 3,
       "text": "+(5—6) to Level of all Lightning Spell Skills",
       "stats": [
@@ -983,7 +997,8 @@
         "elemental",
         "lightning",
         "caster",
-        "gem"
+        "gem",
+        "retired_1_0"
       ],
       "sourceUrl": "https://pathofexile2.com/community/post/683"
     },
@@ -996,7 +1011,7 @@
         "IncreaseSocketedGemLevel"
       ],
       "requiredItemLevel": 2,
-      "weight": 1000,
+      "weight": 0,
       "tier": 8,
       "text": "+1 to Level of all Chaos Spell Skills",
       "stats": [
@@ -1009,7 +1024,8 @@
       "tags": [
         "chaos",
         "caster",
-        "gem"
+        "gem",
+        "retired_1_0"
       ],
       "sourceUrl": "https://pathofexile2.com/community/post/683"
     },
@@ -1022,7 +1038,7 @@
         "IncreaseSocketedGemLevel"
       ],
       "requiredItemLevel": 18,
-      "weight": 750,
+      "weight": 0,
       "tier": 6,
       "text": "+2 to Level of all Chaos Spell Skills",
       "stats": [
@@ -1035,7 +1051,8 @@
       "tags": [
         "chaos",
         "caster",
-        "gem"
+        "gem",
+        "retired_1_0"
       ],
       "sourceUrl": "https://pathofexile2.com/community/post/683"
     },
@@ -1048,7 +1065,7 @@
         "IncreaseSocketedGemLevel"
       ],
       "requiredItemLevel": 36,
-      "weight": 500,
+      "weight": 0,
       "tier": 4,
       "text": "+(3—4) to Level of all Chaos Spell Skills",
       "stats": [
@@ -1061,7 +1078,8 @@
       "tags": [
         "chaos",
         "caster",
-        "gem"
+        "gem",
+        "retired_1_0"
       ],
       "sourceUrl": "https://pathofexile2.com/community/post/683"
     },
@@ -1074,7 +1092,7 @@
         "IncreaseSocketedGemLevel"
       ],
       "requiredItemLevel": 55,
-      "weight": 250,
+      "weight": 0,
       "tier": 3,
       "text": "+(5—6) to Level of all Chaos Spell Skills",
       "stats": [
@@ -1087,7 +1105,8 @@
       "tags": [
         "chaos",
         "caster",
-        "gem"
+        "gem",
+        "retired_1_0"
       ],
       "sourceUrl": "https://pathofexile2.com/community/post/683"
     },
@@ -1100,7 +1119,7 @@
         "IncreaseSocketedGemLevel"
       ],
       "requiredItemLevel": 2,
-      "weight": 1000,
+      "weight": 0,
       "tier": 8,
       "text": "+1 to Level of all Physical Spell Skills",
       "stats": [
@@ -1113,7 +1132,8 @@
       "tags": [
         "physical",
         "caster",
-        "gem"
+        "gem",
+        "retired_1_0"
       ],
       "sourceUrl": "https://pathofexile2.com/community/post/683"
     },
@@ -1126,7 +1146,7 @@
         "IncreaseSocketedGemLevel"
       ],
       "requiredItemLevel": 18,
-      "weight": 750,
+      "weight": 0,
       "tier": 6,
       "text": "+2 to Level of all Physical Spell Skills",
       "stats": [
@@ -1139,7 +1159,8 @@
       "tags": [
         "physical",
         "caster",
-        "gem"
+        "gem",
+        "retired_1_0"
       ],
       "sourceUrl": "https://pathofexile2.com/community/post/683"
     },
@@ -1152,7 +1173,7 @@
         "IncreaseSocketedGemLevel"
       ],
       "requiredItemLevel": 36,
-      "weight": 500,
+      "weight": 0,
       "tier": 4,
       "text": "+(3—4) to Level of all Physical Spell Skills",
       "stats": [
@@ -1165,7 +1186,8 @@
       "tags": [
         "physical",
         "caster",
-        "gem"
+        "gem",
+        "retired_1_0"
       ],
       "sourceUrl": "https://pathofexile2.com/community/post/683"
     },
@@ -1178,7 +1200,7 @@
         "IncreaseSocketedGemLevel"
       ],
       "requiredItemLevel": 55,
-      "weight": 250,
+      "weight": 0,
       "tier": 3,
       "text": "+(5—6) to Level of all Physical Spell Skills",
       "stats": [
@@ -1191,7 +1213,8 @@
       "tags": [
         "physical",
         "caster",
-        "gem"
+        "gem",
+        "retired_1_0"
       ],
       "sourceUrl": "https://pathofexile2.com/community/post/683"
     },
@@ -3085,6 +3108,3422 @@
         "mana"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FEssenceManaCostReduction2H"
+    },
+    {
+      "id": "staves:prefix:apprentice-s:SpellDamageOnTwoHandWeapon1",
+      "name": "Apprentice's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponCasterDamagePrefix"
+      ],
+      "requiredItemLevel": 1,
+      "weight": 0,
+      "tier": 8,
+      "text": "(50—68)% increased Spell Damage",
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "min": 50,
+          "max": 68
+        }
+      ],
+      "tags": [
+        "damage",
+        "caster",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FSpellDamageOnTwoHandWeapon1"
+    },
+    {
+      "id": "staves:prefix:adept-s:SpellDamageOnTwoHandWeapon2",
+      "name": "Adept's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponCasterDamagePrefix"
+      ],
+      "requiredItemLevel": 8,
+      "weight": 0,
+      "tier": 7,
+      "text": "(69—88)% increased Spell Damage",
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "min": 69,
+          "max": 88
+        }
+      ],
+      "tags": [
+        "damage",
+        "caster",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FSpellDamageOnTwoHandWeapon2"
+    },
+    {
+      "id": "staves:prefix:scholar-s:SpellDamageOnTwoHandWeapon3",
+      "name": "Scholar's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponCasterDamagePrefix"
+      ],
+      "requiredItemLevel": 16,
+      "weight": 0,
+      "tier": 6,
+      "text": "(89—108)% increased Spell Damage",
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "min": 89,
+          "max": 108
+        }
+      ],
+      "tags": [
+        "damage",
+        "caster",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FSpellDamageOnTwoHandWeapon3"
+    },
+    {
+      "id": "staves:prefix:professor-s:SpellDamageOnTwoHandWeapon4",
+      "name": "Professor's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponCasterDamagePrefix"
+      ],
+      "requiredItemLevel": 33,
+      "weight": 0,
+      "tier": 5,
+      "text": "(109—128)% increased Spell Damage",
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "min": 109,
+          "max": 128
+        }
+      ],
+      "tags": [
+        "damage",
+        "caster",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FSpellDamageOnTwoHandWeapon4"
+    },
+    {
+      "id": "staves:prefix:occultist-s:SpellDamageOnTwoHandWeapon5",
+      "name": "Occultist's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponCasterDamagePrefix"
+      ],
+      "requiredItemLevel": 46,
+      "weight": 0,
+      "tier": 4,
+      "text": "(129—148)% increased Spell Damage",
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "min": 129,
+          "max": 148
+        }
+      ],
+      "tags": [
+        "damage",
+        "caster",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FSpellDamageOnTwoHandWeapon5"
+    },
+    {
+      "id": "staves:prefix:incanter-s:SpellDamageOnTwoHandWeapon6",
+      "name": "Incanter's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponCasterDamagePrefix"
+      ],
+      "requiredItemLevel": 60,
+      "weight": 0,
+      "tier": 3,
+      "text": "(149—188)% increased Spell Damage",
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "min": 149,
+          "max": 188
+        }
+      ],
+      "tags": [
+        "damage",
+        "caster",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FSpellDamageOnTwoHandWeapon6"
+    },
+    {
+      "id": "staves:prefix:glyphic:SpellDamageOnTwoHandWeapon7",
+      "name": "Glyphic",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponCasterDamagePrefix"
+      ],
+      "requiredItemLevel": 70,
+      "weight": 0,
+      "tier": 2,
+      "text": "(189—208)% increased Spell Damage",
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "min": 189,
+          "max": 208
+        }
+      ],
+      "tags": [
+        "damage",
+        "caster",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FSpellDamageOnTwoHandWeapon7"
+    },
+    {
+      "id": "staves:prefix:runic:SpellDamageOnTwoHandWeapon8",
+      "name": "Runic",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponCasterDamagePrefix"
+      ],
+      "requiredItemLevel": 80,
+      "weight": 0,
+      "tier": 1,
+      "text": "(209—238)% increased Spell Damage",
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "min": 209,
+          "max": 238
+        }
+      ],
+      "tags": [
+        "damage",
+        "caster",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FSpellDamageOnTwoHandWeapon8"
+    },
+    {
+      "id": "staves:prefix:caster-s:SpellDamageAndManaOnTwoHandWeapon1",
+      "name": "Caster's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "SpellDamageAndMana"
+      ],
+      "requiredItemLevel": 2,
+      "weight": 0,
+      "tier": 7,
+      "text": "(30—38)% increased Spell Damage\n+(34—40) to maximum Mana",
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "min": 30,
+          "max": 38
+        },
+        {
+          "id": "base_maximum_mana",
+          "min": 34,
+          "max": 40
+        }
+      ],
+      "tags": [
+        "mana",
+        "damage",
+        "caster",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/kr/hover?s=Data%5CMods%2FSpellDamageAndManaOnTwoHandWeapon1"
+    },
+    {
+      "id": "staves:prefix:conjuror-s:SpellDamageAndManaOnTwoHandWeapon2",
+      "name": "Conjuror's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "SpellDamageAndMana"
+      ],
+      "requiredItemLevel": 11,
+      "weight": 0,
+      "tier": 6,
+      "text": "(39—48)% increased Spell Damage\n+(41—48) to maximum Mana",
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "min": 39,
+          "max": 48
+        },
+        {
+          "id": "base_maximum_mana",
+          "min": 41,
+          "max": 48
+        }
+      ],
+      "tags": [
+        "mana",
+        "damage",
+        "caster",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/kr/hover?s=Data%5CMods%2FSpellDamageAndManaOnTwoHandWeapon2"
+    },
+    {
+      "id": "staves:prefix:wizard-s:SpellDamageAndManaOnTwoHandWeapon3",
+      "name": "Wizard's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "SpellDamageAndMana"
+      ],
+      "requiredItemLevel": 23,
+      "weight": 0,
+      "tier": 5,
+      "text": "(49—58)% increased Spell Damage\n+(49—56) to maximum Mana",
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "min": 49,
+          "max": 58
+        },
+        {
+          "id": "base_maximum_mana",
+          "min": 49,
+          "max": 56
+        }
+      ],
+      "tags": [
+        "mana",
+        "damage",
+        "caster",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/kr/hover?s=Data%5CMods%2FSpellDamageAndManaOnTwoHandWeapon3"
+    },
+    {
+      "id": "staves:prefix:warlock-s:SpellDamageAndManaOnTwoHandWeapon4",
+      "name": "Warlock's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "SpellDamageAndMana"
+      ],
+      "requiredItemLevel": 38,
+      "weight": 0,
+      "tier": 4,
+      "text": "(59—68)% increased Spell Damage\n+(57—66) to maximum Mana",
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "min": 59,
+          "max": 68
+        },
+        {
+          "id": "base_maximum_mana",
+          "min": 57,
+          "max": 66
+        }
+      ],
+      "tags": [
+        "mana",
+        "damage",
+        "caster",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/kr/hover?s=Data%5CMods%2FSpellDamageAndManaOnTwoHandWeapon4"
+    },
+    {
+      "id": "staves:prefix:mage-s:SpellDamageAndManaOnTwoHandWeapon5",
+      "name": "Mage's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "SpellDamageAndMana"
+      ],
+      "requiredItemLevel": 48,
+      "weight": 0,
+      "tier": 3,
+      "text": "(69—78)% increased Spell Damage\n+(67—74) to maximum Mana",
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "min": 69,
+          "max": 78
+        },
+        {
+          "id": "base_maximum_mana",
+          "min": 67,
+          "max": 74
+        }
+      ],
+      "tags": [
+        "mana",
+        "damage",
+        "caster",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/kr/hover?s=Data%5CMods%2FSpellDamageAndManaOnTwoHandWeapon5"
+    },
+    {
+      "id": "staves:prefix:archmage-s:SpellDamageAndManaOnTwoHandWeapon6",
+      "name": "Archmage's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "SpellDamageAndMana"
+      ],
+      "requiredItemLevel": 63,
+      "weight": 0,
+      "tier": 2,
+      "text": "(79—88)% increased Spell Damage\n+(75—82) to maximum Mana",
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "min": 79,
+          "max": 88
+        },
+        {
+          "id": "base_maximum_mana",
+          "min": 75,
+          "max": 82
+        }
+      ],
+      "tags": [
+        "mana",
+        "damage",
+        "caster",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/kr/hover?s=Data%5CMods%2FSpellDamageAndManaOnTwoHandWeapon6"
+    },
+    {
+      "id": "staves:prefix:lich-s:SpellDamageAndManaOnTwoHandWeapon7",
+      "name": "Lich's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "SpellDamageAndMana"
+      ],
+      "requiredItemLevel": 79,
+      "weight": 0,
+      "tier": 1,
+      "text": "(89—98)% increased Spell Damage\n+(83—90) to maximum Mana",
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "min": 89,
+          "max": 98
+        },
+        {
+          "id": "base_maximum_mana",
+          "min": 83,
+          "max": 90
+        }
+      ],
+      "tags": [
+        "mana",
+        "damage",
+        "caster",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FSpellDamageAndManaOnTwoHandWeapon7"
+    },
+    {
+      "id": "staves:prefix:searing:FireDamagePrefixOnTwoHandWeapon1",
+      "name": "Searing",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponDamageTypePrefix"
+      ],
+      "requiredItemLevel": 2,
+      "weight": 0,
+      "tier": 8,
+      "text": "(50—68)% increased Fire Damage",
+      "stats": [
+        {
+          "id": "fire_damage_+%",
+          "min": 50,
+          "max": 68
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "fire",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/tw/hover?s=Data%5CMods%2FFireDamagePrefixOnTwoHandWeapon1"
+    },
+    {
+      "id": "staves:prefix:sizzling:FireDamagePrefixOnTwoHandWeapon2___",
+      "name": "Sizzling",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponDamageTypePrefix"
+      ],
+      "requiredItemLevel": 8,
+      "weight": 0,
+      "tier": 7,
+      "text": "(69—88)% increased Fire Damage",
+      "stats": [
+        {
+          "id": "fire_damage_+%",
+          "min": 69,
+          "max": 88
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "fire",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FFireDamagePrefixOnTwoHandWeapon2___"
+    },
+    {
+      "id": "staves:prefix:blistering:FireDamagePrefixOnTwoHandWeapon3",
+      "name": "Blistering",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponDamageTypePrefix"
+      ],
+      "requiredItemLevel": 16,
+      "weight": 0,
+      "tier": 6,
+      "text": "(89—108)% increased Fire Damage",
+      "stats": [
+        {
+          "id": "fire_damage_+%",
+          "min": 89,
+          "max": 108
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "fire",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/kr/hover?s=Data%5CMods%2FFireDamagePrefixOnTwoHandWeapon3"
+    },
+    {
+      "id": "staves:prefix:cauterising:FireDamagePrefixOnTwoHandWeapon4",
+      "name": "Cauterising",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponDamageTypePrefix"
+      ],
+      "requiredItemLevel": 33,
+      "weight": 0,
+      "tier": 5,
+      "text": "(109—128)% increased Fire Damage",
+      "stats": [
+        {
+          "id": "fire_damage_+%",
+          "min": 109,
+          "max": 128
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "fire",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/jp/hover?s=Data%5CMods%2FFireDamagePrefixOnTwoHandWeapon4"
+    },
+    {
+      "id": "staves:prefix:smoldering:FireDamagePrefixOnTwoHandWeapon5",
+      "name": "Smoldering",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponDamageTypePrefix"
+      ],
+      "requiredItemLevel": 46,
+      "weight": 0,
+      "tier": 4,
+      "text": "(129—148)% increased Fire Damage",
+      "stats": [
+        {
+          "id": "fire_damage_+%",
+          "min": 129,
+          "max": 148
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "fire",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/tw/hover?s=Data%5CMods%2FFireDamagePrefixOnTwoHandWeapon5"
+    },
+    {
+      "id": "staves:prefix:magmatic:FireDamagePrefixOnTwoHandWeapon6",
+      "name": "Magmatic",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponDamageTypePrefix"
+      ],
+      "requiredItemLevel": 60,
+      "weight": 0,
+      "tier": 3,
+      "text": "(149—188)% increased Fire Damage",
+      "stats": [
+        {
+          "id": "fire_damage_+%",
+          "min": 149,
+          "max": 188
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "fire",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/tw/hover?s=Data%5CMods%2FFireDamagePrefixOnTwoHandWeapon6"
+    },
+    {
+      "id": "staves:prefix:volcanic:FireDamagePrefixOnTwoHandWeapon7",
+      "name": "Volcanic",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponDamageTypePrefix"
+      ],
+      "requiredItemLevel": 70,
+      "weight": 0,
+      "tier": 2,
+      "text": "(189—208)% increased Fire Damage",
+      "stats": [
+        {
+          "id": "fire_damage_+%",
+          "min": 189,
+          "max": 208
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "fire",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/tw/hover?s=Data%5CMods%2FFireDamagePrefixOnTwoHandWeapon7"
+    },
+    {
+      "id": "staves:prefix:pyromancer-s:FireDamagePrefixOnTwoHandWeapon8_",
+      "name": "Pyromancer's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponDamageTypePrefix"
+      ],
+      "requiredItemLevel": 81,
+      "weight": 0,
+      "tier": 1,
+      "text": "(209—238)% increased Fire Damage",
+      "stats": [
+        {
+          "id": "fire_damage_+%",
+          "min": 209,
+          "max": 238
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "fire",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FFireDamagePrefixOnTwoHandWeapon8_"
+    },
+    {
+      "id": "staves:prefix:bitter:ColdDamagePrefixOnTwoHandWeapon1",
+      "name": "Bitter",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponDamageTypePrefix"
+      ],
+      "requiredItemLevel": 2,
+      "weight": 0,
+      "tier": 8,
+      "text": "(50—68)% increased Cold Damage",
+      "stats": [
+        {
+          "id": "cold_damage_+%",
+          "min": 50,
+          "max": 68
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "cold",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FColdDamagePrefixOnTwoHandWeapon1"
+    },
+    {
+      "id": "staves:prefix:biting:ColdDamagePrefixOnTwoHandWeapon2",
+      "name": "Biting",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponDamageTypePrefix"
+      ],
+      "requiredItemLevel": 8,
+      "weight": 0,
+      "tier": 7,
+      "text": "(69—88)% increased Cold Damage",
+      "stats": [
+        {
+          "id": "cold_damage_+%",
+          "min": 69,
+          "max": 88
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "cold",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FColdDamagePrefixOnTwoHandWeapon2"
+    },
+    {
+      "id": "staves:prefix:alpine:ColdDamagePrefixOnTwoHandWeapon3",
+      "name": "Alpine",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponDamageTypePrefix"
+      ],
+      "requiredItemLevel": 16,
+      "weight": 0,
+      "tier": 6,
+      "text": "(89—108)% increased Cold Damage",
+      "stats": [
+        {
+          "id": "cold_damage_+%",
+          "min": 89,
+          "max": 108
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "cold",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FColdDamagePrefixOnTwoHandWeapon3"
+    },
+    {
+      "id": "staves:prefix:snowy:ColdDamagePrefixOnTwoHandWeapon4_",
+      "name": "Snowy",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponDamageTypePrefix"
+      ],
+      "requiredItemLevel": 33,
+      "weight": 0,
+      "tier": 5,
+      "text": "(109—128)% increased Cold Damage",
+      "stats": [
+        {
+          "id": "cold_damage_+%",
+          "min": 109,
+          "max": 128
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "cold",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/tw/hover?s=Data%5CMods%2FColdDamagePrefixOnTwoHandWeapon4_"
+    },
+    {
+      "id": "staves:prefix:hailing:ColdDamagePrefixOnTwoHandWeapon5_",
+      "name": "Hailing",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponDamageTypePrefix"
+      ],
+      "requiredItemLevel": 46,
+      "weight": 0,
+      "tier": 4,
+      "text": "(129—148)% increased Cold Damage",
+      "stats": [
+        {
+          "id": "cold_damage_+%",
+          "min": 129,
+          "max": 148
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "cold",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/kr/hover?s=Data%5CMods%2FColdDamagePrefixOnTwoHandWeapon5_"
+    },
+    {
+      "id": "staves:prefix:arctic:ColdDamagePrefixOnTwoHandWeapon6",
+      "name": "Arctic",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponDamageTypePrefix"
+      ],
+      "requiredItemLevel": 60,
+      "weight": 0,
+      "tier": 3,
+      "text": "(149—188)% increased Cold Damage",
+      "stats": [
+        {
+          "id": "cold_damage_+%",
+          "min": 149,
+          "max": 188
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "cold",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/tw/hover?s=Data%5CMods%2FColdDamagePrefixOnTwoHandWeapon6"
+    },
+    {
+      "id": "staves:prefix:crystalline:ColdDamagePrefixOnTwoHandWeapon7",
+      "name": "Crystalline",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponDamageTypePrefix"
+      ],
+      "requiredItemLevel": 70,
+      "weight": 0,
+      "tier": 2,
+      "text": "(189—208)% increased Cold Damage",
+      "stats": [
+        {
+          "id": "cold_damage_+%",
+          "min": 189,
+          "max": 208
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "cold",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FColdDamagePrefixOnTwoHandWeapon7"
+    },
+    {
+      "id": "staves:prefix:cryomancer-s:ColdDamagePrefixOnTwoHandWeapon8",
+      "name": "Cryomancer's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponDamageTypePrefix"
+      ],
+      "requiredItemLevel": 81,
+      "weight": 0,
+      "tier": 1,
+      "text": "(209—238)% increased Cold Damage",
+      "stats": [
+        {
+          "id": "cold_damage_+%",
+          "min": 209,
+          "max": 238
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "cold",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FColdDamagePrefixOnTwoHandWeapon8"
+    },
+    {
+      "id": "staves:prefix:charged:LightningDamagePrefixOnTwoHandWeapon1",
+      "name": "Charged",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponDamageTypePrefix"
+      ],
+      "requiredItemLevel": 2,
+      "weight": 0,
+      "tier": 8,
+      "text": "(50—68)% increased Lightning Damage",
+      "stats": [
+        {
+          "id": "lightning_damage_+%",
+          "min": 50,
+          "max": 68
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "lightning",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FLightningDamagePrefixOnTwoHandWeapon1"
+    },
+    {
+      "id": "staves:prefix:hissing:LightningDamagePrefixOnTwoHandWeapon2",
+      "name": "Hissing",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponDamageTypePrefix"
+      ],
+      "requiredItemLevel": 8,
+      "weight": 0,
+      "tier": 7,
+      "text": "(69—88)% increased Lightning Damage",
+      "stats": [
+        {
+          "id": "lightning_damage_+%",
+          "min": 69,
+          "max": 88
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "lightning",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FLightningDamagePrefixOnTwoHandWeapon2"
+    },
+    {
+      "id": "staves:prefix:bolting:LightningDamagePrefixOnTwoHandWeapon3",
+      "name": "Bolting",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponDamageTypePrefix"
+      ],
+      "requiredItemLevel": 16,
+      "weight": 0,
+      "tier": 6,
+      "text": "(89—108)% increased Lightning Damage",
+      "stats": [
+        {
+          "id": "lightning_damage_+%",
+          "min": 89,
+          "max": 108
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "lightning",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/jp/hover?s=Data%5CMods%2FLightningDamagePrefixOnTwoHandWeapon3"
+    },
+    {
+      "id": "staves:prefix:coursing:LightningDamagePrefixOnTwoHandWeapon4",
+      "name": "Coursing",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponDamageTypePrefix"
+      ],
+      "requiredItemLevel": 33,
+      "weight": 0,
+      "tier": 5,
+      "text": "(109—128)% increased Lightning Damage",
+      "stats": [
+        {
+          "id": "lightning_damage_+%",
+          "min": 109,
+          "max": 128
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "lightning",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/jp/hover?s=Data%5CMods%2FLightningDamagePrefixOnTwoHandWeapon4"
+    },
+    {
+      "id": "staves:prefix:striking:LightningDamagePrefixOnTwoHandWeapon5",
+      "name": "Striking",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponDamageTypePrefix"
+      ],
+      "requiredItemLevel": 46,
+      "weight": 0,
+      "tier": 4,
+      "text": "(129—148)% increased Lightning Damage",
+      "stats": [
+        {
+          "id": "lightning_damage_+%",
+          "min": 129,
+          "max": 148
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "lightning",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/jp/hover?s=Data%5CMods%2FLightningDamagePrefixOnTwoHandWeapon5"
+    },
+    {
+      "id": "staves:prefix:smiting:LightningDamagePrefixOnTwoHandWeapon6",
+      "name": "Smiting",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponDamageTypePrefix"
+      ],
+      "requiredItemLevel": 60,
+      "weight": 0,
+      "tier": 3,
+      "text": "(149—188)% increased Lightning Damage",
+      "stats": [
+        {
+          "id": "lightning_damage_+%",
+          "min": 149,
+          "max": 188
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "lightning",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FLightningDamagePrefixOnTwoHandWeapon6"
+    },
+    {
+      "id": "staves:prefix:ionising:LightningDamagePrefixOnTwoHandWeapon7",
+      "name": "Ionising",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponDamageTypePrefix"
+      ],
+      "requiredItemLevel": 70,
+      "weight": 0,
+      "tier": 2,
+      "text": "(189—208)% increased Lightning Damage",
+      "stats": [
+        {
+          "id": "lightning_damage_+%",
+          "min": 189,
+          "max": 208
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "lightning",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FLightningDamagePrefixOnTwoHandWeapon7"
+    },
+    {
+      "id": "staves:prefix:electromancer-s:LightningDamagePrefixOnTwoHandWeapon8",
+      "name": "Electromancer's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponDamageTypePrefix"
+      ],
+      "requiredItemLevel": 81,
+      "weight": 0,
+      "tier": 1,
+      "text": "(209—238)% increased Lightning Damage",
+      "stats": [
+        {
+          "id": "lightning_damage_+%",
+          "min": 209,
+          "max": 238
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "lightning",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FLightningDamagePrefixOnTwoHandWeapon8"
+    },
+    {
+      "id": "staves:prefix:impure:ChaosDamagePrefixOnTwoHandWeapon1",
+      "name": "Impure",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponDamageTypePrefix"
+      ],
+      "requiredItemLevel": 2,
+      "weight": 0,
+      "tier": 8,
+      "text": "(50—68)% increased Chaos Damage",
+      "stats": [
+        {
+          "id": "chaos_damage_+%",
+          "min": 50,
+          "max": 68
+        }
+      ],
+      "tags": [
+        "damage",
+        "chaos",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/kr/hover?s=Data%5CMods%2FChaosDamagePrefixOnTwoHandWeapon1"
+    },
+    {
+      "id": "staves:prefix:tainted:ChaosDamagePrefixOnTwoHandWeapon2",
+      "name": "Tainted",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponDamageTypePrefix"
+      ],
+      "requiredItemLevel": 8,
+      "weight": 0,
+      "tier": 7,
+      "text": "(69—88)% increased Chaos Damage",
+      "stats": [
+        {
+          "id": "chaos_damage_+%",
+          "min": 69,
+          "max": 88
+        }
+      ],
+      "tags": [
+        "damage",
+        "chaos",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/tw/hover?s=Data%5CMods%2FChaosDamagePrefixOnTwoHandWeapon2"
+    },
+    {
+      "id": "staves:prefix:clouded:ChaosDamagePrefixOnTwoHandWeapon3",
+      "name": "Clouded",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponDamageTypePrefix"
+      ],
+      "requiredItemLevel": 16,
+      "weight": 0,
+      "tier": 6,
+      "text": "(89—108)% increased Chaos Damage",
+      "stats": [
+        {
+          "id": "chaos_damage_+%",
+          "min": 89,
+          "max": 108
+        }
+      ],
+      "tags": [
+        "damage",
+        "chaos",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/jp/hover?s=Data%5CMods%2FChaosDamagePrefixOnTwoHandWeapon3"
+    },
+    {
+      "id": "staves:prefix:darkened:ChaosDamagePrefixOnTwoHandWeapon4",
+      "name": "Darkened",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponDamageTypePrefix"
+      ],
+      "requiredItemLevel": 33,
+      "weight": 0,
+      "tier": 5,
+      "text": "(109—128)% increased Chaos Damage",
+      "stats": [
+        {
+          "id": "chaos_damage_+%",
+          "min": 109,
+          "max": 128
+        }
+      ],
+      "tags": [
+        "damage",
+        "chaos",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/kr/hover?s=Data%5CMods%2FChaosDamagePrefixOnTwoHandWeapon4"
+    },
+    {
+      "id": "staves:prefix:malignant:ChaosDamagePrefixOnTwoHandWeapon5",
+      "name": "Malignant",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponDamageTypePrefix"
+      ],
+      "requiredItemLevel": 46,
+      "weight": 0,
+      "tier": 4,
+      "text": "(129—148)% increased Chaos Damage",
+      "stats": [
+        {
+          "id": "chaos_damage_+%",
+          "min": 129,
+          "max": 148
+        }
+      ],
+      "tags": [
+        "damage",
+        "chaos",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/kr/hover?s=Data%5CMods%2FChaosDamagePrefixOnTwoHandWeapon5"
+    },
+    {
+      "id": "staves:prefix:vile:ChaosDamagePrefixOnTwoHandWeapon6",
+      "name": "Vile",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponDamageTypePrefix"
+      ],
+      "requiredItemLevel": 60,
+      "weight": 0,
+      "tier": 3,
+      "text": "(149—188)% increased Chaos Damage",
+      "stats": [
+        {
+          "id": "chaos_damage_+%",
+          "min": 149,
+          "max": 188
+        }
+      ],
+      "tags": [
+        "damage",
+        "chaos",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/jp/hover?s=Data%5CMods%2FChaosDamagePrefixOnTwoHandWeapon6"
+    },
+    {
+      "id": "staves:prefix:twisted:ChaosDamagePrefixOnTwoHandWeapon7",
+      "name": "Twisted",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponDamageTypePrefix"
+      ],
+      "requiredItemLevel": 70,
+      "weight": 0,
+      "tier": 2,
+      "text": "(189—208)% increased Chaos Damage",
+      "stats": [
+        {
+          "id": "chaos_damage_+%",
+          "min": 189,
+          "max": 208
+        }
+      ],
+      "tags": [
+        "damage",
+        "chaos",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/kr/hover?s=Data%5CMods%2FChaosDamagePrefixOnTwoHandWeapon7"
+    },
+    {
+      "id": "staves:prefix:malevolent:ChaosDamagePrefixOnTwoHandWeapon8",
+      "name": "Malevolent",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponDamageTypePrefix"
+      ],
+      "requiredItemLevel": 81,
+      "weight": 0,
+      "tier": 1,
+      "text": "(209—238)% increased Chaos Damage",
+      "stats": [
+        {
+          "id": "chaos_damage_+%",
+          "min": 209,
+          "max": 238
+        }
+      ],
+      "tags": [
+        "damage",
+        "chaos",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FChaosDamagePrefixOnTwoHandWeapon8"
+    },
+    {
+      "id": "staves:prefix:punishing:PhysicalDamagePrefixOnTwoHandWeapon1",
+      "name": "Punishing",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponDamageTypePrefix"
+      ],
+      "requiredItemLevel": 2,
+      "weight": 0,
+      "tier": 8,
+      "text": "(50—68)% increased Spell Physical Damage",
+      "stats": [
+        {
+          "id": "spell_physical_damage_+%",
+          "min": 50,
+          "max": 68
+        }
+      ],
+      "tags": [
+        "damage",
+        "physical",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/kr/hover?s=Data%5CMods%2FPhysicalDamagePrefixOnTwoHandWeapon1"
+    },
+    {
+      "id": "staves:prefix:unforgiving:PhysicalDamagePrefixOnTwoHandWeapon2",
+      "name": "Unforgiving",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponDamageTypePrefix"
+      ],
+      "requiredItemLevel": 8,
+      "weight": 0,
+      "tier": 7,
+      "text": "(69—88)% increased Spell Physical Damage",
+      "stats": [
+        {
+          "id": "spell_physical_damage_+%",
+          "min": 69,
+          "max": 88
+        }
+      ],
+      "tags": [
+        "damage",
+        "physical",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/kr/hover?s=Data%5CMods%2FPhysicalDamagePrefixOnTwoHandWeapon2"
+    },
+    {
+      "id": "staves:prefix:vengeful:PhysicalDamagePrefixOnTwoHandWeapon3",
+      "name": "Vengeful",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponDamageTypePrefix"
+      ],
+      "requiredItemLevel": 16,
+      "weight": 0,
+      "tier": 6,
+      "text": "(89—108)% increased Spell Physical Damage",
+      "stats": [
+        {
+          "id": "spell_physical_damage_+%",
+          "min": 89,
+          "max": 108
+        }
+      ],
+      "tags": [
+        "damage",
+        "physical",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/kr/hover?s=Data%5CMods%2FPhysicalDamagePrefixOnTwoHandWeapon3"
+    },
+    {
+      "id": "staves:prefix:sadistic:PhysicalDamagePrefixOnTwoHandWeapon4",
+      "name": "Sadistic",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponDamageTypePrefix"
+      ],
+      "requiredItemLevel": 33,
+      "weight": 0,
+      "tier": 5,
+      "text": "(109—128)% increased Spell Physical Damage",
+      "stats": [
+        {
+          "id": "spell_physical_damage_+%",
+          "min": 109,
+          "max": 128
+        }
+      ],
+      "tags": [
+        "damage",
+        "physical",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/kr/hover?s=Data%5CMods%2FPhysicalDamagePrefixOnTwoHandWeapon4"
+    },
+    {
+      "id": "staves:prefix:pitiless:PhysicalDamagePrefixOnTwoHandWeapon5",
+      "name": "Pitiless",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponDamageTypePrefix"
+      ],
+      "requiredItemLevel": 46,
+      "weight": 0,
+      "tier": 4,
+      "text": "(129—148)% increased Spell Physical Damage",
+      "stats": [
+        {
+          "id": "spell_physical_damage_+%",
+          "min": 129,
+          "max": 148
+        }
+      ],
+      "tags": [
+        "damage",
+        "physical",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/kr/hover?s=Data%5CMods%2FPhysicalDamagePrefixOnTwoHandWeapon5"
+    },
+    {
+      "id": "staves:prefix:agonising:PhysicalDamagePrefixOnTwoHandWeapon6",
+      "name": "Agonising",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponDamageTypePrefix"
+      ],
+      "requiredItemLevel": 60,
+      "weight": 0,
+      "tier": 3,
+      "text": "(149—188)% increased Spell Physical Damage",
+      "stats": [
+        {
+          "id": "spell_physical_damage_+%",
+          "min": 149,
+          "max": 188
+        }
+      ],
+      "tags": [
+        "damage",
+        "physical",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/kr/hover?s=Data%5CMods%2FPhysicalDamagePrefixOnTwoHandWeapon6"
+    },
+    {
+      "id": "staves:prefix:oppressor-s:PhysicalDamagePrefixOnTwoHandWeapon7",
+      "name": "Oppressor's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponDamageTypePrefix"
+      ],
+      "requiredItemLevel": 70,
+      "weight": 0,
+      "tier": 2,
+      "text": "(189—208)% increased Spell Physical Damage",
+      "stats": [
+        {
+          "id": "spell_physical_damage_+%",
+          "min": 189,
+          "max": 208
+        }
+      ],
+      "tags": [
+        "damage",
+        "physical",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FPhysicalDamagePrefixOnTwoHandWeapon7"
+    },
+    {
+      "id": "staves:prefix:torturer-s:PhysicalDamagePrefixOnTwoHandWeapon8",
+      "name": "Torturer's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponDamageTypePrefix"
+      ],
+      "requiredItemLevel": 81,
+      "weight": 0,
+      "tier": 1,
+      "text": "(209—238)% increased Spell Physical Damage",
+      "stats": [
+        {
+          "id": "spell_physical_damage_+%",
+          "min": 209,
+          "max": 238
+        }
+      ],
+      "tags": [
+        "damage",
+        "physical",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FPhysicalDamagePrefixOnTwoHandWeapon8"
+    },
+    {
+      "id": "staves:suffix:of-the-sorcerer:GlobalSpellGemsLevelTwoHandWeapon4",
+      "name": "of the Sorcerer",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 78,
+      "weight": 0,
+      "tier": 2,
+      "text": "+(5—6) to Level of all Spell Skills",
+      "stats": [
+        {
+          "id": "spell_skill_gem_level_+",
+          "min": 5,
+          "max": 6
+        }
+      ],
+      "tags": [
+        "caster",
+        "gem",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FGlobalSpellGemsLevelTwoHandWeapon4"
+    },
+    {
+      "id": "staves:suffix:of-inferno:GlobalFireSpellGemsLevelTwoHandWeapon5",
+      "name": "of Inferno",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 81,
+      "weight": 0,
+      "tier": 1,
+      "text": "+7 to Level of all Fire Spell Skills",
+      "stats": [
+        {
+          "id": "fire_spell_skill_gem_level_+",
+          "min": 7,
+          "max": 7
+        }
+      ],
+      "tags": [
+        "elemental",
+        "fire",
+        "caster",
+        "gem",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FGlobalFireSpellGemsLevelTwoHandWeapon5"
+    },
+    {
+      "id": "staves:suffix:of-frostbite:GlobalColdSpellGemsLevelTwoHandWeapon5",
+      "name": "of Frostbite",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 81,
+      "weight": 0,
+      "tier": 1,
+      "text": "+7 to Level of all Cold Spell Skills",
+      "stats": [
+        {
+          "id": "cold_spell_skill_gem_level_+",
+          "min": 7,
+          "max": 7
+        }
+      ],
+      "tags": [
+        "elemental",
+        "cold",
+        "caster",
+        "gem",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FGlobalColdSpellGemsLevelTwoHandWeapon5"
+    },
+    {
+      "id": "staves:suffix:of-thunder:GlobalLightningSpellGemsLevelTwoHandWeapon5",
+      "name": "of Thunder",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 81,
+      "weight": 0,
+      "tier": 1,
+      "text": "+7 to Level of all Lightning Spell Skills",
+      "stats": [
+        {
+          "id": "lightning_spell_skill_gem_level_+",
+          "min": 7,
+          "max": 7
+        }
+      ],
+      "tags": [
+        "elemental",
+        "lightning",
+        "caster",
+        "gem",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FGlobalLightningSpellGemsLevelTwoHandWeapon5"
+    },
+    {
+      "id": "staves:suffix:of-armageddon:GlobalChaosSpellGemsLevelTwoHandWeapon5",
+      "name": "of Armageddon",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 81,
+      "weight": 0,
+      "tier": 1,
+      "text": "+7 to Level of all Chaos Spell Skills",
+      "stats": [
+        {
+          "id": "chaos_spell_skill_gem_level_+",
+          "min": 7,
+          "max": 7
+        }
+      ],
+      "tags": [
+        "chaos",
+        "caster",
+        "gem",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FGlobalChaosSpellGemsLevelTwoHandWeapon5"
+    },
+    {
+      "id": "staves:suffix:of-grief:GlobalPhysicalSpellGemsLevelTwoHandWeapon5",
+      "name": "of Grief",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 81,
+      "weight": 0,
+      "tier": 1,
+      "text": "+7 to Level of all Physical Spell Skills",
+      "stats": [
+        {
+          "id": "physical_spell_skill_gem_level_+",
+          "min": 7,
+          "max": 7
+        }
+      ],
+      "tags": [
+        "physical",
+        "caster",
+        "gem",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FGlobalPhysicalSpellGemsLevelTwoHandWeapon5"
+    },
+    {
+      "id": "staves:suffix:of-talent:IncreasedCastSpeedTwoHand1_",
+      "name": "of Talent",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreasedCastSpeed"
+      ],
+      "requiredItemLevel": 1,
+      "weight": 0,
+      "tier": 7,
+      "text": "(14—19)% increased Cast Speed",
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 14,
+          "max": 19
+        }
+      ],
+      "tags": [
+        "caster",
+        "speed",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/tw/hover?s=Data%5CMods%2FIncreasedCastSpeedTwoHand1_"
+    },
+    {
+      "id": "staves:suffix:of-nimbleness:IncreasedCastSpeedTwoHand2",
+      "name": "of Nimbleness",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreasedCastSpeed"
+      ],
+      "requiredItemLevel": 15,
+      "weight": 0,
+      "tier": 6,
+      "text": "(20—25)% increased Cast Speed",
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 20,
+          "max": 25
+        }
+      ],
+      "tags": [
+        "caster",
+        "speed",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FIncreasedCastSpeedTwoHand2"
+    },
+    {
+      "id": "staves:suffix:of-expertise:IncreasedCastSpeedTwoHand3",
+      "name": "of Expertise",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreasedCastSpeed"
+      ],
+      "requiredItemLevel": 30,
+      "weight": 0,
+      "tier": 5,
+      "text": "(26—31)% increased Cast Speed",
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 26,
+          "max": 31
+        }
+      ],
+      "tags": [
+        "caster",
+        "speed",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FIncreasedCastSpeedTwoHand3"
+    },
+    {
+      "id": "staves:suffix:of-sortilege:IncreasedCastSpeedTwoHand4",
+      "name": "of Sortilege",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreasedCastSpeed"
+      ],
+      "requiredItemLevel": 45,
+      "weight": 0,
+      "tier": 4,
+      "text": "(32—37)% increased Cast Speed",
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 32,
+          "max": 37
+        }
+      ],
+      "tags": [
+        "caster",
+        "speed",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FIncreasedCastSpeedTwoHand4"
+    },
+    {
+      "id": "staves:suffix:of-legerdemain:IncreasedCastSpeedTwoHand5",
+      "name": "of Legerdemain",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreasedCastSpeed"
+      ],
+      "requiredItemLevel": 60,
+      "weight": 0,
+      "tier": 3,
+      "text": "(38—43)% increased Cast Speed",
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 38,
+          "max": 43
+        }
+      ],
+      "tags": [
+        "caster",
+        "speed",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FIncreasedCastSpeedTwoHand5"
+    },
+    {
+      "id": "staves:suffix:of-prestidigitation:IncreasedCastSpeedTwoHand6",
+      "name": "of Prestidigitation",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreasedCastSpeed"
+      ],
+      "requiredItemLevel": 70,
+      "weight": 0,
+      "tier": 2,
+      "text": "(44—49)% increased Cast Speed",
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 44,
+          "max": 49
+        }
+      ],
+      "tags": [
+        "caster",
+        "speed",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FIncreasedCastSpeedTwoHand6"
+    },
+    {
+      "id": "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon1",
+      "name": "Apprentice's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponCasterDamagePrefix"
+      ],
+      "requiredItemLevel": 1,
+      "tier": 8,
+      "text": "(32—37)% more Spell Damage",
+      "stats": [
+        {
+          "id": "staff_mod_all_spell_damage_+%_final",
+          "min": 32,
+          "max": 37
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon2",
+      "name": "Adept's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponCasterDamagePrefix"
+      ],
+      "requiredItemLevel": 8,
+      "tier": 7,
+      "text": "(38—43)% more Spell Damage",
+      "stats": [
+        {
+          "id": "staff_mod_all_spell_damage_+%_final",
+          "min": 38,
+          "max": 43
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon3",
+      "name": "Scholar's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponCasterDamagePrefix"
+      ],
+      "requiredItemLevel": 16,
+      "tier": 6,
+      "text": "(44—50)% more Spell Damage",
+      "stats": [
+        {
+          "id": "staff_mod_all_spell_damage_+%_final",
+          "min": 44,
+          "max": 50
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon4",
+      "name": "Professor's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponCasterDamagePrefix"
+      ],
+      "requiredItemLevel": 33,
+      "tier": 5,
+      "text": "(51—57)% more Spell Damage",
+      "stats": [
+        {
+          "id": "staff_mod_all_spell_damage_+%_final",
+          "min": 51,
+          "max": 57
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 600
+    },
+    {
+      "id": "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon5",
+      "name": "Occultist's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponCasterDamagePrefix"
+      ],
+      "requiredItemLevel": 46,
+      "tier": 4,
+      "text": "(58—66)% more Spell Damage",
+      "stats": [
+        {
+          "id": "staff_mod_all_spell_damage_+%_final",
+          "min": 58,
+          "max": 66
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 400
+    },
+    {
+      "id": "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon6",
+      "name": "Incanter's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponCasterDamagePrefix"
+      ],
+      "requiredItemLevel": 60,
+      "tier": 3,
+      "text": "(67—76)% more Spell Damage",
+      "stats": [
+        {
+          "id": "staff_mod_all_spell_damage_+%_final",
+          "min": 67,
+          "max": 76
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 200
+    },
+    {
+      "id": "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon7",
+      "name": "Glyphic",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponCasterDamagePrefix"
+      ],
+      "requiredItemLevel": 70,
+      "tier": 2,
+      "text": "(77—87)% more Spell Damage",
+      "stats": [
+        {
+          "id": "staff_mod_all_spell_damage_+%_final",
+          "min": 77,
+          "max": 87
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 100
+    },
+    {
+      "id": "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon8",
+      "name": "Runic",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponCasterDamagePrefix"
+      ],
+      "requiredItemLevel": 80,
+      "tier": 1,
+      "text": "(88—99)% more Spell Damage",
+      "stats": [
+        {
+          "id": "staff_mod_all_spell_damage_+%_final",
+          "min": 88,
+          "max": 99
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 50
+    },
+    {
+      "id": "ordinary:1.0:staves:MoreSpellDamageAndManaOnTwoHandWeapon1",
+      "name": "Caster's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "SpellDamageAndMana"
+      ],
+      "requiredItemLevel": 2,
+      "tier": 7,
+      "text": "(11—14)% more Spell Damage\n+(34—40) to maximum Mana",
+      "stats": [
+        {
+          "id": "staff_mod_all_spell_damage_+%_final",
+          "min": 11,
+          "max": 14
+        },
+        {
+          "id": "base_maximum_mana",
+          "min": 34,
+          "max": 40
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:staves:MoreSpellDamageAndManaOnTwoHandWeapon2",
+      "name": "Conjuror's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "SpellDamageAndMana"
+      ],
+      "requiredItemLevel": 11,
+      "tier": 6,
+      "text": "(15—18)% more Spell Damage\n+(41—48) to maximum Mana",
+      "stats": [
+        {
+          "id": "staff_mod_all_spell_damage_+%_final",
+          "min": 15,
+          "max": 18
+        },
+        {
+          "id": "base_maximum_mana",
+          "min": 41,
+          "max": 48
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:staves:MoreSpellDamageAndManaOnTwoHandWeapon3",
+      "name": "Wizard's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "SpellDamageAndMana"
+      ],
+      "requiredItemLevel": 23,
+      "tier": 5,
+      "text": "(19—21)% more Spell Damage\n+(49—56) to maximum Mana",
+      "stats": [
+        {
+          "id": "staff_mod_all_spell_damage_+%_final",
+          "min": 19,
+          "max": 21
+        },
+        {
+          "id": "base_maximum_mana",
+          "min": 49,
+          "max": 56
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:staves:MoreSpellDamageAndManaOnTwoHandWeapon4",
+      "name": "Warlock's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "SpellDamageAndMana"
+      ],
+      "requiredItemLevel": 38,
+      "tier": 4,
+      "text": "(22—25)% more Spell Damage\n+(57—66) to maximum Mana",
+      "stats": [
+        {
+          "id": "staff_mod_all_spell_damage_+%_final",
+          "min": 22,
+          "max": 25
+        },
+        {
+          "id": "base_maximum_mana",
+          "min": 57,
+          "max": 66
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 600
+    },
+    {
+      "id": "ordinary:1.0:staves:MoreSpellDamageAndManaOnTwoHandWeapon5",
+      "name": "Mage's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "SpellDamageAndMana"
+      ],
+      "requiredItemLevel": 48,
+      "tier": 3,
+      "text": "(26—30)% more Spell Damage\n+(67—74) to maximum Mana",
+      "stats": [
+        {
+          "id": "staff_mod_all_spell_damage_+%_final",
+          "min": 26,
+          "max": 30
+        },
+        {
+          "id": "base_maximum_mana",
+          "min": 67,
+          "max": 74
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 400
+    },
+    {
+      "id": "ordinary:1.0:staves:MoreSpellDamageAndManaOnTwoHandWeapon6",
+      "name": "Archmage's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "SpellDamageAndMana"
+      ],
+      "requiredItemLevel": 63,
+      "tier": 2,
+      "text": "(31—34)% more Spell Damage\n+(75—82) to maximum Mana",
+      "stats": [
+        {
+          "id": "staff_mod_all_spell_damage_+%_final",
+          "min": 31,
+          "max": 34
+        },
+        {
+          "id": "base_maximum_mana",
+          "min": 75,
+          "max": 82
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 200
+    },
+    {
+      "id": "ordinary:1.0:staves:MoreSpellDamageAndManaOnTwoHandWeapon7",
+      "name": "Lich's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "SpellDamageAndMana"
+      ],
+      "requiredItemLevel": 79,
+      "tier": 1,
+      "text": "(35—40)% more Spell Damage\n+(83—90) to maximum Mana",
+      "stats": [
+        {
+          "id": "staff_mod_all_spell_damage_+%_final",
+          "min": 35,
+          "max": 40
+        },
+        {
+          "id": "base_maximum_mana",
+          "min": 83,
+          "max": 90
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 100
+    },
+    {
+      "id": "ordinary:1.0:staves:GlobalSpellGemsLevelTwoHandWeaponPrefix1",
+      "name": "Mage's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 5,
+      "tier": 4,
+      "text": "+1 to Level of all Spell Skills",
+      "stats": [
+        {
+          "id": "spell_skill_gem_level_+",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "tags": [
+        "caster",
+        "gem"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 200
+    },
+    {
+      "id": "ordinary:1.0:staves:GlobalSpellGemsLevelTwoHandWeaponPrefix2",
+      "name": "Enchanter's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 33,
+      "tier": 3,
+      "text": "+2 to Level of all Spell Skills",
+      "stats": [
+        {
+          "id": "spell_skill_gem_level_+",
+          "min": 2,
+          "max": 2
+        }
+      ],
+      "tags": [
+        "caster",
+        "gem"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 150
+    },
+    {
+      "id": "ordinary:1.0:staves:GlobalSpellGemsLevelTwoHandWeaponPrefix3",
+      "name": "Evoker's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 55,
+      "tier": 2,
+      "text": "+3 to Level of all Spell Skills",
+      "stats": [
+        {
+          "id": "spell_skill_gem_level_+",
+          "min": 3,
+          "max": 3
+        }
+      ],
+      "tags": [
+        "caster",
+        "gem"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 100
+    },
+    {
+      "id": "ordinary:1.0:staves:GlobalSpellGemsLevelTwoHandWeaponPrefix4",
+      "name": "Sorceror's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 78,
+      "tier": 1,
+      "text": "+4 to Level of all Spell Skills",
+      "stats": [
+        {
+          "id": "spell_skill_gem_level_+",
+          "min": 4,
+          "max": 4
+        }
+      ],
+      "tags": [
+        "caster",
+        "gem"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 50
+    },
+    {
+      "id": "ordinary:1.0:staves:GlobalFireSpellGemsLevelTwoHandWeaponPrefix1",
+      "name": "Scorching",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 2,
+      "tier": 5,
+      "text": "+1 to Level of all Fire Spell Skills",
+      "stats": [
+        {
+          "id": "fire_spell_skill_gem_level_+",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "tags": [
+        "elemental",
+        "fire",
+        "caster",
+        "gem"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:staves:GlobalFireSpellGemsLevelTwoHandWeaponPrefix2",
+      "name": "Searing",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 18,
+      "tier": 4,
+      "text": "+2 to Level of all Fire Spell Skills",
+      "stats": [
+        {
+          "id": "fire_spell_skill_gem_level_+",
+          "min": 2,
+          "max": 2
+        }
+      ],
+      "tags": [
+        "elemental",
+        "fire",
+        "caster",
+        "gem"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 750
+    },
+    {
+      "id": "ordinary:1.0:staves:GlobalFireSpellGemsLevelTwoHandWeaponPrefix3",
+      "name": "Blazing",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 36,
+      "tier": 3,
+      "text": "+3 to Level of all Fire Spell Skills",
+      "stats": [
+        {
+          "id": "fire_spell_skill_gem_level_+",
+          "min": 3,
+          "max": 3
+        }
+      ],
+      "tags": [
+        "elemental",
+        "fire",
+        "caster",
+        "gem"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:staves:GlobalFireSpellGemsLevelTwoHandWeaponPrefix4",
+      "name": "Immolating",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 55,
+      "tier": 2,
+      "text": "+4 to Level of all Fire Spell Skills",
+      "stats": [
+        {
+          "id": "fire_spell_skill_gem_level_+",
+          "min": 4,
+          "max": 4
+        }
+      ],
+      "tags": [
+        "elemental",
+        "fire",
+        "caster",
+        "gem"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 250
+    },
+    {
+      "id": "ordinary:1.0:staves:GlobalFireSpellGemsLevelTwoHandWeaponPrefix5",
+      "name": "Infernal",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 78,
+      "tier": 1,
+      "text": "+5 to Level of all Fire Spell Skills",
+      "stats": [
+        {
+          "id": "fire_spell_skill_gem_level_+",
+          "min": 5,
+          "max": 5
+        }
+      ],
+      "tags": [
+        "elemental",
+        "fire",
+        "caster",
+        "gem"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 100
+    },
+    {
+      "id": "ordinary:1.0:staves:GlobalColdSpellGemsLevelTwoHandWeaponPrefix1",
+      "name": "Icy",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 2,
+      "tier": 5,
+      "text": "+1 to Level of all Cold Spell Skills",
+      "stats": [
+        {
+          "id": "cold_spell_skill_gem_level_+",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "tags": [
+        "elemental",
+        "cold",
+        "caster",
+        "gem"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:staves:GlobalColdSpellGemsLevelTwoHandWeaponPrefix2",
+      "name": "Snowing",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 18,
+      "tier": 4,
+      "text": "+2 to Level of all Cold Spell Skills",
+      "stats": [
+        {
+          "id": "cold_spell_skill_gem_level_+",
+          "min": 2,
+          "max": 2
+        }
+      ],
+      "tags": [
+        "elemental",
+        "cold",
+        "caster",
+        "gem"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 750
+    },
+    {
+      "id": "ordinary:1.0:staves:GlobalColdSpellGemsLevelTwoHandWeaponPrefix3",
+      "name": "Frostbitten",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 36,
+      "tier": 3,
+      "text": "+3 to Level of all Cold Spell Skills",
+      "stats": [
+        {
+          "id": "cold_spell_skill_gem_level_+",
+          "min": 3,
+          "max": 3
+        }
+      ],
+      "tags": [
+        "elemental",
+        "cold",
+        "caster",
+        "gem"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:staves:GlobalColdSpellGemsLevelTwoHandWeaponPrefix4",
+      "name": "Glacial",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 55,
+      "tier": 2,
+      "text": "+4 to Level of all Cold Spell Skills",
+      "stats": [
+        {
+          "id": "cold_spell_skill_gem_level_+",
+          "min": 4,
+          "max": 4
+        }
+      ],
+      "tags": [
+        "elemental",
+        "cold",
+        "caster",
+        "gem"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 250
+    },
+    {
+      "id": "ordinary:1.0:staves:GlobalColdSpellGemsLevelTwoHandWeaponPrefix5",
+      "name": "Winter's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 78,
+      "tier": 1,
+      "text": "+5 to Level of all Cold Spell Skills",
+      "stats": [
+        {
+          "id": "cold_spell_skill_gem_level_+",
+          "min": 5,
+          "max": 5
+        }
+      ],
+      "tags": [
+        "elemental",
+        "cold",
+        "caster",
+        "gem"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 100
+    },
+    {
+      "id": "ordinary:1.0:staves:GlobalLightningSpellGemsLevelTwoHandWeaponPrefix1",
+      "name": "Sparking",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 2,
+      "tier": 5,
+      "text": "+1 to Level of all Lightning Spell Skills",
+      "stats": [
+        {
+          "id": "lightning_spell_skill_gem_level_+",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "tags": [
+        "elemental",
+        "lightning",
+        "caster",
+        "gem"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:staves:GlobalLightningSpellGemsLevelTwoHandWeaponPrefix2",
+      "name": "Static",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 18,
+      "tier": 4,
+      "text": "+2 to Level of all Lightning Spell Skills",
+      "stats": [
+        {
+          "id": "lightning_spell_skill_gem_level_+",
+          "min": 2,
+          "max": 2
+        }
+      ],
+      "tags": [
+        "elemental",
+        "lightning",
+        "caster",
+        "gem"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 750
+    },
+    {
+      "id": "ordinary:1.0:staves:GlobalLightningSpellGemsLevelTwoHandWeaponPrefix3",
+      "name": "Electric",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 36,
+      "tier": 3,
+      "text": "+3 to Level of all Lightning Spell Skills",
+      "stats": [
+        {
+          "id": "lightning_spell_skill_gem_level_+",
+          "min": 3,
+          "max": 3
+        }
+      ],
+      "tags": [
+        "elemental",
+        "lightning",
+        "caster",
+        "gem"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:staves:GlobalLightningSpellGemsLevelTwoHandWeaponPrefix4",
+      "name": "Storming",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 55,
+      "tier": 2,
+      "text": "+4 to Level of all Lightning Spell Skills",
+      "stats": [
+        {
+          "id": "lightning_spell_skill_gem_level_+",
+          "min": 4,
+          "max": 4
+        }
+      ],
+      "tags": [
+        "elemental",
+        "lightning",
+        "caster",
+        "gem"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 250
+    },
+    {
+      "id": "ordinary:1.0:staves:GlobalLightningSpellGemsLevelTwoHandWeaponPrefix5",
+      "name": "Thunderous",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 78,
+      "tier": 1,
+      "text": "+5 to Level of all Lightning Spell Skills",
+      "stats": [
+        {
+          "id": "lightning_spell_skill_gem_level_+",
+          "min": 5,
+          "max": 5
+        }
+      ],
+      "tags": [
+        "elemental",
+        "lightning",
+        "caster",
+        "gem"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 100
+    },
+    {
+      "id": "ordinary:1.0:staves:GlobalChaosSpellGemsLevelTwoHandWeaponPrefix1",
+      "name": "Chaotic",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 2,
+      "tier": 5,
+      "text": "+1 to Level of all Chaos Spell Skills",
+      "stats": [
+        {
+          "id": "chaos_spell_skill_gem_level_+",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "tags": [
+        "chaos",
+        "caster",
+        "gem"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:staves:GlobalChaosSpellGemsLevelTwoHandWeaponPrefix2",
+      "name": "Ruinous",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 18,
+      "tier": 4,
+      "text": "+2 to Level of all Chaos Spell Skills",
+      "stats": [
+        {
+          "id": "chaos_spell_skill_gem_level_+",
+          "min": 2,
+          "max": 2
+        }
+      ],
+      "tags": [
+        "chaos",
+        "caster",
+        "gem"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 750
+    },
+    {
+      "id": "ordinary:1.0:staves:GlobalChaosSpellGemsLevelTwoHandWeaponPrefix3",
+      "name": "Cataclysmic",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 36,
+      "tier": 3,
+      "text": "+3 to Level of all Chaos Spell Skills",
+      "stats": [
+        {
+          "id": "chaos_spell_skill_gem_level_+",
+          "min": 3,
+          "max": 3
+        }
+      ],
+      "tags": [
+        "chaos",
+        "caster",
+        "gem"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:staves:GlobalChaosSpellGemsLevelTwoHandWeaponPrefix4",
+      "name": "Annihilating",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 55,
+      "tier": 2,
+      "text": "+4 to Level of all Chaos Spell Skills",
+      "stats": [
+        {
+          "id": "chaos_spell_skill_gem_level_+",
+          "min": 4,
+          "max": 4
+        }
+      ],
+      "tags": [
+        "chaos",
+        "caster",
+        "gem"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 250
+    },
+    {
+      "id": "ordinary:1.0:staves:GlobalChaosSpellGemsLevelTwoHandWeaponPrefix5",
+      "name": "Apocalyptic",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 78,
+      "tier": 1,
+      "text": "+5 to Level of all Chaos Spell Skills",
+      "stats": [
+        {
+          "id": "chaos_spell_skill_gem_level_+",
+          "min": 5,
+          "max": 5
+        }
+      ],
+      "tags": [
+        "chaos",
+        "caster",
+        "gem"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 100
+    },
+    {
+      "id": "ordinary:1.0:staves:GlobalPhysicalSpellGemsLevelTwoHandWeaponPrefix1",
+      "name": "Agonising",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 2,
+      "tier": 5,
+      "text": "+1 to Level of all Physical Spell Skills",
+      "stats": [
+        {
+          "id": "physical_spell_skill_gem_level_+",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "tags": [
+        "physical",
+        "caster",
+        "gem"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:staves:GlobalPhysicalSpellGemsLevelTwoHandWeaponPrefix2",
+      "name": "Torturous",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 18,
+      "tier": 4,
+      "text": "+2 to Level of all Physical Spell Skills",
+      "stats": [
+        {
+          "id": "physical_spell_skill_gem_level_+",
+          "min": 2,
+          "max": 2
+        }
+      ],
+      "tags": [
+        "physical",
+        "caster",
+        "gem"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 750
+    },
+    {
+      "id": "ordinary:1.0:staves:GlobalPhysicalSpellGemsLevelTwoHandWeaponPrefix3",
+      "name": "Tormenting",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 36,
+      "tier": 3,
+      "text": "+3 to Level of all Physical Spell Skills",
+      "stats": [
+        {
+          "id": "physical_spell_skill_gem_level_+",
+          "min": 3,
+          "max": 3
+        }
+      ],
+      "tags": [
+        "physical",
+        "caster",
+        "gem"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:staves:GlobalPhysicalSpellGemsLevelTwoHandWeaponPrefix4",
+      "name": "Desolating",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 55,
+      "tier": 2,
+      "text": "+4 to Level of all Physical Spell Skills",
+      "stats": [
+        {
+          "id": "physical_spell_skill_gem_level_+",
+          "min": 4,
+          "max": 4
+        }
+      ],
+      "tags": [
+        "physical",
+        "caster",
+        "gem"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 250
+    },
+    {
+      "id": "ordinary:1.0:staves:GlobalPhysicalSpellGemsLevelTwoHandWeaponPrefix5",
+      "name": "Ravaging",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 78,
+      "tier": 1,
+      "text": "+5 to Level of all Physical Spell Skills",
+      "stats": [
+        {
+          "id": "physical_spell_skill_gem_level_+",
+          "min": 5,
+          "max": 5
+        }
+      ],
+      "tags": [
+        "physical",
+        "caster",
+        "gem"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 100
+    },
+    {
+      "id": "ordinary:1.0:staves:IncreasedCastSpeedTwoHand1_",
+      "name": "of Talent",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreasedCastSpeed"
+      ],
+      "requiredItemLevel": 1,
+      "tier": 7,
+      "text": "(14—18)% increased Cast Speed",
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 14,
+          "max": 18
+        }
+      ],
+      "tags": [
+        "caster_speed",
+        "caster",
+        "speed"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:staves:IncreasedCastSpeedTwoHand2",
+      "name": "of Nimbleness",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreasedCastSpeed"
+      ],
+      "requiredItemLevel": 15,
+      "tier": 6,
+      "text": "(19—23)% increased Cast Speed",
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 19,
+          "max": 23
+        }
+      ],
+      "tags": [
+        "caster_speed",
+        "caster",
+        "speed"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:staves:IncreasedCastSpeedTwoHand3",
+      "name": "of Expertise",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreasedCastSpeed"
+      ],
+      "requiredItemLevel": 30,
+      "tier": 5,
+      "text": "(24—28)% increased Cast Speed",
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 24,
+          "max": 28
+        }
+      ],
+      "tags": [
+        "caster_speed",
+        "caster",
+        "speed"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:staves:IncreasedCastSpeedTwoHand4",
+      "name": "of Sortilege",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreasedCastSpeed"
+      ],
+      "requiredItemLevel": 45,
+      "tier": 4,
+      "text": "(29—33)% increased Cast Speed",
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 29,
+          "max": 33
+        }
+      ],
+      "tags": [
+        "caster_speed",
+        "caster",
+        "speed"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:staves:IncreasedCastSpeedTwoHand5",
+      "name": "of Legerdemain",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreasedCastSpeed"
+      ],
+      "requiredItemLevel": 60,
+      "tier": 3,
+      "text": "(34—37)% increased Cast Speed",
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 34,
+          "max": 37
+        }
+      ],
+      "tags": [
+        "caster_speed",
+        "caster",
+        "speed"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:staves:IncreasedCastSpeedTwoHand6",
+      "name": "of Prestidigitation",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreasedCastSpeed"
+      ],
+      "requiredItemLevel": 70,
+      "tier": 2,
+      "text": "(38—42)% increased Cast Speed",
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 38,
+          "max": 42
+        }
+      ],
+      "tags": [
+        "caster_speed",
+        "caster",
+        "speed"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:staves:ChanceForAdditionalPower1",
+      "name": "of Power",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "AdditionalChargeChance"
+      ],
+      "requiredItemLevel": 50,
+      "tier": 1,
+      "text": "(30—50)% chance when you gain a Power Charge to gain an additional Power Charge",
+      "stats": [
+        {
+          "id": "chance_to_gain_1_more_power_charge_%",
+          "min": 30,
+          "max": 50
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:staves:CurseMagnitude1",
+      "name": "of Affliction",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CurseEffectiveness"
+      ],
+      "requiredItemLevel": 45,
+      "tier": 2,
+      "text": "(13—18)% increased Curse Magnitudes",
+      "stats": [
+        {
+          "id": "curse_effect_+%",
+          "min": 13,
+          "max": 18
+        }
+      ],
+      "tags": [
+        "caster",
+        "curse"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:staves:CurseMagnitude2",
+      "name": "of Torment",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CurseEffectiveness"
+      ],
+      "requiredItemLevel": 75,
+      "tier": 1,
+      "text": "(19—25)% increased Curse Magnitudes",
+      "stats": [
+        {
+          "id": "curse_effect_+%",
+          "min": 19,
+          "max": 25
+        }
+      ],
+      "tags": [
+        "caster",
+        "curse"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:staves:WitherEffect1",
+      "name": "of Turmoil",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "WitheredEffect"
+      ],
+      "requiredItemLevel": 50,
+      "tier": 2,
+      "text": "(19—29)% increased Withered Magnitude",
+      "stats": [
+        {
+          "id": "withered_magnitude_+%",
+          "min": 19,
+          "max": 29
+        }
+      ],
+      "tags": [
+        "chaos"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:staves:WitherEffect2",
+      "name": "of Entropy",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "WitheredEffect"
+      ],
+      "requiredItemLevel": 78,
+      "tier": 1,
+      "text": "(31—37)% increased Withered Magnitude",
+      "stats": [
+        {
+          "id": "withered_magnitude_+%",
+          "min": 31,
+          "max": 37
+        }
+      ],
+      "tags": [
+        "chaos"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:staves:DecayGain1",
+      "name": "of Rot",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreasedDecay"
+      ],
+      "requiredItemLevel": 45,
+      "tier": 2,
+      "text": "(31—37)% increased Decay inflicted",
+      "stats": [
+        {
+          "id": "decay_inflicted_+%",
+          "min": 31,
+          "max": 37
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:staves:DecayGain2",
+      "name": "of Putrefaction",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreasedDecay"
+      ],
+      "requiredItemLevel": 75,
+      "tier": 1,
+      "text": "(41—57)% increased Decay inflicted",
+      "stats": [
+        {
+          "id": "decay_inflicted_+%",
+          "min": 41,
+          "max": 57
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:staves:ExposureEffect1",
+      "name": "of Decline",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "ExposureEffect"
+      ],
+      "requiredItemLevel": 40,
+      "tier": 2,
+      "text": "(25—40)% increased Exposure Effect",
+      "stats": [
+        {
+          "id": "exposure_effect_+%",
+          "min": 25,
+          "max": 40
+        }
+      ],
+      "tags": [
+        "elemental",
+        "fire",
+        "cold",
+        "lightning"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:staves:ExposureEffect2",
+      "name": "of the Storms",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "ExposureEffect"
+      ],
+      "requiredItemLevel": 70,
+      "tier": 1,
+      "text": "(41—55)% increased Exposure Effect",
+      "stats": [
+        {
+          "id": "exposure_effect_+%",
+          "min": 41,
+          "max": 55
+        }
+      ],
+      "tags": [
+        "elemental",
+        "fire",
+        "cold",
+        "lightning"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:staves:MaximumInfusions1",
+      "name": "of Collection",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "ElementalInfusion"
+      ],
+      "requiredItemLevel": 65,
+      "tier": 2,
+      "text": "+1 to maximum number of Elemental Infusions",
+      "stats": [
+        {
+          "id": "additional_maximum_infusion_stacks",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "tags": [
+        "elemental"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:staves:MaximumInfusions2",
+      "name": "of Hording",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "ElementalInfusion"
+      ],
+      "requiredItemLevel": 79,
+      "tier": 1,
+      "text": "+2 to maximum number of Elemental Infusions",
+      "stats": [
+        {
+          "id": "additional_maximum_infusion_stacks",
+          "min": 2,
+          "max": 2
+        }
+      ],
+      "tags": [
+        "elemental"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:staves:SpellChanceForTwoAdditionalProjectiles1",
+      "name": "of Splintering",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "SpellsFire2AdditionalProjectileChance"
+      ],
+      "requiredItemLevel": 45,
+      "tier": 2,
+      "text": "(10—15)% chance for Spell Skills to fire 2 additional Projectiles",
+      "stats": [
+        {
+          "id": "spell_skills_fire_2_additional_projectiles_final_chance_%",
+          "min": 10,
+          "max": 15
+        }
+      ],
+      "tags": [
+        "caster"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:staves:SpellChanceForTwoAdditionalProjectiles2",
+      "name": "of Abundance",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "SpellsFire2AdditionalProjectileChance"
+      ],
+      "requiredItemLevel": 78,
+      "tier": 1,
+      "text": "(16—20)% chance for Spell Skills to fire 2 additional Projectiles",
+      "stats": [
+        {
+          "id": "spell_skills_fire_2_additional_projectiles_final_chance_%",
+          "min": 16,
+          "max": 20
+        }
+      ],
+      "tags": [
+        "caster"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc",
+      "weight": 500
     }
   ]
 }

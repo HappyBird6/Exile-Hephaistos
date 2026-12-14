@@ -18,14 +18,15 @@ export function catalogSourceDirectory(directory, release = catalogRelease(direc
 
 export function verifiedOrdinaryPools(directory) {
   const file = path.join(directory, 'verified-ordinary-pools.json')
-  const source = fs.existsSync(file) ? read(file) : { definitions: {}, profiles: {} }
+  const source = fs.existsSync(file) ? read(file) : { schemaVersion: 1, definitions: {}, profiles: {} }
+  assert.equal(source.schemaVersion, 1, file)
   const byBase = new Map()
   for (const [key, profile] of Object.entries(source.profiles)) {
     const weights = new Map()
     const sourceIds = new Set()
     for (const [sourceId, id, weight] of profile.entries) {
       assert(sourceId && id && !sourceIds.has(sourceId) && !weights.has(id), `${key}:${sourceId}`)
-      assert(Number.isSafeInteger(weight) && weight > 1, `${key}:${sourceId}: unverified weight`)
+      assert(Number.isSafeInteger(weight) && weight > 0, `${key}:${sourceId}: invalid weight`)
       sourceIds.add(sourceId)
       weights.set(id, weight)
     }

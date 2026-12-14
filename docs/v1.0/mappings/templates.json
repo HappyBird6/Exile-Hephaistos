@@ -15632,6 +15632,666 @@
       "id": "x02eu",
       "sourceKey": "release.ordinary:1.0:two-hand-maces:WarcryEmpowerments1",
       "retired": false
+    },
+    {
+      "id": "x02ev",
+      "sourceKey": "release.ordinary:1.0:foci:GlobalSpellGemsLevelFociPrefix1",
+      "retired": false
+    },
+    {
+      "id": "x02ew",
+      "sourceKey": "release.ordinary:1.0:foci:IncreasedCastSpeed1",
+      "retired": false
+    },
+    {
+      "id": "x02ex",
+      "sourceKey": "release.ordinary:1.0:foci:IncreasedCastSpeed2",
+      "retired": false
+    },
+    {
+      "id": "x02ey",
+      "sourceKey": "release.ordinary:1.0:foci:IncreasedCastSpeed3",
+      "retired": false
+    },
+    {
+      "id": "x02ez",
+      "sourceKey": "release.ordinary:1.0:foci:IncreasedCastSpeed4",
+      "retired": false
+    },
+    {
+      "id": "x02f0",
+      "sourceKey": "release.ordinary:1.0:foci:IncreasedCastSpeed5",
+      "retired": false
+    },
+    {
+      "id": "x02f1",
+      "sourceKey": "release.ordinary:1.0:foci:IncreasedCastSpeed6",
+      "retired": false
+    },
+    {
+      "id": "x02f2",
+      "sourceKey": "release.ordinary:1.0:foci:MoreSpellDamageOnFocus1",
+      "retired": false
+    },
+    {
+      "id": "x02f3",
+      "sourceKey": "release.ordinary:1.0:foci:MoreSpellDamageOnFocus2",
+      "retired": false
+    },
+    {
+      "id": "x02f4",
+      "sourceKey": "release.ordinary:1.0:foci:MoreSpellDamageOnFocus3",
+      "retired": false
+    },
+    {
+      "id": "x02f5",
+      "sourceKey": "release.ordinary:1.0:foci:MoreSpellDamageOnFocus4",
+      "retired": false
+    },
+    {
+      "id": "x02f6",
+      "sourceKey": "release.ordinary:1.0:foci:MoreSpellDamageOnFocus5",
+      "retired": false
+    },
+    {
+      "id": "x02f7",
+      "sourceKey": "release.ordinary:1.0:staves:ChanceForAdditionalPower1",
+      "retired": false
+    },
+    {
+      "id": "x02f8",
+      "sourceKey": "release.ordinary:1.0:staves:CurseMagnitude1",
+      "retired": false
+    },
+    {
+      "id": "x02f9",
+      "sourceKey": "release.ordinary:1.0:staves:CurseMagnitude2",
+      "retired": false
+    },
+    {
+      "id": "x02fa",
+      "sourceKey": "release.ordinary:1.0:staves:DecayGain1",
+      "retired": false
+    },
+    {
+      "id": "x02fb",
+      "sourceKey": "release.ordinary:1.0:staves:DecayGain2",
+      "retired": false
+    },
+    {
+      "id": "x02fc",
+      "sourceKey": "release.ordinary:1.0:staves:ExposureEffect1",
+      "retired": false
+    },
+    {
+      "id": "x02fd",
+      "sourceKey": "release.ordinary:1.0:staves:ExposureEffect2",
+      "retired": false
+    },
+    {
+      "id": "x02fe",
+      "sourceKey": "release.ordinary:1.0:staves:GlobalChaosSpellGemsLevelTwoHandWeaponPrefix1",
+      "retired": false
+    },
+    {
+      "id": "x02ff",
+      "sourceKey": "release.ordinary:1.0:staves:GlobalChaosSpellGemsLevelTwoHandWeaponPrefix2",
+      "retired": false
+    },
+    {
+      "id": "x02fg",
+      "sourceKey": "release.ordinary:1.0:staves:GlobalChaosSpellGemsLevelTwoHandWeaponPrefix3",
+      "retired": false
+    },
+    {
+      "id": "x02fh",
+      "sourceKey": "release.ordinary:1.0:staves:GlobalChaosSpellGemsLevelTwoHandWeaponPrefix4",
+      "retired": false
+    },
+    {
+      "id": "x02fi",
+      "sourceKey": "release.ordinary:1.0:staves:GlobalChaosSpellGemsLevelTwoHandWeaponPrefix5",
+      "retired": false
+    },
+    {
+      "id": "x02fj",
+      "sourceKey": "release.ordinary:1.0:staves:GlobalColdSpellGemsLevelTwoHandWeaponPrefix1",
+      "retired": false
+    },
+    {
+      "id": "x02fk",
+      "sourceKey": "release.ordinary:1.0:staves:GlobalColdSpellGemsLevelTwoHandWeaponPrefix2",
+      "retired": false
+    },
+    {
+      "id": "x02fl",
+      "sourceKey": "release.ordinary:1.0:staves:GlobalColdSpellGemsLevelTwoHandWeaponPrefix3",
+      "retired": false
+    },
+    {
+      "id": "x02fm",
+      "sourceKey": "release.ordinary:1.0:staves:GlobalColdSpellGemsLevelTwoHandWeaponPrefix4",
+      "retired": false
+    },
+    {
+      "id": "x02fn",
+      "sourceKey": "release.ordinary:1.0:staves:GlobalColdSpellGemsLevelTwoHandWeaponPrefix5",
+      "retired": false
+    },
+    {
+      "id": "x02fo",
+      "sourceKey": "release.ordinary:1.0:staves:GlobalFireSpellGemsLevelTwoHandWeaponPrefix1",
+      "retired": false
+    },
+    {
+      "id": "x02fp",
+      "sourceKey": "release.ordinary:1.0:staves:GlobalFireSpellGemsLevelTwoHandWeaponPrefix2",
+      "retired": false
+    },
+    {
+      "id": "x02fq",
+      "sourceKey": "release.ordinary:1.0:staves:GlobalFireSpellGemsLevelTwoHandWeaponPrefix3",
+      "retired": false
+    },
+    {
+      "id": "x02fr",
+      "sourceKey": "release.ordinary:1.0:staves:GlobalFireSpellGemsLevelTwoHandWeaponPrefix4",
+      "retired": false
+    },
+    {
+      "id": "x02fs",
+      "sourceKey": "release.ordinary:1.0:staves:GlobalFireSpellGemsLevelTwoHandWeaponPrefix5",
+      "retired": false
+    },
+    {
+      "id": "x02ft",
+      "sourceKey": "release.ordinary:1.0:staves:GlobalLightningSpellGemsLevelTwoHandWeaponPrefix1",
+      "retired": false
+    },
+    {
+      "id": "x02fu",
+      "sourceKey": "release.ordinary:1.0:staves:GlobalLightningSpellGemsLevelTwoHandWeaponPrefix2",
+      "retired": false
+    },
+    {
+      "id": "x02fv",
+      "sourceKey": "release.ordinary:1.0:staves:GlobalLightningSpellGemsLevelTwoHandWeaponPrefix3",
+      "retired": false
+    },
+    {
+      "id": "x02fw",
+      "sourceKey": "release.ordinary:1.0:staves:GlobalLightningSpellGemsLevelTwoHandWeaponPrefix4",
+      "retired": false
+    },
+    {
+      "id": "x02fx",
+      "sourceKey": "release.ordinary:1.0:staves:GlobalLightningSpellGemsLevelTwoHandWeaponPrefix5",
+      "retired": false
+    },
+    {
+      "id": "x02fy",
+      "sourceKey": "release.ordinary:1.0:staves:GlobalPhysicalSpellGemsLevelTwoHandWeaponPrefix1",
+      "retired": false
+    },
+    {
+      "id": "x02fz",
+      "sourceKey": "release.ordinary:1.0:staves:GlobalPhysicalSpellGemsLevelTwoHandWeaponPrefix2",
+      "retired": false
+    },
+    {
+      "id": "x02g0",
+      "sourceKey": "release.ordinary:1.0:staves:GlobalPhysicalSpellGemsLevelTwoHandWeaponPrefix3",
+      "retired": false
+    },
+    {
+      "id": "x02g1",
+      "sourceKey": "release.ordinary:1.0:staves:GlobalPhysicalSpellGemsLevelTwoHandWeaponPrefix4",
+      "retired": false
+    },
+    {
+      "id": "x02g2",
+      "sourceKey": "release.ordinary:1.0:staves:GlobalPhysicalSpellGemsLevelTwoHandWeaponPrefix5",
+      "retired": false
+    },
+    {
+      "id": "x02g3",
+      "sourceKey": "release.ordinary:1.0:staves:GlobalSpellGemsLevelTwoHandWeaponPrefix1",
+      "retired": false
+    },
+    {
+      "id": "x02g4",
+      "sourceKey": "release.ordinary:1.0:staves:GlobalSpellGemsLevelTwoHandWeaponPrefix2",
+      "retired": false
+    },
+    {
+      "id": "x02g5",
+      "sourceKey": "release.ordinary:1.0:staves:GlobalSpellGemsLevelTwoHandWeaponPrefix3",
+      "retired": false
+    },
+    {
+      "id": "x02g6",
+      "sourceKey": "release.ordinary:1.0:staves:GlobalSpellGemsLevelTwoHandWeaponPrefix4",
+      "retired": false
+    },
+    {
+      "id": "x02g7",
+      "sourceKey": "release.ordinary:1.0:staves:IncreasedCastSpeedTwoHand1_",
+      "retired": false
+    },
+    {
+      "id": "x02g8",
+      "sourceKey": "release.ordinary:1.0:staves:IncreasedCastSpeedTwoHand2",
+      "retired": false
+    },
+    {
+      "id": "x02g9",
+      "sourceKey": "release.ordinary:1.0:staves:IncreasedCastSpeedTwoHand3",
+      "retired": false
+    },
+    {
+      "id": "x02ga",
+      "sourceKey": "release.ordinary:1.0:staves:IncreasedCastSpeedTwoHand4",
+      "retired": false
+    },
+    {
+      "id": "x02gb",
+      "sourceKey": "release.ordinary:1.0:staves:IncreasedCastSpeedTwoHand5",
+      "retired": false
+    },
+    {
+      "id": "x02gc",
+      "sourceKey": "release.ordinary:1.0:staves:IncreasedCastSpeedTwoHand6",
+      "retired": false
+    },
+    {
+      "id": "x02gd",
+      "sourceKey": "release.ordinary:1.0:staves:MaximumInfusions1",
+      "retired": false
+    },
+    {
+      "id": "x02ge",
+      "sourceKey": "release.ordinary:1.0:staves:MaximumInfusions2",
+      "retired": false
+    },
+    {
+      "id": "x02gf",
+      "sourceKey": "release.ordinary:1.0:staves:MoreSpellDamageAndManaOnTwoHandWeapon1",
+      "retired": false
+    },
+    {
+      "id": "x02gg",
+      "sourceKey": "release.ordinary:1.0:staves:MoreSpellDamageAndManaOnTwoHandWeapon2",
+      "retired": false
+    },
+    {
+      "id": "x02gh",
+      "sourceKey": "release.ordinary:1.0:staves:MoreSpellDamageAndManaOnTwoHandWeapon3",
+      "retired": false
+    },
+    {
+      "id": "x02gi",
+      "sourceKey": "release.ordinary:1.0:staves:MoreSpellDamageAndManaOnTwoHandWeapon4",
+      "retired": false
+    },
+    {
+      "id": "x02gj",
+      "sourceKey": "release.ordinary:1.0:staves:MoreSpellDamageAndManaOnTwoHandWeapon5",
+      "retired": false
+    },
+    {
+      "id": "x02gk",
+      "sourceKey": "release.ordinary:1.0:staves:MoreSpellDamageAndManaOnTwoHandWeapon6",
+      "retired": false
+    },
+    {
+      "id": "x02gl",
+      "sourceKey": "release.ordinary:1.0:staves:MoreSpellDamageAndManaOnTwoHandWeapon7",
+      "retired": false
+    },
+    {
+      "id": "x02gm",
+      "sourceKey": "release.ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon1",
+      "retired": false
+    },
+    {
+      "id": "x02gn",
+      "sourceKey": "release.ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon2",
+      "retired": false
+    },
+    {
+      "id": "x02go",
+      "sourceKey": "release.ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon3",
+      "retired": false
+    },
+    {
+      "id": "x02gp",
+      "sourceKey": "release.ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon4",
+      "retired": false
+    },
+    {
+      "id": "x02gq",
+      "sourceKey": "release.ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon5",
+      "retired": false
+    },
+    {
+      "id": "x02gr",
+      "sourceKey": "release.ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon6",
+      "retired": false
+    },
+    {
+      "id": "x02gs",
+      "sourceKey": "release.ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon7",
+      "retired": false
+    },
+    {
+      "id": "x02gt",
+      "sourceKey": "release.ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon8",
+      "retired": false
+    },
+    {
+      "id": "x02gu",
+      "sourceKey": "release.ordinary:1.0:staves:SpellChanceForTwoAdditionalProjectiles1",
+      "retired": false
+    },
+    {
+      "id": "x02gv",
+      "sourceKey": "release.ordinary:1.0:staves:SpellChanceForTwoAdditionalProjectiles2",
+      "retired": false
+    },
+    {
+      "id": "x02gw",
+      "sourceKey": "release.ordinary:1.0:staves:WitherEffect1",
+      "retired": false
+    },
+    {
+      "id": "x02gx",
+      "sourceKey": "release.ordinary:1.0:staves:WitherEffect2",
+      "retired": false
+    },
+    {
+      "id": "x02gy",
+      "sourceKey": "release.ordinary:1.0:wands:ChanceForAdditionalPower1",
+      "retired": false
+    },
+    {
+      "id": "x02gz",
+      "sourceKey": "release.ordinary:1.0:wands:CurseMagnitude1",
+      "retired": false
+    },
+    {
+      "id": "x02h0",
+      "sourceKey": "release.ordinary:1.0:wands:CurseMagnitude2",
+      "retired": false
+    },
+    {
+      "id": "x02h1",
+      "sourceKey": "release.ordinary:1.0:wands:DecayGain1",
+      "retired": false
+    },
+    {
+      "id": "x02h2",
+      "sourceKey": "release.ordinary:1.0:wands:DecayGain2",
+      "retired": false
+    },
+    {
+      "id": "x02h3",
+      "sourceKey": "release.ordinary:1.0:wands:ExposureEffect1",
+      "retired": false
+    },
+    {
+      "id": "x02h4",
+      "sourceKey": "release.ordinary:1.0:wands:ExposureEffect2",
+      "retired": false
+    },
+    {
+      "id": "x02h5",
+      "sourceKey": "release.ordinary:1.0:wands:GlobalChaosSpellGemsLevelWeaponPrefix1",
+      "retired": false
+    },
+    {
+      "id": "x02h6",
+      "sourceKey": "release.ordinary:1.0:wands:GlobalChaosSpellGemsLevelWeaponPrefix2",
+      "retired": false
+    },
+    {
+      "id": "x02h7",
+      "sourceKey": "release.ordinary:1.0:wands:GlobalChaosSpellGemsLevelWeaponPrefix3",
+      "retired": false
+    },
+    {
+      "id": "x02h8",
+      "sourceKey": "release.ordinary:1.0:wands:GlobalChaosSpellGemsLevelWeaponPrefix4",
+      "retired": false
+    },
+    {
+      "id": "x02h9",
+      "sourceKey": "release.ordinary:1.0:wands:GlobalColdSpellGemsLevelWeaponPrefix1",
+      "retired": false
+    },
+    {
+      "id": "x02ha",
+      "sourceKey": "release.ordinary:1.0:wands:GlobalColdSpellGemsLevelWeaponPrefix2",
+      "retired": false
+    },
+    {
+      "id": "x02hb",
+      "sourceKey": "release.ordinary:1.0:wands:GlobalColdSpellGemsLevelWeaponPrefix3",
+      "retired": false
+    },
+    {
+      "id": "x02hc",
+      "sourceKey": "release.ordinary:1.0:wands:GlobalColdSpellGemsLevelWeaponPrefix4",
+      "retired": false
+    },
+    {
+      "id": "x02hd",
+      "sourceKey": "release.ordinary:1.0:wands:GlobalFireSpellGemsLevelWeaponPrefix1",
+      "retired": false
+    },
+    {
+      "id": "x02he",
+      "sourceKey": "release.ordinary:1.0:wands:GlobalFireSpellGemsLevelWeaponPrefix2",
+      "retired": false
+    },
+    {
+      "id": "x02hf",
+      "sourceKey": "release.ordinary:1.0:wands:GlobalFireSpellGemsLevelWeaponPrefix3",
+      "retired": false
+    },
+    {
+      "id": "x02hg",
+      "sourceKey": "release.ordinary:1.0:wands:GlobalFireSpellGemsLevelWeaponPrefix4",
+      "retired": false
+    },
+    {
+      "id": "x02hh",
+      "sourceKey": "release.ordinary:1.0:wands:GlobalLightningSpellGemsLevelWeaponPrefix1",
+      "retired": false
+    },
+    {
+      "id": "x02hi",
+      "sourceKey": "release.ordinary:1.0:wands:GlobalLightningSpellGemsLevelWeaponPrefix2",
+      "retired": false
+    },
+    {
+      "id": "x02hj",
+      "sourceKey": "release.ordinary:1.0:wands:GlobalLightningSpellGemsLevelWeaponPrefix3",
+      "retired": false
+    },
+    {
+      "id": "x02hk",
+      "sourceKey": "release.ordinary:1.0:wands:GlobalLightningSpellGemsLevelWeaponPrefix4",
+      "retired": false
+    },
+    {
+      "id": "x02hl",
+      "sourceKey": "release.ordinary:1.0:wands:GlobalPhysicalSpellGemsLevelWeaponPrefix1",
+      "retired": false
+    },
+    {
+      "id": "x02hm",
+      "sourceKey": "release.ordinary:1.0:wands:GlobalPhysicalSpellGemsLevelWeaponPrefix2",
+      "retired": false
+    },
+    {
+      "id": "x02hn",
+      "sourceKey": "release.ordinary:1.0:wands:GlobalPhysicalSpellGemsLevelWeaponPrefix3",
+      "retired": false
+    },
+    {
+      "id": "x02ho",
+      "sourceKey": "release.ordinary:1.0:wands:GlobalPhysicalSpellGemsLevelWeaponPrefix4",
+      "retired": false
+    },
+    {
+      "id": "x02hp",
+      "sourceKey": "release.ordinary:1.0:wands:GlobalSpellGemsLevelWeaponPrefix1",
+      "retired": false
+    },
+    {
+      "id": "x02hq",
+      "sourceKey": "release.ordinary:1.0:wands:GlobalSpellGemsLevelWeaponPrefix2",
+      "retired": false
+    },
+    {
+      "id": "x02hr",
+      "sourceKey": "release.ordinary:1.0:wands:GlobalSpellGemsLevelWeaponPrefix3",
+      "retired": false
+    },
+    {
+      "id": "x02hs",
+      "sourceKey": "release.ordinary:1.0:wands:IncreasedCastSpeed1",
+      "retired": false
+    },
+    {
+      "id": "x02ht",
+      "sourceKey": "release.ordinary:1.0:wands:IncreasedCastSpeed2",
+      "retired": false
+    },
+    {
+      "id": "x02hu",
+      "sourceKey": "release.ordinary:1.0:wands:IncreasedCastSpeed3",
+      "retired": false
+    },
+    {
+      "id": "x02hv",
+      "sourceKey": "release.ordinary:1.0:wands:IncreasedCastSpeed4",
+      "retired": false
+    },
+    {
+      "id": "x02hw",
+      "sourceKey": "release.ordinary:1.0:wands:IncreasedCastSpeed5",
+      "retired": false
+    },
+    {
+      "id": "x02hx",
+      "sourceKey": "release.ordinary:1.0:wands:IncreasedCastSpeed6",
+      "retired": false
+    },
+    {
+      "id": "x02hy",
+      "sourceKey": "release.ordinary:1.0:wands:MaximumInfusions1",
+      "retired": false
+    },
+    {
+      "id": "x02hz",
+      "sourceKey": "release.ordinary:1.0:wands:MaximumInfusions2",
+      "retired": false
+    },
+    {
+      "id": "x02i0",
+      "sourceKey": "release.ordinary:1.0:wands:MoreSpellDamageAndManaOnWeapon1",
+      "retired": false
+    },
+    {
+      "id": "x02i1",
+      "sourceKey": "release.ordinary:1.0:wands:MoreSpellDamageAndManaOnWeapon2",
+      "retired": false
+    },
+    {
+      "id": "x02i2",
+      "sourceKey": "release.ordinary:1.0:wands:MoreSpellDamageAndManaOnWeapon3",
+      "retired": false
+    },
+    {
+      "id": "x02i3",
+      "sourceKey": "release.ordinary:1.0:wands:MoreSpellDamageAndManaOnWeapon4",
+      "retired": false
+    },
+    {
+      "id": "x02i4",
+      "sourceKey": "release.ordinary:1.0:wands:MoreSpellDamageAndManaOnWeapon5",
+      "retired": false
+    },
+    {
+      "id": "x02i5",
+      "sourceKey": "release.ordinary:1.0:wands:MoreSpellDamageAndManaOnWeapon6",
+      "retired": false
+    },
+    {
+      "id": "x02i6",
+      "sourceKey": "release.ordinary:1.0:wands:MoreSpellDamageAndManaOnWeapon7",
+      "retired": false
+    },
+    {
+      "id": "x02i7",
+      "sourceKey": "release.ordinary:1.0:wands:MoreSpellDamageOnWeapon1",
+      "retired": false
+    },
+    {
+      "id": "x02i8",
+      "sourceKey": "release.ordinary:1.0:wands:MoreSpellDamageOnWeapon2",
+      "retired": false
+    },
+    {
+      "id": "x02i9",
+      "sourceKey": "release.ordinary:1.0:wands:MoreSpellDamageOnWeapon3",
+      "retired": false
+    },
+    {
+      "id": "x02ia",
+      "sourceKey": "release.ordinary:1.0:wands:MoreSpellDamageOnWeapon4",
+      "retired": false
+    },
+    {
+      "id": "x02ib",
+      "sourceKey": "release.ordinary:1.0:wands:MoreSpellDamageOnWeapon5",
+      "retired": false
+    },
+    {
+      "id": "x02ic",
+      "sourceKey": "release.ordinary:1.0:wands:MoreSpellDamageOnWeapon6",
+      "retired": false
+    },
+    {
+      "id": "x02id",
+      "sourceKey": "release.ordinary:1.0:wands:MoreSpellDamageOnWeapon7",
+      "retired": false
+    },
+    {
+      "id": "x02ie",
+      "sourceKey": "release.ordinary:1.0:wands:MoreSpellDamageOnWeapon8",
+      "retired": false
+    },
+    {
+      "id": "x02if",
+      "sourceKey": "release.ordinary:1.0:wands:SpellChanceForTwoAdditionalProjectiles1",
+      "retired": false
+    },
+    {
+      "id": "x02ig",
+      "sourceKey": "release.ordinary:1.0:wands:SpellChanceForTwoAdditionalProjectiles2",
+      "retired": false
+    },
+    {
+      "id": "x02ih",
+      "sourceKey": "release.ordinary:1.0:wands:WitherEffect1",
+      "retired": false
+    },
+    {
+      "id": "x02ii",
+      "sourceKey": "release.ordinary:1.0:wands:WitherEffect2",
+      "retired": false
     }
   ]
 }

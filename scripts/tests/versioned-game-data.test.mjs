@@ -202,8 +202,16 @@ test('a confirmed tier leaves pending display without unblocking an unknown draw
   const source = path.join(root, versionRoot)
   const browser = 'frontend/src/features/crafting/releaseAvailability.json'
   const server = 'backend/src/main/resources/catalog/dueling-wand/catalog.json'
+  const base = gameDataOutputs(source).get(server).value.base.id
+  const verifiedFile = `${versionRoot}/verified-ordinary-pools.json`
+  const verified = load(verifiedFile)
+  for (const [key, profile] of Object.entries(verified.profiles)) {
+    if (!profile.baseIds.includes(base)) continue
+    profile.baseIds = profile.baseIds.filter(id => id !== base)
+    if (!profile.baseIds.length) delete verified.profiles[key]
+  }
+  write(verifiedFile, verified)
   const before = gameDataOutputs(source)
-  const base = before.get(server).value.base.id
   const pending = ({ pendingModifierTiers: { rows, byBase } }) => rows[byBase[base]]
   const unavailable = pending(before.get(browser).value)[0]
   assert.deepEqual([unavailable.min, unavailable.max, unavailable.weight], [null, null, null])
@@ -434,10 +442,11 @@ test('1.0 publishes matching availability, confirmed ranges and blocked Flux ent
   assert.equal(server.dataVersion, '1.0')
   assert(server.pendingBases.some(row => row.metadataId === null))
   const wand = load('backend/src/main/resources/catalog/attuned-wand/catalog.json')
-  const spellLevels = wand.modifiers.filter(row => row.stats[0]?.id === 'spell_skill_gem_level_+')
+  const spellLevels = wand.modifiers.filter(row => row.weight > 0 && row.stats[0]?.id === 'spell_skill_gem_level_+')
   assert(spellLevels.every(row => row.affixType === 'PREFIX'))
   assert.equal(Math.max(...spellLevels.map(row => row.stats[0].max)), 3)
-  assert(server.pendingPoolBaseIds.includes(wand.base.id))
+  assert(!server.pendingPoolBaseIds.includes(wand.base.id))
+  assert(wand.modifiers.some(row => row.stats[0]?.id === 'wand_mod_all_spell_damage_+%_final' && row.weight > 0))
   assert(!wand.modifiers.some(row => row.stats[0]?.id === 'spell_damage_+%' && row.weight > 0))
   const jewel = load('frontend/src/features/crafting/basicJewelDefinitions.json')
   const bolting = jewel['time-lost-diamond:prefix:bolting'].stats[0]

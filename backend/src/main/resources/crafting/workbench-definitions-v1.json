@@ -7521,6 +7521,15 @@
     },
     "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand2": {
       "fixed": {
+        "LESSER_ESSENCE_SORCERY": [
+          "ordinary:1.0:wands:MoreSpellDamageOnWeapon2"
+        ],
+        "ESSENCE_SORCERY": [
+          "ordinary:1.0:wands:MoreSpellDamageOnWeapon4"
+        ],
+        "GREATER_ESSENCE_SORCERY": [
+          "ordinary:1.0:wands:MoreSpellDamageOnWeapon6"
+        ],
         "LESSER_ESSENCE_SEEKING": [
           "attuned-wand:suffix:of-havoc:spellcriticalstrikechance2"
         ],
@@ -7529,6 +7538,15 @@
         ],
         "GREATER_ESSENCE_SEEKING": [
           "attuned-wand:suffix:of-calamity"
+        ],
+        "LESSER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:wands:IncreasedCastSpeed2"
+        ],
+        "ESSENCE_ALACRITY": [
+          "ordinary:1.0:wands:IncreasedCastSpeed3"
+        ],
+        "GREATER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:wands:IncreasedCastSpeed5"
         ],
         "LESSER_ESSENCE_INFINITE": [
           "attuned-wand:suffix:of-the-student"
@@ -7551,6 +7569,15 @@
     },
     "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand4": {
       "fixed": {
+        "LESSER_ESSENCE_SORCERY": [
+          "ordinary:1.0:wands:MoreSpellDamageOnWeapon2"
+        ],
+        "ESSENCE_SORCERY": [
+          "ordinary:1.0:wands:MoreSpellDamageOnWeapon4"
+        ],
+        "GREATER_ESSENCE_SORCERY": [
+          "ordinary:1.0:wands:MoreSpellDamageOnWeapon6"
+        ],
         "LESSER_ESSENCE_SEEKING": [
           "attuned-wand:suffix:of-havoc:spellcriticalstrikechance2"
         ],
@@ -7559,6 +7586,15 @@
         ],
         "GREATER_ESSENCE_SEEKING": [
           "attuned-wand:suffix:of-calamity"
+        ],
+        "LESSER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:wands:IncreasedCastSpeed2"
+        ],
+        "ESSENCE_ALACRITY": [
+          "ordinary:1.0:wands:IncreasedCastSpeed3"
+        ],
+        "GREATER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:wands:IncreasedCastSpeed5"
         ],
         "LESSER_ESSENCE_INFINITE": [
           "attuned-wand:suffix:of-the-student"
@@ -7581,6 +7617,15 @@
     },
     "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand5": {
       "fixed": {
+        "LESSER_ESSENCE_SORCERY": [
+          "ordinary:1.0:wands:MoreSpellDamageOnWeapon2"
+        ],
+        "ESSENCE_SORCERY": [
+          "ordinary:1.0:wands:MoreSpellDamageOnWeapon4"
+        ],
+        "GREATER_ESSENCE_SORCERY": [
+          "ordinary:1.0:wands:MoreSpellDamageOnWeapon6"
+        ],
         "LESSER_ESSENCE_SEEKING": [
           "attuned-wand:suffix:of-havoc:spellcriticalstrikechance2"
         ],
@@ -7589,6 +7634,15 @@
         ],
         "GREATER_ESSENCE_SEEKING": [
           "attuned-wand:suffix:of-calamity"
+        ],
+        "LESSER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:wands:IncreasedCastSpeed2"
+        ],
+        "ESSENCE_ALACRITY": [
+          "ordinary:1.0:wands:IncreasedCastSpeed3"
+        ],
+        "GREATER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:wands:IncreasedCastSpeed5"
         ],
         "LESSER_ESSENCE_INFINITE": [
           "attuned-wand:suffix:of-the-student"
@@ -7611,6 +7665,15 @@
     },
     "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand6": {
       "fixed": {
+        "LESSER_ESSENCE_SORCERY": [
+          "ordinary:1.0:wands:MoreSpellDamageOnWeapon2"
+        ],
+        "ESSENCE_SORCERY": [
+          "ordinary:1.0:wands:MoreSpellDamageOnWeapon4"
+        ],
+        "GREATER_ESSENCE_SORCERY": [
+          "ordinary:1.0:wands:MoreSpellDamageOnWeapon6"
+        ],
         "LESSER_ESSENCE_SEEKING": [
           "attuned-wand:suffix:of-havoc:spellcriticalstrikechance2"
         ],
@@ -7619,6 +7682,15 @@
         ],
         "GREATER_ESSENCE_SEEKING": [
           "attuned-wand:suffix:of-calamity"
+        ],
+        "LESSER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:wands:IncreasedCastSpeed2"
+        ],
+        "ESSENCE_ALACRITY": [
+          "ordinary:1.0:wands:IncreasedCastSpeed3"
+        ],
+        "GREATER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:wands:IncreasedCastSpeed5"
         ],
         "LESSER_ESSENCE_INFINITE": [
           "attuned-wand:suffix:of-the-student"
@@ -7641,6 +7713,15 @@
     },
     "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand7": {
       "fixed": {
+        "LESSER_ESSENCE_SORCERY": [
+          "ordinary:1.0:wands:MoreSpellDamageOnWeapon2"
+        ],
+        "ESSENCE_SORCERY": [
+          "ordinary:1.0:wands:MoreSpellDamageOnWeapon4"
+        ],
+        "GREATER_ESSENCE_SORCERY": [
+          "ordinary:1.0:wands:MoreSpellDamageOnWeapon6"
+        ],
         "LESSER_ESSENCE_SEEKING": [
           "attuned-wand:suffix:of-havoc:spellcriticalstrikechance2"
         ],
@@ -7649,6 +7730,15 @@
         ],
         "GREATER_ESSENCE_SEEKING": [
           "attuned-wand:suffix:of-calamity"
+        ],
+        "LESSER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:wands:IncreasedCastSpeed2"
+        ],
+        "ESSENCE_ALACRITY": [
+          "ordinary:1.0:wands:IncreasedCastSpeed3"
+        ],
+        "GREATER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:wands:IncreasedCastSpeed5"
         ],
         "LESSER_ESSENCE_INFINITE": [
           "attuned-wand:suffix:of-the-student"
@@ -7671,6 +7761,15 @@
     },
     "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand8": {
       "fixed": {
+        "LESSER_ESSENCE_SORCERY": [
+          "ordinary:1.0:wands:MoreSpellDamageOnWeapon2"
+        ],
+        "ESSENCE_SORCERY": [
+          "ordinary:1.0:wands:MoreSpellDamageOnWeapon4"
+        ],
+        "GREATER_ESSENCE_SORCERY": [
+          "ordinary:1.0:wands:MoreSpellDamageOnWeapon6"
+        ],
         "LESSER_ESSENCE_SEEKING": [
           "attuned-wand:suffix:of-havoc:spellcriticalstrikechance2"
         ],
@@ -7679,6 +7778,15 @@
         ],
         "GREATER_ESSENCE_SEEKING": [
           "attuned-wand:suffix:of-calamity"
+        ],
+        "LESSER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:wands:IncreasedCastSpeed2"
+        ],
+        "ESSENCE_ALACRITY": [
+          "ordinary:1.0:wands:IncreasedCastSpeed3"
+        ],
+        "GREATER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:wands:IncreasedCastSpeed5"
         ],
         "LESSER_ESSENCE_INFINITE": [
           "attuned-wand:suffix:of-the-student"
@@ -7701,6 +7809,15 @@
     },
     "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand11": {
       "fixed": {
+        "LESSER_ESSENCE_SORCERY": [
+          "ordinary:1.0:wands:MoreSpellDamageOnWeapon2"
+        ],
+        "ESSENCE_SORCERY": [
+          "ordinary:1.0:wands:MoreSpellDamageOnWeapon4"
+        ],
+        "GREATER_ESSENCE_SORCERY": [
+          "ordinary:1.0:wands:MoreSpellDamageOnWeapon6"
+        ],
         "LESSER_ESSENCE_SEEKING": [
           "attuned-wand:suffix:of-havoc:spellcriticalstrikechance2"
         ],
@@ -7709,6 +7826,15 @@
         ],
         "GREATER_ESSENCE_SEEKING": [
           "attuned-wand:suffix:of-calamity"
+        ],
+        "LESSER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:wands:IncreasedCastSpeed2"
+        ],
+        "ESSENCE_ALACRITY": [
+          "ordinary:1.0:wands:IncreasedCastSpeed3"
+        ],
+        "GREATER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:wands:IncreasedCastSpeed5"
         ],
         "LESSER_ESSENCE_INFINITE": [
           "attuned-wand:suffix:of-the-student"
@@ -7731,6 +7857,15 @@
     },
     "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand12": {
       "fixed": {
+        "LESSER_ESSENCE_SORCERY": [
+          "ordinary:1.0:wands:MoreSpellDamageOnWeapon2"
+        ],
+        "ESSENCE_SORCERY": [
+          "ordinary:1.0:wands:MoreSpellDamageOnWeapon4"
+        ],
+        "GREATER_ESSENCE_SORCERY": [
+          "ordinary:1.0:wands:MoreSpellDamageOnWeapon6"
+        ],
         "LESSER_ESSENCE_SEEKING": [
           "attuned-wand:suffix:of-havoc:spellcriticalstrikechance2"
         ],
@@ -7739,6 +7874,15 @@
         ],
         "GREATER_ESSENCE_SEEKING": [
           "attuned-wand:suffix:of-calamity"
+        ],
+        "LESSER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:wands:IncreasedCastSpeed2"
+        ],
+        "ESSENCE_ALACRITY": [
+          "ordinary:1.0:wands:IncreasedCastSpeed3"
+        ],
+        "GREATER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:wands:IncreasedCastSpeed5"
         ],
         "LESSER_ESSENCE_INFINITE": [
           "attuned-wand:suffix:of-the-student"
@@ -7761,6 +7905,15 @@
     },
     "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand13": {
       "fixed": {
+        "LESSER_ESSENCE_SORCERY": [
+          "ordinary:1.0:wands:MoreSpellDamageOnWeapon2"
+        ],
+        "ESSENCE_SORCERY": [
+          "ordinary:1.0:wands:MoreSpellDamageOnWeapon4"
+        ],
+        "GREATER_ESSENCE_SORCERY": [
+          "ordinary:1.0:wands:MoreSpellDamageOnWeapon6"
+        ],
         "LESSER_ESSENCE_SEEKING": [
           "attuned-wand:suffix:of-havoc:spellcriticalstrikechance2"
         ],
@@ -7769,6 +7922,15 @@
         ],
         "GREATER_ESSENCE_SEEKING": [
           "attuned-wand:suffix:of-calamity"
+        ],
+        "LESSER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:wands:IncreasedCastSpeed2"
+        ],
+        "ESSENCE_ALACRITY": [
+          "ordinary:1.0:wands:IncreasedCastSpeed3"
+        ],
+        "GREATER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:wands:IncreasedCastSpeed5"
         ],
         "LESSER_ESSENCE_INFINITE": [
           "attuned-wand:suffix:of-the-student"
@@ -9028,6 +9190,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow7Endgame": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -9038,6 +9212,18 @@
           "stocky-mitts:suffix:of-the-wrestler",
           "stocky-mitts:suffix:of-the-lynx"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -9047,6 +9233,18 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-lion",
           "stocky-mitts:suffix:of-the-falcon"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -9086,6 +9284,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow5Endgame": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -9096,6 +9306,18 @@
           "stocky-mitts:suffix:of-the-wrestler",
           "stocky-mitts:suffix:of-the-lynx"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -9105,6 +9327,18 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-lion",
           "stocky-mitts:suffix:of-the-falcon"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -9144,6 +9378,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow10Endgame": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -9154,6 +9400,18 @@
           "stocky-mitts:suffix:of-the-wrestler",
           "stocky-mitts:suffix:of-the-lynx"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -9163,6 +9421,18 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-lion",
           "stocky-mitts:suffix:of-the-falcon"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -9202,6 +9472,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow2Endgame": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -9212,6 +9494,18 @@
           "stocky-mitts:suffix:of-the-wrestler",
           "stocky-mitts:suffix:of-the-lynx"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -9221,6 +9515,18 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-lion",
           "stocky-mitts:suffix:of-the-falcon"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -9260,6 +9566,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Endgame": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -9270,6 +9588,18 @@
           "stocky-mitts:suffix:of-the-wrestler",
           "stocky-mitts:suffix:of-the-lynx"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -9279,6 +9609,18 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-lion",
           "stocky-mitts:suffix:of-the-falcon"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -9318,6 +9660,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Endgame": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -9328,6 +9682,18 @@
           "stocky-mitts:suffix:of-the-wrestler",
           "stocky-mitts:suffix:of-the-lynx"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -9337,6 +9703,18 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-lion",
           "stocky-mitts:suffix:of-the-falcon"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -9748,6 +10126,15 @@
         ],
         "GREATER_ESSENCE_GROUNDING": [
           "stocky-mitts:suffix:of-the-maelstrom"
+        ],
+        "LESSER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed2"
+        ],
+        "ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed3"
+        ],
+        "GREATER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed5"
         ]
       },
       "replacements": {
@@ -10280,6 +10667,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace8Endgame": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -10289,6 +10688,18 @@
         "LESSER_ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-wrestler"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -10297,6 +10708,18 @@
         ],
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-lion"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -10335,6 +10758,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace5Endgame": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -10344,6 +10779,18 @@
         "LESSER_ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-wrestler"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -10352,6 +10799,18 @@
         ],
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-lion"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -10390,6 +10849,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace10Endgame": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -10399,6 +10870,18 @@
         "LESSER_ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-wrestler"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -10407,6 +10890,18 @@
         ],
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-lion"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -10445,6 +10940,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff8Endgame": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -10455,6 +10962,18 @@
           "stocky-mitts:suffix:of-the-lynx",
           "attuned-wand:suffix:of-the-student"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -10464,6 +10983,18 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-falcon",
           "attuned-wand:suffix:of-the-augur"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -10503,6 +11034,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff4Endgame": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -10513,6 +11056,18 @@
           "stocky-mitts:suffix:of-the-lynx",
           "attuned-wand:suffix:of-the-student"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -10522,6 +11077,18 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-falcon",
           "attuned-wand:suffix:of-the-augur"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -10561,6 +11128,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff10Endgame": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -10571,6 +11150,18 @@
           "stocky-mitts:suffix:of-the-lynx",
           "attuned-wand:suffix:of-the-student"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -10580,6 +11171,18 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-falcon",
           "attuned-wand:suffix:of-the-augur"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -10901,11 +11504,20 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique1": {
       "fixed": {
+        "LESSER_ESSENCE_SORCERY": [
+          "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon2"
+        ],
         "LESSER_ESSENCE_INFINITE": [
           "attuned-wand:suffix:of-the-student"
         ],
+        "ESSENCE_SORCERY": [
+          "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon4"
+        ],
         "ESSENCE_INFINITE": [
           "attuned-wand:suffix:of-the-augur"
+        ],
+        "GREATER_ESSENCE_SORCERY": [
+          "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon6"
         ],
         "GREATER_ESSENCE_INFINITE": [
           "attuned-wand:suffix:of-the-sage"
@@ -10918,6 +11530,15 @@
         ],
         "GREATER_ESSENCE_SEEKING": [
           "staves:suffix:of-calamity:SpellCriticalStrikeChanceTwoHand4"
+        ],
+        "LESSER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:staves:IncreasedCastSpeedTwoHand2"
+        ],
+        "ESSENCE_ALACRITY": [
+          "ordinary:1.0:staves:IncreasedCastSpeedTwoHand3"
+        ],
+        "GREATER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:staves:IncreasedCastSpeedTwoHand5"
         ]
       },
       "replacements": {
@@ -10935,11 +11556,20 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique3": {
       "fixed": {
+        "LESSER_ESSENCE_SORCERY": [
+          "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon2"
+        ],
         "LESSER_ESSENCE_INFINITE": [
           "attuned-wand:suffix:of-the-student"
         ],
+        "ESSENCE_SORCERY": [
+          "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon4"
+        ],
         "ESSENCE_INFINITE": [
           "attuned-wand:suffix:of-the-augur"
+        ],
+        "GREATER_ESSENCE_SORCERY": [
+          "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon6"
         ],
         "GREATER_ESSENCE_INFINITE": [
           "attuned-wand:suffix:of-the-sage"
@@ -10952,6 +11582,15 @@
         ],
         "GREATER_ESSENCE_SEEKING": [
           "staves:suffix:of-calamity:SpellCriticalStrikeChanceTwoHand4"
+        ],
+        "LESSER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:staves:IncreasedCastSpeedTwoHand2"
+        ],
+        "ESSENCE_ALACRITY": [
+          "ordinary:1.0:staves:IncreasedCastSpeedTwoHand3"
+        ],
+        "GREATER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:staves:IncreasedCastSpeedTwoHand5"
         ]
       },
       "replacements": {
@@ -10969,11 +11608,20 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff13": {
       "fixed": {
+        "LESSER_ESSENCE_SORCERY": [
+          "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon2"
+        ],
         "LESSER_ESSENCE_INFINITE": [
           "attuned-wand:suffix:of-the-student"
         ],
+        "ESSENCE_SORCERY": [
+          "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon4"
+        ],
         "ESSENCE_INFINITE": [
           "attuned-wand:suffix:of-the-augur"
+        ],
+        "GREATER_ESSENCE_SORCERY": [
+          "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon6"
         ],
         "GREATER_ESSENCE_INFINITE": [
           "attuned-wand:suffix:of-the-sage"
@@ -10986,6 +11634,15 @@
         ],
         "GREATER_ESSENCE_SEEKING": [
           "staves:suffix:of-calamity:SpellCriticalStrikeChanceTwoHand4"
+        ],
+        "LESSER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:staves:IncreasedCastSpeedTwoHand2"
+        ],
+        "ESSENCE_ALACRITY": [
+          "ordinary:1.0:staves:IncreasedCastSpeedTwoHand3"
+        ],
+        "GREATER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:staves:IncreasedCastSpeedTwoHand5"
         ]
       },
       "replacements": {
@@ -11003,11 +11660,20 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff14": {
       "fixed": {
+        "LESSER_ESSENCE_SORCERY": [
+          "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon2"
+        ],
         "LESSER_ESSENCE_INFINITE": [
           "attuned-wand:suffix:of-the-student"
         ],
+        "ESSENCE_SORCERY": [
+          "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon4"
+        ],
         "ESSENCE_INFINITE": [
           "attuned-wand:suffix:of-the-augur"
+        ],
+        "GREATER_ESSENCE_SORCERY": [
+          "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon6"
         ],
         "GREATER_ESSENCE_INFINITE": [
           "attuned-wand:suffix:of-the-sage"
@@ -11020,6 +11686,15 @@
         ],
         "GREATER_ESSENCE_SEEKING": [
           "staves:suffix:of-calamity:SpellCriticalStrikeChanceTwoHand4"
+        ],
+        "LESSER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:staves:IncreasedCastSpeedTwoHand2"
+        ],
+        "ESSENCE_ALACRITY": [
+          "ordinary:1.0:staves:IncreasedCastSpeedTwoHand3"
+        ],
+        "GREATER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:staves:IncreasedCastSpeedTwoHand5"
         ]
       },
       "replacements": {
@@ -11037,11 +11712,20 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique4": {
       "fixed": {
+        "LESSER_ESSENCE_SORCERY": [
+          "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon2"
+        ],
         "LESSER_ESSENCE_INFINITE": [
           "attuned-wand:suffix:of-the-student"
         ],
+        "ESSENCE_SORCERY": [
+          "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon4"
+        ],
         "ESSENCE_INFINITE": [
           "attuned-wand:suffix:of-the-augur"
+        ],
+        "GREATER_ESSENCE_SORCERY": [
+          "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon6"
         ],
         "GREATER_ESSENCE_INFINITE": [
           "attuned-wand:suffix:of-the-sage"
@@ -11054,6 +11738,15 @@
         ],
         "GREATER_ESSENCE_SEEKING": [
           "staves:suffix:of-calamity:SpellCriticalStrikeChanceTwoHand4"
+        ],
+        "LESSER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:staves:IncreasedCastSpeedTwoHand2"
+        ],
+        "ESSENCE_ALACRITY": [
+          "ordinary:1.0:staves:IncreasedCastSpeedTwoHand3"
+        ],
+        "GREATER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:staves:IncreasedCastSpeedTwoHand5"
         ]
       },
       "replacements": {
@@ -11071,11 +11764,20 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff12": {
       "fixed": {
+        "LESSER_ESSENCE_SORCERY": [
+          "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon2"
+        ],
         "LESSER_ESSENCE_INFINITE": [
           "attuned-wand:suffix:of-the-student"
         ],
+        "ESSENCE_SORCERY": [
+          "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon4"
+        ],
         "ESSENCE_INFINITE": [
           "attuned-wand:suffix:of-the-augur"
+        ],
+        "GREATER_ESSENCE_SORCERY": [
+          "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon6"
         ],
         "GREATER_ESSENCE_INFINITE": [
           "attuned-wand:suffix:of-the-sage"
@@ -11088,6 +11790,15 @@
         ],
         "GREATER_ESSENCE_SEEKING": [
           "staves:suffix:of-calamity:SpellCriticalStrikeChanceTwoHand4"
+        ],
+        "LESSER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:staves:IncreasedCastSpeedTwoHand2"
+        ],
+        "ESSENCE_ALACRITY": [
+          "ordinary:1.0:staves:IncreasedCastSpeedTwoHand3"
+        ],
+        "GREATER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:staves:IncreasedCastSpeedTwoHand5"
         ]
       },
       "replacements": {
@@ -15562,6 +16273,15 @@
     },
     "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand3": {
       "fixed": {
+        "LESSER_ESSENCE_SORCERY": [
+          "ordinary:1.0:wands:MoreSpellDamageOnWeapon2"
+        ],
+        "ESSENCE_SORCERY": [
+          "ordinary:1.0:wands:MoreSpellDamageOnWeapon4"
+        ],
+        "GREATER_ESSENCE_SORCERY": [
+          "ordinary:1.0:wands:MoreSpellDamageOnWeapon6"
+        ],
         "LESSER_ESSENCE_SEEKING": [
           "attuned-wand:suffix:of-havoc:spellcriticalstrikechance2"
         ],
@@ -15570,6 +16290,15 @@
         ],
         "GREATER_ESSENCE_SEEKING": [
           "attuned-wand:suffix:of-calamity"
+        ],
+        "LESSER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:wands:IncreasedCastSpeed2"
+        ],
+        "ESSENCE_ALACRITY": [
+          "ordinary:1.0:wands:IncreasedCastSpeed3"
+        ],
+        "GREATER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:wands:IncreasedCastSpeed5"
         ],
         "LESSER_ESSENCE_INFINITE": [
           "attuned-wand:suffix:of-the-student"
@@ -16825,6 +17554,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Cruel": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -16835,6 +17576,18 @@
           "stocky-mitts:suffix:of-the-wrestler",
           "stocky-mitts:suffix:of-the-lynx"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -16844,6 +17597,18 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-lion",
           "stocky-mitts:suffix:of-the-falcon"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -16883,6 +17648,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow12": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -16893,6 +17670,18 @@
           "stocky-mitts:suffix:of-the-wrestler",
           "stocky-mitts:suffix:of-the-lynx"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -16902,6 +17691,18 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-lion",
           "stocky-mitts:suffix:of-the-falcon"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -16941,6 +17742,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow13": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -16951,6 +17764,18 @@
           "stocky-mitts:suffix:of-the-wrestler",
           "stocky-mitts:suffix:of-the-lynx"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -16960,6 +17785,18 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-lion",
           "stocky-mitts:suffix:of-the-falcon"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -16999,6 +17836,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Cruel": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -17009,6 +17858,18 @@
           "stocky-mitts:suffix:of-the-wrestler",
           "stocky-mitts:suffix:of-the-lynx"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -17018,6 +17879,18 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-lion",
           "stocky-mitts:suffix:of-the-falcon"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -17057,6 +17930,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Cruel": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -17067,6 +17952,18 @@
           "stocky-mitts:suffix:of-the-wrestler",
           "stocky-mitts:suffix:of-the-lynx"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -17076,6 +17973,18 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-lion",
           "stocky-mitts:suffix:of-the-falcon"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -17115,6 +18024,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Endgame": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -17125,6 +18046,18 @@
           "stocky-mitts:suffix:of-the-wrestler",
           "stocky-mitts:suffix:of-the-lynx"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -17134,6 +18067,18 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-lion",
           "stocky-mitts:suffix:of-the-falcon"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -21964,6 +22909,15 @@
         ],
         "GREATER_ESSENCE_GROUNDING": [
           "stocky-mitts:suffix:of-the-maelstrom"
+        ],
+        "LESSER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed2"
+        ],
+        "ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed3"
+        ],
+        "GREATER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed5"
         ]
       },
       "replacements": {
@@ -22043,6 +22997,15 @@
         ],
         "GREATER_ESSENCE_GROUNDING": [
           "stocky-mitts:suffix:of-the-maelstrom"
+        ],
+        "LESSER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed2"
+        ],
+        "ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed3"
+        ],
+        "GREATER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed5"
         ]
       },
       "replacements": {
@@ -23912,6 +24875,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff10": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -23922,6 +24897,18 @@
           "stocky-mitts:suffix:of-the-lynx",
           "attuned-wand:suffix:of-the-student"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -23931,6 +24918,18 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-falcon",
           "attuned-wand:suffix:of-the-augur"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -36371,6 +37370,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow1": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -36381,6 +37392,18 @@
           "stocky-mitts:suffix:of-the-wrestler",
           "stocky-mitts:suffix:of-the-lynx"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -36390,6 +37413,18 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-lion",
           "stocky-mitts:suffix:of-the-falcon"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -36429,6 +37464,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -36439,6 +37486,18 @@
           "stocky-mitts:suffix:of-the-wrestler",
           "stocky-mitts:suffix:of-the-lynx"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -36448,6 +37507,18 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-lion",
           "stocky-mitts:suffix:of-the-falcon"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -36487,6 +37558,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -36497,6 +37580,18 @@
           "stocky-mitts:suffix:of-the-wrestler",
           "stocky-mitts:suffix:of-the-lynx"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -36506,6 +37601,18 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-lion",
           "stocky-mitts:suffix:of-the-falcon"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -36545,6 +37652,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow6": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -36555,6 +37674,18 @@
           "stocky-mitts:suffix:of-the-wrestler",
           "stocky-mitts:suffix:of-the-lynx"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -36564,6 +37695,18 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-lion",
           "stocky-mitts:suffix:of-the-falcon"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -36603,6 +37746,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -36613,6 +37768,18 @@
           "stocky-mitts:suffix:of-the-wrestler",
           "stocky-mitts:suffix:of-the-lynx"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -36622,6 +37789,18 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-lion",
           "stocky-mitts:suffix:of-the-falcon"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -36661,6 +37840,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow9": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -36671,6 +37862,18 @@
           "stocky-mitts:suffix:of-the-wrestler",
           "stocky-mitts:suffix:of-the-lynx"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -36680,6 +37883,18 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-lion",
           "stocky-mitts:suffix:of-the-falcon"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -36781,6 +37996,15 @@
         ],
         "GREATER_ESSENCE_GROUNDING": [
           "stocky-mitts:suffix:of-the-maelstrom"
+        ],
+        "LESSER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed2"
+        ],
+        "ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed3"
+        ],
+        "GREATER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed5"
         ]
       },
       "replacements": {
@@ -36860,6 +38084,15 @@
         ],
         "GREATER_ESSENCE_GROUNDING": [
           "stocky-mitts:suffix:of-the-maelstrom"
+        ],
+        "LESSER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed2"
+        ],
+        "ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed3"
+        ],
+        "GREATER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed5"
         ]
       },
       "replacements": {
@@ -36939,6 +38172,15 @@
         ],
         "GREATER_ESSENCE_GROUNDING": [
           "stocky-mitts:suffix:of-the-maelstrom"
+        ],
+        "LESSER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed2"
+        ],
+        "ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed3"
+        ],
+        "GREATER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed5"
         ]
       },
       "replacements": {
@@ -37018,6 +38260,15 @@
         ],
         "GREATER_ESSENCE_GROUNDING": [
           "stocky-mitts:suffix:of-the-maelstrom"
+        ],
+        "LESSER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed2"
+        ],
+        "ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed3"
+        ],
+        "GREATER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed5"
         ]
       },
       "replacements": {
@@ -37097,6 +38348,15 @@
         ],
         "GREATER_ESSENCE_GROUNDING": [
           "stocky-mitts:suffix:of-the-maelstrom"
+        ],
+        "LESSER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed2"
+        ],
+        "ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed3"
+        ],
+        "GREATER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed5"
         ]
       },
       "replacements": {
@@ -37176,6 +38436,15 @@
         ],
         "GREATER_ESSENCE_GROUNDING": [
           "stocky-mitts:suffix:of-the-maelstrom"
+        ],
+        "LESSER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed2"
+        ],
+        "ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed3"
+        ],
+        "GREATER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed5"
         ]
       },
       "replacements": {
@@ -37255,6 +38524,15 @@
         ],
         "GREATER_ESSENCE_GROUNDING": [
           "stocky-mitts:suffix:of-the-maelstrom"
+        ],
+        "LESSER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed2"
+        ],
+        "ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed3"
+        ],
+        "GREATER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed5"
         ]
       },
       "replacements": {
@@ -37334,6 +38612,15 @@
         ],
         "GREATER_ESSENCE_GROUNDING": [
           "stocky-mitts:suffix:of-the-maelstrom"
+        ],
+        "LESSER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed2"
+        ],
+        "ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed3"
+        ],
+        "GREATER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed5"
         ]
       },
       "replacements": {
@@ -37413,6 +38700,15 @@
         ],
         "GREATER_ESSENCE_GROUNDING": [
           "stocky-mitts:suffix:of-the-maelstrom"
+        ],
+        "LESSER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed2"
+        ],
+        "ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed3"
+        ],
+        "GREATER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed5"
         ]
       },
       "replacements": {
@@ -37492,6 +38788,15 @@
         ],
         "GREATER_ESSENCE_GROUNDING": [
           "stocky-mitts:suffix:of-the-maelstrom"
+        ],
+        "LESSER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed2"
+        ],
+        "ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed3"
+        ],
+        "GREATER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed5"
         ]
       },
       "replacements": {
@@ -37571,6 +38876,15 @@
         ],
         "GREATER_ESSENCE_GROUNDING": [
           "stocky-mitts:suffix:of-the-maelstrom"
+        ],
+        "LESSER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed2"
+        ],
+        "ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed3"
+        ],
+        "GREATER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed5"
         ]
       },
       "replacements": {
@@ -37650,6 +38964,15 @@
         ],
         "GREATER_ESSENCE_GROUNDING": [
           "stocky-mitts:suffix:of-the-maelstrom"
+        ],
+        "LESSER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed2"
+        ],
+        "ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed3"
+        ],
+        "GREATER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed5"
         ]
       },
       "replacements": {
@@ -37729,6 +39052,15 @@
         ],
         "GREATER_ESSENCE_GROUNDING": [
           "stocky-mitts:suffix:of-the-maelstrom"
+        ],
+        "LESSER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed2"
+        ],
+        "ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed3"
+        ],
+        "GREATER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed5"
         ]
       },
       "replacements": {
@@ -37808,6 +39140,15 @@
         ],
         "GREATER_ESSENCE_GROUNDING": [
           "stocky-mitts:suffix:of-the-maelstrom"
+        ],
+        "LESSER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed2"
+        ],
+        "ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed3"
+        ],
+        "GREATER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed5"
         ]
       },
       "replacements": {
@@ -37887,6 +39228,15 @@
         ],
         "GREATER_ESSENCE_GROUNDING": [
           "stocky-mitts:suffix:of-the-maelstrom"
+        ],
+        "LESSER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed2"
+        ],
+        "ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed3"
+        ],
+        "GREATER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed5"
         ]
       },
       "replacements": {
@@ -37966,6 +39316,15 @@
         ],
         "GREATER_ESSENCE_GROUNDING": [
           "stocky-mitts:suffix:of-the-maelstrom"
+        ],
+        "LESSER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed2"
+        ],
+        "ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed3"
+        ],
+        "GREATER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed5"
         ]
       },
       "replacements": {
@@ -38045,6 +39404,15 @@
         ],
         "GREATER_ESSENCE_GROUNDING": [
           "stocky-mitts:suffix:of-the-maelstrom"
+        ],
+        "LESSER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed2"
+        ],
+        "ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed3"
+        ],
+        "GREATER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed5"
         ]
       },
       "replacements": {
@@ -38124,6 +39492,15 @@
         ],
         "GREATER_ESSENCE_GROUNDING": [
           "stocky-mitts:suffix:of-the-maelstrom"
+        ],
+        "LESSER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed2"
+        ],
+        "ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed3"
+        ],
+        "GREATER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed5"
         ]
       },
       "replacements": {
@@ -38203,6 +39580,15 @@
         ],
         "GREATER_ESSENCE_GROUNDING": [
           "stocky-mitts:suffix:of-the-maelstrom"
+        ],
+        "LESSER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed2"
+        ],
+        "ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed3"
+        ],
+        "GREATER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed5"
         ]
       },
       "replacements": {
@@ -38282,6 +39668,15 @@
         ],
         "GREATER_ESSENCE_GROUNDING": [
           "stocky-mitts:suffix:of-the-maelstrom"
+        ],
+        "LESSER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed2"
+        ],
+        "ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed3"
+        ],
+        "GREATER_ESSENCE_ALACRITY": [
+          "ordinary:1.0:foci:IncreasedCastSpeed5"
         ]
       },
       "replacements": {
@@ -52671,6 +54066,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff1": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -52681,6 +54088,18 @@
           "stocky-mitts:suffix:of-the-lynx",
           "attuned-wand:suffix:of-the-student"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -52690,6 +54109,18 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-falcon",
           "attuned-wand:suffix:of-the-augur"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -52729,6 +54160,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -52739,6 +54182,18 @@
           "stocky-mitts:suffix:of-the-lynx",
           "attuned-wand:suffix:of-the-student"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -52748,6 +54203,18 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-falcon",
           "attuned-wand:suffix:of-the-augur"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -52787,6 +54254,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff5": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -52797,6 +54276,18 @@
           "stocky-mitts:suffix:of-the-lynx",
           "attuned-wand:suffix:of-the-student"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -52806,6 +54297,18 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-falcon",
           "attuned-wand:suffix:of-the-augur"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -52845,6 +54348,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff6": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -52855,6 +54370,18 @@
           "stocky-mitts:suffix:of-the-lynx",
           "attuned-wand:suffix:of-the-student"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -52864,6 +54391,18 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-falcon",
           "attuned-wand:suffix:of-the-augur"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -52903,6 +54442,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff7": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -52913,6 +54464,18 @@
           "stocky-mitts:suffix:of-the-lynx",
           "attuned-wand:suffix:of-the-student"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -52922,6 +54485,18 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-falcon",
           "attuned-wand:suffix:of-the-augur"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -52961,6 +54536,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff11": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -52971,6 +54558,18 @@
           "stocky-mitts:suffix:of-the-lynx",
           "attuned-wand:suffix:of-the-student"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -52980,6 +54579,18 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-falcon",
           "attuned-wand:suffix:of-the-augur"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -53019,6 +54630,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff12": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -53029,6 +54652,18 @@
           "stocky-mitts:suffix:of-the-lynx",
           "attuned-wand:suffix:of-the-student"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -53038,6 +54673,18 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-falcon",
           "attuned-wand:suffix:of-the-augur"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -53077,6 +54724,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff13": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -53087,6 +54746,18 @@
           "stocky-mitts:suffix:of-the-lynx",
           "attuned-wand:suffix:of-the-student"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -53096,6 +54767,18 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-falcon",
           "attuned-wand:suffix:of-the-augur"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -53135,6 +54818,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3Cruel": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -53145,6 +54840,18 @@
           "stocky-mitts:suffix:of-the-lynx",
           "attuned-wand:suffix:of-the-student"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -53154,6 +54861,18 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-falcon",
           "attuned-wand:suffix:of-the-augur"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -53193,6 +54912,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff5Cruel": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -53203,6 +54934,18 @@
           "stocky-mitts:suffix:of-the-lynx",
           "attuned-wand:suffix:of-the-student"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -53212,6 +54955,18 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-falcon",
           "attuned-wand:suffix:of-the-augur"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -53251,6 +55006,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff7Cruel": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -53261,6 +55028,18 @@
           "stocky-mitts:suffix:of-the-lynx",
           "attuned-wand:suffix:of-the-student"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -53270,6 +55049,18 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-falcon",
           "attuned-wand:suffix:of-the-augur"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -53309,6 +55100,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3Endgame": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -53319,6 +55122,18 @@
           "stocky-mitts:suffix:of-the-lynx",
           "attuned-wand:suffix:of-the-student"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -53328,6 +55143,18 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-falcon",
           "attuned-wand:suffix:of-the-augur"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -53367,6 +55194,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff5Endgame": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -53377,6 +55216,18 @@
           "stocky-mitts:suffix:of-the-lynx",
           "attuned-wand:suffix:of-the-student"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -53386,6 +55237,18 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-falcon",
           "attuned-wand:suffix:of-the-augur"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -53425,6 +55288,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff7Endgame": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -53435,6 +55310,18 @@
           "stocky-mitts:suffix:of-the-lynx",
           "attuned-wand:suffix:of-the-student"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -53444,6 +55331,18 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-falcon",
           "attuned-wand:suffix:of-the-augur"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -62957,6 +64856,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace1": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -62966,6 +64877,18 @@
         "LESSER_ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-wrestler"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -62974,6 +64897,18 @@
         ],
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-lion"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -63012,6 +64947,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace4": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -63021,6 +64968,18 @@
         "LESSER_ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-wrestler"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -63029,6 +64988,18 @@
         ],
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-lion"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -63067,6 +65038,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace6": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -63076,6 +65059,18 @@
         "LESSER_ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-wrestler"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -63084,6 +65079,18 @@
         ],
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-lion"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -63122,6 +65129,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -63131,6 +65150,18 @@
         "LESSER_ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-wrestler"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -63139,6 +65170,18 @@
         ],
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-lion"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -63177,6 +65220,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace9": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -63186,6 +65241,18 @@
         "LESSER_ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-wrestler"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -63194,6 +65261,18 @@
         ],
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-lion"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -63232,6 +65311,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace11": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -63241,6 +65332,18 @@
         "LESSER_ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-wrestler"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -63249,6 +65352,18 @@
         ],
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-lion"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -63287,6 +65402,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace12": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -63296,6 +65423,18 @@
         "LESSER_ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-wrestler"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -63304,6 +65443,18 @@
         ],
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-lion"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -63342,6 +65493,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace13": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -63351,6 +65514,18 @@
         "LESSER_ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-wrestler"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -63359,6 +65534,18 @@
         ],
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-lion"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -63397,6 +65584,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace6Cruel": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -63406,6 +65605,18 @@
         "LESSER_ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-wrestler"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -63414,6 +65625,18 @@
         ],
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-lion"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -63452,6 +65675,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7Cruel": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -63461,6 +65696,18 @@
         "LESSER_ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-wrestler"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -63469,6 +65716,18 @@
         ],
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-lion"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -63507,6 +65766,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace6Endgame": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -63516,6 +65787,18 @@
         "LESSER_ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-wrestler"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -63524,6 +65807,18 @@
         ],
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-lion"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -63562,6 +65857,18 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7Endgame": {
       "fixed": {
+        "LESSER_ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand2"
+        ],
+        "LESSER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand2"
+        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -63571,6 +65878,18 @@
         "LESSER_ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-wrestler"
         ],
+        "ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand5"
+        ],
+        "ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand5"
+        ],
+        "ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand5"
+        ],
+        "ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand5"
+        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -63579,6 +65898,18 @@
         ],
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-lion"
+        ],
+        "GREATER_ESSENCE_ABRASION": [
+          "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_FLAMES": [
+          "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ICE": [
+          "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand7"
+        ],
+        "GREATER_ESSENCE_ELECTRICITY": [
+          "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"

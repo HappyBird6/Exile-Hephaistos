@@ -11,14 +11,14 @@
     {
       "path": "mappings/modifiers.json",
       "domain": "modifiers",
-      "count": 3759,
-      "sha256": "ddc8b6543b151dd0e31ed8f43dad22ed6e80930aff62ba0e0b5a6da8e40d525b"
+      "count": 3891,
+      "sha256": "d8b63106c470508f3bef71904df66495adf6e3eb5909136fb72475bc2a525ac0"
     },
     {
       "path": "mappings/stats.json",
       "domain": "stats",
-      "count": 350,
-      "sha256": "16ed31e48ec3dd916173c306db9d092be605f7c4f6fffe102a97ebfda64dbd5a"
+      "count": 355,
+      "sha256": "cbb83cd25849f089c34287bbbd24ab8b0ab2b76b70cb20fb469e0142c68dd1fc"
     },
     {
       "path": "mappings/materials.json",
@@ -53,8 +53,8 @@
     {
       "path": "mappings/families.json",
       "domain": "families",
-      "count": 537,
-      "sha256": "e4629b54bf54a207828adc1897c7a027b2f0d7ebd01198b3708de0e5da2a4a7a"
+      "count": 539,
+      "sha256": "fbab356072213d024639ca117258c2568d053839f1fcc8766c0bda10045fc1ed"
     },
     {
       "path": "mappings/pseudos.json",
@@ -77,8 +77,8 @@
     {
       "path": "mappings/templates.json",
       "domain": "templates",
-      "count": 3126,
-      "sha256": "9da86187412e11e1c4edd7fc8a9fe190d202d49b37d46b5e65cffa76b3445e55"
+      "count": 3258,
+      "sha256": "1f3c2eb8a56fc2ae21d656a448a1e577fd0235a03bdd33cae6e4560dbaea32fa"
     },
     {
       "path": "mappings/messages.json",
@@ -6398,11 +6398,11 @@
     },
     {
       "path": "ruleset-v1.json",
-      "sha256": "06830f81012f6dda543416875bbf4b4837243b82088a695007335ffb7e2cfcb7"
+      "sha256": "e0f65bc5e5a6be11074d3a6b51e313c2ed6209e775fc7162ef75628dfdf6cc94"
     },
     {
       "path": "verified-ordinary-pools.json",
-      "sha256": "16c19a25c53e2c232643ededec9a0d8d886cee0b682ae8327cac51a79d8d2063"
+      "sha256": "665c5928be0385cf05ca0050886b786eae815831cc28a7ae99ee9b7aab4453f2"
     }
   ],
   "generated": [
@@ -6416,7 +6416,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/acrid-wand/catalog.json",
-      "sha256": "8bbc0bebb90b92f4b1c3ffcd95d56fffb5a76ce051f39a1f1730a43d1eb9db73"
+      "sha256": "d641c3d34cae945388ccec1ff350c545a6393e046bffb3637af6838068631e40"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/adherent-cuffs/catalog.json",
@@ -6512,7 +6512,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/antler-focus/catalog.json",
-      "sha256": "7957af866e13efe1a0891c70e54ae36eaad3527de6781738fce2d4463afdb9ce"
+      "sha256": "92dfd00ba904c2e9cba90d93cabeffea9c6f3b0de2b4979a29737307a4dbbc43"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/apostle-leggings/catalog.json",
@@ -6532,15 +6532,15 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/arrayed-focus/catalog.json",
-      "sha256": "9d9a90c3bb1f50a26896a6038f7a5fe58325328ba77fd20bdad341468a12b7f9"
+      "sha256": "0622eec309015301f59664063fdde08439ecd625d14fd86c6bcb305291ab2bee"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/attuned-focus/catalog.json",
-      "sha256": "1d6be77f696753451cefc1005e9a87f3d627366f10846f458da7b8d09e5c4ca7"
+      "sha256": "f1e720ba42d0e542ac5d7085dfe7d82206c67e7dc1e1eaad0345585d914c9929"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/attuned-wand/catalog.json",
-      "sha256": "2985cf1bd108f707421145e44ba4d927d3600e6e0c1aadef80d8453e290471b4"
+      "sha256": "26e9d9085eca5f3550459ec7bbb2708536dc23794224a35d6d6af47f8dcfdc10"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/attuned-wand/perfect-essences.catalog.json",
@@ -6712,7 +6712,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/bone-wand/catalog.json",
-      "sha256": "0245ccaea4c8a3c1b1843b6893b30e247e86c249ede664a10bfff16f13d0453e"
+      "sha256": "11cc4d22caaa4cb15a63a4217e216d83046ad3c2758febcba9ec612b73d3ef26"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/bound-boots/catalog.json",
@@ -6956,7 +6956,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/critical-wand/catalog.json",
-      "sha256": "b7fc7823b5dd645b9b3799ba2c88dfc461a16fdf44d34e16015c0af7340c9a4e"
+      "sha256": "68bb3fec951183f67ec6d85d8d0d3fc44f2f6dfd933e2f160503f16261240055"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/crown-mace/catalog.json",
@@ -6992,7 +6992,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/crystal-focus/catalog.json",
-      "sha256": "80be890a1de90889486e9ec194517856c0d1909c5ac06bd3923a544292ed418e"
+      "sha256": "429cd9bbf96635517b2e54671425f125b9d4286c42b9cf9d17538fd845e4eedd"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/cultist-crown/catalog.json",
@@ -7000,7 +7000,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/cultist-focus/catalog.json",
-      "sha256": "69e4902aa7796ad24c2da2d4f8e4106546b74c3e2783c23d66667945c8fa9733"
+      "sha256": "2ee08692ccacc97ddcf051860a1fb711913a7b11337c6ceee5d124ca02c6268e"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/cultist-gauntlets/catalog.json",
@@ -7020,7 +7020,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/dark-staff/catalog.json",
-      "sha256": "ff7bcbcde00f2f2040589e178e4adef9489befec8a77a81cf9116d5721667b5d"
+      "sha256": "ba0e0d74c2671cd61aafbab6c86c02440ae4b5faeea3d18ef857a8960e6da947"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/dastard-armour/catalog.json",
@@ -7136,11 +7136,11 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/druidic-focus/catalog.json",
-      "sha256": "56a37d17a263d35b7950a761563b579ecca30d27b41846146273a0bd753e4834"
+      "sha256": "2691b082692a68cc27b1ffec76aecc09f5c0b2c6e84431f13ab914f3be052bf3"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/dueling-wand/catalog.json",
-      "sha256": "863d6ddcce35f2da53b1fefb2cd4b4b06906a3b55067c3095af1c14ebb385af0"
+      "sha256": "dbb02e63f8175abd9a27dd02739d0ea8fcd04e27f679f02c96d95a7c8c2efd33"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/dunerunner-sandals/catalog.json",
@@ -7172,7 +7172,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/elegant-focus/catalog.json",
-      "sha256": "b17e81840640d63024368fcfcc15828a5a2c7496195d24202de5348f36b69054"
+      "sha256": "414ad47b88592cfa17309815ee83a134edd1018647726f31bdf53a42c55e26fc"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/elegant-greathelm/catalog.json",
@@ -7252,7 +7252,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/engraved-focus/catalog.json",
-      "sha256": "8bc804cf0ea508959129c0cc8223d8eaf9cdda48b1c939d4941aa01e4d69d453"
+      "sha256": "aea19f28db4eabb055484f9b7d5ca7c14da7cea3053a940e8b6c7ac797c0fc8f"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/engraved-helm/catalog.json",
@@ -7448,7 +7448,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/galvanic-wand/catalog.json",
-      "sha256": "52637a761142faddf81876b07afa050a4bd1f728f83e292ec75cf705c5077c9e"
+      "sha256": "eb7b7238a20f65efc698bd55664e1da43fce4c0e4df841a53dd632973ef6d0c3"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/gauze-wraps/catalog.json",
@@ -7608,7 +7608,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/hallowed-focus/catalog.json",
-      "sha256": "35c78fc2e85556712e2a52939b2284de66145d92907e7edfbcbe674d4bc323cc"
+      "sha256": "2076d67a6ecbea581babcaa0268f58d60d3dff07501e1916b1e5fd7c0c9a017b"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/hallowed-sceptre/catalog.json",
@@ -7800,7 +7800,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/jingling-focus/catalog.json",
-      "sha256": "6339d975873472819c744f9706197550fdab38f1bc9b64fcbc0320389483a5fa"
+      "sha256": "cffc09c13910c22dac1969597a192854c958ec0f71590b77906b66e240b2f644"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/juggernaut-plate/catalog.json",
@@ -7904,7 +7904,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/leyline-focus/catalog.json",
-      "sha256": "eac63b69405f0b64c220cff10c991f7ecaac9cac78ff582b78338e3a5d4c2278"
+      "sha256": "9d94ae82b24c301986277ab17d2892e47b1b2bdb4d9fe6272ee445f5e16b53b3"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/linen-belt/catalog.json",
@@ -7956,7 +7956,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/magus-focus/catalog.json",
-      "sha256": "b2e4bdd9333750ddcc8c2d4d2d0f490a4bbf2739009f186a4eaf1d384c1b6365"
+      "sha256": "fb130dac8ed9d959874ebd1085029b836f308706f5ad3c70f67d1bf7309f46c3"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/magus-tiara/catalog.json",
@@ -8120,7 +8120,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/offering-wand/catalog.json",
-      "sha256": "74611b811c817c6014b0dcc6bb5c543ea872eb214dce4f2fed9d72a84ce2c2e6"
+      "sha256": "c7104f5a3bce34fe591021156bf8e853274120ff263d47c2446a30347893a078"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/oiled-jacket/catalog.json",
@@ -8244,11 +8244,11 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/perching-staff/catalog.json",
-      "sha256": "6f82b41b67e21f91b1cb0b860ebbf93f97b15479eaa64922433a4b185da51847"
+      "sha256": "2f8e28a0860256b6a005f7ce729bf696c8b8400dffc5f36db098988db7659a6f"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/permafrost-staff/catalog.json",
-      "sha256": "fa079e8ea4526d95094f016c70dddf5ae6c790f17eb31d856f07166af0a84ee0"
+      "sha256": "8b2cdce5e136e9f0b4c6ab515c8b6cda09bc1aa903ce4b8dce0e9648ac92e59a"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/phalanx-tower-shield/catalog.json",
@@ -8296,7 +8296,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/plumed-focus/catalog.json",
-      "sha256": "5cd096934fe8b7a8ae4968631ba57860e8d56e4a2853e911ac2f63955d78e31e"
+      "sha256": "862d8b1269cf14b1c72876aa6d074db446cada66993188e91ef8525b6ff91d11"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/pointed-maul/catalog.json",
@@ -8324,7 +8324,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/primordial-wand/catalog.json",
-      "sha256": "f0c192a1bdc80cc0221f5d88e1fd23134c83574893c919b42e447f17a5b33e74"
+      "sha256": "b204130af0a9537e9bb7cec88fbc9ce6b949a4127cc65b3aa6ced2eebfc8f146"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/prismatic-ring/catalog.json",
@@ -8364,7 +8364,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/ravenous-staff/catalog.json",
-      "sha256": "95d1db9e9c6813b1dff874816632feaff0e9ddff95ef27de4d5089346a45639e"
+      "sha256": "13a78cb5f25212b5092720ea1ca85f52efade14daaf0ea8d65292ac03741e11e"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/rawhide-belt/catalog.json",
@@ -8400,11 +8400,11 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/reflecting-staff/catalog.json",
-      "sha256": "47a84d7782c60a5a2791588ec5d05fe04d32979b784efcbf974b799f5b7df556"
+      "sha256": "cb0727993bce27906fc9c496e2a76ff717a76f1a102c937ebddc6c683dec302d"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/release-availability.json",
-      "sha256": "f86d214badc6756f3f7ac1d0bacff1ab9f9b85b64f563e36f33e28f0c24d3e5d"
+      "sha256": "6c6c7f2e1ea7d0d2977f3501b98a170bf8e3ec04784fb1bc0c97a82c90f4c985"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/rhoahide-coat/catalog.json",
@@ -8488,7 +8488,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/runed-focus/catalog.json",
-      "sha256": "134f05ee527a53c41970e2834293ee165baa326b72598839d436178b9a45311b"
+      "sha256": "2fdc17cafbeeacb26c996447760f6f0e51ac325529a8b5a82b38b44df73c1a71"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/runner-vest/catalog.json",
@@ -8520,7 +8520,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/sacred-focus/catalog.json",
-      "sha256": "90a626f6dbd5a6a3b7ce85d857014a5b60ab9008e4f2d03716cb7d1568becf4a"
+      "sha256": "bdff373a08cb638f54baead32830c1b5b15fcb02d465b87dd626b1edd99d3e9c"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/sacred-maul/catalog.json",
@@ -8536,7 +8536,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/sanctified-staff/catalog.json",
-      "sha256": "657a83cd0d4f0ca8b13bbd00a2bfc4fb3cc7e2c978419a98087ea8bf991ac914"
+      "sha256": "26f6e22f8d169d53d51d893eda61f813b0188702c17f1aa02044af47000c079d"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/sandsworn-cuirass/catalog.json",
@@ -8712,7 +8712,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/siphoning-wand/catalog.json",
-      "sha256": "e297512fd6be3efde9f0eff6431ed4a792fa146685e27c8b487a70181b59d173"
+      "sha256": "4de7d4d47715b5a33e28d846fc5221ce55c2105373b9d7baa6c4f46a89d6be1f"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/sirenscale-gloves/catalog.json",
@@ -8868,7 +8868,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/staghorn-focus/catalog.json",
-      "sha256": "1e1892ff25509c9416a60736f2eef209ba2b9eb92c82ecf88b8b4fe207e89602"
+      "sha256": "7c2a9ecfd666893011aecd2e5569008c03665217aec7894eba6a58213b801011"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/stalking-belt/catalog.json",
@@ -9016,7 +9016,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/tasalian-focus/catalog.json",
-      "sha256": "abebf6c6f238e5363392e414c8ce7f2c604f8d2de080c69e2bc593f5a2e612d6"
+      "sha256": "29d83c22bd59e6bdf037d4eda028b5fc9a375bf0afe6fd31ebb1ff8a9d377da9"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/tasalian-greaves/catalog.json",
@@ -9088,11 +9088,11 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/tonal-focus/catalog.json",
-      "sha256": "9678fbb8dc6c92cbef6447dd2f2f78c6e4c31225c6146f99dcb12bf11c887ce9"
+      "sha256": "1cd5fbb8f7803459b953afdd5068dcfd201342fbf0229136b482410a45b3331b"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/top-base-essences.json",
-      "sha256": "45249095110161dad524566dc4c25b0ae3fbac5a094bbe585fd3ab7f2d551ccb"
+      "sha256": "77e2ccb41f141ee70f935d40d5a523893c4d5870a1c325df82cd4cbc57e202b9"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/top-bases.json",
@@ -9152,7 +9152,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/twig-focus/catalog.json",
-      "sha256": "b7f998e37dc90e895a16a2264cdfde5c5163b8366ddcc4c15aa8a25ccc98d00f"
+      "sha256": "e7d2df05cf94293bedda69784d56e8700bb82f671cf02a81ac83996fbfdf1025"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/twilight-tiara/catalog.json",
@@ -9276,11 +9276,11 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/volatile-wand/catalog.json",
-      "sha256": "e6d80cb9dc251d0910e8541377f3c00bfd4daa1836dd9677ecafcf047c724606"
+      "sha256": "6defdc37ef627df946c34fb4f3b396f4ad90a19afe2512ffdb607f2d9dbe2ca3"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/voodoo-focus/catalog.json",
-      "sha256": "a351a8a4d2d706016085211920a2419e4d4e4b829c669f981b580839bc6c1fba"
+      "sha256": "b96497ef56bb8ef10a864ac036251414610d2ef575731a47566a10067cc6ec04"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/votive-raiment/catalog.json",
@@ -9348,7 +9348,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/whorl-focus/catalog.json",
-      "sha256": "040b22997597f9a05495e479d3eb7a82fe46642718894361210b9dce9da22480"
+      "sha256": "d2e78246c40bf2a1bc6b03b79c5780465170d52c7d5366b6fc55ccfa97e173ad"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/wicker-tiara/catalog.json",
@@ -9388,7 +9388,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/woven-focus/catalog.json",
-      "sha256": "1cb766e01779f490b401bb436e6593b7a7fbc96a56a1478499034ecd6f2e4a94"
+      "sha256": "fd0d17ead2bbe3870e653fdab02d74332a9f9bc1e0db6d207c101715c47a2126"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/wrapped-cap/catalog.json",
@@ -9412,7 +9412,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/wreath-focus/catalog.json",
-      "sha256": "6ad69383207c94352c8e43aacf0248cc06644978a2d1925abccfeb3597feddde"
+      "sha256": "fd45f2cc8d34c3e30848f119c0af6f51e576dfa9d9bcff9230dafdd34289ea66"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/wyrm-quarterstaff/catalog.json",
@@ -9440,7 +9440,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/chaosrepeat/modifierTemplates.sha256",
-      "sha256": "8e01f60aa8b50d5ebd980d31b251ce515e407d385c3b19308b280c36a165b25a"
+      "sha256": "10fe2c9964e9b0d6ff3c38bace981604210a6c253d8bb4d75f6feb7d72cd25f1"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/automatic-currency-policy-v1.json",
@@ -9496,7 +9496,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/ruleset-v1.json",
-      "sha256": "06830f81012f6dda543416875bbf4b4837243b82088a695007335ffb7e2cfcb7"
+      "sha256": "e0f65bc5e5a6be11074d3a6b51e313c2ed6209e775fc7162ef75628dfdf6cc94"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/supported-base-sets-v1.json",
@@ -9504,7 +9504,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/workbench-definitions-v1.json",
-      "sha256": "ca99b9f95e65d1f31ffeb0f2559289abee9411ee893fc3367f658ecf15debe86"
+      "sha256": "c9775e6a0ef3261d005e8219f1025338fa7b9ddace09ea1dd5dba4194e492def"
     },
     {
       "runtimePath": "frontend/src/features/crafting/base-picker/baseImageSources.json",
@@ -9532,15 +9532,15 @@
     },
     {
       "runtimePath": "frontend/src/features/crafting/materialVerification.json",
-      "sha256": "2472b8ba9793f0da42f88b254795ab31bc1d4e09ca092b79692172e8f873b0a8"
+      "sha256": "d88756620c4c7700b4d707ff6771e70dc278b61ab05b4cdc6086cd19606c7b53"
     },
     {
       "runtimePath": "frontend/src/features/crafting/releaseAvailability.json",
-      "sha256": "f86d214badc6756f3f7ac1d0bacff1ab9f9b85b64f563e36f33e28f0c24d3e5d"
+      "sha256": "6c6c7f2e1ea7d0d2977f3501b98a170bf8e3ec04784fb1bc0c97a82c90f4c985"
     },
     {
       "runtimePath": "frontend/src/features/crafting/routeMaterialKinds.json",
-      "sha256": "acf6148da6a6bdb589b483ad421277f28ded6eacd91c3a74ae983e2bc71072ce"
+      "sha256": "f8bb1cce6a8d42d2c237a9bb1ad876a760c6156d391a5b634628dd79fb31b8d1"
     },
     {
       "runtimePath": "frontend/src/shared/i18n/augmentDisplay.json",
@@ -9564,7 +9564,7 @@
     },
     {
       "runtimePath": "frontend/src/shared/i18n/modifierTemplates.json",
-      "sha256": "69bc2e412d8035e4c3e5f6748effceb1bfb4d4d104cedaa373304fbad1e71932"
+      "sha256": "49d98fc233384e534d1ca99b7fbc55199c9c0d6e3ca94ca43fd5c44e374defde"
     }
   ]
 }

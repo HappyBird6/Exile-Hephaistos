@@ -1752,6 +1752,31 @@
       "id": "s009q",
       "sourceKey": "your_slam_aftershock_chance_%",
       "retired": false
+    },
+    {
+      "id": "s009r",
+      "sourceKey": "decay_inflicted_+%",
+      "retired": false
+    },
+    {
+      "id": "s009s",
+      "sourceKey": "foci_mod_all_spell_damage_+%_final",
+      "retired": false
+    },
+    {
+      "id": "s009t",
+      "sourceKey": "spell_skills_fire_2_additional_projectiles_final_chance_%",
+      "retired": false
+    },
+    {
+      "id": "s009u",
+      "sourceKey": "staff_mod_all_spell_damage_+%_final",
+      "retired": false
+    },
+    {
+      "id": "s009v",
+      "sourceKey": "wand_mod_all_spell_damage_+%_final",
+      "retired": false
     }
   ]
 }

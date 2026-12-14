@@ -9204,6 +9204,42 @@
           ],
           "level": 1
         },
+        "LESSER_ESSENCE_SORCERY": {
+          "ids": [
+            "ordinary:1.0:wands:MoreSpellDamageOnWeapon2"
+          ],
+          "level": 8
+        },
+        "ESSENCE_SORCERY": {
+          "ids": [
+            "ordinary:1.0:wands:MoreSpellDamageOnWeapon4"
+          ],
+          "level": 33
+        },
+        "GREATER_ESSENCE_SORCERY": {
+          "ids": [
+            "ordinary:1.0:wands:MoreSpellDamageOnWeapon6"
+          ],
+          "level": 60
+        },
+        "LESSER_ESSENCE_ALACRITY": {
+          "ids": [
+            "ordinary:1.0:wands:IncreasedCastSpeed2"
+          ],
+          "level": 15
+        },
+        "ESSENCE_ALACRITY": {
+          "ids": [
+            "ordinary:1.0:wands:IncreasedCastSpeed3"
+          ],
+          "level": 30
+        },
+        "GREATER_ESSENCE_ALACRITY": {
+          "ids": [
+            "ordinary:1.0:wands:IncreasedCastSpeed5"
+          ],
+          "level": 60
+        },
         "LESSER_ESSENCE_INFINITE": {
           "ids": [
             "attuned-wand:suffix:of-the-student"
@@ -9623,6 +9659,78 @@
     },
     {
       "targets": {
+        "LESSER_ESSENCE_ABRASION": {
+          "ids": [
+            "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand2"
+          ],
+          "level": 8
+        },
+        "ESSENCE_ABRASION": {
+          "ids": [
+            "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand5"
+          ],
+          "level": 46
+        },
+        "GREATER_ESSENCE_ABRASION": {
+          "ids": [
+            "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand7"
+          ],
+          "level": 60
+        },
+        "LESSER_ESSENCE_FLAMES": {
+          "ids": [
+            "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand2"
+          ],
+          "level": 8
+        },
+        "ESSENCE_FLAMES": {
+          "ids": [
+            "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand5"
+          ],
+          "level": 46
+        },
+        "GREATER_ESSENCE_FLAMES": {
+          "ids": [
+            "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand7"
+          ],
+          "level": 60
+        },
+        "LESSER_ESSENCE_ICE": {
+          "ids": [
+            "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand2"
+          ],
+          "level": 8
+        },
+        "ESSENCE_ICE": {
+          "ids": [
+            "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand5"
+          ],
+          "level": 46
+        },
+        "GREATER_ESSENCE_ICE": {
+          "ids": [
+            "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand7"
+          ],
+          "level": 60
+        },
+        "LESSER_ESSENCE_ELECTRICITY": {
+          "ids": [
+            "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand2"
+          ],
+          "level": 8
+        },
+        "ESSENCE_ELECTRICITY": {
+          "ids": [
+            "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand5"
+          ],
+          "level": 46
+        },
+        "GREATER_ESSENCE_ELECTRICITY": {
+          "ids": [
+            "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand7"
+          ],
+          "level": 60
+        },
         "LESSER_ESSENCE_BATTLE": {
           "ids": [
             "crude-bow:prefix:focused"
@@ -10881,6 +10989,24 @@
           ],
           "level": 1
         },
+        "LESSER_ESSENCE_ALACRITY": {
+          "ids": [
+            "ordinary:1.0:foci:IncreasedCastSpeed2"
+          ],
+          "level": 15
+        },
+        "ESSENCE_ALACRITY": {
+          "ids": [
+            "ordinary:1.0:foci:IncreasedCastSpeed3"
+          ],
+          "level": 30
+        },
+        "GREATER_ESSENCE_ALACRITY": {
+          "ids": [
+            "ordinary:1.0:foci:IncreasedCastSpeed5"
+          ],
+          "level": 60
+        },
         "LESSER_ESSENCE_ENHANCEMENT": {
           "ids": [
             "sirenscale-gloves:prefix:strong-willed"
@@ -11577,6 +11703,78 @@
     },
     {
       "targets": {
+        "LESSER_ESSENCE_ABRASION": {
+          "ids": [
+            "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand2"
+          ],
+          "level": 8
+        },
+        "ESSENCE_ABRASION": {
+          "ids": [
+            "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand5"
+          ],
+          "level": 46
+        },
+        "GREATER_ESSENCE_ABRASION": {
+          "ids": [
+            "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand7"
+          ],
+          "level": 60
+        },
+        "LESSER_ESSENCE_FLAMES": {
+          "ids": [
+            "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand2"
+          ],
+          "level": 8
+        },
+        "ESSENCE_FLAMES": {
+          "ids": [
+            "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand5"
+          ],
+          "level": 46
+        },
+        "GREATER_ESSENCE_FLAMES": {
+          "ids": [
+            "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand7"
+          ],
+          "level": 60
+        },
+        "LESSER_ESSENCE_ICE": {
+          "ids": [
+            "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand2"
+          ],
+          "level": 8
+        },
+        "ESSENCE_ICE": {
+          "ids": [
+            "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand5"
+          ],
+          "level": 46
+        },
+        "GREATER_ESSENCE_ICE": {
+          "ids": [
+            "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand7"
+          ],
+          "level": 60
+        },
+        "LESSER_ESSENCE_ELECTRICITY": {
+          "ids": [
+            "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand2"
+          ],
+          "level": 8
+        },
+        "ESSENCE_ELECTRICITY": {
+          "ids": [
+            "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand5"
+          ],
+          "level": 46
+        },
+        "GREATER_ESSENCE_ELECTRICITY": {
+          "ids": [
+            "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand7"
+          ],
+          "level": 60
+        },
         "LESSER_ESSENCE_BATTLE": {
           "ids": [
             "crude-bow:prefix:focused"
@@ -11915,6 +12113,78 @@
     },
     {
       "targets": {
+        "LESSER_ESSENCE_ABRASION": {
+          "ids": [
+            "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand2"
+          ],
+          "level": 8
+        },
+        "ESSENCE_ABRASION": {
+          "ids": [
+            "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand5"
+          ],
+          "level": 46
+        },
+        "GREATER_ESSENCE_ABRASION": {
+          "ids": [
+            "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand7"
+          ],
+          "level": 60
+        },
+        "LESSER_ESSENCE_FLAMES": {
+          "ids": [
+            "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand2"
+          ],
+          "level": 8
+        },
+        "ESSENCE_FLAMES": {
+          "ids": [
+            "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand5"
+          ],
+          "level": 46
+        },
+        "GREATER_ESSENCE_FLAMES": {
+          "ids": [
+            "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand7"
+          ],
+          "level": 60
+        },
+        "LESSER_ESSENCE_ICE": {
+          "ids": [
+            "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand2"
+          ],
+          "level": 8
+        },
+        "ESSENCE_ICE": {
+          "ids": [
+            "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand5"
+          ],
+          "level": 46
+        },
+        "GREATER_ESSENCE_ICE": {
+          "ids": [
+            "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand7"
+          ],
+          "level": 60
+        },
+        "LESSER_ESSENCE_ELECTRICITY": {
+          "ids": [
+            "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand2"
+          ],
+          "level": 8
+        },
+        "ESSENCE_ELECTRICITY": {
+          "ids": [
+            "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand5"
+          ],
+          "level": 46
+        },
+        "GREATER_ESSENCE_ELECTRICITY": {
+          "ids": [
+            "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand7"
+          ],
+          "level": 60
+        },
         "LESSER_ESSENCE_BATTLE": {
           "ids": [
             "crude-bow:prefix:focused"
@@ -12729,6 +12999,42 @@
             "stocky-mitts:suffix:essence-abyssal-mark"
           ],
           "level": 1
+        },
+        "LESSER_ESSENCE_SORCERY": {
+          "ids": [
+            "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon2"
+          ],
+          "level": 8
+        },
+        "ESSENCE_SORCERY": {
+          "ids": [
+            "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon4"
+          ],
+          "level": 33
+        },
+        "GREATER_ESSENCE_SORCERY": {
+          "ids": [
+            "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon6"
+          ],
+          "level": 60
+        },
+        "LESSER_ESSENCE_ALACRITY": {
+          "ids": [
+            "ordinary:1.0:staves:IncreasedCastSpeedTwoHand2"
+          ],
+          "level": 15
+        },
+        "ESSENCE_ALACRITY": {
+          "ids": [
+            "ordinary:1.0:staves:IncreasedCastSpeedTwoHand3"
+          ],
+          "level": 30
+        },
+        "GREATER_ESSENCE_ALACRITY": {
+          "ids": [
+            "ordinary:1.0:staves:IncreasedCastSpeedTwoHand5"
+          ],
+          "level": 60
         },
         "LESSER_ESSENCE_INFINITE": {
           "ids": [

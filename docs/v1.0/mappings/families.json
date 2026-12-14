@@ -2361,7 +2361,7 @@
     {
       "id": "f00d4",
       "sourceKey": "SpellDamageAndMana",
-      "retired": true
+      "retired": false
     },
     {
       "id": "f00d5",
@@ -2551,7 +2551,7 @@
     {
       "id": "f00e6",
       "sourceKey": "WeaponDamageTypePrefix",
-      "retired": true
+      "retired": false
     },
     {
       "id": "f00e7",
@@ -2686,6 +2686,16 @@
     {
       "id": "f00ex",
       "sourceKey": "MovementVelocityPenalty",
+      "retired": false
+    },
+    {
+      "id": "f00ey",
+      "sourceKey": "IncreasedDecay",
+      "retired": false
+    },
+    {
+      "id": "f00ez",
+      "sourceKey": "SpellsFire2AdditionalProjectileChance",
       "retired": false
     }
   ]

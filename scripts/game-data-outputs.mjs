@@ -489,6 +489,22 @@ export function gameDataOutputs(versionDirectory) {
       const pool = top[key]?.pool ?? path.basename(path.dirname(bases.get(base).file))
       const removed = removedByPool.get(pool)
       if (!removed?.size) continue
+      const verified = ordinary.byBase.get(base)
+      if (verified && essenceBindings[base]?.fixed) {
+        const replacements = new Map()
+        for (const id of verified.weights.keys()) {
+          const previous = ordinary.definitions[id]?.previousId
+          if (!previous || !removed.has(previous)) continue
+          assert(!replacements.has(previous), `${base}:${previous}: ambiguous ordinary replacement`)
+          replacements.set(previous, id)
+        }
+        essenceBindings[base] = {
+          ...essenceBindings[base],
+          fixed: Object.fromEntries(Object.entries(essenceBindings[base].fixed).map(
+            ([action, ids]) => [action, ids.map(id => replacements.get(id) ?? id)],
+          )),
+        }
+      }
       const materials = [essenceBindings[base], alloyBindings[base]].flatMap(
         row => Object.values(row ?? {}).flatMap(table => Object.entries(table)),
       )
@@ -760,7 +776,9 @@ export function gameDataOutputs(versionDirectory) {
         'Material policies must cover registered actions',
       )
       const removed = new Set([...removedByPool.values()].flatMap((ids) => [...ids]))
-      const activeIds = new Set([...poolModifiers.values()].flatMap((modifiers) => [...modifiers.keys()]))
+      const activeIds = new Set([...poolModifiers.values()].flatMap((modifiers) =>
+        [...modifiers.values()].filter(d => !d.tags.includes('retired_1_0')).map(d => d.id),
+      ))
       for (const currency of value.currencies) {
         const missing = (ids) => release && ids.some(id =>
           removed.has(id) && !activeIds.has(id) && !equipmentDefinitions.has(id),
