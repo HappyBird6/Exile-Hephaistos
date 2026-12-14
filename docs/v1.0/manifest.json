@@ -6382,7 +6382,7 @@
     },
     {
       "path": "crafting-changes.json",
-      "sha256": "6d58943788819a694fc92bfc754690b7897511719b44a905dca928454c9aecfa"
+      "sha256": "8ebe68c0f01f2f4210a8d2d132b1b7cadd3dcfce84dd7bc7dd22894b2363e397"
     },
     {
       "path": "external-roster.json",
@@ -6994,11 +6994,11 @@
     },
     {
       "path": "patch-evidence.json",
-      "sha256": "b855c758d0926e275ce78156a9f61e4ada22efc322ad93762e108db0c405b47e"
+      "sha256": "6f4a1f3d6e2066bcb2e57840b9ab8bd8fa6667180ab7cdb2b7d8207049105a1c"
     },
     {
       "path": "ruleset-v1.json",
-      "sha256": "78e6aabd6cbf3575184f45bc124b46de5c81c730d3c479edd59a93109c51093e"
+      "sha256": "eaadabc8e7d549d4468ec83359a474e3b99e5162159c54a07bbc4c9039dbd275"
     },
     {
       "path": "verified-ordinary-pools.json",
@@ -7172,7 +7172,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/augments.json",
-      "sha256": "114b441427331196e3fa08d81bcf491dcb2038e70a7b3e6348caffeedd297502"
+      "sha256": "a2af56a994bd06ff5454c30ebbc62f04aedc8696933ce4fc105e31435cefdd91"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/aureate-targe/catalog.json",
@@ -8756,7 +8756,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/manual-reveal.json",
-      "sha256": "051d7372c48bcdca470abe45c56a3b925846a3300b0a0b3f053212f6ae55efbc"
+      "sha256": "c23099e63c832acc48f123d57091c6c39a939ad8bb4f633d28be790788d838c1"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/marabout-garb/catalog.json",
@@ -9212,7 +9212,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/release-availability.json",
-      "sha256": "09815d4c9212187b5ecd8aee823759ad7fbd268e0d7a8efde2eb3019738758f7"
+      "sha256": "34c58cf99fa5d5e7759946e78abb6b1916915355595aff1527a5b5e59ec2afd4"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/rending-staff/catalog.json",
@@ -10388,7 +10388,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/ruleset-v1.json",
-      "sha256": "78e6aabd6cbf3575184f45bc124b46de5c81c730d3c479edd59a93109c51093e"
+      "sha256": "eaadabc8e7d549d4468ec83359a474e3b99e5162159c54a07bbc4c9039dbd275"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/supported-base-sets-v1.json",
@@ -10412,7 +10412,7 @@
     },
     {
       "runtimePath": "frontend/src/features/crafting/manualRevealDefinitions.json",
-      "sha256": "b0aa15d01f7a2459f7e04e8d679c9145b5141afff2c69b1cb1a6237913a4f072"
+      "sha256": "c979ae276cf159f85915572dbe400c33d179151b2e4fcfa3196aef321c0244d2"
     },
     {
       "runtimePath": "frontend/src/features/crafting/materialTargetClasses.json",
@@ -10428,7 +10428,7 @@
     },
     {
       "runtimePath": "frontend/src/features/crafting/releaseAvailability.json",
-      "sha256": "09815d4c9212187b5ecd8aee823759ad7fbd268e0d7a8efde2eb3019738758f7"
+      "sha256": "34c58cf99fa5d5e7759946e78abb6b1916915355595aff1527a5b5e59ec2afd4"
     },
     {
       "runtimePath": "frontend/src/features/crafting/routeMaterialKinds.json",

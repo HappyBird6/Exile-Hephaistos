@@ -181,7 +181,10 @@ describe('verified modifier display templates', () => {
     expect(crossbowIds).toHaveLength(77)
     expect(ids.filter((id) => id.startsWith('offhand:'))).toHaveLength(31)
     for (const base of Object.values(topBases)) {
-      if (base.implicitModifierId?.endsWith(':implicit:ordinary')) {
+      if (
+        'implicitModifierId' in base &&
+        base.implicitModifierId?.endsWith(':implicit:ordinary')
+      ) {
         expect(allIds).toContain(base.implicitModifierId)
       }
     }

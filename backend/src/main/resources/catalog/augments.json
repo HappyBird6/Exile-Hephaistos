@@ -18581,7 +18581,7 @@
       }
     },
     "image": "/assets/augments/Soul_Core_of_Quipolatl.webp",
-    "selectionEnabled": false,
+    "selectionEnabled": true,
     "kind": "Soul_Core",
     "properties": {
       "en": [

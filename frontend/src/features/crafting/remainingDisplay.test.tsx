@@ -33,6 +33,7 @@ function expectedProjection(raw: number, divisor: number, locale: Locale) {
 }
 
 describe('remaining display coverage', () => {
+  // The catalog sweeps render three rolls for every supported locale.
   it('preserves historical compounds and renders new Staff bindings at min/middle/max in all locales', () => {
     const allCompound = Object.entries(bindings).filter(
       ([, b]) =>
@@ -111,7 +112,7 @@ describe('remaining display coverage', () => {
         expect(JSON.stringify({ d, values })).toBe(before)
       }
     }
-  })
+  }, 30_000)
   it('projects verified per-minute, permyriad and negative source units without rewriting rolls', () => {
     const allSingle = Object.entries(bindings).filter(
       ([, b]) => b.valueStats && b.stats.length === 1,
@@ -226,7 +227,7 @@ describe('remaining display coverage', () => {
         expect(JSON.stringify(values)).toBe(before)
       }
     }
-  })
+  }, 30_000)
   it('provides six-language Liquid tooltips and localized base search', () => {
     const ids = Object.keys(terms.en).filter(
       (id) => id.includes('Liquid') && id !== 'Liquid_Verisium',

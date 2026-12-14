@@ -225,6 +225,774 @@
         1
       ],
       "finding": "This export matches the eligible identities and binary eligibility markers. Other ordinary groups also use 1 in this export where Craft of Exile publishes non-uniform weights. The export does not establish the natural Jewel draw distribution."
+    },
+    "soulCoreOfQuipolatl": {
+      "officialPatchPostId": 683,
+      "metadataId": "Metadata/Items/SoulCores/SoulCoreSpeed",
+      "socketableId": "Soul_Core_of_Quipolatl",
+      "observed": {
+        "limit": 1,
+        "martialWeaponIncreasedAttackSpeedPercent": 5,
+        "bootsReducedSlowingPotencyPercent": 15
+      },
+      "localized": {
+        "en": {
+          "url": "https://poe2db.tw/us/Soul_Core_of_Quipolatl",
+          "sha256": "6a26c2e173dec1f7f9d1b9ff5f34d79aae1a6603dc4256da1272a7fa6fabc521",
+          "retrievedAt": "2026-12-14T05:30:18+00:00",
+          "effects": [
+            "Martial Weapon: 5% increased Attack Speed",
+            "Boots: 15% reduced Slowing Potency of Debuffs on You"
+          ]
+        },
+        "ko": {
+          "url": "https://poe2db.tw/kr/Soul_Core_of_Quipolatl",
+          "sha256": "3540c93eb814a8198e3dcf3998534d8e9a64224ef2fae03d7bd860ea32abb5d6",
+          "retrievedAt": "2026-12-14T05:31:19+00:00",
+          "effects": [
+            "무도 무기: 공격 속도 5% 증가",
+            "장화: 디버프의 감속 효력 15% 감소"
+          ]
+        },
+        "zh-CN": {
+          "url": "https://poe2db.tw/cn/Soul_Core_of_Quipolatl",
+          "sha256": "791016cd0b3d684cca33f9f22bfeb516d6368a07e17c897b6cc1a68790408796",
+          "retrievedAt": "2026-12-14T05:31:19+00:00",
+          "effects": [
+            "战斗武器: 攻击速度提高 5%",
+            "鞋子: 你受到的异常状态的减速强度降低 15%"
+          ]
+        },
+        "zh-TW": {
+          "url": "https://poe2db.tw/tw/Soul_Core_of_Quipolatl",
+          "sha256": "b4657bc6c0e8005755c025e32ac51ee9416f191402a77647cd801e5732e2048a",
+          "retrievedAt": "2026-12-14T05:31:19+00:00",
+          "effects": [
+            "軍用武器: 增加5%攻擊速度",
+            "鞋子: 減少15%你身上的減益效果緩速程度"
+          ]
+        },
+        "ja": {
+          "url": "https://poe2db.tw/jp/Soul_Core_of_Quipolatl",
+          "sha256": "4b5bca214460bebf0d35787f72a58040f966f1bbf32ee40f898081e907e40018",
+          "retrievedAt": "2026-12-14T05:31:19+00:00",
+          "effects": [
+            "マーシャル武器: アタックスピードが5%増加する",
+            "靴: プレイヤーに対する減速のデバフのポテンシャルが15%減少する"
+          ]
+        },
+        "es": {
+          "url": "https://poe2db.tw/sp/Soul_Core_of_Quipolatl",
+          "sha256": "981ed2c8df9aa2460700f8a981b471e7bcc5eb9a1267a487e627f716de51b135",
+          "retrievedAt": "2026-12-14T05:31:19+00:00",
+          "effects": [
+            "Arma marcial: Velocidad de ataque aumentada un 5%",
+            "Botas: La potencia ralentizadora de los efectos nocivos está reducida un 15% sobre ti"
+          ]
+        },
+        "ru": {
+          "url": "https://poe2db.tw/ru/Soul_Core_of_Quipolatl",
+          "sha256": "21b7cf0e0a9eeaf86290e7684e92c04715140660b9ff3d2411491dfff0a18d59",
+          "retrievedAt": "2026-12-14T05:31:19+00:00",
+          "effects": [
+            "Боевое оружие: 5% повышение скорости атаки",
+            "Сапоги: 15% ослабление влияния замедления от отрицательных эффектов на вас"
+          ]
+        },
+        "th": {
+          "url": "https://poe2db.tw/th/Soul_Core_of_Quipolatl",
+          "sha256": "5ddbd0edcfd15126624e0c68fe5c05669fb87f451a51b179b7ce7eaa05e0c5ac",
+          "retrievedAt": "2026-12-14T05:31:19+00:00",
+          "effects": [
+            "อาวุธจู่โจม: เพิ่มความเร็วในการโจมตี 5%",
+            "รองเท้า: ลดศักยภาพความเชื่องช้าของ ดีบัฟ ต่อตัวคุณ 15%"
+          ]
+        }
+      }
+    },
+    "elementalFluxConversions": {
+      "url": "https://beta.craftofexile.com/json/poe2/1.0.0.1/data.json?v=1797119469",
+      "sha256": "645e5eddd46d1f8037bbf25691ec26df94aef1b65dae508b2a5997becdab14be",
+      "officialPatchPostId": 683,
+      "items": {
+        "Blazing Flux": {
+          "metadataId": "Metadata/Items/Currency/CurrencyArcaneFluxFire",
+          "sourceItemId": 5207,
+          "asset": "Art/2DItems/Currency/Expedition2/ArcaneFluxFire"
+        },
+        "Chilling Flux": {
+          "metadataId": "Metadata/Items/Currency/CurrencyArcaneFluxCold",
+          "sourceItemId": 5208,
+          "asset": "Art/2DItems/Currency/Expedition2/ArcaneFluxCold"
+        },
+        "Crackling Flux": {
+          "metadataId": "Metadata/Items/Currency/CurrencyArcaneFluxLightning",
+          "sourceItemId": 5209,
+          "asset": "Art/2DItems/Currency/Expedition2/ArcaneFluxLightning"
+        },
+        "Void Flux": {
+          "metadataId": "Metadata/Items/Currency/CurrencyArcaneFluxChaos",
+          "sourceItemId": 5210,
+          "asset": "Art/2DItems/Currency/Expedition2/ArcaneFlux"
+        }
+      },
+      "conversionRows": [
+        {
+          "fire": "SpellDamageGainedAsFire1",
+          "cold": "SpellDamageGainedAsCold1",
+          "lightning": "SpellDamageGainedAsLightning1",
+          "chaos": "ConvertedSpellDamageGainedAsChaos1",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "SpellDamageGainedAsFire2",
+          "cold": "SpellDamageGainedAsCold2",
+          "lightning": "SpellDamageGainedAsLightning2",
+          "chaos": "ConvertedSpellDamageGainedAsChaos2",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "SpellDamageGainedAsFire3",
+          "cold": "SpellDamageGainedAsCold3",
+          "lightning": "SpellDamageGainedAsLightning3",
+          "chaos": "ConvertedSpellDamageGainedAsChaos3",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "SpellDamageGainedAsFire4",
+          "cold": "SpellDamageGainedAsCold4",
+          "lightning": "SpellDamageGainedAsLightning4",
+          "chaos": "ConvertedSpellDamageGainedAsChaos4",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "SpellDamageGainedAsFire5",
+          "cold": "SpellDamageGainedAsCold5",
+          "lightning": "SpellDamageGainedAsLightning5",
+          "chaos": "ConvertedSpellDamageGainedAsChaos5",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "SpellDamageGainedAsFire6",
+          "cold": "SpellDamageGainedAsCold6",
+          "lightning": "SpellDamageGainedAsLightning6",
+          "chaos": "ConvertedSpellDamageGainedAsChaos6",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "SpellDamageGainedAsFireTwoHand1",
+          "cold": "SpellDamageGainedAsColdTwoHand1",
+          "lightning": "SpellDamageGainedAsLightningTwoHand1",
+          "chaos": "ConvertedSpellDamageGainedAsChaosTwoHand1",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "SpellDamageGainedAsFireTwoHand2",
+          "cold": "SpellDamageGainedAsColdTwoHand2",
+          "lightning": "SpellDamageGainedAsLightningTwoHand2",
+          "chaos": "ConvertedSpellDamageGainedAsChaosTwoHand2",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "SpellDamageGainedAsFireTwoHand3",
+          "cold": "SpellDamageGainedAsColdTwoHand3",
+          "lightning": "SpellDamageGainedAsLightningTwoHand3",
+          "chaos": "ConvertedSpellDamageGainedAsChaosTwoHand3",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "SpellDamageGainedAsFireTwoHand4",
+          "cold": "SpellDamageGainedAsColdTwoHand4",
+          "lightning": "SpellDamageGainedAsLightningTwoHand4",
+          "chaos": "ConvertedSpellDamageGainedAsChaosTwoHand4",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "SpellDamageGainedAsFireTwoHand5",
+          "cold": "SpellDamageGainedAsColdTwoHand5",
+          "lightning": "SpellDamageGainedAsLightningTwoHand5",
+          "chaos": "ConvertedSpellDamageGainedAsChaosTwoHand5",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "SpellDamageGainedAsFireTwoHand6",
+          "cold": "SpellDamageGainedAsColdTwoHand6",
+          "lightning": "SpellDamageGainedAsLightningTwoHand6",
+          "chaos": "ConvertedSpellDamageGainedAsChaosTwoHand6",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "FireDamagePrefixOnWeapon1",
+          "cold": "ColdDamagePrefixOnWeapon1",
+          "lightning": "LightningDamagePrefixOnWeapon1_",
+          "chaos": "ChaosDamagePrefixOnWeapon1",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "FireDamagePrefixOnWeapon2",
+          "cold": "ColdDamagePrefixOnWeapon2",
+          "lightning": "LightningDamagePrefixOnWeapon2",
+          "chaos": "ChaosDamagePrefixOnWeapon2",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "FireDamagePrefixOnWeapon3",
+          "cold": "ColdDamagePrefixOnWeapon3_",
+          "lightning": "LightningDamagePrefixOnWeapon3",
+          "chaos": "ChaosDamagePrefixOnWeapon3",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "FireDamagePrefixOnWeapon4",
+          "cold": "ColdDamagePrefixOnWeapon4",
+          "lightning": "LightningDamagePrefixOnWeapon4",
+          "chaos": "ChaosDamagePrefixOnWeapon4",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "FireDamagePrefixOnWeapon5_",
+          "cold": "ColdDamagePrefixOnWeapon5_",
+          "lightning": "LightningDamagePrefixOnWeapon5",
+          "chaos": "ChaosDamagePrefixOnWeapon5",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "FireDamagePrefixOnWeapon6",
+          "cold": "ColdDamagePrefixOnWeapon6",
+          "lightning": "LightningDamagePrefixOnWeapon6",
+          "chaos": "ChaosDamagePrefixOnWeapon6",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "FireDamagePrefixOnWeapon7_",
+          "cold": "ColdDamagePrefixOnWeapon7",
+          "lightning": "LightningDamagePrefixOnWeapon7",
+          "chaos": "ChaosDamagePrefixOnWeapon7",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "FireDamagePrefixOnWeapon8_",
+          "cold": "ColdDamagePrefixOnWeapon8",
+          "lightning": "LightningDamagePrefixOnWeapon8",
+          "chaos": "ChaosDamagePrefixOnWeapon8",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "FireDamagePrefixOnTwoHandWeapon1",
+          "cold": "ColdDamagePrefixOnTwoHandWeapon1",
+          "lightning": "LightningDamagePrefixOnTwoHandWeapon1",
+          "chaos": "ChaosDamagePrefixOnTwoHandWeapon1",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "FireDamagePrefixOnTwoHandWeapon2___",
+          "cold": "ColdDamagePrefixOnTwoHandWeapon2",
+          "lightning": "LightningDamagePrefixOnTwoHandWeapon2",
+          "chaos": "ChaosDamagePrefixOnTwoHandWeapon2",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "FireDamagePrefixOnTwoHandWeapon3",
+          "cold": "ColdDamagePrefixOnTwoHandWeapon3",
+          "lightning": "LightningDamagePrefixOnTwoHandWeapon3",
+          "chaos": "ChaosDamagePrefixOnTwoHandWeapon3",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "FireDamagePrefixOnTwoHandWeapon4",
+          "cold": "ColdDamagePrefixOnTwoHandWeapon4_",
+          "lightning": "LightningDamagePrefixOnTwoHandWeapon4",
+          "chaos": "ChaosDamagePrefixOnTwoHandWeapon4",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "FireDamagePrefixOnTwoHandWeapon5",
+          "cold": "ColdDamagePrefixOnTwoHandWeapon5_",
+          "lightning": "LightningDamagePrefixOnTwoHandWeapon5",
+          "chaos": "ChaosDamagePrefixOnTwoHandWeapon5",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "FireDamagePrefixOnTwoHandWeapon6",
+          "cold": "ColdDamagePrefixOnTwoHandWeapon6",
+          "lightning": "LightningDamagePrefixOnTwoHandWeapon6",
+          "chaos": "ChaosDamagePrefixOnTwoHandWeapon6",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "FireDamagePrefixOnTwoHandWeapon7",
+          "cold": "ColdDamagePrefixOnTwoHandWeapon7",
+          "lightning": "LightningDamagePrefixOnTwoHandWeapon7",
+          "chaos": "ChaosDamagePrefixOnTwoHandWeapon7",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "FireDamagePrefixOnTwoHandWeapon8_",
+          "cold": "ColdDamagePrefixOnTwoHandWeapon8",
+          "lightning": "LightningDamagePrefixOnTwoHandWeapon8",
+          "chaos": "ChaosDamagePrefixOnTwoHandWeapon8",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "GlobalFireSpellGemsLevelWeapon1",
+          "cold": "GlobalColdSpellGemsLevelWeapon1",
+          "lightning": "GlobalLightningSpellGemsLevelWeapon1",
+          "chaos": "GlobalChaosSpellGemsLevelWeapon1",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "GlobalFireSpellGemsLevelWeapon2",
+          "cold": "GlobalColdSpellGemsLevelWeapon2",
+          "lightning": "GlobalLightningSpellGemsLevelWeapon2",
+          "chaos": "GlobalChaosSpellGemsLevelWeapon2",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "GlobalFireSpellGemsLevelWeapon3",
+          "cold": "GlobalColdSpellGemsLevelWeapon3",
+          "lightning": "GlobalLightningSpellGemsLevelWeapon3",
+          "chaos": "GlobalChaosSpellGemsLevelWeapon3",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "GlobalFireSpellGemsLevelWeapon4",
+          "cold": "GlobalColdSpellGemsLevelWeapon4",
+          "lightning": "GlobalLightningSpellGemsLevelWeapon4",
+          "chaos": "GlobalChaosSpellGemsLevelWeapon4",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "GlobalFireSpellGemsLevelWeapon5",
+          "cold": "GlobalColdSpellGemsLevelWeapon5",
+          "lightning": "GlobalLightningSpellGemsLevelWeapon5",
+          "chaos": "GlobalChaosSpellGemsLevelWeapon5",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "GlobalFireSpellGemsLevelTwoHandWeapon1",
+          "cold": "GlobalColdSpellGemsLevelTwoHandWeapon1",
+          "lightning": "GlobalLightningSpellGemsLevelTwoHandWeapon1",
+          "chaos": "GlobalChaosSpellGemsLevelTwoHandWeapon1",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "GlobalFireSpellGemsLevelTwoHandWeapon2",
+          "cold": "GlobalColdSpellGemsLevelTwoHandWeapon2",
+          "lightning": "GlobalLightningSpellGemsLevelTwoHandWeapon2",
+          "chaos": "GlobalChaosSpellGemsLevelTwoHandWeapon2",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "GlobalFireSpellGemsLevelTwoHandWeapon3",
+          "cold": "GlobalColdSpellGemsLevelTwoHandWeapon3",
+          "lightning": "GlobalLightningSpellGemsLevelTwoHandWeapon3",
+          "chaos": "GlobalChaosSpellGemsLevelTwoHandWeapon3",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "GlobalFireSpellGemsLevelTwoHandWeapon4",
+          "cold": "GlobalColdSpellGemsLevelTwoHandWeapon4",
+          "lightning": "GlobalLightningSpellGemsLevelTwoHandWeapon4",
+          "chaos": "GlobalChaosSpellGemsLevelTwoHandWeapon4",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "GlobalFireSpellGemsLevelTwoHandWeapon5",
+          "cold": "GlobalColdSpellGemsLevelTwoHandWeapon5",
+          "lightning": "GlobalLightningSpellGemsLevelTwoHandWeapon5",
+          "chaos": "GlobalChaosSpellGemsLevelTwoHandWeapon5",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "EssenceDamageasExtraFire1",
+          "cold": "EssenceDamageasExtraCold1",
+          "lightning": "EssenceDamageasExtraLightning1",
+          "chaos": "ConvertedEssenceDamageasExtraChaos1",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "EssenceDamageasExtraFire2H",
+          "cold": "EssenceDamageasExtraCold2H",
+          "lightning": "EssenceDamageasExtraLightning2H",
+          "chaos": "ConvertedEssenceDamageasExtraChaos2H",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "IgniteChanceIncrease1",
+          "cold": "FreezeDamageIncrease1",
+          "lightning": "ShockChanceIncrease1",
+          "chaos": null,
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "IgniteChanceIncrease2",
+          "cold": "FreezeDamageIncrease2",
+          "lightning": "ShockChanceIncrease2",
+          "chaos": null,
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "IgniteChanceIncrease3",
+          "cold": "FreezeDamageIncrease3",
+          "lightning": "ShockChanceIncrease3",
+          "chaos": null,
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "IgniteChanceIncrease4",
+          "cold": "FreezeDamageIncrease4",
+          "lightning": "ShockChanceIncrease4",
+          "chaos": null,
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "IgniteChanceIncrease5",
+          "cold": "FreezeDamageIncrease5",
+          "lightning": "ShockChanceIncrease5",
+          "chaos": null,
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "FireResist1",
+          "cold": "ColdResist1",
+          "lightning": "LightningResist1",
+          "chaos": "ChaosResist1",
+          "exportedRuleFlag": true
+        },
+        {
+          "fire": "FireResist2",
+          "cold": "ColdResist2",
+          "lightning": "LightningResist2",
+          "chaos": "ChaosResist2",
+          "exportedRuleFlag": true
+        },
+        {
+          "fire": "FireResist3",
+          "cold": "ColdResist3",
+          "lightning": "LightningResist3",
+          "chaos": "ChaosResist3",
+          "exportedRuleFlag": true
+        },
+        {
+          "fire": "FireResist4",
+          "cold": "ColdResist4",
+          "lightning": "LightningResist4",
+          "chaos": "ChaosResist4",
+          "exportedRuleFlag": true
+        },
+        {
+          "fire": "FireResist5",
+          "cold": "ColdResist5",
+          "lightning": "LightningResist5",
+          "chaos": "ChaosResist4",
+          "exportedRuleFlag": true
+        },
+        {
+          "fire": "FireResist6",
+          "cold": "ColdResist6",
+          "lightning": "LightningResist6",
+          "chaos": "ChaosResist5",
+          "exportedRuleFlag": true
+        },
+        {
+          "fire": "FireResist7",
+          "cold": "ColdResist7",
+          "lightning": "LightningResist7",
+          "chaos": "ChaosResist5",
+          "exportedRuleFlag": true
+        },
+        {
+          "fire": "FireResist8",
+          "cold": "ColdResist8",
+          "lightning": "LightningResist8",
+          "chaos": "ChaosResist6",
+          "exportedRuleFlag": true
+        },
+        {
+          "fire": "LocalAddedFireDamage1",
+          "cold": "LocalAddedColdDamage1",
+          "lightning": "LocalAddedLightningDamage1",
+          "chaos": "ConvertedLocalAddedChaosDamage1",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "LocalAddedFireDamage2",
+          "cold": "LocalAddedColdDamage2",
+          "lightning": "LocalAddedLightningDamage2",
+          "chaos": "ConvertedLocalAddedChaosDamage2",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "LocalAddedFireDamage3",
+          "cold": "LocalAddedColdDamage3",
+          "lightning": "LocalAddedLightningDamage3",
+          "chaos": "ConvertedLocalAddedChaosDamage3",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "LocalAddedFireDamage4",
+          "cold": "LocalAddedColdDamage4",
+          "lightning": "LocalAddedLightningDamage4",
+          "chaos": "ConvertedLocalAddedChaosDamage4",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "LocalAddedFireDamage5",
+          "cold": "LocalAddedColdDamage5",
+          "lightning": "LocalAddedLightningDamage5",
+          "chaos": "ConvertedLocalAddedChaosDamage5",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "LocalAddedFireDamage6",
+          "cold": "LocalAddedColdDamage6",
+          "lightning": "LocalAddedLightningDamage6",
+          "chaos": "ConvertedLocalAddedChaosDamage6",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "LocalAddedFireDamage7",
+          "cold": "LocalAddedColdDamage7",
+          "lightning": "LocalAddedLightningDamage7",
+          "chaos": "ConvertedLocalAddedChaosDamage7",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "LocalAddedFireDamage8",
+          "cold": "LocalAddedColdDamage8",
+          "lightning": "LocalAddedLightningDamage8",
+          "chaos": "ConvertedLocalAddedChaosDamage8",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "LocalAddedFireDamage9",
+          "cold": "LocalAddedColdDamage9",
+          "lightning": "LocalAddedLightningDamage9",
+          "chaos": "ConvertedLocalAddedChaosDamage9",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "LocalAddedFireDamage10_",
+          "cold": "LocalAddedColdDamage10__",
+          "lightning": "LocalAddedLightningDamage10",
+          "chaos": "ConvertedLocalAddedChaosDamage10",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "LocalAddedFireDamageTwoHand1",
+          "cold": "LocalAddedColdDamageTwoHand1",
+          "lightning": "LocalAddedLightningDamageTwoHand1_",
+          "chaos": "ConvertedLocalAddedChaosDamageTwoHand1",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "LocalAddedFireDamageTwoHand2",
+          "cold": "LocalAddedColdDamageTwoHand2",
+          "lightning": "LocalAddedLightningDamageTwoHand2",
+          "chaos": "ConvertedLocalAddedChaosDamageTwoHand2",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "LocalAddedFireDamageTwoHand3",
+          "cold": "LocalAddedColdDamageTwoHand3",
+          "lightning": "LocalAddedLightningDamageTwoHand3",
+          "chaos": "ConvertedLocalAddedChaosDamageTwoHand3",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "LocalAddedFireDamageTwoHand4",
+          "cold": "LocalAddedColdDamageTwoHand4",
+          "lightning": "LocalAddedLightningDamageTwoHand4",
+          "chaos": "ConvertedLocalAddedChaosDamageTwoHand4",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "LocalAddedFireDamageTwoHand5",
+          "cold": "LocalAddedColdDamageTwoHand5",
+          "lightning": "LocalAddedLightningDamageTwoHand5",
+          "chaos": "ConvertedLocalAddedChaosDamageTwoHand5",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "LocalAddedFireDamageTwoHand6",
+          "cold": "LocalAddedColdDamageTwoHand6",
+          "lightning": "LocalAddedLightningDamageTwoHand6",
+          "chaos": "ConvertedLocalAddedChaosDamageTwoHand6",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "LocalAddedFireDamageTwoHand7",
+          "cold": "LocalAddedColdDamageTwoHand7",
+          "lightning": "LocalAddedLightningDamageTwoHand7",
+          "chaos": "ConvertedLocalAddedChaosDamageTwoHand7",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "LocalAddedFireDamageTwoHand8_",
+          "cold": "LocalAddedColdDamageTwoHand8",
+          "lightning": "LocalAddedLightningDamageTwoHand8",
+          "chaos": "ConvertedLocalAddedChaosDamageTwoHand8",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "LocalAddedFireDamageTwoHand9",
+          "cold": "LocalAddedColdDamageTwoHand9",
+          "lightning": "LocalAddedLightningDamageTwoHand9",
+          "chaos": "ConvertedLocalAddedChaosDamageTwoHand9",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "LocalAddedFireDamageTwoHand10",
+          "cold": "LocalAddedColdDamageTwoHand10",
+          "lightning": "LocalAddedLightningDamageTwoHand10",
+          "chaos": "ConvertedLocalAddedChaosDamageTwoHand10",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "NearbyAlliesAddedFireDamage1",
+          "cold": "NearbyAlliesAddedColdDamage1",
+          "lightning": "NearbyAlliesAddedLightningDamage1",
+          "chaos": "ConvertedNearbyAlliesAddedChaosDamage1",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "NearbyAlliesAddedFireDamage2",
+          "cold": "NearbyAlliesAddedColdDamage2",
+          "lightning": "NearbyAlliesAddedLightningDamage2",
+          "chaos": "ConvertedNearbyAlliesAddedChaosDamage2",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "NearbyAlliesAddedFireDamage3",
+          "cold": "NearbyAlliesAddedColdDamage3",
+          "lightning": "NearbyAlliesAddedLightningDamage3",
+          "chaos": "ConvertedNearbyAlliesAddedChaosDamage3",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "NearbyAlliesAddedFireDamage4",
+          "cold": "NearbyAlliesAddedColdDamage4",
+          "lightning": "NearbyAlliesAddedLightningDamage4",
+          "chaos": "ConvertedNearbyAlliesAddedChaosDamage4",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "NearbyAlliesAddedFireDamage5",
+          "cold": "NearbyAlliesAddedColdDamage5",
+          "lightning": "NearbyAlliesAddedLightningDamage5",
+          "chaos": "ConvertedNearbyAlliesAddedChaosDamage5",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "NearbyAlliesAddedFireDamage6",
+          "cold": "NearbyAlliesAddedColdDamage6",
+          "lightning": "NearbyAlliesAddedLightningDamage6",
+          "chaos": "ConvertedNearbyAlliesAddedChaosDamage6",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "NearbyAlliesAddedFireDamage7",
+          "cold": "NearbyAlliesAddedColdDamage7",
+          "lightning": "NearbyAlliesAddedLightningDamage7",
+          "chaos": "ConvertedNearbyAlliesAddedChaosDamage7",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "NearbyAlliesAddedFireDamage8",
+          "cold": "NearbyAlliesAddedColdDamage8",
+          "lightning": "NearbyAlliesAddedLightningDamage8",
+          "chaos": "ConvertedNearbyAlliesAddedChaosDamage8",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "NearbyAlliesAddedFireDamage9",
+          "cold": "NearbyAlliesAddedColdDamage9",
+          "lightning": "NearbyAlliesAddedLightningDamage9",
+          "chaos": "ConvertedNearbyAlliesAddedChaosDamage9",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "AbyssModQuarterstaffAmanamuPrefixFireDamageIgniteMagnitude",
+          "cold": "AbyssModQuarterstaffKurgalPrefixColdDamageFreezeBuildup",
+          "lightning": "AbyssModQuarterstaffUlamanPrefixLightningDamageShockMagnitude",
+          "chaos": "ConvertedAbyssModQuarterstaffChaosAndAilment1",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "AbyssModGenWeaponAmanamuPrefixFirePenetration",
+          "cold": "AbyssModGenWeaponKurgalPrefixColdPenetration",
+          "lightning": "AbyssModGenWeaponUlamanPrefixLightningPenetration",
+          "chaos": "ConvertedAbyssChaosPenetration",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "AbyssModArmourJewelleryAmanamuSuffixFireChaosResistance",
+          "cold": "AbyssModArmourJewelleryKurgalSuffixColdChaosResistance",
+          "lightning": "AbyssModArmourJewelleryUlamanSuffixLightningChaosResistance",
+          "chaos": "ChaosResist6",
+          "exportedRuleFlag": true
+        },
+        {
+          "fire": "MaximumFireResist1",
+          "cold": "MaximumColdResist1",
+          "lightning": "MaximumLightningResist1",
+          "chaos": "MaximumChaosResist1",
+          "exportedRuleFlag": true
+        },
+        {
+          "fire": "MaximumFireResist2_",
+          "cold": "MaximumColdResist2",
+          "lightning": "MaximumLightningResist2___",
+          "chaos": "MaximumChaosResist2_",
+          "exportedRuleFlag": true
+        },
+        {
+          "fire": "MaximumFireResist3",
+          "cold": "MaximumColdResist3",
+          "lightning": "MaximumLightningResist3",
+          "chaos": "MaximumChaosResist3",
+          "exportedRuleFlag": true
+        },
+        {
+          "fire": "SoulInfluenceFireAndChaosResistance",
+          "cold": "SoulInfluenceColdAndChaosResistance",
+          "lightning": "SoulInfluenceLightningAndChaosResistance",
+          "chaos": "ConvertedSoulHybridResistance1",
+          "exportedRuleFlag": true
+        },
+        {
+          "fire": "CraftedJewelRadiusFireResistance",
+          "cold": "CraftedJewelRadiusColdResistance",
+          "lightning": "CraftedJewelRadiusLightningResistance",
+          "chaos": "CraftedJewelRadiusChaosResistance",
+          "exportedRuleFlag": true
+        },
+        {
+          "fire": "JewelMaximumFireResistance",
+          "cold": "JewelMaximumColdResistance",
+          "lightning": "JewelMaximumLightningResistance",
+          "chaos": "CraftedJewelMaximumChaosResistance",
+          "exportedRuleFlag": true
+        },
+        {
+          "fire": "AlloyDamageAsExtraFireWhileMissingRunicWard1",
+          "cold": "ConvertedAlloyDamageAsExtraColdWhileMissingRunicWard1",
+          "lightning": "ConvertedAlloyDamageAsExtraLightningWhileMissingRunicWard1",
+          "chaos": "ConvertedAlloyDamageAsExtraChaosWhileMissingRunicWard1",
+          "exportedRuleFlag": false
+        },
+        {
+          "fire": "AlloyDamageAsExtraFireTwoHandWhileMissingRunicWard1",
+          "cold": "ConvertedAlloyDamageAsExtraColdTwoHandWhileMissingRunicWard1",
+          "lightning": "ConvertedAlloyDamageAsExtraLightningTwoHandWhileMissingRunicWard1",
+          "chaos": "ConvertedAlloyDamageAsExtraChaosTwoHandWhileMissingRunicWard1",
+          "exportedRuleFlag": false
+        }
+      ],
+      "missingExecutionEvidence": [
+        "Eligible input groups, blocked or fractured modifier handling, and selection probabilities are not specified by this table.",
+        "The table does not specify whether displayed rolls are preserved, converted to another source-unit scale, or rerolled."
+      ]
     }
   }
 }

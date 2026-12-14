@@ -775,6 +775,8 @@ export function gameDataOutputs(versionDirectory) {
       ),
     ),
   }
+  // Ordinary pool verification does not establish eligibility for manual reveal.
+  for (const base of bases.keys()) reveal.bases[base] ??= []
   if (release) {
     const replacements = release.replacedRevealModifiers ?? {}
     const retired = new Set([...Object.keys(replacements), ...(release.removedRevealModifierIds ?? [])])
