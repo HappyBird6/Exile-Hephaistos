@@ -70,7 +70,8 @@ class PathSearchDataTest {
             1,
             template.text(),
             List.of(new ModifierDefinition.StatRange(stat, 1, 2)),
-            template.tags(),
+            // This synthetic positive-weight row has no retirement marker.
+            Set.of("caster_damage", "damage", "caster"),
             template.sourceUrl());
     var old = original.modifiers().get("amulet:suffix:of-the-seal");
     var miss =
