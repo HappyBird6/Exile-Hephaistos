@@ -168,7 +168,8 @@ export function synchronize(root, write = false) {
   const source = catalogSourceDirectory(directory, release)
   const sourceFiles = ['game-data', 'i18n'].flatMap(folder => files(path.join(source, folder)))
   if (release) sourceFiles.push(
-    ...['base-catalog.json', 'crafting-changes.json', 'ruleset-v1.json'].map(file => path.join(directory, file)),
+    ...['base-catalog.json', 'crafting-changes.json', 'external-roster.json', 'patch-evidence.json', 'ruleset-v1.json']
+      .map(file => path.join(directory, file)),
     ...['game-data', 'i18n'].flatMap(folder => files(path.join(directory, folder))),
   )
   const entries = sourceFiles.map(file => ({ path: path.relative(directory, file).replaceAll('\\', '/'), sha256: digest(fs.readFileSync(file)) })).sort((a, b) => a.path.localeCompare(b.path, 'en'))

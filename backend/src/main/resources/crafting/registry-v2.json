@@ -6830,6 +6830,7 @@
       "implicit": "siege-crossbow:implicit:base",
       "weaponProperties": [
         "Crossbows",
+        "Physical Damage: 24-114",
         "Critical Hit Chance: 5%",
         "Attacks per Second: 1.55",
         "Reload Time: 0.75"
@@ -6872,6 +6873,7 @@
       "implicit": "elegant-crossbow:implicit:extra-pierce",
       "weaponProperties": [
         "Crossbows",
+        "Physical Damage: 24-111",
         "Critical Hit Chance: 8.5%",
         "Attacks per Second: 1.55",
         "Reload Time: 0.85"
@@ -6915,6 +6917,7 @@
       "implicit": "desolate-crossbow:implicit:extra-bolt",
       "weaponProperties": [
         "Crossbows",
+        "Physical Damage: 28-113",
         "Critical Hit Chance: 5%",
         "Attacks per Second: 1.55",
         "Reload Time: 1"
@@ -7264,6 +7267,7 @@
       "implicit": "fortified-hammer:implicit:slam-jagged-ground",
       "weaponProperties": [
         "One Hand Maces",
+        "Physical Damage: 70-86",
         "Critical Hit Chance: 5%",
         "Attacks per Second: 1.3",
         "Weapon Range: 1.3"
@@ -7285,6 +7289,7 @@
       "implicit": "strife-pick:implicit:base",
       "weaponProperties": [
         "One Hand Maces",
+        "Physical Damage: 51-69",
         "Critical Hit Chance: 7%",
         "Attacks per Second: 1.4",
         "Weapon Range: 1.3"
@@ -7306,6 +7311,7 @@
       "implicit": "akoyan-club:implicit:kill-glory",
       "weaponProperties": [
         "One Hand Maces",
+        "Physical Damage: 50-83",
         "Critical Hit Chance: 5%",
         "Attacks per Second: 1.4",
         "Weapon Range: 1.3"
@@ -7393,6 +7399,7 @@
       "implicit": "aegis-quarterstaff:implicit:base",
       "weaponProperties": [
         "Quarterstaves",
+        "Physical Damage: 63-104",
         "Critical Hit Chance: 10%",
         "Attacks per Second: 1.3",
         "Weapon Range: 1.4"
@@ -7415,6 +7422,7 @@
       "implicit": "bolting-quarterstaff:implicit:base",
       "weaponProperties": [
         "Quarterstaves",
+        "Physical Damage: 23-93",
         "Critical Hit Chance: 10%",
         "Attacks per Second: 1.35",
         "Weapon Range: 1.4"
@@ -7437,6 +7445,7 @@
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
         "Quarterstaves",
+        "Physical Damage: 97-131",
         "Critical Hit Chance: 0%",
         "Attacks per Second: 1.4",
         "Weapon Range: 1.4"
@@ -7482,6 +7491,7 @@
       "implicit": "flying-spear:implicit:base",
       "weaponProperties": [
         "Spears",
+        "Physical Damage: 47-79",
         "Critical Hit Chance: 5%",
         "Attacks per Second: 1.55",
         "Weapon Range: 1.5"
@@ -7504,6 +7514,7 @@
       "implicit": "akoyan-spear:implicit:base",
       "weaponProperties": [
         "Spears",
+        "Physical Damage: 37-69",
         "Critical Hit Chance: 7.5%",
         "Attacks per Second: 1.55",
         "Weapon Range: 1.5"
@@ -9131,6 +9142,7 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_CROSSBOW_IMPLICIT",
       "implicit": "bleak-crossbow:implicit:extra-bolt",
       "weaponProperties": [
+        "Physical Damage: 24-95",
         "Critical Hit Chance: 5%",
         "Attacks per Second: 1.55",
         "Reload Time: 1"
@@ -9216,6 +9228,7 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_CROSSBOW_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
+        "Physical Damage: 22-86",
         "Critical Hit Chance: 5%",
         "Attacks per Second: 1.45",
         "Reload Time: 0.75"
@@ -9236,8 +9249,9 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_CROSSBOW_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
+        "Physical Damage: 30-119",
         "Critical Hit Chance: 5%",
-        "Attacks per Second: 1.45",
+        "Attacks per Second: 1.55",
         "Reload Time: 0.75"
       ],
       "requiredCharacterLevel": 67,
@@ -10879,6 +10893,7 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_QUARTERSTAFF_SPEAR_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
+        "Physical Damage: 57-78",
         "Critical Hit Chance: 0%",
         "Attacks per Second: 1.4",
         "Weapon Range: 1.4"
@@ -13858,6 +13873,7 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_CROSSBOW_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
+        "Physical Damage: 13-45",
         "Critical Hit Chance: 5%",
         "Attacks per Second: 1.65",
         "Reload Time: 0.7"
@@ -13878,6 +13894,7 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_CROSSBOW_IMPLICIT",
       "implicit": "construct-crossbow:implicit:extra-bolt",
       "weaponProperties": [
+        "Physical Damage: 16-63",
         "Critical Hit Chance: 5%",
         "Attacks per Second: 1.55",
         "Reload Time: 0.8"
@@ -17759,6 +17776,7 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_QUARTERSTAFF_SPEAR_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
+        "Physical Damage: 18-38",
         "Critical Hit Chance: 10%",
         "Attacks per Second: 1.4",
         "Weapon Range: 1.4"
@@ -17780,6 +17798,7 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_QUARTERSTAFF_SPEAR_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
+        "Physical Damage: 87-161",
         "Critical Hit Chance: 10%",
         "Attacks per Second: 1.35",
         "Weapon Range: 1.4"
@@ -17801,6 +17820,7 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_QUARTERSTAFF_SPEAR_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
+        "Physical Damage: 28-58",
         "Critical Hit Chance: 10%",
         "Attacks per Second: 1.35",
         "Weapon Range: 1.4"
@@ -17890,6 +17910,7 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_QUARTERSTAFF_SPEAR_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
+        "Physical Damage: 42-70",
         "Critical Hit Chance: 13%",
         "Attacks per Second: 1.3",
         "Weapon Range: 1.4"
@@ -17911,6 +17932,7 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_QUARTERSTAFF_SPEAR_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
+        "Physical Damage: 39-80",
         "Critical Hit Chance: 10%",
         "Attacks per Second: 1.4",
         "Weapon Range: 1.4"
@@ -17932,6 +17954,7 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_QUARTERSTAFF_SPEAR_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
+        "Physical Damage: 44-91",
         "Critical Hit Chance: 10%",
         "Attacks per Second: 1.35",
         "Weapon Range: 1.4"
@@ -17953,6 +17976,7 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_QUARTERSTAFF_SPEAR_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
+        "Physical Damage: 54-90",
         "Critical Hit Chance: 13%",
         "Attacks per Second: 1.3",
         "Weapon Range: 1.4"
@@ -17974,6 +17998,7 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_QUARTERSTAFF_SPEAR_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
+        "Physical Damage: 44-91",
         "Critical Hit Chance: 10%",
         "Attacks per Second: 1.4",
         "Weapon Range: 1.4"
@@ -17995,6 +18020,7 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_QUARTERSTAFF_SPEAR_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
+        "Physical Damage: 62-104",
         "Critical Hit Chance: 10%",
         "Attacks per Second: 1.35",
         "Weapon Range: 1.4"
@@ -20133,6 +20159,7 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_MACE_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
+        "Physical Damage: 51.5-77.5",
         "Critical Hit Chance: 5%",
         "Attacks per Second: 1.45",
         "Weapon Range: 1.3"
@@ -20153,6 +20180,7 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_MACE_IMPLICIT",
       "implicit": "spiked-club:implicit:strike-range",
       "weaponProperties": [
+        "Physical Damage: 60-99",
         "Critical Hit Chance: 5%",
         "Attacks per Second: 1.4",
         "Weapon Range: 1.3"
@@ -20173,6 +20201,7 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_MACE_IMPLICIT",
       "implicit": "plated-mace:implicit:empowered-aftershock",
       "weaponProperties": [
+        "Physical Damage: 17-36",
         "Critical Hit Chance: 5%",
         "Attacks per Second: 1.35",
         "Weapon Range: 1.3"
@@ -20193,6 +20222,7 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_MACE_IMPLICIT",
       "implicit": "brigand-mace:implicit:break-armour",
       "weaponProperties": [
+        "Physical Damage: 26-35",
         "Critical Hit Chance: 5%",
         "Attacks per Second: 1.4",
         "Weapon Range: 1.3"
@@ -20213,6 +20243,7 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_MACE_IMPLICIT",
       "implicit": "morning-star:implicit:sunder-armour",
       "weaponProperties": [
+        "Physical Damage: 34-51",
         "Critical Hit Chance: 6.5%",
         "Attacks per Second: 1.35",
         "Weapon Range: 1.3"
@@ -20297,6 +20328,7 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_MACE_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
+        "Physical Damage: 36-54",
         "Critical Hit Chance: 5%",
         "Attacks per Second: 1.45",
         "Weapon Range: 1.3"
@@ -20317,6 +20349,7 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_MACE_IMPLICIT",
       "implicit": "marching-mace:implicit:empowered-aftershock",
       "weaponProperties": [
+        "Physical Damage: 49-101",
         "Critical Hit Chance: 5%",
         "Attacks per Second: 1.35",
         "Weapon Range: 1.3"
@@ -20337,6 +20370,7 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_MACE_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
+        "Physical Damage: 47-64",
         "Critical Hit Chance: 5%",
         "Attacks per Second: 1.4",
         "Weapon Range: 1.3"
@@ -20357,6 +20391,7 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_MACE_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
+        "Physical Damage: 48-72",
         "Critical Hit Chance: 5%",
         "Attacks per Second: 1.45",
         "Weapon Range: 1.3"
@@ -20377,6 +20412,7 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_MACE_IMPLICIT",
       "implicit": "crown-mace:implicit:empowered-aftershock",
       "weaponProperties": [
+        "Physical Damage: 41-84",
         "Critical Hit Chance: 5%",
         "Attacks per Second: 1.35",
         "Weapon Range: 1.3"
@@ -20397,6 +20433,7 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_MACE_IMPLICIT",
       "implicit": "marauding-mace:implicit:break-armour",
       "weaponProperties": [
+        "Physical Damage: 45-74",
         "Critical Hit Chance: 5%",
         "Attacks per Second: 1.4",
         "Weapon Range: 1.3"
@@ -20417,6 +20454,7 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_MACE_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
+        "Physical Damage: 118-160",
         "Critical Hit Chance: 5%",
         "Attacks per Second: 1.2",
         "Weapon Range: 1.5"
@@ -20437,6 +20475,7 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_MACE_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
+        "Physical Damage: 20.25-53.5",
         "Critical Hit Chance: 5%",
         "Attacks per Second: 1.15",
         "Weapon Range: 1.5"
@@ -20567,6 +20606,7 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_MACE_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
+        "Physical Damage: 104-156",
         "Critical Hit Chance: 5%",
         "Attacks per Second: 1",
         "Weapon Range: 1.5"

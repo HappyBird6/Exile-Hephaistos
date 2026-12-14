@@ -44,29 +44,37 @@
   "added": [
     {
       "key": "rending-staff",
-      "metadataId": null,
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7",
       "name": "Rending Staff",
       "itemClass": "Staves",
       "grantedSkill": "Soul Rend",
-      "requiredLevel": null,
+      "requiredLevel": 33,
       "implicitModifiers": null,
       "baseStats": null,
       "image": null,
       "translations": null,
-      "modifierPool": null
+      "modifierPool": null,
+      "requiredIntelligence": 60
     }
   ],
   "changed": [
     {
       "previousName": "Aegis Quarterstaff",
       "attacksPerSecond": 1.3,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 63,
+        "max": 104
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff8Endgame"
     },
     {
       "previousName": "Akoyan Club",
       "attacksPerSecond": 1.4,
       "implicitText": "Generate 1 Glory when you kill an enemy",
-      "baseDamage": null,
+      "baseDamage": {
+        "min": 50,
+        "max": 83
+      },
       "implicitDefinition": {
         "id": "akoyan-club:implicit:kill-glory",
         "name": "Glory on Kill",
@@ -83,49 +91,82 @@
           "ru": "При убийстве врага вы получаете {v0} славы",
           "th": "สร้างเกียรติยศ {v0} เมื่อสังหารศัตรู"
         }
-      }
+      },
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace10Endgame"
     },
     {
       "previousName": "Akoyan Spear",
       "attacksPerSecond": 1.55,
       "criticalHitChance": 7.5,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 37,
+        "max": 69
+      },
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear10Endgame"
     },
     {
       "previousName": "Alloy Crossbow",
       "attacksPerSecond": 1.65,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 13,
+        "max": 45
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow6"
     },
     {
       "previousName": "Anvil Maul",
       "attacksPerSecond": 1.1,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 86,
+        "max": 117
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace3Endgame"
     },
     {
       "previousName": "Arcing Quarterstaff",
       "attacksPerSecond": 1.35,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 13,
+        "max": 53
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff4Cruel"
     },
     {
       "previousName": "Bandit Mace",
       "attacksPerSecond": 1.4,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 47,
+        "max": 64
+      },
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace7Cruel"
     },
     {
       "previousName": "Barbarous Quarterstaff",
       "attacksPerSecond": 1.3,
       "criticalHitChance": 13.0,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 42,
+        "max": 70
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3Cruel"
     },
     {
       "previousName": "Barrier Quarterstaff",
       "attacksPerSecond": 1.3,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 37,
+        "max": 62
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff8"
     },
     {
       "previousName": "Battle Pick",
       "attacksPerSecond": 1.4,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 36,
+        "max": 48
+      },
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace5Cruel"
     },
     {
       "previousName": "Blackfire Crossbow",
@@ -155,28 +196,41 @@
           "ru": "Увеличение силы поджога на {v0}%",
           "th": "ขนาดการลุกไหม้เพิ่มขึ้น {v0}%"
         }
-      }
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow9"
     },
     {
       "previousName": "Blacksmith Maul",
       "attacksPerSecond": 1.1,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 65,
+        "max": 88
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace3Cruel"
     },
     {
       "previousName": "Blacksteel Tower Shield",
-      "requiredLevel": 61
+      "requiredLevel": 61,
+      "metadataId": "Metadata/Items/Armours/Shields/FourShieldStr13"
     },
     {
       "previousName": "Bladed Quarterstaff",
       "attacksPerSecond": 1.35,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 44,
+        "max": 91
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff7Cruel"
     },
     {
       "previousName": "Bleak Crossbow",
       "attacksPerSecond": 1.55,
       "reloadSeconds": 1.0,
       "implicitText": "Loads an additional Bolt",
-      "baseDamage": null,
+      "baseDamage": {
+        "min": 24,
+        "max": 95
+      },
       "implicitDefinition": {
         "id": "bleak-crossbow:implicit:extra-bolt",
         "name": "Additional Bolt",
@@ -185,23 +239,35 @@
         "value": 1,
         "hideValue": true,
         "reuseTemplate": "gemini-crossbow:implicit:base"
-      }
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Cruel"
     },
     {
       "previousName": "Bolting Quarterstaff",
       "attacksPerSecond": 1.35,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 23,
+        "max": 93
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff4Endgame"
     },
     {
       "previousName": "Bombard Crossbow",
       "attacksPerSecond": 1.55,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 20,
+        "max": 94
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow7"
     },
     {
       "previousName": "Brigand Mace",
       "attacksPerSecond": 1.4,
       "implicitText": "Hits Break 15-25 Armour",
-      "baseDamage": null,
+      "baseDamage": {
+        "min": 26,
+        "max": 35
+      },
       "implicitDefinition": {
         "id": "brigand-mace:implicit:break-armour",
         "name": "Armour Break",
@@ -221,27 +287,40 @@
           "ru": "Удары разрушают {v0} брони",
           "th": "การปะทะทำลายเกราะ {v0}"
         }
-      }
+      },
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace7"
     },
     {
       "previousName": "Calescent Hammer",
       "attacksPerSecond": 1.4,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 23,
+        "max": 38.5
+      },
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace2Cruel"
     },
     {
       "previousName": "Cannonade Crossbow",
       "attacksPerSecond": 1.55,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 19,
+        "max": 90
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow7Cruel"
     },
     {
       "previousName": "Conqueror Plate",
-      "requiredLevel": 67
+      "requiredLevel": 67,
+      "metadataId": "Metadata/Items/Armours/BodyArmours/FourBodyStr14"
     },
     {
       "previousName": "Construct Crossbow",
       "attacksPerSecond": 1.55,
       "implicitText": "Loads an additional Bolt",
-      "baseDamage": null,
+      "baseDamage": {
+        "min": 16,
+        "max": 63
+      },
       "implicitDefinition": {
         "id": "construct-crossbow:implicit:extra-bolt",
         "name": "Additional Bolt",
@@ -250,38 +329,59 @@
         "value": 1,
         "hideValue": true,
         "reuseTemplate": "gemini-crossbow:implicit:base"
-      }
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8"
     },
     {
       "previousName": "Construct Hammer",
       "attacksPerSecond": 1.3,
       "implicitText": "25% chance for Slam Skills to create Jagged Ground",
-      "baseDamage": null
+      "baseDamage": {
+        "min": 37,
+        "max": 45
+      },
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace8"
     },
     {
       "previousName": "Corvus Mantle",
-      "requiredLevel": 67
+      "requiredLevel": 67,
+      "metadataId": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt12"
     },
     {
       "previousName": "Crackling Quarterstaff",
       "attacksPerSecond": 1.35,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 6,
+        "max": 23
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff4"
     },
     {
       "previousName": "Crescent Quarterstaff",
       "attacksPerSecond": 1.4,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 18,
+        "max": 38
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff5"
     },
     {
       "previousName": "Crossblade Spear",
       "attacksPerSecond": 1.55,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 26,
+        "max": 53
+      },
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear9"
     },
     {
       "previousName": "Crown Mace",
       "attacksPerSecond": 1.35,
       "implicitText": "20-25% chance for Empowered Slams to cause an Aftershock",
-      "baseDamage": null,
+      "baseDamage": {
+        "min": 41,
+        "max": 84
+      },
       "implicitDefinition": {
         "id": "crown-mace:implicit:empowered-aftershock",
         "name": "Empowered Slam Aftershock",
@@ -301,18 +401,23 @@
           "ru": "Усиленные удары с вероятностью {v0}% вызывают повторный удар",
           "th": "การทุบที่เสริมพลังมีโอกาส {v0}% ที่จะก่ออาฟเตอร์ช็อก"
         }
-      }
+      },
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace6Endgame"
     },
     {
       "previousName": "Death Mask",
-      "requiredLevel": 61
+      "requiredLevel": 61,
+      "metadataId": "Metadata/Items/Armours/Helmets/FourHelmetDexInt8"
     },
     {
       "previousName": "Desolate Crossbow",
       "attacksPerSecond": 1.55,
       "reloadSeconds": 1.0,
       "implicitText": "Loads an additional Bolt",
-      "baseDamage": null,
+      "baseDamage": {
+        "min": 28,
+        "max": 113
+      },
       "implicitDefinition": {
         "id": "desolate-crossbow:implicit:extra-bolt",
         "name": "Additional Bolt",
@@ -321,30 +426,43 @@
         "value": 1,
         "hideValue": true,
         "reuseTemplate": "gemini-crossbow:implicit:base"
-      }
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Endgame"
     },
     {
       "previousName": "Dreaming Quarterstaff",
       "attacksPerSecond": 1.4,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 97,
+        "max": 131
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff10Endgame"
     },
     {
       "previousName": "Dueling Wand",
-      "requiredLevel": 61
+      "requiredLevel": 61,
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand13"
     },
     {
       "previousName": "Dyad Crossbow",
       "attacksPerSecond": 1.55,
       "reloadSeconds": 0.8,
       "implicitText": "Rain Skills fire an additional Projectile",
-      "baseDamage": null
+      "baseDamage": {
+        "min": 27,
+        "max": 109
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow5"
     },
     {
       "previousName": "Elegant Crossbow",
       "attacksPerSecond": 1.55,
       "criticalHitChance": 8.5,
       "implicitText": "Bolts Pierce an additional target",
-      "baseDamage": null,
+      "baseDamage": {
+        "min": 24,
+        "max": 111
+      },
       "implicitDefinition": {
         "id": "elegant-crossbow:implicit:extra-pierce",
         "name": "Additional Bolt Pierce",
@@ -362,52 +480,78 @@
           "ru": "Болты пронзают одну дополнительную цель",
           "th": "ลูกดอกทะลุเป้าเพิ่มอีกหนึ่งเป้า"
         }
-      }
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow10Endgame"
     },
     {
       "previousName": "Engraved Bracers",
-      "requiredLevel": 61
+      "requiredLevel": 61,
+      "metadataId": "Metadata/Items/Armours/Gloves/FourGlovesDex8"
     },
     {
       "previousName": "Engraved Crossbow",
-      "reloadSeconds": 0.6
+      "reloadSeconds": 0.6,
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Endgame"
     },
     {
       "previousName": "Enlightened Robe",
-      "requiredLevel": 67
+      "requiredLevel": 67,
+      "metadataId": "Metadata/Items/Armours/BodyArmours/FourBodyInt15"
     },
     {
       "previousName": "Execratus Hammer",
-      "requiredLevel": 57
+      "requiredLevel": 57,
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace12"
     },
     {
       "previousName": "Exquisite Vest",
-      "requiredLevel": 61
+      "requiredLevel": 61,
+      "metadataId": "Metadata/Items/Armours/BodyArmours/FourBodyDex13"
     },
     {
       "previousName": "Felled Greatclub",
       "attacksPerSecond": 1.2,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 118,
+        "max": 160
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace1"
     },
     {
       "previousName": "Flanged Mace",
       "attacksPerSecond": 1.45,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 48,
+        "max": 72
+      },
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace3Endgame"
     },
     {
       "previousName": "Flared Mace",
       "attacksPerSecond": 1.45,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 36,
+        "max": 54
+      },
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace3Cruel"
     },
     {
       "previousName": "Flying Spear",
       "attacksPerSecond": 1.55,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 47,
+        "max": 79
+      },
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear5Endgame"
     },
     {
       "previousName": "Forge Maul",
       "attacksPerSecond": 1.1,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 126,
+        "max": 171
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace3"
     },
     {
       "previousName": "Fortified Hammer",
@@ -430,7 +574,11 @@
           "th": "สกิลทุบมีโอกาส {v0}% ที่จะสร้างพื้นขรุขระ"
         }
       },
-      "baseDamage": null
+      "baseDamage": {
+        "min": 70,
+        "max": 86
+      },
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace8Endgame"
     },
     {
       "previousName": "Gemini Crossbow",
@@ -455,56 +603,82 @@
           "ru": "Умения дождя выпускают один дополнительный снаряд",
           "th": "สกิลฝนยิงโพรเจกไทล์เพิ่มอีกหนึ่งลูก"
         }
-      }
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow5Endgame"
     },
     {
       "previousName": "Giant Maul",
       "requiredLevel": 61,
       "attacksPerSecond": 1.0,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 104,
+        "max": 156
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace13"
     },
     {
       "previousName": "Gothic Quarterstaff",
       "attacksPerSecond": 1.3,
       "criticalHitChance": 13.0,
-      "baseDamage": null
+      "baseDamage": null,
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3"
     },
     {
       "previousName": "Guardian Quarterstaff",
       "attacksPerSecond": 1.3,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 55,
+        "max": 92
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff8Cruel"
     },
     {
       "previousName": "Havoc Raiment",
-      "requiredLevel": 61
+      "requiredLevel": 61,
+      "metadataId": "Metadata/Items/Armours/BodyArmours/FourBodyInt13"
     },
     {
       "previousName": "Heavy Bow",
-      "requiredLevel": 61
+      "requiredLevel": 61,
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow13"
     },
     {
       "previousName": "Hefty Quarterstaff",
       "attacksPerSecond": 1.25,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 37,
+        "max": 78
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff9"
     },
     {
       "previousName": "Helix Spear",
-      "requiredLevel": 61
+      "requiredLevel": 61,
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear13"
     },
     {
       "previousName": "Heroic Armour",
-      "requiredLevel": 61
+      "requiredLevel": 61,
+      "metadataId": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex11"
     },
     {
       "previousName": "Ironwood Greathammer",
       "attacksPerSecond": 1.05,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 90,
+        "max": 168
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace2Endgame"
     },
     {
       "previousName": "Jade Club",
       "attacksPerSecond": 1.4,
       "implicitText": "Generate 1 Glory when you kill an enemy",
-      "baseDamage": null
+      "baseDamage": {
+        "min": 34,
+        "max": 56
+      },
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace10"
     },
     {
       "previousName": "Linen Belt",
@@ -519,27 +693,40 @@
           40
         ],
         "reuseTemplate": "linen-belt:implicit:base"
-      }
+      },
+      "metadataId": "Metadata/Items/Belts/FourBelt2"
     },
     {
       "previousName": "Long Quarterstaff",
       "attacksPerSecond": 1.35,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 20,
+        "max": 42
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff2"
     },
     {
       "previousName": "Lunar Quarterstaff",
       "attacksPerSecond": 1.4,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 44,
+        "max": 91
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff5Endgame"
     },
     {
       "previousName": "Magus Tiara",
-      "requiredLevel": 61
+      "requiredLevel": 61,
+      "metadataId": "Metadata/Items/Armours/Helmets/FourHelmetInt11"
     },
     {
       "previousName": "Marauding Mace",
       "attacksPerSecond": 1.4,
       "implicitText": "Hits Break 150-250 Armour",
-      "baseDamage": null,
+      "baseDamage": {
+        "min": 45,
+        "max": 74
+      },
       "implicitDefinition": {
         "id": "marauding-mace:implicit:break-armour",
         "name": "Armour Break",
@@ -559,13 +746,17 @@
           "ru": "Удары разрушают {v0} брони",
           "th": "การปะทะทำลายเกราะ {v0}"
         }
-      }
+      },
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace7Endgame"
     },
     {
       "previousName": "Marching Mace",
       "attacksPerSecond": 1.35,
       "implicitText": "20-25% chance for Empowered Slams to cause an Aftershock",
-      "baseDamage": null,
+      "baseDamage": {
+        "min": 49,
+        "max": 101
+      },
       "implicitDefinition": {
         "id": "marching-mace:implicit:empowered-aftershock",
         "name": "Empowered Slam Aftershock",
@@ -585,18 +776,26 @@
           "ru": "Усиленные удары с вероятностью {v0}% вызывают повторный удар",
           "th": "การทุบที่เสริมพลังมีโอกาส {v0}% ที่จะก่ออาฟเตอร์ช็อก"
         }
-      }
+      },
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace6Cruel"
     },
     {
       "previousName": "Molten Hammer",
       "attacksPerSecond": 1.4,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 37,
+        "max": 61.5
+      },
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace2Endgame"
     },
     {
       "previousName": "Morning Star",
       "attacksPerSecond": 1.35,
       "implicitText": "15-20% chance to Sunder Fully Broken Armour on Hit",
-      "baseDamage": null,
+      "baseDamage": {
+        "min": 34,
+        "max": 51
+      },
       "implicitDefinition": {
         "id": "morning-star:implicit:sunder-armour",
         "name": "Sunder Fully Broken Armour",
@@ -616,37 +815,52 @@
           "ru": "{v0}% шанс расколоть полностью разрушенную броню при ударе",
           "th": "มีโอกาส {v0}% ที่จะบดขยี้เกราะที่แตกสมบูรณ์เมื่อปะทะ"
         }
-      }
+      },
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace9"
     },
     {
       "previousName": "Oak Greathammer",
       "attacksPerSecond": 1.05,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 62,
+        "max": 116
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace2"
     },
     {
       "previousName": "Ornate Gauntlets",
-      "requiredLevel": 61
+      "requiredLevel": 61,
+      "metadataId": "Metadata/Items/Armours/Gloves/FourGlovesStrDex6"
     },
     {
       "previousName": "Painted Crossbow",
-      "reloadSeconds": 0.6
+      "reloadSeconds": 0.6,
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Cruel"
     },
     {
       "previousName": "Paralysing Staff",
-      "requiredLevel": 54
+      "requiredLevel": 54,
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff11"
     },
     {
       "previousName": "Piercing Crossbow",
       "attacksPerSecond": 1.55,
       "criticalHitChance": 8.5,
       "implicitText": "Bolts Pierce an additional target",
-      "baseDamage": null
+      "baseDamage": {
+        "min": 17,
+        "max": 78
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow10"
     },
     {
       "previousName": "Plated Mace",
       "attacksPerSecond": 1.35,
       "implicitText": "20-25% chance for Empowered Slams to cause an Aftershock",
-      "baseDamage": null,
+      "baseDamage": {
+        "min": 17,
+        "max": 36
+      },
       "implicitDefinition": {
         "id": "plated-mace:implicit:empowered-aftershock",
         "name": "Empowered Slam Aftershock",
@@ -666,7 +880,8 @@
           "ru": "Усиленные удары с вероятностью {v0}% вызывают повторный удар",
           "th": "การทุบที่เสริมพลังมีโอกาส {v0}% ที่จะก่ออาฟเตอร์ช็อก"
         }
-      }
+      },
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace6"
     },
     {
       "previousName": "Rawhide Belt",
@@ -681,193 +896,304 @@
           40
         ],
         "reuseTemplate": "rawhide-belt:implicit:base"
-      }
+      },
+      "metadataId": "Metadata/Items/Belts/FourBelt1"
     },
     {
       "previousName": "Razor Quarterstaff",
       "attacksPerSecond": 1.35,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 62,
+        "max": 104
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff7Endgame"
     },
     {
       "previousName": "Revered Vestments",
-      "requiredLevel": 61
+      "requiredLevel": 61,
+      "metadataId": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt11"
     },
     {
       "previousName": "Robust Crossbow",
       "attacksPerSecond": 1.45,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 22,
+        "max": 86
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Cruel"
     },
     {
       "previousName": "Runeforged Bombard Crossbow",
       "attacksPerSecond": 1.6,
       "reloadSeconds": 0.65,
-      "baseDamage": null
+      "baseDamage": null,
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium7"
     },
     {
       "previousName": "Runeforged Crescent Quarterstaff",
       "attacksPerSecond": 1.4,
-      "baseDamage": null
+      "baseDamage": null,
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium5"
     },
     {
       "previousName": "Runeforged Dyad Crossbow",
       "attacksPerSecond": 1.55,
       "reloadSeconds": 0.8,
-      "baseDamage": null
+      "baseDamage": null,
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium5a"
     },
     {
       "previousName": "Runeforged Felled Greatclub",
       "attacksPerSecond": 1.2,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 176,
+        "max": 238
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium1a"
     },
     {
       "previousName": "Runeforged Forge Maul",
       "attacksPerSecond": 1.1,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 126,
+        "max": 171
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium3"
     },
     {
       "previousName": "Runeforged Gothic Quarterstaff",
-      "criticalHitChance": 13.0
+      "criticalHitChance": 13.0,
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium3a"
     },
     {
       "previousName": "Runeforged Long Quarterstaff",
       "attacksPerSecond": 1.35,
-      "baseDamage": null
+      "baseDamage": null,
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium2a"
     },
     {
       "previousName": "Runeforged Marching Mace",
       "attacksPerSecond": 1.35,
       "implicitText": "20-25% chance for Empowered Slams to cause an Aftershock",
-      "baseDamage": null
+      "baseDamage": {
+        "min": 49,
+        "max": 101
+      },
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace6CruelVerisiumUnique1"
     },
     {
       "previousName": "Runeforged Morning Star",
       "attacksPerSecond": 1.35,
-      "baseDamage": null
+      "baseDamage": null,
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMaceVerisium9"
     },
     {
       "previousName": "Runeforged Oak Greathammer",
       "attacksPerSecond": 1.05,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 96,
+        "max": 177
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium2a"
     },
     {
       "previousName": "Runeforged Slim Mace",
       "attacksPerSecond": 1.45,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 51.5,
+        "max": 77.5
+      },
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMaceVerisium3"
     },
     {
       "previousName": "Runeforged Spiked Club",
       "attacksPerSecond": 1.4,
       "implicitText": "25% increased Melee Strike Range with this weapon",
-      "baseDamage": null
+      "baseDamage": {
+        "min": 60,
+        "max": 99
+      },
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMaceVerisium4"
     },
     {
       "previousName": "Runeforged Studded Greatclub",
       "attacksPerSecond": 1.15,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 13.5,
+        "max": 120.75
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium4a"
     },
     {
       "previousName": "Runeforged Sturdy Crossbow",
-      "criticalHitChance": 5.0
+      "criticalHitChance": 5.0,
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium3"
     },
     {
       "previousName": "Runeforged War Spear",
       "attacksPerSecond": 1.55,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 61,
+        "max": 101
+      },
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpearVerisium5"
     },
     {
       "previousName": "Runeforged Warpick",
       "attacksPerSecond": 1.4,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 78,
+        "max": 106
+      },
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMaceVerisium5"
     },
     {
       "previousName": "Runeforged Winged Spear",
       "attacksPerSecond": 1.6,
-      "baseDamage": null
+      "baseDamage": null,
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpearVerisium4"
     },
     {
       "previousName": "Runemastered Dyad Crossbow",
       "attacksPerSecond": 1.55,
       "criticalHitChance": 10.0,
       "reloadSeconds": 0.5,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 35,
+        "max": 142
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium5b"
     },
     {
       "previousName": "Runemastered Felled Greatclub",
       "attacksPerSecond": 1.2,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 176,
+        "max": 238
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium1b"
     },
     {
       "previousName": "Runemastered Gothic Quarterstaff",
       "attacksPerSecond": 1.5,
       "criticalHitChance": 13.0,
-      "baseDamage": null
+      "baseDamage": null,
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium3b"
     },
     {
       "previousName": "Runemastered Oak Greathammer",
       "attacksPerSecond": 1.05,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 96,
+        "max": 177
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium2b"
     },
     {
       "previousName": "Runemastered Studded Greatclub",
       "attacksPerSecond": 1.15,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 13.5,
+        "max": 120.75
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium4b"
     },
     {
       "previousName": "Sanctified Staff",
-      "requiredLevel": 58
+      "requiredLevel": 58,
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff12"
     },
     {
       "previousName": "Seaglass Spear",
       "attacksPerSecond": 1.55,
       "criticalHitChance": 7.5,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 26,
+        "max": 49
+      },
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear10"
     },
     {
       "previousName": "Siege Crossbow",
       "attacksPerSecond": 1.55,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 24,
+        "max": 114
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow7Endgame"
     },
     {
       "previousName": "Sinister Quarterstaff",
       "attacksPerSecond": 1.3,
       "criticalHitChance": 13.0,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 54,
+        "max": 90
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3Endgame"
     },
     {
       "previousName": "Skullcrusher Quarterstaff",
       "attacksPerSecond": 1.25,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 57,
+        "max": 118
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff9Endgame"
     },
     {
       "previousName": "Slicing Quarterstaff",
       "attacksPerSecond": 1.35,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 28,
+        "max": 58
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff7"
     },
     {
       "previousName": "Slim Mace",
       "attacksPerSecond": 1.45,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 51.5,
+        "max": 77.5
+      },
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace3"
     },
     {
       "previousName": "Smithing Hammer",
       "attacksPerSecond": 1.4,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 5.5,
+        "max": 9
+      },
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace2"
     },
     {
       "previousName": "Smooth Quarterstaff",
       "attacksPerSecond": 1.4,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 57,
+        "max": 78
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff10"
     },
     {
       "previousName": "Soaring Spear",
       "attacksPerSecond": 1.6,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 37,
+        "max": 69
+      },
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear4Endgame"
     },
     {
       "previousName": "Spiked Club",
       "attacksPerSecond": 1.4,
       "implicitText": "25% increased Melee Strike Range with this weapon",
-      "baseDamage": null,
+      "baseDamage": {
+        "min": 60,
+        "max": 99
+      },
       "implicitDefinition": {
         "id": "spiked-club:implicit:strike-range",
         "name": "Melee Strike Range",
@@ -884,64 +1210,100 @@
           "ru": "Увеличение дальности ударов в ближнем бою этим оружием на {v0}%",
           "th": "ระยะการฟาดประชิดด้วยอาวุธนี้เพิ่มขึ้น {v0}%"
         }
-      }
+      },
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace4"
     },
     {
       "previousName": "Steelpoint Quarterstaff",
       "attacksPerSecond": 1.35,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 87,
+        "max": 161
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff6"
     },
     {
       "previousName": "Stout Crossbow",
-      "attacksPerSecond": 1.45,
-      "baseDamage": null
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Endgame",
+      "acquisition": "no-longer-obtainable"
     },
     {
       "previousName": "Stratified Targe",
-      "requiredLevel": 45
+      "requiredLevel": 45,
+      "metadataId": "Metadata/Items/Armours/Shields/FourShieldStrDex7"
     },
     {
       "previousName": "Strife Pick",
       "attacksPerSecond": 1.4,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 51,
+        "max": 69
+      },
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace5Endgame"
     },
     {
       "previousName": "Striking Quarterstaff",
       "attacksPerSecond": 1.35,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 51,
+        "max": 107
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff2Endgame"
     },
     {
       "previousName": "Structured Hammer",
       "attacksPerSecond": 1.3,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 55,
+        "max": 67
+      },
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace8Cruel"
     },
     {
       "previousName": "Studded Greatclub",
       "attacksPerSecond": 1.15,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 20.25,
+        "max": 53.5
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace4"
     },
     {
       "previousName": "Sturdy Crossbow",
       "attacksPerSecond": 1.45,
-      "baseDamage": null
+      "baseDamage": null,
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3"
     },
     {
       "previousName": "Swift Spear",
       "attacksPerSecond": 1.55,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 33,
+        "max": 55
+      },
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear5Cruel"
     },
     {
       "previousName": "Sword Spear",
       "name": "Bladed Spear",
-      "itemClass": "Spears"
+      "itemClass": "Spears",
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear11",
+      "attacksPerSecond": 1.5,
+      "requiredLevel": 54,
+      "baseDamage": {
+        "min": 33,
+        "max": 62
+      }
     },
     {
       "previousName": "Tense Crossbow",
-      "requiredLevel": 5
+      "requiredLevel": 5,
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow2"
     },
     {
       "previousName": "Torment Club",
-      "requiredLevel": 61
+      "requiredLevel": 61,
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace13"
     },
     {
       "previousName": "Toxic Quiver",
@@ -965,7 +1327,8 @@
           "ru": "Увеличение силы накладываемого вами яда на {v0}%",
           "th": "ขนาดของพิษที่คุณสร้างเพิ่มขึ้น {v0}%"
         }
-      }
+      },
+      "metadataId": "Metadata/Items/Quivers/FourQuiver6"
     },
     {
       "previousName": "Trarthan Cannon Crossbow",
@@ -976,39 +1339,62 @@
       "attacksPerSecond": 1.55,
       "reloadSeconds": 0.8,
       "implicitText": "Rain Skills fire an additional Projectile",
-      "baseDamage": null
+      "baseDamage": {
+        "min": 22,
+        "max": 86
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow5Cruel"
     },
     {
       "previousName": "Utility Wraps",
-      "requiredLevel": 61
+      "requiredLevel": 61,
+      "metadataId": "Metadata/Items/Armours/Gloves/FourGlovesDexInt6"
     },
     {
       "previousName": "Varnished Crossbow",
-      "reloadSeconds": 0.6
+      "reloadSeconds": 0.6,
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4"
     },
     {
       "previousName": "Voltfang Talisman",
-      "requiredLevel": 45
+      "requiredLevel": 45,
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman9"
     },
     {
       "previousName": "War Spear",
       "attacksPerSecond": 1.55,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 61,
+        "max": 101
+      },
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear5"
     },
     {
       "previousName": "Warpick",
       "attacksPerSecond": 1.4,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 78,
+        "max": 106
+      },
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace5"
     },
     {
       "previousName": "Waxing Quarterstaff",
       "attacksPerSecond": 1.4,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 39,
+        "max": 80
+      },
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff5Cruel"
     },
     {
       "previousName": "Winged Spear",
       "attacksPerSecond": 1.6,
-      "baseDamage": null
+      "baseDamage": {
+        "min": 12,
+        "max": 23
+      },
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear4"
     },
     {
       "previousName": "Wyrm Quarterstaff",

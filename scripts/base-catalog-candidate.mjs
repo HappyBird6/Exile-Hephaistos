@@ -64,6 +64,38 @@ export function buildCandidate(baseline, release) {
   }
 }
 
+// A name or page slug does not establish identity when the source groups variants.
+export function compareRoster(external, registrations, individualEvidence, classEvidence = {}) {
+  const byName = new Map()
+  const byId = new Map(Object.values(registrations).map((base) => [base.id, base]))
+  for (const base of Object.values(registrations))
+    byName.set(base.name, [...(byName.get(base.name) ?? []), base])
+  const verifiedIds = new Map(Object.values(individualEvidence).map((entry) => [entry.url, entry.metadataId]))
+  const observed = new Set()
+  const classes = Object.entries(external).map(([itemClass, page]) => {
+    const entries = page.entries.map(([name, slug, occurrences]) => {
+      const url = new URL(slug, page.url).href
+      const options = byName.get(name) ?? []
+      const metadataIds = classEvidence[itemClass]?.[slug]?.variants.map(({ metadataId }) => metadataId)
+        ?? (occurrences === 1 && verifiedIds.has(url) ? [verifiedIds.get(url)] : [])
+      const matched = metadataIds.length
+        ? metadataIds.map((id) => byId.get(id)).filter(Boolean)
+        : options.filter((base) => base.sourceUrl === url)
+      for (const base of matched) observed.add(base.id)
+      const status = occurrences > 1 || metadataIds.length > 1 || matched.length > 1 ? 'ambiguous'
+        : matched.length === 0 ? 'not-matched'
+          : metadataIds.length ? 'matched-id' : 'matched-page'
+      return { name, slug, occurrences, status, metadataIds, registeredIds: matched.map((base) => base.id) }
+    })
+    return { itemClass, source: page.url, entries }
+  })
+  return {
+    classes,
+    registeredNotMatched: Object.values(registrations).filter((base) => !observed.has(base.id))
+      .map(({ id, key, name }) => ({ id, key, name })),
+  }
+}
+
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const [mode, output] = process.argv.slice(2)
   assert((mode === '--check' && !output) || (mode === '--write' && output),
@@ -72,9 +104,69 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
     read(new URL('../docs/v0.5.5/i18n/catalog/bases.json', import.meta.url)),
     read(new URL('../docs/v1.0/base-catalog.json', import.meta.url)),
   )
-  if (mode === '--write') writeFileSync(output, JSON.stringify(candidate, null, 2) + '\n', { flag: 'wx' })
+  const evidence = read(new URL('../docs/v1.0/external-roster.json', import.meta.url))
+  const registrations = read(new URL('../backend/src/main/resources/catalog/top-bases.json', import.meta.url))
+  const rosterComparison = compareRoster(
+    evidence.equipment, registrations, evidence.individualBaseEvidence, evidence.newClassBaseEvidence.classes,
+  )
+  const registry = read(new URL('../backend/src/main/resources/crafting/registry-v2.json', import.meta.url))
+  const tooltips = read(new URL('../frontend/src/features/crafting/materialTooltips.json', import.meta.url))
+  const augments = read(new URL('../frontend/src/features/crafting/augments.json', import.meta.url))
+  const materialByUrl = new Map()
+  for (const [id, { sourceUrl }] of Object.entries(tooltips))
+    materialByUrl.set(sourceUrl, { id, status: 'display' })
+  for (const { id, selectionEnabled, sourceUrl } of augments)
+    materialByUrl.set(sourceUrl, { id, status: selectionEnabled ? 'socketable' : 'display' })
+  for (const { id, sourceUrl, serviceScope } of registry.entries)
+    materialByUrl.set(sourceUrl, { id, status: serviceScope === 'ACTIVE' ? 'active' : 'deferred' })
+  const materialComparison = Object.entries(evidence.materials).map(([itemClass, page]) => ({
+    itemClass,
+    source: page.url,
+    entries: page.entries.map(([name, slug, occurrences]) => ({
+      name, slug, occurrences,
+      ...(occurrences === 1 ? materialByUrl.get(new URL(slug, page.url).href) ?? { status: 'not-matched' }
+        : { status: 'ambiguous' }),
+    })),
+  }))
+  const candidateById = new Map(candidate.bases.map((base) => [base.metadataId, base]))
+  const registrationById = new Map(Object.values(registrations).map((base) => [base.id, base]))
+  const publishedIdComparison = evidence.pathOfBuildingBaseIndex.files.map(({ source, entries }) => ({
+    source,
+    entries: entries.map(([name, sourceType, metadataId]) => {
+      const staged = candidateById.get(metadataId)
+      const registration = registrationById.get(metadataId)
+      return {
+        name, sourceType, metadataId,
+        registeredKey: registration?.key ?? null,
+        releaseStatus: staged?.status ?? 'not-matched',
+        acquisition: staged?.acquisition ?? null,
+      }
+    }),
+  }))
+  for (const { itemClass, minimumCount } of candidate.announcedClasses) {
+    const page = rosterComparison.classes.find((entry) => entry.itemClass === itemClass)
+    assert(page, `Missing external class: ${itemClass}`)
+    assert(page.entries.reduce((count, entry) => count + entry.occurrences, 0) >= minimumCount,
+      `External listing has fewer entries than the patch announced for ${itemClass}`)
+  }
+  if (mode === '--write') writeFileSync(output, JSON.stringify({
+    ...candidate, rosterComparison, materialComparison, publishedIdComparison,
+  }, null, 2) + '\n', { flag: 'wx' })
   const matched = candidate.bases.filter((base) => base.status === 'changed').length
   const unmatched = candidate.pending.filter((base) => base.status === 'unmatched').length
   const added = [...candidate.bases, ...candidate.pending].filter((base) => base.status === 'added').length
   console.log(`1.0 base candidate: ${added} added, ${matched} linked changes, ${unmatched} changes pending metadata ID`)
+  const counts = Object.create(null)
+  for (const { entries } of rosterComparison.classes)
+    for (const { status, occurrences } of entries)
+      counts[status] = (counts[status] ?? 0) + occurrences
+  console.log('External equipment listing rows by match:', JSON.stringify(counts))
+  console.log(`Registered bases without a matching external entry: ${rosterComparison.registeredNotMatched.length}`)
+  const materials = Object.create(null)
+  for (const { entries } of materialComparison)
+    for (const { status, occurrences } of entries)
+      materials[status] = (materials[status] ?? 0) + occurrences
+  console.log('External material listing rows by match:', JSON.stringify(materials))
+  const published = publishedIdComparison.flatMap(({ entries }) => entries)
+  console.log(`Published source IDs: ${published.length}; ${published.filter(({ registeredKey }) => registeredKey).length} in the current registry`)
 }
