@@ -50,6 +50,40 @@ import org.junit.jupiter.api.Test;
 class RegisteredTextMapperTest {
   private final ItemTextService parser = new ItemTextService();
 
+  /** 현재 범위와 과거 범위가 겹치면 현재 옵션을 선택하고 과거에만 있었던 수치는 보존한다. */
+  @Test
+  void mapsBothCurrentAndLegacyQuarterstaffDamageRolls() {
+    var mapper = new SolarTextMapper(ItemCatalogLoader.loadTopBase("steelpoint-quarterstaff"));
+    var text =
+        """
+        Item Class: Quarterstaves
+        Rarity: Rare
+        Test Quarterstaff
+        Steelpoint Quarterstaff
+        --------
+        Item Level: 82
+        --------
+        { Prefix Modifier "Burnished" (Tier: 8) }
+        Adds 6 to %d Physical Damage
+        """;
+    var current = mapper.map(parser.parseText(text.formatted(12)));
+    var previous = mapper.map(parser.parseText(text.formatted(15)));
+    assertThat(current.issues()).isEmpty();
+    assertThat(previous.issues()).isEmpty();
+    assertThat(current.state().explicits())
+        .singleElement()
+        .satisfies(
+            modifier ->
+                assertThat(modifier.modifierId())
+                    .isEqualTo("ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand2"));
+    assertThat(previous.state().explicits())
+        .singleElement()
+        .satisfies(
+            modifier ->
+                assertThat(modifier.modifierId())
+                    .isEqualTo("crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"));
+  }
+
   /** 공개 범위 안의 실제 수치만 고정 옵션으로 가져온다. */
   @Test
   void mapsOneHandMaceImplicitRollFromClipboard() {

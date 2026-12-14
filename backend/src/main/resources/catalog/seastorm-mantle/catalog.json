@@ -1,15 +1,15 @@
 {
   "metadata": {
     "snapshotId": "poe2db-seastorm-mantle-published-20261109-0d902ef474a9a593",
-    "retrievedAt": "2026-11-02T07:57:05.055Z",
-    "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int",
-    "weightPolicy": "POE2DB_WITH_MODELED_PLACEHOLDERS",
-    "rawSha256": "66b5fb02e6e03881a91fde56e596e0d81d39267825cb486c3a8f1e9a96b6a7c1",
+    "retrievedAt": "2026-12-14T02:04:59+00:00",
+    "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+    "weightPolicy": "VERIFIED_1_0_ORDINARY_WEIGHTS",
+    "rawSha256": "3c199b4319b098aacac190ab73ff44479b1f5e72234f3677416320cfa12c03f1",
     "detailsSha256": "167c1bfaa99ee4c6f163a170d6909d67d9f31431d0cce8ec718a09031629a8b3",
-    "prefixCount": 41,
-    "suffixCount": 98,
-    "prefixWeight": 33000,
-    "suffixWeight": 68250
+    "prefixCount": 87,
+    "suffixCount": 114,
+    "prefixWeight": 51000,
+    "suffixWeight": 70500
   },
   "base": {
     "id": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt8Endgame",
@@ -1293,7 +1293,7 @@
         "BaseLocalDefences"
       ],
       "requiredItemLevel": 1,
-      "weight": 1000,
+      "weight": 0,
       "tier": 4,
       "text": "+(9—16) to Armour\n+(5—8) to maximum Energy Shield",
       "stats": [
@@ -1311,7 +1311,8 @@
       "tags": [
         "defences",
         "armour",
-        "energy_shield"
+        "energy_shield",
+        "retired_1_0"
       ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/585f905517b8b650b2e4d55bd781c500aeb36504b51ddc84b9dfb0a84357db58"
     },
@@ -1324,7 +1325,7 @@
         "BaseLocalDefences"
       ],
       "requiredItemLevel": 16,
-      "weight": 1000,
+      "weight": 0,
       "tier": 3,
       "text": "+(17—46) to Armour\n+(9—15) to maximum Energy Shield",
       "stats": [
@@ -1342,7 +1343,8 @@
       "tags": [
         "defences",
         "armour",
-        "energy_shield"
+        "energy_shield",
+        "retired_1_0"
       ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/41db789e33dcdd4856fa1ea3d327ee6891db4f35117131013a7354acb25e5849"
     },
@@ -1355,7 +1357,7 @@
         "BaseLocalDefences"
       ],
       "requiredItemLevel": 33,
-      "weight": 1000,
+      "weight": 0,
       "tier": 2,
       "text": "+(47—71) to Armour\n+(16—21) to maximum Energy Shield",
       "stats": [
@@ -1373,7 +1375,8 @@
       "tags": [
         "defences",
         "armour",
-        "energy_shield"
+        "energy_shield",
+        "retired_1_0"
       ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/5257bce3e74ff41c53f7519f779d6c27e53f9d556ff90083579f4ce24d303195"
     },
@@ -1386,7 +1389,7 @@
         "BaseLocalDefences"
       ],
       "requiredItemLevel": 46,
-      "weight": 1000,
+      "weight": 0,
       "tier": 1,
       "text": "+(72—85) to Armour\n+(22—25) to maximum Energy Shield",
       "stats": [
@@ -1404,7 +1407,8 @@
       "tags": [
         "defences",
         "armour",
-        "energy_shield"
+        "energy_shield",
+        "retired_1_0"
       ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/9e20c14c1a9b8beb5930c3dd133d266242c335700dcf2d0761388bfa886653f3"
     },
@@ -1541,7 +1545,7 @@
         "DefencesPercent"
       ],
       "requiredItemLevel": 2,
-      "weight": 1000,
+      "weight": 0,
       "tier": 7,
       "text": "(15—26)% increased Armour and Energy Shield",
       "stats": [
@@ -1554,7 +1558,8 @@
       "tags": [
         "defences",
         "armour",
-        "energy_shield"
+        "energy_shield",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalIncreasedArmourAndEnergyShield1"
     },
@@ -1567,7 +1572,7 @@
         "DefencesPercent"
       ],
       "requiredItemLevel": 16,
-      "weight": 1000,
+      "weight": 0,
       "tier": 6,
       "text": "(27—42)% increased Armour and Energy Shield",
       "stats": [
@@ -1580,7 +1585,8 @@
       "tags": [
         "defences",
         "armour",
-        "energy_shield"
+        "energy_shield",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalIncreasedArmourAndEnergyShield2"
     },
@@ -1593,7 +1599,7 @@
         "DefencesPercent"
       ],
       "requiredItemLevel": 33,
-      "weight": 1000,
+      "weight": 0,
       "tier": 5,
       "text": "(43—55)% increased Armour and Energy Shield",
       "stats": [
@@ -1606,7 +1612,8 @@
       "tags": [
         "defences",
         "armour",
-        "energy_shield"
+        "energy_shield",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalIncreasedArmourAndEnergyShield3"
     },
@@ -1619,7 +1626,7 @@
         "DefencesPercent"
       ],
       "requiredItemLevel": 46,
-      "weight": 1000,
+      "weight": 0,
       "tier": 4,
       "text": "(56—67)% increased Armour and Energy Shield",
       "stats": [
@@ -1632,7 +1639,8 @@
       "tags": [
         "defences",
         "armour",
-        "energy_shield"
+        "energy_shield",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalIncreasedArmourAndEnergyShield4"
     },
@@ -1645,7 +1653,7 @@
         "DefencesPercent"
       ],
       "requiredItemLevel": 54,
-      "weight": 1000,
+      "weight": 0,
       "tier": 3,
       "text": "(68—79)% increased Armour and Energy Shield",
       "stats": [
@@ -1658,7 +1666,8 @@
       "tags": [
         "defences",
         "armour",
-        "energy_shield"
+        "energy_shield",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalIncreasedArmourAndEnergyShield5"
     },
@@ -1671,7 +1680,7 @@
         "DefencesPercent"
       ],
       "requiredItemLevel": 60,
-      "weight": 1000,
+      "weight": 0,
       "tier": 2,
       "text": "(80—91)% increased Armour and Energy Shield",
       "stats": [
@@ -1684,7 +1693,8 @@
       "tags": [
         "defences",
         "armour",
-        "energy_shield"
+        "energy_shield",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalIncreasedArmourAndEnergyShield6"
     },
@@ -1697,7 +1707,7 @@
         "DefencesPercent"
       ],
       "requiredItemLevel": 65,
-      "weight": 1000,
+      "weight": 0,
       "tier": 1,
       "text": "(92—100)% increased Armour and Energy Shield",
       "stats": [
@@ -1710,7 +1720,8 @@
       "tags": [
         "defences",
         "armour",
-        "energy_shield"
+        "energy_shield",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalIncreasedArmourAndEnergyShield7"
     },
@@ -2512,7 +2523,7 @@
         "LifeRegeneration"
       ],
       "requiredItemLevel": 1,
-      "weight": 1000,
+      "weight": 0,
       "tier": 10,
       "text": "(1—2) Life Regeneration per second",
       "stats": [
@@ -2525,7 +2536,8 @@
       "tags": [
         "flat_life_regen",
         "resource",
-        "life"
+        "life",
+        "retired_1_0"
       ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/85ec89626ed4c595905c79401a171ef7372582fb5a6ee7fc8b771caa0507c729"
     },
@@ -2538,7 +2550,7 @@
         "LifeRegeneration"
       ],
       "requiredItemLevel": 5,
-      "weight": 1000,
+      "weight": 0,
       "tier": 9,
       "text": "(2.1—3) Life Regeneration per second",
       "stats": [
@@ -2551,7 +2563,8 @@
       "tags": [
         "flat_life_regen",
         "resource",
-        "life"
+        "life",
+        "retired_1_0"
       ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/3bb9c1cb5b68f309fee6f16b3cb02250b348c88fc71c95081308e8ecedaa811e"
     },
@@ -2564,7 +2577,7 @@
         "LifeRegeneration"
       ],
       "requiredItemLevel": 11,
-      "weight": 1000,
+      "weight": 0,
       "tier": 8,
       "text": "(3.1—4) Life Regeneration per second",
       "stats": [
@@ -2577,7 +2590,8 @@
       "tags": [
         "flat_life_regen",
         "resource",
-        "life"
+        "life",
+        "retired_1_0"
       ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/18162c016d3f678285f683cf99354a1eeb3a4809c43bce09b3d9802ea5df7eb2"
     },
@@ -2590,7 +2604,7 @@
         "LifeRegeneration"
       ],
       "requiredItemLevel": 17,
-      "weight": 1000,
+      "weight": 0,
       "tier": 7,
       "text": "(4.1—6) Life Regeneration per second",
       "stats": [
@@ -2603,7 +2617,8 @@
       "tags": [
         "flat_life_regen",
         "resource",
-        "life"
+        "life",
+        "retired_1_0"
       ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/a6995bfff430eedc5da1e4b1e31ba0850963b6dbaf2f174d1fdf5bd740ad0167"
     },
@@ -2616,7 +2631,7 @@
         "LifeRegeneration"
       ],
       "requiredItemLevel": 26,
-      "weight": 1000,
+      "weight": 0,
       "tier": 6,
       "text": "(6.1—9) Life Regeneration per second",
       "stats": [
@@ -2629,7 +2644,8 @@
       "tags": [
         "flat_life_regen",
         "resource",
-        "life"
+        "life",
+        "retired_1_0"
       ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/3a166a6a77ed3a3bda4f35653008f890b433c8a273e13cf166e9a0c07d938d1f"
     },
@@ -2642,7 +2658,7 @@
         "LifeRegeneration"
       ],
       "requiredItemLevel": 35,
-      "weight": 1000,
+      "weight": 0,
       "tier": 5,
       "text": "(9.1—13) Life Regeneration per second",
       "stats": [
@@ -2655,7 +2671,8 @@
       "tags": [
         "flat_life_regen",
         "resource",
-        "life"
+        "life",
+        "retired_1_0"
       ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/9ae132d16563d31595affaec4c0d208d4e417dd767fff4cef8a158004943e858"
     },
@@ -2668,7 +2685,7 @@
         "LifeRegeneration"
       ],
       "requiredItemLevel": 47,
-      "weight": 1000,
+      "weight": 0,
       "tier": 4,
       "text": "(13.1—18) Life Regeneration per second",
       "stats": [
@@ -2681,7 +2698,8 @@
       "tags": [
         "flat_life_regen",
         "resource",
-        "life"
+        "life",
+        "retired_1_0"
       ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/ac83f08dfe4308d856621084a4ca51519416a8a519ec52b28f0e6eb40be5bffd"
     },
@@ -2694,7 +2712,7 @@
         "LifeRegeneration"
       ],
       "requiredItemLevel": 58,
-      "weight": 1000,
+      "weight": 0,
       "tier": 3,
       "text": "(18.1—23) Life Regeneration per second",
       "stats": [
@@ -2707,7 +2725,8 @@
       "tags": [
         "flat_life_regen",
         "resource",
-        "life"
+        "life",
+        "retired_1_0"
       ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/fb3df008bb8a0d1daa13f6acde5bd6580fbe2c48a4d28e2aed3ef2a5ae1e1028"
     },
@@ -2720,7 +2739,7 @@
         "LifeRegeneration"
       ],
       "requiredItemLevel": 68,
-      "weight": 1000,
+      "weight": 0,
       "tier": 2,
       "text": "(23.1—29) Life Regeneration per second",
       "stats": [
@@ -2733,7 +2752,8 @@
       "tags": [
         "flat_life_regen",
         "resource",
-        "life"
+        "life",
+        "retired_1_0"
       ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/e15bc71f06b8df9cebbc62504d383e1578ede3222f8155f033bfc217bdacf1a1"
     },
@@ -2746,7 +2766,7 @@
         "LifeRegeneration"
       ],
       "requiredItemLevel": 75,
-      "weight": 1000,
+      "weight": 0,
       "tier": 1,
       "text": "(29.1—33) Life Regeneration per second",
       "stats": [
@@ -2759,7 +2779,8 @@
       "tags": [
         "flat_life_regen",
         "resource",
-        "life"
+        "life",
+        "retired_1_0"
       ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/9c042871282a0c5a897eed0aab1598dab4af71f8a7293e1bac869b34100980b9"
     },
@@ -2798,7 +2819,7 @@
         "BaseSpirit"
       ],
       "requiredItemLevel": 16,
-      "weight": 500,
+      "weight": 0,
       "tier": 5,
       "text": "+(30—33) to Spirit",
       "stats": [
@@ -2808,7 +2829,9 @@
           "max": 33
         }
       ],
-      "tags": [],
+      "tags": [
+        "retired_1_0"
+      ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/8469bf153c57c7a22d19b6306ef3ee0f092e527608c648bb3efd8529b177b63e"
     },
     {
@@ -2820,7 +2843,7 @@
         "BaseSpirit"
       ],
       "requiredItemLevel": 25,
-      "weight": 500,
+      "weight": 0,
       "tier": 4,
       "text": "+(34—37) to Spirit",
       "stats": [
@@ -2830,7 +2853,9 @@
           "max": 37
         }
       ],
-      "tags": [],
+      "tags": [
+        "retired_1_0"
+      ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/0f42ae33a63f709a2eb7801c2b7833922014771f475e906002a953c3fcf8a9fe"
     },
     {
@@ -2842,7 +2867,7 @@
         "BaseSpirit"
       ],
       "requiredItemLevel": 33,
-      "weight": 500,
+      "weight": 0,
       "tier": 3,
       "text": "+(38—42) to Spirit",
       "stats": [
@@ -2852,7 +2877,9 @@
           "max": 42
         }
       ],
-      "tags": [],
+      "tags": [
+        "retired_1_0"
+      ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/368d2f77af712c32aa27c88542f656d0553c7ffe8f20203e125da28c3dee7c00"
     },
     {
@@ -2864,7 +2891,7 @@
         "BaseSpirit"
       ],
       "requiredItemLevel": 46,
-      "weight": 500,
+      "weight": 0,
       "tier": 2,
       "text": "+(43—46) to Spirit",
       "stats": [
@@ -2874,7 +2901,9 @@
           "max": 46
         }
       ],
-      "tags": [],
+      "tags": [
+        "retired_1_0"
+      ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/fbf339127cbcda8f60bcb59ce4a15ad29fb749942a598ce106f1cc3e7771665f"
     },
     {
@@ -2886,7 +2915,7 @@
         "BaseSpirit"
       ],
       "requiredItemLevel": 54,
-      "weight": 400,
+      "weight": 0,
       "tier": 1,
       "text": "+(47—50) to Spirit",
       "stats": [
@@ -2896,7 +2925,9 @@
           "max": 50
         }
       ],
-      "tags": [],
+      "tags": [
+        "retired_1_0"
+      ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/64e4cc621d25ba6ef48118250d66a02ca546135da56714bdda00c4f81c286988"
     },
     {
@@ -3364,7 +3395,7 @@
         "EnergyShieldRegeneration"
       ],
       "requiredItemLevel": 48,
-      "weight": 250,
+      "weight": 0,
       "tier": 1,
       "text": "(16—19)% increased Energy Shield Recharge Rate",
       "stats": [
@@ -3376,7 +3407,8 @@
       ],
       "tags": [
         "defences",
-        "energy_shield"
+        "energy_shield",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FEnergyShieldRechargeRate4"
     },
@@ -3389,7 +3421,7 @@
         "EnergyShieldRegeneration"
       ],
       "requiredItemLevel": 66,
-      "weight": 250,
+      "weight": 1000,
       "tier": 2,
       "text": "(20—23)% increased Energy Shield Recharge Rate",
       "stats": [
@@ -3414,7 +3446,7 @@
         "EnergyShieldRegeneration"
       ],
       "requiredItemLevel": 81,
-      "weight": 250,
+      "weight": 1000,
       "tier": 1,
       "text": "(24—27)% increased Energy Shield Recharge Rate",
       "stats": [
@@ -3439,7 +3471,7 @@
         "ArmourAppliesToElementalDamage"
       ],
       "requiredItemLevel": 1,
-      "weight": 500,
+      "weight": 0,
       "tier": 5,
       "text": "+(14—19)% of Armour also applies to Elemental Damage",
       "stats": [
@@ -3452,7 +3484,8 @@
       "tags": [
         "defences",
         "armour",
-        "elemental"
+        "elemental",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FArmourAppliesToElementalDamage1"
     },
@@ -3465,7 +3498,7 @@
         "ArmourAppliesToElementalDamage"
       ],
       "requiredItemLevel": 16,
-      "weight": 500,
+      "weight": 0,
       "tier": 4,
       "text": "+(20—25)% of Armour also applies to Elemental Damage",
       "stats": [
@@ -3478,7 +3511,8 @@
       "tags": [
         "defences",
         "armour",
-        "elemental"
+        "elemental",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FArmourAppliesToElementalDamage2"
     },
@@ -3491,7 +3525,7 @@
         "ArmourAppliesToElementalDamage"
       ],
       "requiredItemLevel": 36,
-      "weight": 500,
+      "weight": 0,
       "tier": 3,
       "text": "+(26—31)% of Armour also applies to Elemental Damage",
       "stats": [
@@ -3504,7 +3538,8 @@
       "tags": [
         "defences",
         "armour",
-        "elemental"
+        "elemental",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FArmourAppliesToElementalDamage3"
     },
@@ -3517,7 +3552,7 @@
         "ArmourAppliesToElementalDamage"
       ],
       "requiredItemLevel": 48,
-      "weight": 500,
+      "weight": 0,
       "tier": 2,
       "text": "+(32—37)% of Armour also applies to Elemental Damage",
       "stats": [
@@ -3530,7 +3565,8 @@
       "tags": [
         "defences",
         "armour",
-        "elemental"
+        "elemental",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FArmourAppliesToElementalDamage4"
     },
@@ -3543,7 +3579,7 @@
         "ArmourAppliesToElementalDamage"
       ],
       "requiredItemLevel": 66,
-      "weight": 500,
+      "weight": 0,
       "tier": 1,
       "text": "+(38—43)% of Armour also applies to Elemental Damage",
       "stats": [
@@ -3556,7 +3592,8 @@
       "tags": [
         "defences",
         "armour",
-        "elemental"
+        "elemental",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FArmourAppliesToElementalDamage5"
     },
@@ -3701,6 +3738,1647 @@
       ],
       "tags": [],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FEssenceAbyssSuffix"
+    },
+    {
+      "id": "stocky-mitts:prefix:hale",
+      "name": "Hale",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedLife"
+      ],
+      "requiredItemLevel": 1,
+      "weight": 0,
+      "tier": 9,
+      "text": "+(10—19) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 10,
+          "max": 19
+        }
+      ],
+      "tags": [
+        "resource",
+        "life",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/d3184b467d4d101696a1ec171906fc3b45f1ef6a017d5c057f20d73c1120b3ff"
+    },
+    {
+      "id": "stocky-mitts:prefix:healthy",
+      "name": "Healthy",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedLife"
+      ],
+      "requiredItemLevel": 6,
+      "weight": 0,
+      "tier": 8,
+      "text": "+(20—29) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 20,
+          "max": 29
+        }
+      ],
+      "tags": [
+        "resource",
+        "life",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/dfaf9bfeec1dfc60c75138318b493bca64f32146906904ce2a7bcdd3f41128d2"
+    },
+    {
+      "id": "stocky-mitts:prefix:sanguine",
+      "name": "Sanguine",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedLife"
+      ],
+      "requiredItemLevel": 16,
+      "weight": 0,
+      "tier": 7,
+      "text": "+(30—39) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 30,
+          "max": 39
+        }
+      ],
+      "tags": [
+        "resource",
+        "life",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/436dd8d7a7bcc1bdfa78e9fba034f9ed8566831456e5894083e10e331e6c8c1a"
+    },
+    {
+      "id": "stocky-mitts:prefix:stalwart",
+      "name": "Stalwart",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedLife"
+      ],
+      "requiredItemLevel": 24,
+      "weight": 0,
+      "tier": 6,
+      "text": "+(40—59) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 40,
+          "max": 59
+        }
+      ],
+      "tags": [
+        "resource",
+        "life",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/600d0c23a44fb6ab9e0aee0a076bd0f928baeb1ef27614a37eb4fab301021d1a"
+    },
+    {
+      "id": "stocky-mitts:prefix:stout",
+      "name": "Stout",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedLife"
+      ],
+      "requiredItemLevel": 33,
+      "weight": 0,
+      "tier": 5,
+      "text": "+(60—69) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 60,
+          "max": 69
+        }
+      ],
+      "tags": [
+        "resource",
+        "life",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/d752a62fa20288c77271d8cbeab0b651e666c4930e165cf836d05db9fcd9394a"
+    },
+    {
+      "id": "stocky-mitts:prefix:robust",
+      "name": "Robust",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedLife"
+      ],
+      "requiredItemLevel": 38,
+      "weight": 0,
+      "tier": 4,
+      "text": "+(70—84) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 70,
+          "max": 84
+        }
+      ],
+      "tags": [
+        "resource",
+        "life",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/72a00abccf75cc0c4f91fe969e6fd13df8cc361c59cdc53f6f3b6e9121549c9b"
+    },
+    {
+      "id": "stocky-mitts:prefix:rotund",
+      "name": "Rotund",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedLife"
+      ],
+      "requiredItemLevel": 46,
+      "weight": 0,
+      "tier": 3,
+      "text": "+(85—99) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 85,
+          "max": 99
+        }
+      ],
+      "tags": [
+        "resource",
+        "life",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/23bda55be13599a91446f74c6d8cee65ada6ee7fb9189c68412270cf7a727ab8"
+    },
+    {
+      "id": "stocky-mitts:prefix:virile",
+      "name": "Virile",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedLife"
+      ],
+      "requiredItemLevel": 54,
+      "weight": 0,
+      "tier": 2,
+      "text": "+(100—119) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 100,
+          "max": 119
+        }
+      ],
+      "tags": [
+        "resource",
+        "life",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/3f57c4674caee503d336b56076492bd1a225e6e868b8fa1348e17e3e01e4204e"
+    },
+    {
+      "id": "stocky-mitts:prefix:athlete-s",
+      "name": "Athlete's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedLife"
+      ],
+      "requiredItemLevel": 60,
+      "weight": 0,
+      "tier": 1,
+      "text": "+(120—149) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 120,
+          "max": 149
+        }
+      ],
+      "tags": [
+        "resource",
+        "life",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/dd7a7f3839381bb31ea44197b01e1739aae2884cafc205d98bc3107b8243f170"
+    },
+    {
+      "id": "rusted-greathelm:prefix:fecund",
+      "name": "Fecund",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedLife"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 1,
+      "text": "+(150—174) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 150,
+          "max": 174
+        }
+      ],
+      "tags": [
+        "resource",
+        "life",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FIncreasedLife10"
+    },
+    {
+      "id": "rusted-cuirass:prefix:vigorous",
+      "name": "Vigorous",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedLife"
+      ],
+      "requiredItemLevel": 70,
+      "weight": 0,
+      "tier": 3,
+      "text": "+(175—189) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 175,
+          "max": 189
+        }
+      ],
+      "tags": [
+        "resource",
+        "life",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FIncreasedLife11"
+    },
+    {
+      "id": "rusted-cuirass:prefix:rapturous",
+      "name": "Rapturous",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedLife"
+      ],
+      "requiredItemLevel": 75,
+      "weight": 0,
+      "tier": 2,
+      "text": "+(190—199) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 190,
+          "max": 199
+        }
+      ],
+      "tags": [
+        "resource",
+        "life",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FIncreasedLife12"
+    },
+    {
+      "id": "adherent-cuffs:prefix:augur-s",
+      "name": "Augur's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "BaseLocalDefencesAndLife"
+      ],
+      "requiredItemLevel": 8,
+      "weight": 1000,
+      "tier": 6,
+      "text": "(6—13)% increased Armour and Energy Shield\n+(7—10) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 7,
+          "max": 10
+        },
+        {
+          "id": "local_armour_and_energy_shield_+%",
+          "min": 6,
+          "max": 13
+        }
+      ],
+      "tags": [
+        "defences",
+        "resource",
+        "life",
+        "armour",
+        "energy_shield"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalIncreasedArmourAndEnergyShieldAndLife1"
+    },
+    {
+      "id": "adherent-cuffs:prefix:auspex-s",
+      "name": "Auspex's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "BaseLocalDefencesAndLife"
+      ],
+      "requiredItemLevel": 16,
+      "weight": 1000,
+      "tier": 5,
+      "text": "(14—20)% increased Armour and Energy Shield\n+(11—19) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 11,
+          "max": 19
+        },
+        {
+          "id": "local_armour_and_energy_shield_+%",
+          "min": 14,
+          "max": 20
+        }
+      ],
+      "tags": [
+        "defences",
+        "resource",
+        "life",
+        "armour",
+        "energy_shield"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalIncreasedArmourAndEnergyShieldAndLife2"
+    },
+    {
+      "id": "adherent-cuffs:prefix:druid-s",
+      "name": "Druid's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "BaseLocalDefencesAndLife"
+      ],
+      "requiredItemLevel": 33,
+      "weight": 1000,
+      "tier": 4,
+      "text": "(21—26)% increased Armour and Energy Shield\n+(20—25) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 20,
+          "max": 25
+        },
+        {
+          "id": "local_armour_and_energy_shield_+%",
+          "min": 21,
+          "max": 26
+        }
+      ],
+      "tags": [
+        "defences",
+        "resource",
+        "life",
+        "armour",
+        "energy_shield"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalIncreasedArmourAndEnergyShieldAndLife3"
+    },
+    {
+      "id": "adherent-cuffs:prefix:haruspex-s",
+      "name": "Haruspex's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "BaseLocalDefencesAndLife"
+      ],
+      "requiredItemLevel": 46,
+      "weight": 1000,
+      "tier": 3,
+      "text": "(27—32)% increased Armour and Energy Shield\n+(26—32) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 26,
+          "max": 32
+        },
+        {
+          "id": "local_armour_and_energy_shield_+%",
+          "min": 27,
+          "max": 32
+        }
+      ],
+      "tags": [
+        "defences",
+        "resource",
+        "life",
+        "armour",
+        "energy_shield"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalIncreasedArmourAndEnergyShieldAndLife4"
+    },
+    {
+      "id": "adherent-cuffs:prefix:visionary-s",
+      "name": "Visionary's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "BaseLocalDefencesAndLife"
+      ],
+      "requiredItemLevel": 60,
+      "weight": 1000,
+      "tier": 2,
+      "text": "(33—38)% increased Armour and Energy Shield\n+(33—41) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 33,
+          "max": 41
+        },
+        {
+          "id": "local_armour_and_energy_shield_+%",
+          "min": 33,
+          "max": 38
+        }
+      ],
+      "tags": [
+        "defences",
+        "resource",
+        "life",
+        "armour",
+        "energy_shield"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalIncreasedArmourAndEnergyShieldAndLife5"
+    },
+    {
+      "id": "adherent-cuffs:prefix:prophet-s",
+      "name": "Prophet's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "BaseLocalDefencesAndLife"
+      ],
+      "requiredItemLevel": 78,
+      "weight": 1000,
+      "tier": 1,
+      "text": "(39—42)% increased Armour and Energy Shield\n+(42—49) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 42,
+          "max": 49
+        },
+        {
+          "id": "local_armour_and_energy_shield_+%",
+          "min": 39,
+          "max": 42
+        }
+      ],
+      "tags": [
+        "defences",
+        "resource",
+        "life",
+        "armour",
+        "energy_shield"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalIncreasedArmourAndEnergyShieldAndLife6"
+    },
+    {
+      "id": "ordinary:1.0:body-armours-str-int:IncreasedLife1",
+      "name": "Hale",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedLife"
+      ],
+      "requiredItemLevel": 1,
+      "tier": 13,
+      "text": "+(10—19) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 10,
+          "max": 19
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:body-armours-str-int:IncreasedLife2",
+      "name": "Healthy",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedLife"
+      ],
+      "requiredItemLevel": 6,
+      "tier": 12,
+      "text": "+(20—29) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 20,
+          "max": 29
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:body-armours-str-int:IncreasedLife3",
+      "name": "Sanguine",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedLife"
+      ],
+      "requiredItemLevel": 16,
+      "tier": 11,
+      "text": "+(30—39) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 30,
+          "max": 39
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:body-armours-str-int:IncreasedLife4",
+      "name": "Stalwart",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedLife"
+      ],
+      "requiredItemLevel": 24,
+      "tier": 10,
+      "text": "+(40—59) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 40,
+          "max": 59
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:body-armours-str-int:IncreasedLife5",
+      "name": "Stout",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedLife"
+      ],
+      "requiredItemLevel": 33,
+      "tier": 9,
+      "text": "+(60—79) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 60,
+          "max": 79
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:body-armours-str-int:IncreasedLife6",
+      "name": "Robust",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedLife"
+      ],
+      "requiredItemLevel": 38,
+      "tier": 8,
+      "text": "+(80—99) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 80,
+          "max": 99
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:body-armours-str-int:IncreasedLife7",
+      "name": "Rotund",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedLife"
+      ],
+      "requiredItemLevel": 46,
+      "tier": 7,
+      "text": "+(100—119) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 100,
+          "max": 119
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:body-armours-str-int:IncreasedLife8",
+      "name": "Virile",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedLife"
+      ],
+      "requiredItemLevel": 54,
+      "tier": 6,
+      "text": "+(120—139) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 120,
+          "max": 139
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:body-armours-str-int:IncreasedLife9",
+      "name": "Athlete's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedLife"
+      ],
+      "requiredItemLevel": 60,
+      "tier": 5,
+      "text": "+(140—159) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 140,
+          "max": 159
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:body-armours-str-int:IncreasedLife10",
+      "name": "Fecund",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedLife"
+      ],
+      "requiredItemLevel": 65,
+      "tier": 4,
+      "text": "+(160—179) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 160,
+          "max": 179
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:body-armours-str-int:IncreasedLife11",
+      "name": "Vigorous",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedLife"
+      ],
+      "requiredItemLevel": 70,
+      "tier": 3,
+      "text": "+(180—199) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 180,
+          "max": 199
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:body-armours-str-int:IncreasedLife12",
+      "name": "Rapturous",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedLife"
+      ],
+      "requiredItemLevel": 75,
+      "tier": 2,
+      "text": "+(200—224) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 200,
+          "max": 224
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:body-armours-str-int:LifeRegeneration1",
+      "name": "of the Newt",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "LifeRegeneration"
+      ],
+      "requiredItemLevel": 1,
+      "tier": 11,
+      "text": "(1—2) Life Regeneration per second",
+      "stats": [
+        {
+          "id": "base_life_regeneration_rate_per_minute",
+          "min": 60,
+          "max": 120
+        }
+      ],
+      "tags": [
+        "flat_life_regen",
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:body-armours-str-int:LifeRegeneration2",
+      "name": "of the Lizard",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "LifeRegeneration"
+      ],
+      "requiredItemLevel": 5,
+      "tier": 10,
+      "text": "(2.1—3) Life Regeneration per second",
+      "stats": [
+        {
+          "id": "base_life_regeneration_rate_per_minute",
+          "min": 126,
+          "max": 180
+        }
+      ],
+      "tags": [
+        "flat_life_regen",
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:body-armours-str-int:LifeRegeneration3",
+      "name": "of the Flatworm",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "LifeRegeneration"
+      ],
+      "requiredItemLevel": 11,
+      "tier": 9,
+      "text": "(3.1—4) Life Regeneration per second",
+      "stats": [
+        {
+          "id": "base_life_regeneration_rate_per_minute",
+          "min": 186,
+          "max": 240
+        }
+      ],
+      "tags": [
+        "flat_life_regen",
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:body-armours-str-int:LifeRegeneration4",
+      "name": "of the Starfish",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "LifeRegeneration"
+      ],
+      "requiredItemLevel": 17,
+      "tier": 8,
+      "text": "(4.1—6) Life Regeneration per second",
+      "stats": [
+        {
+          "id": "base_life_regeneration_rate_per_minute",
+          "min": 246,
+          "max": 360
+        }
+      ],
+      "tags": [
+        "flat_life_regen",
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:body-armours-str-int:LifeRegeneration5",
+      "name": "of the Hydra",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "LifeRegeneration"
+      ],
+      "requiredItemLevel": 26,
+      "tier": 7,
+      "text": "(6.1—9) Life Regeneration per second",
+      "stats": [
+        {
+          "id": "base_life_regeneration_rate_per_minute",
+          "min": 366,
+          "max": 540
+        }
+      ],
+      "tags": [
+        "flat_life_regen",
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:body-armours-str-int:LifeRegeneration6",
+      "name": "of the Troll",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "LifeRegeneration"
+      ],
+      "requiredItemLevel": 35,
+      "tier": 6,
+      "text": "(9.1—13) Life Regeneration per second",
+      "stats": [
+        {
+          "id": "base_life_regeneration_rate_per_minute",
+          "min": 546,
+          "max": 780
+        }
+      ],
+      "tags": [
+        "flat_life_regen",
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:body-armours-str-int:LifeRegeneration7",
+      "name": "of Convalescence",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "LifeRegeneration"
+      ],
+      "requiredItemLevel": 47,
+      "tier": 5,
+      "text": "(13.1—18) Life Regeneration per second",
+      "stats": [
+        {
+          "id": "base_life_regeneration_rate_per_minute",
+          "min": 786,
+          "max": 1080
+        }
+      ],
+      "tags": [
+        "flat_life_regen",
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:body-armours-str-int:LifeRegeneration8_",
+      "name": "of Recuperation",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "LifeRegeneration"
+      ],
+      "requiredItemLevel": 58,
+      "tier": 4,
+      "text": "(18.1—23) Life Regeneration per second",
+      "stats": [
+        {
+          "id": "base_life_regeneration_rate_per_minute",
+          "min": 1086,
+          "max": 1380
+        }
+      ],
+      "tags": [
+        "flat_life_regen",
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:body-armours-str-int:LifeRegeneration9",
+      "name": "of Resurgence",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "LifeRegeneration"
+      ],
+      "requiredItemLevel": 68,
+      "tier": 3,
+      "text": "(23.1—29) Life Regeneration per second",
+      "stats": [
+        {
+          "id": "base_life_regeneration_rate_per_minute",
+          "min": 1386,
+          "max": 1740
+        }
+      ],
+      "tags": [
+        "flat_life_regen",
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:body-armours-str-int:LifeRegeneration10__",
+      "name": "of Immortality",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "LifeRegeneration"
+      ],
+      "requiredItemLevel": 75,
+      "tier": 2,
+      "text": "(29.1—33) Life Regeneration per second",
+      "stats": [
+        {
+          "id": "base_life_regeneration_rate_per_minute",
+          "min": 1746,
+          "max": 1980
+        }
+      ],
+      "tags": [
+        "flat_life_regen",
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:body-armours-str-int:IncreasedSpirit1",
+      "name": "Lady's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "BaseSpirit"
+      ],
+      "requiredItemLevel": 16,
+      "tier": 8,
+      "text": "+(30—33) to Spirit",
+      "stats": [
+        {
+          "id": "base_spirit_from_equipment",
+          "min": 30,
+          "max": 33
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:body-armours-str-int:IncreasedSpirit2",
+      "name": "Baronness'",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "BaseSpirit"
+      ],
+      "requiredItemLevel": 25,
+      "tier": 7,
+      "text": "+(34—37) to Spirit",
+      "stats": [
+        {
+          "id": "base_spirit_from_equipment",
+          "min": 34,
+          "max": 37
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:body-armours-str-int:IncreasedSpirit3",
+      "name": "Viscountess'",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "BaseSpirit"
+      ],
+      "requiredItemLevel": 33,
+      "tier": 6,
+      "text": "+(38—42) to Spirit",
+      "stats": [
+        {
+          "id": "base_spirit_from_equipment",
+          "min": 38,
+          "max": 42
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:body-armours-str-int:IncreasedSpirit4",
+      "name": "Marchioness'",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "BaseSpirit"
+      ],
+      "requiredItemLevel": 46,
+      "tier": 5,
+      "text": "+(43—46) to Spirit",
+      "stats": [
+        {
+          "id": "base_spirit_from_equipment",
+          "min": 43,
+          "max": 46
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:body-armours-str-int:IncreasedSpirit5",
+      "name": "Countess'",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "BaseSpirit"
+      ],
+      "requiredItemLevel": 54,
+      "tier": 4,
+      "text": "+(47—50) to Spirit",
+      "stats": [
+        {
+          "id": "base_spirit_from_equipment",
+          "min": 47,
+          "max": 50
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+      "weight": 400
+    },
+    {
+      "id": "ordinary:1.0:body-armours-str-int:LocalBaseArmourAndEnergyShield1",
+      "name": "Blessed",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "BaseLocalDefences"
+      ],
+      "requiredItemLevel": 1,
+      "tier": 8,
+      "text": "+(9—16) to Armour\n+(5—8) to maximum Energy Shield",
+      "stats": [
+        {
+          "id": "local_base_physical_damage_reduction_rating",
+          "min": 9,
+          "max": 16
+        },
+        {
+          "id": "local_energy_shield",
+          "min": 5,
+          "max": 8
+        }
+      ],
+      "tags": [
+        "defences",
+        "armour",
+        "energy_shield"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:body-armours-str-int:LocalBaseArmourAndEnergyShield2_",
+      "name": "Anointed",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "BaseLocalDefences"
+      ],
+      "requiredItemLevel": 16,
+      "tier": 7,
+      "text": "+(17—46) to Armour\n+(9—15) to maximum Energy Shield",
+      "stats": [
+        {
+          "id": "local_base_physical_damage_reduction_rating",
+          "min": 17,
+          "max": 46
+        },
+        {
+          "id": "local_energy_shield",
+          "min": 9,
+          "max": 15
+        }
+      ],
+      "tags": [
+        "defences",
+        "armour",
+        "energy_shield"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:body-armours-str-int:LocalBaseArmourAndEnergyShield3",
+      "name": "Sanctified",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "BaseLocalDefences"
+      ],
+      "requiredItemLevel": 33,
+      "tier": 6,
+      "text": "+(47—71) to Armour\n+(16—21) to maximum Energy Shield",
+      "stats": [
+        {
+          "id": "local_base_physical_damage_reduction_rating",
+          "min": 47,
+          "max": 71
+        },
+        {
+          "id": "local_energy_shield",
+          "min": 16,
+          "max": 21
+        }
+      ],
+      "tags": [
+        "defences",
+        "armour",
+        "energy_shield"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:body-armours-str-int:LocalBaseArmourAndEnergyShield4",
+      "name": "Hallowed",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "BaseLocalDefences"
+      ],
+      "requiredItemLevel": 46,
+      "tier": 5,
+      "text": "+(72—85) to Armour\n+(22—25) to maximum Energy Shield",
+      "stats": [
+        {
+          "id": "local_base_physical_damage_reduction_rating",
+          "min": 72,
+          "max": 85
+        },
+        {
+          "id": "local_energy_shield",
+          "min": 22,
+          "max": 25
+        }
+      ],
+      "tags": [
+        "defences",
+        "armour",
+        "energy_shield"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:body-armours-str-int:LocalIncreasedArmourAndEnergyShield1",
+      "name": "Infixed",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "DefencesPercent"
+      ],
+      "requiredItemLevel": 2,
+      "tier": 8,
+      "text": "(15—26)% increased Armour and Energy Shield",
+      "stats": [
+        {
+          "id": "local_armour_and_energy_shield_+%",
+          "min": 15,
+          "max": 26
+        }
+      ],
+      "tags": [
+        "defences",
+        "armour",
+        "energy_shield"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:body-armours-str-int:LocalIncreasedArmourAndEnergyShield2",
+      "name": "Ingrained",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "DefencesPercent"
+      ],
+      "requiredItemLevel": 16,
+      "tier": 7,
+      "text": "(27—42)% increased Armour and Energy Shield",
+      "stats": [
+        {
+          "id": "local_armour_and_energy_shield_+%",
+          "min": 27,
+          "max": 42
+        }
+      ],
+      "tags": [
+        "defences",
+        "armour",
+        "energy_shield"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:body-armours-str-int:LocalIncreasedArmourAndEnergyShield3",
+      "name": "Instilled",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "DefencesPercent"
+      ],
+      "requiredItemLevel": 33,
+      "tier": 6,
+      "text": "(43—55)% increased Armour and Energy Shield",
+      "stats": [
+        {
+          "id": "local_armour_and_energy_shield_+%",
+          "min": 43,
+          "max": 55
+        }
+      ],
+      "tags": [
+        "defences",
+        "armour",
+        "energy_shield"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:body-armours-str-int:LocalIncreasedArmourAndEnergyShield4",
+      "name": "Infused",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "DefencesPercent"
+      ],
+      "requiredItemLevel": 46,
+      "tier": 5,
+      "text": "(56—67)% increased Armour and Energy Shield",
+      "stats": [
+        {
+          "id": "local_armour_and_energy_shield_+%",
+          "min": 56,
+          "max": 67
+        }
+      ],
+      "tags": [
+        "defences",
+        "armour",
+        "energy_shield"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:body-armours-str-int:LocalIncreasedArmourAndEnergyShield5",
+      "name": "Inculcated",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "DefencesPercent"
+      ],
+      "requiredItemLevel": 54,
+      "tier": 4,
+      "text": "(68—79)% increased Armour and Energy Shield",
+      "stats": [
+        {
+          "id": "local_armour_and_energy_shield_+%",
+          "min": 68,
+          "max": 79
+        }
+      ],
+      "tags": [
+        "defences",
+        "armour",
+        "energy_shield"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:body-armours-str-int:LocalIncreasedArmourAndEnergyShield6",
+      "name": "Interpolated",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "DefencesPercent"
+      ],
+      "requiredItemLevel": 60,
+      "tier": 3,
+      "text": "(80—91)% increased Armour and Energy Shield",
+      "stats": [
+        {
+          "id": "local_armour_and_energy_shield_+%",
+          "min": 80,
+          "max": 91
+        }
+      ],
+      "tags": [
+        "defences",
+        "armour",
+        "energy_shield"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:body-armours-str-int:LocalIncreasedArmourAndEnergyShield7",
+      "name": "Inspired",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "DefencesPercent"
+      ],
+      "requiredItemLevel": 65,
+      "tier": 2,
+      "text": "(92—100)% increased Armour and Energy Shield",
+      "stats": [
+        {
+          "id": "local_armour_and_energy_shield_+%",
+          "min": 92,
+          "max": 100
+        }
+      ],
+      "tags": [
+        "defences",
+        "armour",
+        "energy_shield"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:body-armours-str-int:EnergyShieldRechargeRate4",
+      "name": "of Buffering",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "EnergyShieldRegeneration"
+      ],
+      "requiredItemLevel": 48,
+      "tier": 3,
+      "text": "(16—19)% increased Energy Shield Recharge Rate",
+      "stats": [
+        {
+          "id": "energy_shield_recharge_rate_+%",
+          "min": 16,
+          "max": 19
+        }
+      ],
+      "tags": [
+        "defences",
+        "energy_shield"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:body-armours-str-int:ArmourAppliesToElementalDamage1",
+      "name": "of Covering",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "ArmourAppliesToElementalDamage"
+      ],
+      "requiredItemLevel": 1,
+      "tier": 6,
+      "text": "+(14—19)% of Armour also applies to Elemental Damage",
+      "stats": [
+        {
+          "id": "armour_%_applies_to_fire_cold_lightning_damage",
+          "min": 14,
+          "max": 19
+        }
+      ],
+      "tags": [
+        "defences",
+        "armour",
+        "elemental"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:body-armours-str-int:ArmourAppliesToElementalDamage2",
+      "name": "of Sheathing",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "ArmourAppliesToElementalDamage"
+      ],
+      "requiredItemLevel": 16,
+      "tier": 5,
+      "text": "+(20—25)% of Armour also applies to Elemental Damage",
+      "stats": [
+        {
+          "id": "armour_%_applies_to_fire_cold_lightning_damage",
+          "min": 20,
+          "max": 25
+        }
+      ],
+      "tags": [
+        "defences",
+        "armour",
+        "elemental"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:body-armours-str-int:ArmourAppliesToElementalDamage3",
+      "name": "of Lining",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "ArmourAppliesToElementalDamage"
+      ],
+      "requiredItemLevel": 36,
+      "tier": 4,
+      "text": "+(26—31)% of Armour also applies to Elemental Damage",
+      "stats": [
+        {
+          "id": "armour_%_applies_to_fire_cold_lightning_damage",
+          "min": 26,
+          "max": 31
+        }
+      ],
+      "tags": [
+        "defences",
+        "armour",
+        "elemental"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:body-armours-str-int:ArmourAppliesToElementalDamage4",
+      "name": "of Padding",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "ArmourAppliesToElementalDamage"
+      ],
+      "requiredItemLevel": 48,
+      "tier": 3,
+      "text": "+(32—37)% of Armour also applies to Elemental Damage",
+      "stats": [
+        {
+          "id": "armour_%_applies_to_fire_cold_lightning_damage",
+          "min": 32,
+          "max": 37
+        }
+      ],
+      "tags": [
+        "defences",
+        "armour",
+        "elemental"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:body-armours-str-int:ArmourAppliesToElementalDamage5",
+      "name": "of Furring",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "ArmourAppliesToElementalDamage"
+      ],
+      "requiredItemLevel": 66,
+      "tier": 2,
+      "text": "+(38—43)% of Armour also applies to Elemental Damage",
+      "stats": [
+        {
+          "id": "armour_%_applies_to_fire_cold_lightning_damage",
+          "min": 38,
+          "max": 43
+        }
+      ],
+      "tags": [
+        "defences",
+        "armour",
+        "elemental"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int#ModifiersCalc",
+      "weight": 500
     }
   ]
 }

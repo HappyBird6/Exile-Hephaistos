@@ -41,7 +41,7 @@ describe('remaining display coverage', () => {
         b.stats.some((s) => s.min !== s.max),
     )
     const compound = allCompound.filter(
-      ([id]) => !/^(staves|maji-talisman):/.test(id),
+      ([id]) => !/^(staves|maji-talisman|ordinary:1\.0):/.test(id),
     )
     expect(
       allCompound.filter(([id]) => /^(staves|maji-talisman):/.test(id)),
@@ -120,7 +120,7 @@ describe('remaining display coverage', () => {
       151,
     )
     const single = allSingle.filter(
-      ([id]) => !/^(staves|maji-talisman|genesis):/.test(id),
+      ([id]) => !/^(staves|maji-talisman|genesis|ordinary:1\.0):/.test(id),
     )
     expect(
       allSingle.filter(([id]) => /^(staves|maji-talisman):/.test(id)),

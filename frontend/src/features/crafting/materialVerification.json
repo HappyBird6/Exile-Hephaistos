@@ -965,6 +965,24 @@
           ],
           "level": 54
         },
+        "LESSER_ESSENCE_BODY": {
+          "ids": [
+            "rusted-cuirass:prefix:sanguine"
+          ],
+          "level": 16
+        },
+        "ESSENCE_BODY": {
+          "ids": [
+            "ordinary:1.0:body-armours-str:IncreasedLife7"
+          ],
+          "level": 46
+        },
+        "GREATER_ESSENCE_BODY": {
+          "ids": [
+            "ordinary:1.0:body-armours-str:IncreasedLife8"
+          ],
+          "level": 54
+        },
         "LESSER_ESSENCE_RUIN": {
           "ids": [
             "rusted-cuirass:suffix:of-the-lost"
@@ -1526,13 +1544,13 @@
         },
         "ESSENCE_BODY": {
           "ids": [
-            "stocky-mitts:prefix:robust"
+            "ordinary:1.0:gloves-str:IncreasedLife6"
           ],
           "level": 38
         },
         "GREATER_ESSENCE_BODY": {
           "ids": [
-            "stocky-mitts:prefix:rotund"
+            "ordinary:1.0:gloves-str:IncreasedLife7"
           ],
           "level": 46
         },
@@ -1891,13 +1909,13 @@
         },
         "ESSENCE_BODY": {
           "ids": [
-            "stocky-mitts:prefix:robust"
+            "ordinary:1.0:gloves-int:IncreasedLife6"
           ],
           "level": 38
         },
         "GREATER_ESSENCE_BODY": {
           "ids": [
-            "stocky-mitts:prefix:rotund"
+            "ordinary:1.0:gloves-int:IncreasedLife7"
           ],
           "level": 46
         },
@@ -2256,13 +2274,13 @@
         },
         "ESSENCE_BODY": {
           "ids": [
-            "stocky-mitts:prefix:robust"
+            "ordinary:1.0:gloves-str-int:IncreasedLife6"
           ],
           "level": 38
         },
         "GREATER_ESSENCE_BODY": {
           "ids": [
-            "stocky-mitts:prefix:rotund"
+            "ordinary:1.0:gloves-str-int:IncreasedLife7"
           ],
           "level": 46
         },
@@ -2624,13 +2642,13 @@
         },
         "ESSENCE_BODY": {
           "ids": [
-            "stocky-mitts:prefix:robust"
+            "ordinary:1.0:gloves-dex:IncreasedLife6"
           ],
           "level": 38
         },
         "GREATER_ESSENCE_BODY": {
           "ids": [
-            "stocky-mitts:prefix:rotund"
+            "ordinary:1.0:gloves-dex:IncreasedLife7"
           ],
           "level": 46
         },
@@ -2986,13 +3004,13 @@
         },
         "ESSENCE_BODY": {
           "ids": [
-            "stocky-mitts:prefix:robust"
+            "ordinary:1.0:gloves-str-dex:IncreasedLife6"
           ],
           "level": 38
         },
         "GREATER_ESSENCE_BODY": {
           "ids": [
-            "stocky-mitts:prefix:rotund"
+            "ordinary:1.0:gloves-str-dex:IncreasedLife7"
           ],
           "level": 46
         },
@@ -3351,13 +3369,13 @@
         },
         "ESSENCE_BODY": {
           "ids": [
-            "stocky-mitts:prefix:robust"
+            "ordinary:1.0:gloves-dex-int:IncreasedLife6"
           ],
           "level": 38
         },
         "GREATER_ESSENCE_BODY": {
           "ids": [
-            "stocky-mitts:prefix:rotund"
+            "ordinary:1.0:gloves-dex-int:IncreasedLife7"
           ],
           "level": 46
         },
@@ -4526,19 +4544,37 @@
         },
         "LESSER_ESSENCE_ENHANCEMENT": {
           "ids": [
-            "polished-bracers:prefix:ghost-s"
+            "ordinary:1.0:body-armours-dex:LocalIncreasedEvasionRatingPercent2"
           ],
           "level": 16
         },
         "ESSENCE_ENHANCEMENT": {
           "ids": [
-            "polished-bracers:prefix:wraith-s"
+            "ordinary:1.0:body-armours-dex:LocalIncreasedEvasionRatingPercent4"
           ],
           "level": 46
         },
         "GREATER_ESSENCE_ENHANCEMENT": {
           "ids": [
-            "polished-bracers:prefix:phantasm-s"
+            "ordinary:1.0:body-armours-dex:LocalIncreasedEvasionRatingPercent5"
+          ],
+          "level": 54
+        },
+        "LESSER_ESSENCE_BODY": {
+          "ids": [
+            "ordinary:1.0:body-armours-dex:IncreasedLife3"
+          ],
+          "level": 16
+        },
+        "ESSENCE_BODY": {
+          "ids": [
+            "ordinary:1.0:body-armours-dex:IncreasedLife7"
+          ],
+          "level": 46
+        },
+        "GREATER_ESSENCE_BODY": {
+          "ids": [
+            "ordinary:1.0:body-armours-dex:IncreasedLife8"
           ],
           "level": 54
         },
@@ -4616,19 +4652,19 @@
         },
         "LESSER_ESSENCE_INFINITE": {
           "ids": [
-            "stocky-mitts:suffix:of-the-lynx"
+            "ordinary:1.0:body-armours-dex:Dexterity2"
           ],
           "level": 11
         },
         "ESSENCE_INFINITE": {
           "ids": [
-            "stocky-mitts:suffix:of-the-falcon"
+            "ordinary:1.0:body-armours-dex:Dexterity4"
           ],
           "level": 33
         },
         "GREATER_ESSENCE_INFINITE": {
           "ids": [
-            "stocky-mitts:suffix:of-the-leopard"
+            "ordinary:1.0:body-armours-dex:Dexterity6"
           ],
           "level": 55
         }
@@ -4770,19 +4806,37 @@
         },
         "LESSER_ESSENCE_ENHANCEMENT": {
           "ids": [
-            "blacksteel-gauntlets:prefix:brawler-s"
+            "ordinary:1.0:body-armours-str-dex:LocalIncreasedArmourAndEvasion2"
           ],
           "level": 16
         },
         "ESSENCE_ENHANCEMENT": {
           "ids": [
-            "blacksteel-gauntlets:prefix:gladiator-s"
+            "ordinary:1.0:body-armours-str-dex:LocalIncreasedArmourAndEvasion4"
           ],
           "level": 46
         },
         "GREATER_ESSENCE_ENHANCEMENT": {
           "ids": [
-            "blacksteel-gauntlets:prefix:duelist-s"
+            "ordinary:1.0:body-armours-str-dex:LocalIncreasedArmourAndEvasion5"
+          ],
+          "level": 54
+        },
+        "LESSER_ESSENCE_BODY": {
+          "ids": [
+            "ordinary:1.0:body-armours-str-dex:IncreasedLife3"
+          ],
+          "level": 16
+        },
+        "ESSENCE_BODY": {
+          "ids": [
+            "ordinary:1.0:body-armours-str-dex:IncreasedLife7"
+          ],
+          "level": 46
+        },
+        "GREATER_ESSENCE_BODY": {
+          "ids": [
+            "ordinary:1.0:body-armours-str-dex:IncreasedLife8"
           ],
           "level": 54
         },
@@ -4861,21 +4915,21 @@
         "LESSER_ESSENCE_INFINITE": {
           "ids": [
             "stocky-mitts:suffix:of-the-wrestler",
-            "stocky-mitts:suffix:of-the-lynx"
+            "ordinary:1.0:body-armours-str-dex:Dexterity2"
           ],
           "level": 11
         },
         "ESSENCE_INFINITE": {
           "ids": [
             "stocky-mitts:suffix:of-the-lion",
-            "stocky-mitts:suffix:of-the-falcon"
+            "ordinary:1.0:body-armours-str-dex:Dexterity4"
           ],
           "level": 33
         },
         "GREATER_ESSENCE_INFINITE": {
           "ids": [
             "stocky-mitts:suffix:of-the-goliath",
-            "stocky-mitts:suffix:of-the-leopard"
+            "ordinary:1.0:body-armours-str-dex:Dexterity6"
           ],
           "level": 55
         }
@@ -5017,19 +5071,37 @@
         },
         "LESSER_ESSENCE_ENHANCEMENT": {
           "ids": [
-            "war-wraps:prefix:ethereal"
+            "ordinary:1.0:body-armours-dex-int:LocalIncreasedEvasionAndEnergyShield2"
           ],
           "level": 16
         },
         "ESSENCE_ENHANCEMENT": {
           "ids": [
-            "war-wraps:prefix:ephemeral"
+            "ordinary:1.0:body-armours-dex-int:LocalIncreasedEvasionAndEnergyShield4"
           ],
           "level": 46
         },
         "GREATER_ESSENCE_ENHANCEMENT": {
           "ids": [
-            "war-wraps:prefix:evanescent"
+            "ordinary:1.0:body-armours-dex-int:LocalIncreasedEvasionAndEnergyShield5_"
+          ],
+          "level": 54
+        },
+        "LESSER_ESSENCE_BODY": {
+          "ids": [
+            "ordinary:1.0:body-armours-dex-int:IncreasedLife3"
+          ],
+          "level": 16
+        },
+        "ESSENCE_BODY": {
+          "ids": [
+            "ordinary:1.0:body-armours-dex-int:IncreasedLife7"
+          ],
+          "level": 46
+        },
+        "GREATER_ESSENCE_BODY": {
+          "ids": [
+            "ordinary:1.0:body-armours-dex-int:IncreasedLife8"
           ],
           "level": 54
         },
@@ -5107,21 +5179,21 @@
         },
         "LESSER_ESSENCE_INFINITE": {
           "ids": [
-            "stocky-mitts:suffix:of-the-lynx",
+            "ordinary:1.0:body-armours-dex-int:Dexterity2",
             "amulet:suffix:of-the-student"
           ],
           "level": 11
         },
         "ESSENCE_INFINITE": {
           "ids": [
-            "stocky-mitts:suffix:of-the-falcon",
+            "ordinary:1.0:body-armours-dex-int:Dexterity4",
             "amulet:suffix:of-the-augur"
           ],
           "level": 33
         },
         "GREATER_ESSENCE_INFINITE": {
           "ids": [
-            "stocky-mitts:suffix:of-the-leopard",
+            "ordinary:1.0:body-armours-dex-int:Dexterity6",
             "amulet:suffix:of-the-sage"
           ],
           "level": 55
@@ -5264,19 +5336,37 @@
         },
         "LESSER_ESSENCE_ENHANCEMENT": {
           "ids": [
-            "sirenscale-gloves:prefix:strong-willed"
+            "ordinary:1.0:body-armours-int:LocalIncreasedEnergyShieldPercent2"
           ],
           "level": 16
         },
         "ESSENCE_ENHANCEMENT": {
           "ids": [
-            "sirenscale-gloves:prefix:fearless"
+            "ordinary:1.0:body-armours-int:LocalIncreasedEnergyShieldPercent4"
           ],
           "level": 46
         },
         "GREATER_ESSENCE_ENHANCEMENT": {
           "ids": [
-            "sirenscale-gloves:prefix:dauntless"
+            "ordinary:1.0:body-armours-int:LocalIncreasedEnergyShieldPercent5"
+          ],
+          "level": 54
+        },
+        "LESSER_ESSENCE_BODY": {
+          "ids": [
+            "ordinary:1.0:body-armours-int:IncreasedLife3"
+          ],
+          "level": 16
+        },
+        "ESSENCE_BODY": {
+          "ids": [
+            "ordinary:1.0:body-armours-int:IncreasedLife7"
+          ],
+          "level": 46
+        },
+        "GREATER_ESSENCE_BODY": {
+          "ids": [
+            "ordinary:1.0:body-armours-int:IncreasedLife8"
           ],
           "level": 54
         },
@@ -5508,19 +5598,37 @@
         },
         "LESSER_ESSENCE_ENHANCEMENT": {
           "ids": [
-            "adherent-cuffs:prefix:ingrained"
+            "ordinary:1.0:body-armours-str-int:LocalIncreasedArmourAndEnergyShield2"
           ],
           "level": 16
         },
         "ESSENCE_ENHANCEMENT": {
           "ids": [
-            "adherent-cuffs:prefix:infused"
+            "ordinary:1.0:body-armours-str-int:LocalIncreasedArmourAndEnergyShield4"
           ],
           "level": 46
         },
         "GREATER_ESSENCE_ENHANCEMENT": {
           "ids": [
-            "adherent-cuffs:prefix:inculcated"
+            "ordinary:1.0:body-armours-str-int:LocalIncreasedArmourAndEnergyShield5"
+          ],
+          "level": 54
+        },
+        "LESSER_ESSENCE_BODY": {
+          "ids": [
+            "ordinary:1.0:body-armours-str-int:IncreasedLife3"
+          ],
+          "level": 16
+        },
+        "ESSENCE_BODY": {
+          "ids": [
+            "ordinary:1.0:body-armours-str-int:IncreasedLife7"
+          ],
+          "level": 46
+        },
+        "GREATER_ESSENCE_BODY": {
+          "ids": [
+            "ordinary:1.0:body-armours-str-int:IncreasedLife8"
           ],
           "level": 54
         },

@@ -153,6 +153,8 @@ test('uses every verified ordinary weight in the server catalog and unblocks the
   const { profiles } = read('../../docs/v1.0/verified-ordinary-pools.json')
   const catalog = '../../backend/src/main/resources/catalog/'
   const pending = new Set(read(`${catalog}release-availability.json`).pendingPoolBaseIds)
+  const registeredPools = new Map(Object.values(read(`${catalog}top-bases.json`))
+    .map(base => [base.id, base.pool]))
   const bases = new Map(readdirSync(new URL(catalog, import.meta.url), { withFileTypes: true })
     .filter(entry => entry.isDirectory())
     .map(entry => read(`${catalog}${entry.name}/catalog.json`))
@@ -161,7 +163,7 @@ test('uses every verified ordinary weight in the server catalog and unblocks the
     const expected = new Map(entries.map(([, id, weight]) => [id, weight]))
     for (const id of baseIds) {
       assert(!pending.has(id), id)
-      const { metadata, modifiers } = bases.get(id)
+      const { metadata, modifiers } = bases.get(id) ?? read(`${catalog}${registeredPools.get(id)}/catalog.json`)
       assert.equal(metadata.sourceUrl, source.url, id)
       assert.equal(metadata.weightPolicy, 'VERIFIED_1_0_ORDINARY_WEIGHTS', id)
       const actual = new Map(modifiers.filter(d => d.weight > 0).map(d => [d.id, d.weight]))

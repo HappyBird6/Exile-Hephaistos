@@ -1,15 +1,15 @@
 {
   "metadata": {
     "snapshotId": "poe2db-polished-bracers-published-20261109-59cedb5d0223f7e9",
-    "retrievedAt": "2026-10-04T17:05:39.824Z",
-    "sourceUrl": "https://poe2db.tw/us/Gloves_dex",
-    "weightPolicy": "POE2DB_AS_PUBLISHED",
-    "rawSha256": "5d0d65ffffe4b503bedea6837da9fcd7d5e288ca0dcfd5dd9358c4e874f34dba",
+    "retrievedAt": "2026-12-14T02:04:59+00:00",
+    "sourceUrl": "https://poe2db.tw/us/Gloves_dex#ModifiersCalc",
+    "weightPolicy": "VERIFIED_1_0_ORDINARY_WEIGHTS",
+    "rawSha256": "0afb0dba939cb4f6096256668e726e15c4fbf5f2082c46ee8593fbc356d17658",
     "detailsSha256": "e59e634258870f572f2eee6fb2d87d04b14251d00deca3b4ae1b30ddec29e4af",
-    "prefixCount": 84,
-    "suffixCount": 89,
+    "prefixCount": 89,
+    "suffixCount": 99,
     "prefixWeight": 63700,
-    "suffixWeight": 72750
+    "suffixWeight": 76500
   },
   "base": {
     "id": "Metadata/Items/Armours/Gloves/FourGlovesDex6Endgame",
@@ -1175,7 +1175,7 @@
         "IncreasedLife"
       ],
       "requiredItemLevel": 33,
-      "weight": 1000,
+      "weight": 0,
       "tier": 5,
       "text": "+(60—69) to maximum Life",
       "stats": [
@@ -1187,7 +1187,8 @@
       ],
       "tags": [
         "resource",
-        "life"
+        "life",
+        "retired_1_0"
       ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/d752a62fa20288c77271d8cbeab0b651e666c4930e165cf836d05db9fcd9394a"
     },
@@ -1200,7 +1201,7 @@
         "IncreasedLife"
       ],
       "requiredItemLevel": 38,
-      "weight": 1000,
+      "weight": 0,
       "tier": 4,
       "text": "+(70—84) to maximum Life",
       "stats": [
@@ -1212,7 +1213,8 @@
       ],
       "tags": [
         "resource",
-        "life"
+        "life",
+        "retired_1_0"
       ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/72a00abccf75cc0c4f91fe969e6fd13df8cc361c59cdc53f6f3b6e9121549c9b"
     },
@@ -1225,7 +1227,7 @@
         "IncreasedLife"
       ],
       "requiredItemLevel": 46,
-      "weight": 1000,
+      "weight": 0,
       "tier": 3,
       "text": "+(85—99) to maximum Life",
       "stats": [
@@ -1237,7 +1239,8 @@
       ],
       "tags": [
         "resource",
-        "life"
+        "life",
+        "retired_1_0"
       ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/23bda55be13599a91446f74c6d8cee65ada6ee7fb9189c68412270cf7a727ab8"
     },
@@ -1250,7 +1253,7 @@
         "IncreasedLife"
       ],
       "requiredItemLevel": 54,
-      "weight": 1000,
+      "weight": 0,
       "tier": 2,
       "text": "+(100—119) to maximum Life",
       "stats": [
@@ -1262,7 +1265,8 @@
       ],
       "tags": [
         "resource",
-        "life"
+        "life",
+        "retired_1_0"
       ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/3f57c4674caee503d336b56076492bd1a225e6e868b8fa1348e17e3e01e4204e"
     },
@@ -1275,7 +1279,7 @@
         "IncreasedLife"
       ],
       "requiredItemLevel": 60,
-      "weight": 1000,
+      "weight": 0,
       "tier": 1,
       "text": "+(120—149) to maximum Life",
       "stats": [
@@ -1287,7 +1291,8 @@
       ],
       "tags": [
         "resource",
-        "life"
+        "life",
+        "retired_1_0"
       ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/dd7a7f3839381bb31ea44197b01e1739aae2884cafc205d98bc3107b8243f170"
     },
@@ -4720,6 +4725,381 @@
       ],
       "tags": [],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FEssenceGoldDropped1"
+    },
+    {
+      "id": "stocky-mitts:suffix:of-ire",
+      "name": "of Ire",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeMultiplier"
+      ],
+      "requiredItemLevel": 8,
+      "weight": 0,
+      "tier": 5,
+      "text": "(10—14)% increased Critical Damage Bonus",
+      "stats": [
+        {
+          "id": "base_critical_strike_multiplier_+",
+          "min": 10,
+          "max": 14
+        }
+      ],
+      "tags": [
+        "damage",
+        "critical",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/b4204948fbc53e8566e386263f003b199e5e7b4be71d8854c535b8786a0ab57b"
+    },
+    {
+      "id": "stocky-mitts:suffix:of-anger",
+      "name": "of Anger",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeMultiplier"
+      ],
+      "requiredItemLevel": 21,
+      "weight": 0,
+      "tier": 4,
+      "text": "(15—19)% increased Critical Damage Bonus",
+      "stats": [
+        {
+          "id": "base_critical_strike_multiplier_+",
+          "min": 15,
+          "max": 19
+        }
+      ],
+      "tags": [
+        "damage",
+        "critical",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/0d9e7c364863d0160202b4afe7cf8152bd46a8dc7129a0607a0b3e17c3e48891"
+    },
+    {
+      "id": "stocky-mitts:suffix:of-rage",
+      "name": "of Rage",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeMultiplier"
+      ],
+      "requiredItemLevel": 31,
+      "weight": 0,
+      "tier": 3,
+      "text": "(20—24)% increased Critical Damage Bonus",
+      "stats": [
+        {
+          "id": "base_critical_strike_multiplier_+",
+          "min": 20,
+          "max": 24
+        }
+      ],
+      "tags": [
+        "damage",
+        "critical",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/08aff6ce8cf222e56afe73998c6ebe37d41b11657de3a5d34904ced97fdf72cc"
+    },
+    {
+      "id": "stocky-mitts:suffix:of-fury",
+      "name": "of Fury",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeMultiplier"
+      ],
+      "requiredItemLevel": 45,
+      "weight": 0,
+      "tier": 2,
+      "text": "(25—29)% increased Critical Damage Bonus",
+      "stats": [
+        {
+          "id": "base_critical_strike_multiplier_+",
+          "min": 25,
+          "max": 29
+        }
+      ],
+      "tags": [
+        "damage",
+        "critical",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/60c3288f8110a53a1b097c75abf8f51651814038acd0073682a2d6fa78e76c26"
+    },
+    {
+      "id": "stocky-mitts:suffix:of-ferocity",
+      "name": "of Ferocity",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeMultiplier"
+      ],
+      "requiredItemLevel": 59,
+      "weight": 0,
+      "tier": 1,
+      "text": "(30—34)% increased Critical Damage Bonus",
+      "stats": [
+        {
+          "id": "base_critical_strike_multiplier_+",
+          "min": 30,
+          "max": 34
+        }
+      ],
+      "tags": [
+        "damage",
+        "critical",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/7394e1a33ef5e1e9a622eb241319ff824dbf48f803cee9521bbd6bc0d0bdad15"
+    },
+    {
+      "id": "ordinary:1.0:gloves-dex:IncreasedLife5",
+      "name": "Stout",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedLife"
+      ],
+      "requiredItemLevel": 33,
+      "tier": 5,
+      "text": "+(60—79) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 60,
+          "max": 79
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Gloves_dex#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:gloves-dex:IncreasedLife6",
+      "name": "Robust",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedLife"
+      ],
+      "requiredItemLevel": 38,
+      "tier": 4,
+      "text": "+(80—99) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 80,
+          "max": 99
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Gloves_dex#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:gloves-dex:IncreasedLife7",
+      "name": "Rotund",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedLife"
+      ],
+      "requiredItemLevel": 46,
+      "tier": 3,
+      "text": "+(100—119) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 100,
+          "max": 119
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Gloves_dex#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:gloves-dex:IncreasedLife8",
+      "name": "Virile",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedLife"
+      ],
+      "requiredItemLevel": 54,
+      "tier": 2,
+      "text": "+(120—139) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 120,
+          "max": 139
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Gloves_dex#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:gloves-dex:IncreasedLife9",
+      "name": "Athlete's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedLife"
+      ],
+      "requiredItemLevel": 60,
+      "tier": 1,
+      "text": "+(140—159) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 140,
+          "max": 159
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Gloves_dex#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:gloves-dex:CriticalStrikeChance1",
+      "name": "of Menace",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeChanceIncrease"
+      ],
+      "requiredItemLevel": 5,
+      "tier": 5,
+      "text": "(10—14)% increased Critical Hit Chance",
+      "stats": [
+        {
+          "id": "critical_strike_chance_+%",
+          "min": 10,
+          "max": 14
+        }
+      ],
+      "tags": [
+        "critical"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Gloves_dex#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:gloves-dex:CriticalStrikeChance2",
+      "name": "of Havoc",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeChanceIncrease"
+      ],
+      "requiredItemLevel": 20,
+      "tier": 4,
+      "text": "(15—19)% increased Critical Hit Chance",
+      "stats": [
+        {
+          "id": "critical_strike_chance_+%",
+          "min": 15,
+          "max": 19
+        }
+      ],
+      "tags": [
+        "critical"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Gloves_dex#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:gloves-dex:CriticalStrikeChance3",
+      "name": "of Disaster",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeChanceIncrease"
+      ],
+      "requiredItemLevel": 30,
+      "tier": 3,
+      "text": "(20—24)% increased Critical Hit Chance",
+      "stats": [
+        {
+          "id": "critical_strike_chance_+%",
+          "min": 20,
+          "max": 24
+        }
+      ],
+      "tags": [
+        "critical"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Gloves_dex#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:gloves-dex:CriticalStrikeChance4",
+      "name": "of Calamity",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeChanceIncrease"
+      ],
+      "requiredItemLevel": 44,
+      "tier": 2,
+      "text": "(25—29)% increased Critical Hit Chance",
+      "stats": [
+        {
+          "id": "critical_strike_chance_+%",
+          "min": 25,
+          "max": 29
+        }
+      ],
+      "tags": [
+        "critical"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Gloves_dex#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:gloves-dex:CriticalStrikeChance5",
+      "name": "of Ruin",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeChanceIncrease"
+      ],
+      "requiredItemLevel": 58,
+      "tier": 1,
+      "text": "(30—34)% increased Critical Hit Chance",
+      "stats": [
+        {
+          "id": "critical_strike_chance_+%",
+          "min": 30,
+          "max": 34
+        }
+      ],
+      "tags": [
+        "critical"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Gloves_dex#ModifiersCalc",
+      "weight": 250
     }
   ]
 }

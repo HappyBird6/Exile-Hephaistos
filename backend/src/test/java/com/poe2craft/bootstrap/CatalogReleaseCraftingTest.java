@@ -264,7 +264,7 @@ class CatalogReleaseCraftingTest {
   }
 
   @Test
-  void blocksUnconfirmedBodyArmourDrawsAndInitializesTheHammerWithItsNewImplicit() {
+  void usesVerifiedBodyArmourDrawsAndInitializesTheHammerWithItsNewImplicit() {
     var config = new CatalogConfiguration();
     var solar = config.itemCatalog(config.workbenchDefinitions());
     var workbench =
@@ -282,11 +282,10 @@ class CatalogReleaseCraftingTest {
             Set.of());
     var simulator = workbench.simulator(armour);
     var result = simulator.apply(armour, WorkbenchCurrency.EXALTED, Set.of(), new Random(1));
-    assertThat(result.applied()).isFalse();
-    assertThat(result.reason()).contains("1.0 values unconfirmed");
-    assertThat(result.state()).isEqualTo(armour);
+    assertThat(result.applied()).isTrue();
+    assertThat(result.state().explicits()).hasSize(1);
     assertThat(simulator.recipePlan(armour, WorkbenchCurrency.EXALTED, Set.of()).branches())
-        .isEmpty();
+        .isNotEmpty();
 
     var hammer = workbench.initial("fortified-hammer", 82);
     assertThat(hammer.state().implicits())

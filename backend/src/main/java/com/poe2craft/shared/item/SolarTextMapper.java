@@ -330,21 +330,24 @@ public final class SolarTextMapper {
       }
       if (matches.size() > 1) {
         var first = catalog.find(matches.getFirst().modifierId()).orElseThrow();
+        var firstTags = effectTags(first);
         boolean sameEffect =
             matches.stream()
                 .allMatch(
                     candidate -> {
                       var other = catalog.find(candidate.modifierId()).orElseThrow();
-                      return first.tags().equals(other.tags())
+                      return firstTags.equals(effectTags(other))
                           && first.familyIds().equals(other.familyIds())
                           && first.affixType() == other.affixType()
                           && first.layer() == other.layer()
                           && first.stats().stream()
                               .map(ModifierDefinition.StatRange::id)
+                              .sorted()
                               .toList()
                               .equals(
                                   other.stats().stream()
                                       .map(ModifierDefinition.StatRange::id)
+                                      .sorted()
                                       .toList());
                     });
         if (sameEffect) {
@@ -485,6 +488,14 @@ public final class SolarTextMapper {
     for (var message : ItemTextStateValidation.validate(state, catalog))
       issues.add(new Issue(0, message));
     return new Result(issues.isEmpty(), issues.isEmpty() ? state : null, issues);
+  }
+
+  /** 은퇴 표식은 새 추첨을 제한하며 복사된 옵션의 효과를 바꾸지 않는다. */
+  private static Set<String> effectTags(ModifierDefinition definition) {
+    if (!definition.tags().contains("retired_1_0")) return definition.tags();
+    var tags = new HashSet<>(definition.tags());
+    tags.remove("retired_1_0");
+    return tags;
   }
 
   /**

@@ -495,11 +495,11 @@ test('a reviewed base authored under 1.0 reaches the registry and both base pick
   assert.equal(outputs.get('backend/src/main/resources/catalog/fixture-reviewed-crossbow/catalog.json').value.base.id, id)
 })
 
-test('1.0 body armour has the confirmed life range and cannot draw from its incomplete pool', () => {
+test('1.0 body armour has the confirmed life range and can draw from its verified pool', () => {
   const load = file => JSON.parse(fs.readFileSync(path.join(repository, file), 'utf8'))
   const armour = load('backend/src/main/resources/catalog/abyssal-cuirass/catalog.json')
   const availability = load('frontend/src/features/crafting/releaseAvailability.json')
-  assert(availability.pendingPoolBaseIds.includes(armour.base.id))
+  assert(!availability.pendingPoolBaseIds.includes(armour.base.id))
   const life = armour.modifiers.flatMap(modifier =>
     modifier.layer === 'EXPLICIT' && modifier.weight > 0
       ? modifier.stats.filter(stat => stat.id === 'base_maximum_life') : [],

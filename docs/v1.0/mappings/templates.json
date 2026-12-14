@@ -16832,6 +16832,1601 @@
       "id": "x02li",
       "sourceKey": "release.ordinary:1.0:rings:LightningDamagePercent5",
       "retired": false
+    },
+    {
+      "id": "x02lj",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:Dexterity1",
+      "retired": false
+    },
+    {
+      "id": "x02lk",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:Dexterity2",
+      "retired": false
+    },
+    {
+      "id": "x02ll",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:Dexterity3",
+      "retired": false
+    },
+    {
+      "id": "x02lm",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:Dexterity4",
+      "retired": false
+    },
+    {
+      "id": "x02ln",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:Dexterity5",
+      "retired": false
+    },
+    {
+      "id": "x02lo",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:Dexterity6",
+      "retired": false
+    },
+    {
+      "id": "x02lp",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:Dexterity7",
+      "retired": false
+    },
+    {
+      "id": "x02lq",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:Dexterity8",
+      "retired": false
+    },
+    {
+      "id": "x02lr",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:EnergyShieldRechargeRate4",
+      "retired": false
+    },
+    {
+      "id": "x02ls",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:EvasionGrantsDeflection1",
+      "retired": false
+    },
+    {
+      "id": "x02lt",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:EvasionGrantsDeflection2",
+      "retired": false
+    },
+    {
+      "id": "x02lu",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:EvasionGrantsDeflection3",
+      "retired": false
+    },
+    {
+      "id": "x02lv",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:EvasionGrantsDeflection4",
+      "retired": false
+    },
+    {
+      "id": "x02lw",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:EvasionGrantsDeflection5",
+      "retired": false
+    },
+    {
+      "id": "x02lx",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:IncreasedLife1",
+      "retired": false
+    },
+    {
+      "id": "x02ly",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:IncreasedLife10",
+      "retired": false
+    },
+    {
+      "id": "x02lz",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:IncreasedLife11",
+      "retired": false
+    },
+    {
+      "id": "x02m0",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:IncreasedLife12",
+      "retired": false
+    },
+    {
+      "id": "x02m1",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:IncreasedLife2",
+      "retired": false
+    },
+    {
+      "id": "x02m2",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:IncreasedLife3",
+      "retired": false
+    },
+    {
+      "id": "x02m3",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:IncreasedLife4",
+      "retired": false
+    },
+    {
+      "id": "x02m4",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:IncreasedLife5",
+      "retired": false
+    },
+    {
+      "id": "x02m5",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:IncreasedLife6",
+      "retired": false
+    },
+    {
+      "id": "x02m6",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:IncreasedLife7",
+      "retired": false
+    },
+    {
+      "id": "x02m7",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:IncreasedLife8",
+      "retired": false
+    },
+    {
+      "id": "x02m8",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:IncreasedLife9",
+      "retired": false
+    },
+    {
+      "id": "x02m9",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:IncreasedSpirit1",
+      "retired": false
+    },
+    {
+      "id": "x02ma",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:IncreasedSpirit2",
+      "retired": false
+    },
+    {
+      "id": "x02mb",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:IncreasedSpirit3",
+      "retired": false
+    },
+    {
+      "id": "x02mc",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:IncreasedSpirit4",
+      "retired": false
+    },
+    {
+      "id": "x02md",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:IncreasedSpirit5",
+      "retired": false
+    },
+    {
+      "id": "x02me",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:LifeRegeneration1",
+      "retired": false
+    },
+    {
+      "id": "x02mf",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:LifeRegeneration10__",
+      "retired": false
+    },
+    {
+      "id": "x02mg",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:LifeRegeneration2",
+      "retired": false
+    },
+    {
+      "id": "x02mh",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:LifeRegeneration3",
+      "retired": false
+    },
+    {
+      "id": "x02mi",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:LifeRegeneration4",
+      "retired": false
+    },
+    {
+      "id": "x02mj",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:LifeRegeneration5",
+      "retired": false
+    },
+    {
+      "id": "x02mk",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:LifeRegeneration6",
+      "retired": false
+    },
+    {
+      "id": "x02ml",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:LifeRegeneration7",
+      "retired": false
+    },
+    {
+      "id": "x02mm",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:LifeRegeneration8_",
+      "retired": false
+    },
+    {
+      "id": "x02mn",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:LifeRegeneration9",
+      "retired": false
+    },
+    {
+      "id": "x02mo",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:LocalBaseEvasionRatingAndEnergyShield1",
+      "retired": false
+    },
+    {
+      "id": "x02mp",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:LocalBaseEvasionRatingAndEnergyShield2",
+      "retired": false
+    },
+    {
+      "id": "x02mq",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:LocalBaseEvasionRatingAndEnergyShield3",
+      "retired": false
+    },
+    {
+      "id": "x02mr",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:LocalBaseEvasionRatingAndEnergyShield4",
+      "retired": false
+    },
+    {
+      "id": "x02ms",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:LocalBaseEvasionRatingAndEnergyShield5_",
+      "retired": false
+    },
+    {
+      "id": "x02mt",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:LocalIncreasedEvasionAndEnergyShield1",
+      "retired": false
+    },
+    {
+      "id": "x02mu",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:LocalIncreasedEvasionAndEnergyShield2",
+      "retired": false
+    },
+    {
+      "id": "x02mv",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:LocalIncreasedEvasionAndEnergyShield3",
+      "retired": false
+    },
+    {
+      "id": "x02mw",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:LocalIncreasedEvasionAndEnergyShield4",
+      "retired": false
+    },
+    {
+      "id": "x02mx",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:LocalIncreasedEvasionAndEnergyShield5_",
+      "retired": false
+    },
+    {
+      "id": "x02my",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:LocalIncreasedEvasionAndEnergyShield6",
+      "retired": false
+    },
+    {
+      "id": "x02mz",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex-int:LocalIncreasedEvasionAndEnergyShield7",
+      "retired": false
+    },
+    {
+      "id": "x02n0",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:Dexterity1",
+      "retired": false
+    },
+    {
+      "id": "x02n1",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:Dexterity2",
+      "retired": false
+    },
+    {
+      "id": "x02n2",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:Dexterity3",
+      "retired": false
+    },
+    {
+      "id": "x02n3",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:Dexterity4",
+      "retired": false
+    },
+    {
+      "id": "x02n4",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:Dexterity5",
+      "retired": false
+    },
+    {
+      "id": "x02n5",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:Dexterity6",
+      "retired": false
+    },
+    {
+      "id": "x02n6",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:Dexterity7",
+      "retired": false
+    },
+    {
+      "id": "x02n7",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:Dexterity8",
+      "retired": false
+    },
+    {
+      "id": "x02n8",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:EvasionGrantsDeflection1",
+      "retired": false
+    },
+    {
+      "id": "x02n9",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:EvasionGrantsDeflection2",
+      "retired": false
+    },
+    {
+      "id": "x02na",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:EvasionGrantsDeflection3",
+      "retired": false
+    },
+    {
+      "id": "x02nb",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:EvasionGrantsDeflection4",
+      "retired": false
+    },
+    {
+      "id": "x02nc",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:EvasionGrantsDeflection5",
+      "retired": false
+    },
+    {
+      "id": "x02nd",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:IncreasedLife1",
+      "retired": false
+    },
+    {
+      "id": "x02ne",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:IncreasedLife10",
+      "retired": false
+    },
+    {
+      "id": "x02nf",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:IncreasedLife11",
+      "retired": false
+    },
+    {
+      "id": "x02ng",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:IncreasedLife12",
+      "retired": false
+    },
+    {
+      "id": "x02nh",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:IncreasedLife2",
+      "retired": false
+    },
+    {
+      "id": "x02ni",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:IncreasedLife3",
+      "retired": false
+    },
+    {
+      "id": "x02nj",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:IncreasedLife4",
+      "retired": false
+    },
+    {
+      "id": "x02nk",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:IncreasedLife5",
+      "retired": false
+    },
+    {
+      "id": "x02nl",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:IncreasedLife6",
+      "retired": false
+    },
+    {
+      "id": "x02nm",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:IncreasedLife7",
+      "retired": false
+    },
+    {
+      "id": "x02nn",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:IncreasedLife8",
+      "retired": false
+    },
+    {
+      "id": "x02no",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:IncreasedLife9",
+      "retired": false
+    },
+    {
+      "id": "x02np",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:IncreasedSpirit1",
+      "retired": false
+    },
+    {
+      "id": "x02nq",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:IncreasedSpirit2",
+      "retired": false
+    },
+    {
+      "id": "x02nr",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:IncreasedSpirit3",
+      "retired": false
+    },
+    {
+      "id": "x02ns",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:IncreasedSpirit4",
+      "retired": false
+    },
+    {
+      "id": "x02nt",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:IncreasedSpirit5",
+      "retired": false
+    },
+    {
+      "id": "x02nu",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:LifeRegeneration1",
+      "retired": false
+    },
+    {
+      "id": "x02nv",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:LifeRegeneration10__",
+      "retired": false
+    },
+    {
+      "id": "x02nw",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:LifeRegeneration2",
+      "retired": false
+    },
+    {
+      "id": "x02nx",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:LifeRegeneration3",
+      "retired": false
+    },
+    {
+      "id": "x02ny",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:LifeRegeneration4",
+      "retired": false
+    },
+    {
+      "id": "x02nz",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:LifeRegeneration5",
+      "retired": false
+    },
+    {
+      "id": "x02o0",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:LifeRegeneration6",
+      "retired": false
+    },
+    {
+      "id": "x02o1",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:LifeRegeneration7",
+      "retired": false
+    },
+    {
+      "id": "x02o2",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:LifeRegeneration8_",
+      "retired": false
+    },
+    {
+      "id": "x02o3",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:LifeRegeneration9",
+      "retired": false
+    },
+    {
+      "id": "x02o4",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:LocalIncreasedEvasionRating1",
+      "retired": false
+    },
+    {
+      "id": "x02o5",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:LocalIncreasedEvasionRating2",
+      "retired": false
+    },
+    {
+      "id": "x02o6",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:LocalIncreasedEvasionRating3",
+      "retired": false
+    },
+    {
+      "id": "x02o7",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:LocalIncreasedEvasionRating4",
+      "retired": false
+    },
+    {
+      "id": "x02o8",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:LocalIncreasedEvasionRating5",
+      "retired": false
+    },
+    {
+      "id": "x02o9",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:LocalIncreasedEvasionRating6",
+      "retired": false
+    },
+    {
+      "id": "x02oa",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:LocalIncreasedEvasionRating7_",
+      "retired": false
+    },
+    {
+      "id": "x02ob",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:LocalIncreasedEvasionRating8",
+      "retired": false
+    },
+    {
+      "id": "x02oc",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:LocalIncreasedEvasionRatingPercent1",
+      "retired": false
+    },
+    {
+      "id": "x02od",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:LocalIncreasedEvasionRatingPercent2",
+      "retired": false
+    },
+    {
+      "id": "x02oe",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:LocalIncreasedEvasionRatingPercent3",
+      "retired": false
+    },
+    {
+      "id": "x02of",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:LocalIncreasedEvasionRatingPercent4",
+      "retired": false
+    },
+    {
+      "id": "x02og",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:LocalIncreasedEvasionRatingPercent5",
+      "retired": false
+    },
+    {
+      "id": "x02oh",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:LocalIncreasedEvasionRatingPercent6",
+      "retired": false
+    },
+    {
+      "id": "x02oi",
+      "sourceKey": "release.ordinary:1.0:body-armours-dex:LocalIncreasedEvasionRatingPercent7",
+      "retired": false
+    },
+    {
+      "id": "x02oj",
+      "sourceKey": "release.ordinary:1.0:body-armours-int:EnergyShieldRechargeRate4",
+      "retired": false
+    },
+    {
+      "id": "x02ok",
+      "sourceKey": "release.ordinary:1.0:body-armours-int:IncreasedLife1",
+      "retired": false
+    },
+    {
+      "id": "x02ol",
+      "sourceKey": "release.ordinary:1.0:body-armours-int:IncreasedLife10",
+      "retired": false
+    },
+    {
+      "id": "x02om",
+      "sourceKey": "release.ordinary:1.0:body-armours-int:IncreasedLife11",
+      "retired": false
+    },
+    {
+      "id": "x02on",
+      "sourceKey": "release.ordinary:1.0:body-armours-int:IncreasedLife12",
+      "retired": false
+    },
+    {
+      "id": "x02oo",
+      "sourceKey": "release.ordinary:1.0:body-armours-int:IncreasedLife2",
+      "retired": false
+    },
+    {
+      "id": "x02op",
+      "sourceKey": "release.ordinary:1.0:body-armours-int:IncreasedLife3",
+      "retired": false
+    },
+    {
+      "id": "x02oq",
+      "sourceKey": "release.ordinary:1.0:body-armours-int:IncreasedLife4",
+      "retired": false
+    },
+    {
+      "id": "x02or",
+      "sourceKey": "release.ordinary:1.0:body-armours-int:IncreasedLife5",
+      "retired": false
+    },
+    {
+      "id": "x02os",
+      "sourceKey": "release.ordinary:1.0:body-armours-int:IncreasedLife6",
+      "retired": false
+    },
+    {
+      "id": "x02ot",
+      "sourceKey": "release.ordinary:1.0:body-armours-int:IncreasedLife7",
+      "retired": false
+    },
+    {
+      "id": "x02ou",
+      "sourceKey": "release.ordinary:1.0:body-armours-int:IncreasedLife8",
+      "retired": false
+    },
+    {
+      "id": "x02ov",
+      "sourceKey": "release.ordinary:1.0:body-armours-int:IncreasedLife9",
+      "retired": false
+    },
+    {
+      "id": "x02ow",
+      "sourceKey": "release.ordinary:1.0:body-armours-int:IncreasedSpirit1",
+      "retired": false
+    },
+    {
+      "id": "x02ox",
+      "sourceKey": "release.ordinary:1.0:body-armours-int:IncreasedSpirit2",
+      "retired": false
+    },
+    {
+      "id": "x02oy",
+      "sourceKey": "release.ordinary:1.0:body-armours-int:IncreasedSpirit3",
+      "retired": false
+    },
+    {
+      "id": "x02oz",
+      "sourceKey": "release.ordinary:1.0:body-armours-int:IncreasedSpirit4",
+      "retired": false
+    },
+    {
+      "id": "x02p0",
+      "sourceKey": "release.ordinary:1.0:body-armours-int:IncreasedSpirit5",
+      "retired": false
+    },
+    {
+      "id": "x02p1",
+      "sourceKey": "release.ordinary:1.0:body-armours-int:LifeRegeneration1",
+      "retired": false
+    },
+    {
+      "id": "x02p2",
+      "sourceKey": "release.ordinary:1.0:body-armours-int:LifeRegeneration10__",
+      "retired": false
+    },
+    {
+      "id": "x02p3",
+      "sourceKey": "release.ordinary:1.0:body-armours-int:LifeRegeneration2",
+      "retired": false
+    },
+    {
+      "id": "x02p4",
+      "sourceKey": "release.ordinary:1.0:body-armours-int:LifeRegeneration3",
+      "retired": false
+    },
+    {
+      "id": "x02p5",
+      "sourceKey": "release.ordinary:1.0:body-armours-int:LifeRegeneration4",
+      "retired": false
+    },
+    {
+      "id": "x02p6",
+      "sourceKey": "release.ordinary:1.0:body-armours-int:LifeRegeneration5",
+      "retired": false
+    },
+    {
+      "id": "x02p7",
+      "sourceKey": "release.ordinary:1.0:body-armours-int:LifeRegeneration6",
+      "retired": false
+    },
+    {
+      "id": "x02p8",
+      "sourceKey": "release.ordinary:1.0:body-armours-int:LifeRegeneration7",
+      "retired": false
+    },
+    {
+      "id": "x02p9",
+      "sourceKey": "release.ordinary:1.0:body-armours-int:LifeRegeneration8_",
+      "retired": false
+    },
+    {
+      "id": "x02pa",
+      "sourceKey": "release.ordinary:1.0:body-armours-int:LifeRegeneration9",
+      "retired": false
+    },
+    {
+      "id": "x02pb",
+      "sourceKey": "release.ordinary:1.0:body-armours-int:LocalIncreasedEnergyShield1",
+      "retired": false
+    },
+    {
+      "id": "x02pc",
+      "sourceKey": "release.ordinary:1.0:body-armours-int:LocalIncreasedEnergyShield2",
+      "retired": false
+    },
+    {
+      "id": "x02pd",
+      "sourceKey": "release.ordinary:1.0:body-armours-int:LocalIncreasedEnergyShield3",
+      "retired": false
+    },
+    {
+      "id": "x02pe",
+      "sourceKey": "release.ordinary:1.0:body-armours-int:LocalIncreasedEnergyShield4",
+      "retired": false
+    },
+    {
+      "id": "x02pf",
+      "sourceKey": "release.ordinary:1.0:body-armours-int:LocalIncreasedEnergyShield5",
+      "retired": false
+    },
+    {
+      "id": "x02pg",
+      "sourceKey": "release.ordinary:1.0:body-armours-int:LocalIncreasedEnergyShield6",
+      "retired": false
+    },
+    {
+      "id": "x02ph",
+      "sourceKey": "release.ordinary:1.0:body-armours-int:LocalIncreasedEnergyShield7",
+      "retired": false
+    },
+    {
+      "id": "x02pi",
+      "sourceKey": "release.ordinary:1.0:body-armours-int:LocalIncreasedEnergyShieldPercent1",
+      "retired": false
+    },
+    {
+      "id": "x02pj",
+      "sourceKey": "release.ordinary:1.0:body-armours-int:LocalIncreasedEnergyShieldPercent2",
+      "retired": false
+    },
+    {
+      "id": "x02pk",
+      "sourceKey": "release.ordinary:1.0:body-armours-int:LocalIncreasedEnergyShieldPercent3",
+      "retired": false
+    },
+    {
+      "id": "x02pl",
+      "sourceKey": "release.ordinary:1.0:body-armours-int:LocalIncreasedEnergyShieldPercent4",
+      "retired": false
+    },
+    {
+      "id": "x02pm",
+      "sourceKey": "release.ordinary:1.0:body-armours-int:LocalIncreasedEnergyShieldPercent5",
+      "retired": false
+    },
+    {
+      "id": "x02pn",
+      "sourceKey": "release.ordinary:1.0:body-armours-int:LocalIncreasedEnergyShieldPercent6",
+      "retired": false
+    },
+    {
+      "id": "x02po",
+      "sourceKey": "release.ordinary:1.0:body-armours-int:LocalIncreasedEnergyShieldPercent7_",
+      "retired": false
+    },
+    {
+      "id": "x02pp",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:ArmourAppliesToElementalDamage1",
+      "retired": false
+    },
+    {
+      "id": "x02pq",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:ArmourAppliesToElementalDamage2",
+      "retired": false
+    },
+    {
+      "id": "x02pr",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:ArmourAppliesToElementalDamage3",
+      "retired": false
+    },
+    {
+      "id": "x02ps",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:ArmourAppliesToElementalDamage4",
+      "retired": false
+    },
+    {
+      "id": "x02pt",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:ArmourAppliesToElementalDamage5",
+      "retired": false
+    },
+    {
+      "id": "x02pu",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:Dexterity1",
+      "retired": false
+    },
+    {
+      "id": "x02pv",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:Dexterity2",
+      "retired": false
+    },
+    {
+      "id": "x02pw",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:Dexterity3",
+      "retired": false
+    },
+    {
+      "id": "x02px",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:Dexterity4",
+      "retired": false
+    },
+    {
+      "id": "x02py",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:Dexterity5",
+      "retired": false
+    },
+    {
+      "id": "x02pz",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:Dexterity6",
+      "retired": false
+    },
+    {
+      "id": "x02q0",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:Dexterity7",
+      "retired": false
+    },
+    {
+      "id": "x02q1",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:Dexterity8",
+      "retired": false
+    },
+    {
+      "id": "x02q2",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:EvasionGrantsDeflection1",
+      "retired": false
+    },
+    {
+      "id": "x02q3",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:EvasionGrantsDeflection2",
+      "retired": false
+    },
+    {
+      "id": "x02q4",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:EvasionGrantsDeflection3",
+      "retired": false
+    },
+    {
+      "id": "x02q5",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:EvasionGrantsDeflection4",
+      "retired": false
+    },
+    {
+      "id": "x02q6",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:EvasionGrantsDeflection5",
+      "retired": false
+    },
+    {
+      "id": "x02q7",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:IncreasedLife1",
+      "retired": false
+    },
+    {
+      "id": "x02q8",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:IncreasedLife10",
+      "retired": false
+    },
+    {
+      "id": "x02q9",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:IncreasedLife11",
+      "retired": false
+    },
+    {
+      "id": "x02qa",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:IncreasedLife12",
+      "retired": false
+    },
+    {
+      "id": "x02qb",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:IncreasedLife2",
+      "retired": false
+    },
+    {
+      "id": "x02qc",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:IncreasedLife3",
+      "retired": false
+    },
+    {
+      "id": "x02qd",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:IncreasedLife4",
+      "retired": false
+    },
+    {
+      "id": "x02qe",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:IncreasedLife5",
+      "retired": false
+    },
+    {
+      "id": "x02qf",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:IncreasedLife6",
+      "retired": false
+    },
+    {
+      "id": "x02qg",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:IncreasedLife7",
+      "retired": false
+    },
+    {
+      "id": "x02qh",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:IncreasedLife8",
+      "retired": false
+    },
+    {
+      "id": "x02qi",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:IncreasedLife9",
+      "retired": false
+    },
+    {
+      "id": "x02qj",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:IncreasedSpirit1",
+      "retired": false
+    },
+    {
+      "id": "x02qk",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:IncreasedSpirit2",
+      "retired": false
+    },
+    {
+      "id": "x02ql",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:IncreasedSpirit3",
+      "retired": false
+    },
+    {
+      "id": "x02qm",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:IncreasedSpirit4",
+      "retired": false
+    },
+    {
+      "id": "x02qn",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:IncreasedSpirit5",
+      "retired": false
+    },
+    {
+      "id": "x02qo",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:LifeRegeneration1",
+      "retired": false
+    },
+    {
+      "id": "x02qp",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:LifeRegeneration10__",
+      "retired": false
+    },
+    {
+      "id": "x02qq",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:LifeRegeneration2",
+      "retired": false
+    },
+    {
+      "id": "x02qr",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:LifeRegeneration3",
+      "retired": false
+    },
+    {
+      "id": "x02qs",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:LifeRegeneration4",
+      "retired": false
+    },
+    {
+      "id": "x02qt",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:LifeRegeneration5",
+      "retired": false
+    },
+    {
+      "id": "x02qu",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:LifeRegeneration6",
+      "retired": false
+    },
+    {
+      "id": "x02qv",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:LifeRegeneration7",
+      "retired": false
+    },
+    {
+      "id": "x02qw",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:LifeRegeneration8_",
+      "retired": false
+    },
+    {
+      "id": "x02qx",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:LifeRegeneration9",
+      "retired": false
+    },
+    {
+      "id": "x02qy",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:LocalBaseArmourAndEvasionRating1",
+      "retired": false
+    },
+    {
+      "id": "x02qz",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:LocalBaseArmourAndEvasionRating2",
+      "retired": false
+    },
+    {
+      "id": "x02r0",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:LocalBaseArmourAndEvasionRating3",
+      "retired": false
+    },
+    {
+      "id": "x02r1",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:LocalBaseArmourAndEvasionRating4",
+      "retired": false
+    },
+    {
+      "id": "x02r2",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:LocalBaseArmourAndEvasionRating5",
+      "retired": false
+    },
+    {
+      "id": "x02r3",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:LocalIncreasedArmourAndEvasion1",
+      "retired": false
+    },
+    {
+      "id": "x02r4",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:LocalIncreasedArmourAndEvasion2",
+      "retired": false
+    },
+    {
+      "id": "x02r5",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:LocalIncreasedArmourAndEvasion3",
+      "retired": false
+    },
+    {
+      "id": "x02r6",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:LocalIncreasedArmourAndEvasion4",
+      "retired": false
+    },
+    {
+      "id": "x02r7",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:LocalIncreasedArmourAndEvasion5",
+      "retired": false
+    },
+    {
+      "id": "x02r8",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:LocalIncreasedArmourAndEvasion6",
+      "retired": false
+    },
+    {
+      "id": "x02r9",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-dex:LocalIncreasedArmourAndEvasion7",
+      "retired": false
+    },
+    {
+      "id": "x02ra",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-int:ArmourAppliesToElementalDamage1",
+      "retired": false
+    },
+    {
+      "id": "x02rb",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-int:ArmourAppliesToElementalDamage2",
+      "retired": false
+    },
+    {
+      "id": "x02rc",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-int:ArmourAppliesToElementalDamage3",
+      "retired": false
+    },
+    {
+      "id": "x02rd",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-int:ArmourAppliesToElementalDamage4",
+      "retired": false
+    },
+    {
+      "id": "x02re",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-int:ArmourAppliesToElementalDamage5",
+      "retired": false
+    },
+    {
+      "id": "x02rf",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-int:EnergyShieldRechargeRate4",
+      "retired": false
+    },
+    {
+      "id": "x02rg",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-int:IncreasedLife1",
+      "retired": false
+    },
+    {
+      "id": "x02rh",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-int:IncreasedLife10",
+      "retired": false
+    },
+    {
+      "id": "x02ri",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-int:IncreasedLife11",
+      "retired": false
+    },
+    {
+      "id": "x02rj",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-int:IncreasedLife12",
+      "retired": false
+    },
+    {
+      "id": "x02rk",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-int:IncreasedLife2",
+      "retired": false
+    },
+    {
+      "id": "x02rl",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-int:IncreasedLife3",
+      "retired": false
+    },
+    {
+      "id": "x02rm",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-int:IncreasedLife4",
+      "retired": false
+    },
+    {
+      "id": "x02rn",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-int:IncreasedLife5",
+      "retired": false
+    },
+    {
+      "id": "x02ro",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-int:IncreasedLife6",
+      "retired": false
+    },
+    {
+      "id": "x02rp",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-int:IncreasedLife7",
+      "retired": false
+    },
+    {
+      "id": "x02rq",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-int:IncreasedLife8",
+      "retired": false
+    },
+    {
+      "id": "x02rr",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-int:IncreasedLife9",
+      "retired": false
+    },
+    {
+      "id": "x02rs",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-int:IncreasedSpirit1",
+      "retired": false
+    },
+    {
+      "id": "x02rt",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-int:IncreasedSpirit2",
+      "retired": false
+    },
+    {
+      "id": "x02ru",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-int:IncreasedSpirit3",
+      "retired": false
+    },
+    {
+      "id": "x02rv",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-int:IncreasedSpirit4",
+      "retired": false
+    },
+    {
+      "id": "x02rw",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-int:IncreasedSpirit5",
+      "retired": false
+    },
+    {
+      "id": "x02rx",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-int:LifeRegeneration1",
+      "retired": false
+    },
+    {
+      "id": "x02ry",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-int:LifeRegeneration10__",
+      "retired": false
+    },
+    {
+      "id": "x02rz",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-int:LifeRegeneration2",
+      "retired": false
+    },
+    {
+      "id": "x02s0",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-int:LifeRegeneration3",
+      "retired": false
+    },
+    {
+      "id": "x02s1",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-int:LifeRegeneration4",
+      "retired": false
+    },
+    {
+      "id": "x02s2",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-int:LifeRegeneration5",
+      "retired": false
+    },
+    {
+      "id": "x02s3",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-int:LifeRegeneration6",
+      "retired": false
+    },
+    {
+      "id": "x02s4",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-int:LifeRegeneration7",
+      "retired": false
+    },
+    {
+      "id": "x02s5",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-int:LifeRegeneration8_",
+      "retired": false
+    },
+    {
+      "id": "x02s6",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-int:LifeRegeneration9",
+      "retired": false
+    },
+    {
+      "id": "x02s7",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-int:LocalBaseArmourAndEnergyShield1",
+      "retired": false
+    },
+    {
+      "id": "x02s8",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-int:LocalBaseArmourAndEnergyShield2_",
+      "retired": false
+    },
+    {
+      "id": "x02s9",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-int:LocalBaseArmourAndEnergyShield3",
+      "retired": false
+    },
+    {
+      "id": "x02sa",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-int:LocalBaseArmourAndEnergyShield4",
+      "retired": false
+    },
+    {
+      "id": "x02sb",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-int:LocalIncreasedArmourAndEnergyShield1",
+      "retired": false
+    },
+    {
+      "id": "x02sc",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-int:LocalIncreasedArmourAndEnergyShield2",
+      "retired": false
+    },
+    {
+      "id": "x02sd",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-int:LocalIncreasedArmourAndEnergyShield3",
+      "retired": false
+    },
+    {
+      "id": "x02se",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-int:LocalIncreasedArmourAndEnergyShield4",
+      "retired": false
+    },
+    {
+      "id": "x02sf",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-int:LocalIncreasedArmourAndEnergyShield5",
+      "retired": false
+    },
+    {
+      "id": "x02sg",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-int:LocalIncreasedArmourAndEnergyShield6",
+      "retired": false
+    },
+    {
+      "id": "x02sh",
+      "sourceKey": "release.ordinary:1.0:body-armours-str-int:LocalIncreasedArmourAndEnergyShield7",
+      "retired": false
+    },
+    {
+      "id": "x02si",
+      "sourceKey": "release.ordinary:1.0:body-armours-str:IncreasedLife10",
+      "retired": false
+    },
+    {
+      "id": "x02sj",
+      "sourceKey": "release.ordinary:1.0:body-armours-str:IncreasedLife11",
+      "retired": false
+    },
+    {
+      "id": "x02sk",
+      "sourceKey": "release.ordinary:1.0:body-armours-str:IncreasedLife12",
+      "retired": false
+    },
+    {
+      "id": "x02sl",
+      "sourceKey": "release.ordinary:1.0:body-armours-str:IncreasedLife5",
+      "retired": false
+    },
+    {
+      "id": "x02sm",
+      "sourceKey": "release.ordinary:1.0:body-armours-str:IncreasedLife6",
+      "retired": false
+    },
+    {
+      "id": "x02sn",
+      "sourceKey": "release.ordinary:1.0:body-armours-str:IncreasedLife7",
+      "retired": false
+    },
+    {
+      "id": "x02so",
+      "sourceKey": "release.ordinary:1.0:body-armours-str:IncreasedLife8",
+      "retired": false
+    },
+    {
+      "id": "x02sp",
+      "sourceKey": "release.ordinary:1.0:body-armours-str:IncreasedLife9",
+      "retired": false
+    },
+    {
+      "id": "x02sq",
+      "sourceKey": "release.ordinary:1.0:gloves-dex-int:CriticalStrikeChance1",
+      "retired": false
+    },
+    {
+      "id": "x02sr",
+      "sourceKey": "release.ordinary:1.0:gloves-dex-int:CriticalStrikeChance2",
+      "retired": false
+    },
+    {
+      "id": "x02ss",
+      "sourceKey": "release.ordinary:1.0:gloves-dex-int:CriticalStrikeChance3",
+      "retired": false
+    },
+    {
+      "id": "x02st",
+      "sourceKey": "release.ordinary:1.0:gloves-dex-int:CriticalStrikeChance4",
+      "retired": false
+    },
+    {
+      "id": "x02su",
+      "sourceKey": "release.ordinary:1.0:gloves-dex-int:CriticalStrikeChance5",
+      "retired": false
+    },
+    {
+      "id": "x02sv",
+      "sourceKey": "release.ordinary:1.0:gloves-dex-int:IncreasedLife5",
+      "retired": false
+    },
+    {
+      "id": "x02sw",
+      "sourceKey": "release.ordinary:1.0:gloves-dex-int:IncreasedLife6",
+      "retired": false
+    },
+    {
+      "id": "x02sx",
+      "sourceKey": "release.ordinary:1.0:gloves-dex-int:IncreasedLife7",
+      "retired": false
+    },
+    {
+      "id": "x02sy",
+      "sourceKey": "release.ordinary:1.0:gloves-dex-int:IncreasedLife8",
+      "retired": false
+    },
+    {
+      "id": "x02sz",
+      "sourceKey": "release.ordinary:1.0:gloves-dex-int:IncreasedLife9",
+      "retired": false
+    },
+    {
+      "id": "x02t0",
+      "sourceKey": "release.ordinary:1.0:gloves-dex:CriticalStrikeChance1",
+      "retired": false
+    },
+    {
+      "id": "x02t1",
+      "sourceKey": "release.ordinary:1.0:gloves-dex:CriticalStrikeChance2",
+      "retired": false
+    },
+    {
+      "id": "x02t2",
+      "sourceKey": "release.ordinary:1.0:gloves-dex:CriticalStrikeChance3",
+      "retired": false
+    },
+    {
+      "id": "x02t3",
+      "sourceKey": "release.ordinary:1.0:gloves-dex:CriticalStrikeChance4",
+      "retired": false
+    },
+    {
+      "id": "x02t4",
+      "sourceKey": "release.ordinary:1.0:gloves-dex:CriticalStrikeChance5",
+      "retired": false
+    },
+    {
+      "id": "x02t5",
+      "sourceKey": "release.ordinary:1.0:gloves-dex:IncreasedLife5",
+      "retired": false
+    },
+    {
+      "id": "x02t6",
+      "sourceKey": "release.ordinary:1.0:gloves-dex:IncreasedLife6",
+      "retired": false
+    },
+    {
+      "id": "x02t7",
+      "sourceKey": "release.ordinary:1.0:gloves-dex:IncreasedLife7",
+      "retired": false
+    },
+    {
+      "id": "x02t8",
+      "sourceKey": "release.ordinary:1.0:gloves-dex:IncreasedLife8",
+      "retired": false
+    },
+    {
+      "id": "x02t9",
+      "sourceKey": "release.ordinary:1.0:gloves-dex:IncreasedLife9",
+      "retired": false
+    },
+    {
+      "id": "x02ta",
+      "sourceKey": "release.ordinary:1.0:gloves-int:CriticalStrikeChance1",
+      "retired": false
+    },
+    {
+      "id": "x02tb",
+      "sourceKey": "release.ordinary:1.0:gloves-int:CriticalStrikeChance2",
+      "retired": false
+    },
+    {
+      "id": "x02tc",
+      "sourceKey": "release.ordinary:1.0:gloves-int:CriticalStrikeChance3",
+      "retired": false
+    },
+    {
+      "id": "x02td",
+      "sourceKey": "release.ordinary:1.0:gloves-int:CriticalStrikeChance4",
+      "retired": false
+    },
+    {
+      "id": "x02te",
+      "sourceKey": "release.ordinary:1.0:gloves-int:CriticalStrikeChance5",
+      "retired": false
+    },
+    {
+      "id": "x02tf",
+      "sourceKey": "release.ordinary:1.0:gloves-int:IncreasedLife5",
+      "retired": false
+    },
+    {
+      "id": "x02tg",
+      "sourceKey": "release.ordinary:1.0:gloves-int:IncreasedLife6",
+      "retired": false
+    },
+    {
+      "id": "x02th",
+      "sourceKey": "release.ordinary:1.0:gloves-int:IncreasedLife7",
+      "retired": false
+    },
+    {
+      "id": "x02ti",
+      "sourceKey": "release.ordinary:1.0:gloves-int:IncreasedLife8",
+      "retired": false
+    },
+    {
+      "id": "x02tj",
+      "sourceKey": "release.ordinary:1.0:gloves-int:IncreasedLife9",
+      "retired": false
+    },
+    {
+      "id": "x02tk",
+      "sourceKey": "release.ordinary:1.0:gloves-str-dex:CriticalStrikeChance1",
+      "retired": false
+    },
+    {
+      "id": "x02tl",
+      "sourceKey": "release.ordinary:1.0:gloves-str-dex:CriticalStrikeChance2",
+      "retired": false
+    },
+    {
+      "id": "x02tm",
+      "sourceKey": "release.ordinary:1.0:gloves-str-dex:CriticalStrikeChance3",
+      "retired": false
+    },
+    {
+      "id": "x02tn",
+      "sourceKey": "release.ordinary:1.0:gloves-str-dex:CriticalStrikeChance4",
+      "retired": false
+    },
+    {
+      "id": "x02to",
+      "sourceKey": "release.ordinary:1.0:gloves-str-dex:CriticalStrikeChance5",
+      "retired": false
+    },
+    {
+      "id": "x02tp",
+      "sourceKey": "release.ordinary:1.0:gloves-str-dex:IncreasedLife5",
+      "retired": false
+    },
+    {
+      "id": "x02tq",
+      "sourceKey": "release.ordinary:1.0:gloves-str-dex:IncreasedLife6",
+      "retired": false
+    },
+    {
+      "id": "x02tr",
+      "sourceKey": "release.ordinary:1.0:gloves-str-dex:IncreasedLife7",
+      "retired": false
+    },
+    {
+      "id": "x02ts",
+      "sourceKey": "release.ordinary:1.0:gloves-str-dex:IncreasedLife8",
+      "retired": false
+    },
+    {
+      "id": "x02tt",
+      "sourceKey": "release.ordinary:1.0:gloves-str-dex:IncreasedLife9",
+      "retired": false
+    },
+    {
+      "id": "x02tu",
+      "sourceKey": "release.ordinary:1.0:gloves-str-int:CriticalStrikeChance1",
+      "retired": false
+    },
+    {
+      "id": "x02tv",
+      "sourceKey": "release.ordinary:1.0:gloves-str-int:CriticalStrikeChance2",
+      "retired": false
+    },
+    {
+      "id": "x02tw",
+      "sourceKey": "release.ordinary:1.0:gloves-str-int:CriticalStrikeChance3",
+      "retired": false
+    },
+    {
+      "id": "x02tx",
+      "sourceKey": "release.ordinary:1.0:gloves-str-int:CriticalStrikeChance4",
+      "retired": false
+    },
+    {
+      "id": "x02ty",
+      "sourceKey": "release.ordinary:1.0:gloves-str-int:CriticalStrikeChance5",
+      "retired": false
+    },
+    {
+      "id": "x02tz",
+      "sourceKey": "release.ordinary:1.0:gloves-str-int:IncreasedLife5",
+      "retired": false
+    },
+    {
+      "id": "x02u0",
+      "sourceKey": "release.ordinary:1.0:gloves-str-int:IncreasedLife6",
+      "retired": false
+    },
+    {
+      "id": "x02u1",
+      "sourceKey": "release.ordinary:1.0:gloves-str-int:IncreasedLife7",
+      "retired": false
+    },
+    {
+      "id": "x02u2",
+      "sourceKey": "release.ordinary:1.0:gloves-str-int:IncreasedLife8",
+      "retired": false
+    },
+    {
+      "id": "x02u3",
+      "sourceKey": "release.ordinary:1.0:gloves-str-int:IncreasedLife9",
+      "retired": false
+    },
+    {
+      "id": "x02u4",
+      "sourceKey": "release.ordinary:1.0:gloves-str:CriticalStrikeChance1",
+      "retired": false
+    },
+    {
+      "id": "x02u5",
+      "sourceKey": "release.ordinary:1.0:gloves-str:CriticalStrikeChance2",
+      "retired": false
+    },
+    {
+      "id": "x02u6",
+      "sourceKey": "release.ordinary:1.0:gloves-str:CriticalStrikeChance3",
+      "retired": false
+    },
+    {
+      "id": "x02u7",
+      "sourceKey": "release.ordinary:1.0:gloves-str:CriticalStrikeChance4",
+      "retired": false
+    },
+    {
+      "id": "x02u8",
+      "sourceKey": "release.ordinary:1.0:gloves-str:CriticalStrikeChance5",
+      "retired": false
+    },
+    {
+      "id": "x02u9",
+      "sourceKey": "release.ordinary:1.0:gloves-str:IncreasedLife5",
+      "retired": false
+    },
+    {
+      "id": "x02ua",
+      "sourceKey": "release.ordinary:1.0:gloves-str:IncreasedLife6",
+      "retired": false
+    },
+    {
+      "id": "x02ub",
+      "sourceKey": "release.ordinary:1.0:gloves-str:IncreasedLife7",
+      "retired": false
+    },
+    {
+      "id": "x02uc",
+      "sourceKey": "release.ordinary:1.0:gloves-str:IncreasedLife8",
+      "retired": false
+    },
+    {
+      "id": "x02ud",
+      "sourceKey": "release.ordinary:1.0:gloves-str:IncreasedLife9",
+      "retired": false
     }
   ]
 }
