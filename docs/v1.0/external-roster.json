@@ -7916,7 +7916,3323 @@
       }
     }
   },
+  "variantReview": {
+    "source": {
+      "url": "https://beta.craftofexile.com/json/poe2/1.0.0.1/data.json?v=1797119469",
+      "retrievedAt": "2026-12-14T00:40:34+00:00",
+      "sha256": "645e5eddd46d1f8037bbf25691ec26df94aef1b65dae508b2a5997becdab14be"
+    },
+    "scope": "PoE2DB rarity flags identify allowed rarities, not drop availability. The source field identifies the Craft of Exile item export used for explicit unmodifiable flags. Verisium upgrades are identified separately by the published Path of Building metadata ID and name.",
+    "unmodifiableIds": [
+      "Metadata/Items/Armours/Gloves/FourGlovesDexIntAscendancy",
+      "Metadata/Items/Armours/Gloves/FourGlovesDexIntAscendancyVerisium"
+    ],
+    "indexOnly": {
+      "Metadata/Items/Weapons/TwoHandWeapon/FishingRods/FishingRod1": "No matching normal equipment page, acquisition not established",
+      "Metadata/Items/Incursion/Arm1": "Transcendent limb, equipment crafting not established",
+      "Metadata/Items/Incursion/Arm2": "Transcendent limb, equipment crafting not established",
+      "Metadata/Items/Incursion/Arm3": "Transcendent limb, equipment crafting not established",
+      "Metadata/Items/Incursion/Arm4": "Transcendent limb, equipment crafting not established",
+      "Metadata/Items/Incursion/Arm5": "Transcendent limb, equipment crafting not established",
+      "Metadata/Items/Incursion/Arm6": "Transcendent limb, equipment crafting not established",
+      "Metadata/Items/Incursion/Leg1": "Transcendent limb, equipment crafting not established",
+      "Metadata/Items/Incursion/Leg2": "Transcendent limb, equipment crafting not established",
+      "Metadata/Items/Incursion/Leg3": "Transcendent limb, equipment crafting not established",
+      "Metadata/Items/Incursion/Leg4": "Transcendent limb, equipment crafting not established",
+      "Metadata/Items/Incursion/Leg5": "Transcendent limb, equipment crafting not established",
+      "Metadata/Items/Incursion/Leg6": "Transcendent limb, equipment crafting not established",
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/StormBladeOneHand": "No matching normal equipment page, acquisition not established",
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/StormBladeTwoHand": "No matching normal equipment page, acquisition not established",
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/TwoHandSwordDev": "No matching normal equipment page, acquisition not established"
+    },
+    "pageById": {
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceUnique1": {
+        "url": "https://poe2db.tw/us/Aberrant_Sledge",
+        "retrievedAt": "2026-12-14T07:25:09+00:00",
+        "sha256": "37b32e5f7177f86f5e4edc8b0051363e773a43a9076a098a2aacc9b68f8d092d",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail13": {
+        "url": "https://poe2db.tw/us/Abyssal_Flail",
+        "retrievedAt": "2026-12-14T07:25:09+00:00",
+        "sha256": "909ddc7a17a1ef80b998aec74b827bcd0efe0d3c693f06e1656b426dae4a5725",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Rings/FourRing12": {
+        "url": "https://poe2db.tw/us/Abyssal_Signet",
+        "retrievedAt": "2026-12-14T07:25:09+00:00",
+        "sha256": "b0e1be1aa8b7f7bea1cd94e5b1f06d2a2cd9363daa445b18097d0ad7cf9560cc",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow7Cruel": {
+        "url": "https://poe2db.tw/us/Adherent_Bow",
+        "retrievedAt": "2026-12-14T07:25:09+00:00",
+        "sha256": "410f4b2e2ce8e0e36fa3c8c05ee4769969c4e84b2288be19d6722b3d184aef71",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/BodyArmours/FourBodyDex15": {
+        "url": "https://poe2db.tw/us/Adorned_Coat",
+        "retrievedAt": "2026-12-14T07:25:09+00:00",
+        "sha256": "a5a7a69e754a44a5d6360e6c847663b517769611f3c22ed624bb6f96bf2eb6dd",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman6Endgame": {
+        "url": "https://poe2db.tw/us/Alpha_Talisman",
+        "retrievedAt": "2026-12-14T07:25:10+00:00",
+        "sha256": "08481807566774d7b606b24baab2cd24dcb2e87677ed79efc1dbd679f123b60a",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Flasks/FourCharm11": {
+        "url": "https://poe2db.tw/us/Amethyst_Charm",
+        "retrievedAt": "2026-12-14T07:25:09+00:00",
+        "sha256": "9fdabfe13994b1929c840a4d158545e94710abafcebb83ac408c338793f95cdb",
+        "rarities": [
+          "normal",
+          "magic",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Relics/SanctumRelic1x3": {
+        "url": "https://poe2db.tw/us/Amphora_Relic",
+        "retrievedAt": "2026-12-14T07:25:10+00:00",
+        "sha256": "d5b0434bca6cba71ffa2ae4fb9f5a5d56e467bbf3276f059754526141617267f",
+        "rarities": [
+          "magic",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/Gloves/FourGlovesStrDexUnique1": {
+        "url": "https://poe2db.tw/us/Ancient_Gauntlets",
+        "retrievedAt": "2026-12-14T07:25:10+00:00",
+        "sha256": "b9da7513de51593492da7eeb89463a192d972b484905c595e674e8bfcd5de6f4",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/Boots/FourBootsStrIntUnique1": {
+        "url": "https://poe2db.tw/us/Ancient_Leggings",
+        "retrievedAt": "2026-12-14T07:25:10+00:00",
+        "sha256": "83be0c00a6ee24540b5f4c5ee1b997d191ba917bfa96cabfc6f4747438f36507",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrIntUnique2": {
+        "url": "https://poe2db.tw/us/Ancient_Mail",
+        "retrievedAt": "2026-12-14T07:25:10+00:00",
+        "sha256": "975035abc330d878c597423f79a53f06465c0879827fd0f31c8297d0f831d433",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/Helmets/FourHelmetStrDexUnique1": {
+        "url": "https://poe2db.tw/us/Ancient_Visor",
+        "retrievedAt": "2026-12-14T07:25:11+00:00",
+        "sha256": "3021feccce202b919174c84c8085e4c29be412bd3116375ce72f1df1f49a761e",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Flasks/FourFlaskManaUnique1": {
+        "url": "https://poe2db.tw/us/Anemic_Flask",
+        "retrievedAt": "2026-12-14T07:25:11+00:00",
+        "sha256": "e32f5d65a202b21d02dcf7c3f5ae3925f0177256557e217ee0609699733bbf31",
+        "rarities": [
+          "normal",
+          "magic",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Flasks/FourCharm3": {
+        "url": "https://poe2db.tw/us/Antidote_Charm",
+        "retrievedAt": "2026-12-14T07:25:11+00:00",
+        "sha256": "1fe9a253c15766610c7e1a5c96f3b0587c45d721a3c50b0d069ca11f1c04e9ae",
+        "rarities": [
+          "normal",
+          "magic",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace3Endgame": {
+        "url": "https://poe2db.tw/us/Anvil_Maul",
+        "retrievedAt": "2026-12-14T00:19:03+00:00",
+        "sha256": "d73dc6d8319fd02c8a1539a9d0d1488269d86c7c2d034916d6989a3c9633794a",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/BodyArmours/FourBodyInt14": {
+        "url": "https://poe2db.tw/us/Arcane_Raiment",
+        "retrievedAt": "2026-12-14T07:25:11+00:00",
+        "sha256": "5afc5d6e9af295418fa9c7c33e283aab3fb12521edc1664ea7f39ba333f6cc06",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw7": {
+        "url": "https://poe2db.tw/us/Arced_Claw",
+        "retrievedAt": "2026-12-14T07:25:11+00:00",
+        "sha256": "1a81dc5092b8c56acfe43ad7fb27fe0f7f5dc3505a6d1496a638ec535be09a44",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe4": {
+        "url": "https://poe2db.tw/us/Arched_Greataxe",
+        "retrievedAt": "2026-12-14T07:25:11+00:00",
+        "sha256": "c39f8c6ad685df3575c8d49ce65b8dc1f76bcec68defb2c64b1ff15cd0870400",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff4Cruel": {
+        "url": "https://poe2db.tw/us/Arcing_Quarterstaff",
+        "retrievedAt": "2026-12-14T00:19:04+00:00",
+        "sha256": "ef5ad5a712489ddc24c982099cc6368285226116c9f511e30bf3557e69f91143",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw11": {
+        "url": "https://poe2db.tw/us/Armoured_Claw",
+        "retrievedAt": "2026-12-14T07:25:12+00:00",
+        "sha256": "7c6728c053a4f785443c8e5044ebe6d6f5c4f5af44d402cba2ce03b01fe63639",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre11": {
+        "url": "https://poe2db.tw/us/Aromatic_Sceptre",
+        "retrievedAt": "2026-12-14T07:25:12+00:00",
+        "sha256": "bc26707f4f1764ff0eff75cc8709c4b217a5f0ccf0623024256ad6384d21f29f",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap5Endgame": {
+        "url": "https://poe2db.tw/us/Arsonists_Trap",
+        "retrievedAt": "2026-12-14T00:32:32+00:00",
+        "sha256": "9ed663e9e7a9b49fdfb76098441940563716549001ab3ba7604d48a5ac2ec120",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow9": {
+        "url": "https://poe2db.tw/us/Artillery_Bow",
+        "retrievedAt": "2026-12-14T07:25:12+00:00",
+        "sha256": "d29ac80193d2dce25140105ab011c9513dbc44ecd3c9ac4577cc61d1afb69e9e",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/BodyArmours/FourBodyDexInt8": {
+        "url": "https://poe2db.tw/us/Ascetic_Garb",
+        "retrievedAt": "2026-12-14T07:25:12+00:00",
+        "sha256": "f71c1c8c6267dfa6c391219b1a2efccb5190dbfb1b9874f305fc787610b102d9",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/BodyArmours/FourBodyDexInt1Cruel": {
+        "url": "https://poe2db.tw/us/Ascetic_Garb",
+        "retrievedAt": "2026-12-14T07:25:12+00:00",
+        "sha256": "f71c1c8c6267dfa6c391219b1a2efccb5190dbfb1b9874f305fc787610b102d9",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman3Endgame": {
+        "url": "https://poe2db.tw/us/Ashbark_Talisman",
+        "retrievedAt": "2026-12-14T07:25:12+00:00",
+        "sha256": "fdbaee1f5e8461b397be7bde5e4f64b1fbc8006a537a8c1546250fb7bd1d247b",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff1": {
+        "url": "https://poe2db.tw/us/Ashen_Staff",
+        "retrievedAt": "2026-12-14T07:25:12+00:00",
+        "sha256": "7d2ab83e86e638184d0d8721b49a42f0b59b8b3d10294b5d992f7a485e01537c",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/BodyArmours/FourBodyDexInt13": {
+        "url": "https://poe2db.tw/us/Assassin_Garb",
+        "retrievedAt": "2026-12-14T07:25:13+00:00",
+        "sha256": "4af062c529c0d6c82832b7188cf3b9dfe819da7a0e3127a711233b5f2659e33e",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe5": {
+        "url": "https://poe2db.tw/us/Bandit_Hatchet",
+        "retrievedAt": "2026-12-14T07:25:13+00:00",
+        "sha256": "7a8b2406f6792987e9b87b263e0a1d8e6353307c6f4df3271a1778e669de4741",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear7": {
+        "url": "https://poe2db.tw/us/Barbed_Spear",
+        "retrievedAt": "2026-12-14T07:25:13+00:00",
+        "sha256": "a0fcbd813371bcbc620be601b3b84c4cbe8b774f55b7a11a9ba357ffe21c43e4",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff8": {
+        "url": "https://poe2db.tw/us/Barrier_Quarterstaff",
+        "retrievedAt": "2026-12-14T00:19:04+00:00",
+        "sha256": "0db9b5fad76aabe796e6b11b200ea533dd339d214d8c83a8a463577e00a2190d",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe11": {
+        "url": "https://poe2db.tw/us/Battle_Axe",
+        "retrievedAt": "2026-12-14T07:25:13+00:00",
+        "sha256": "dd49d2bc6207b251d1de14dfca74ffaea0a9e8b81e3497de8fc523af31bf17af",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace5Cruel": {
+        "url": "https://poe2db.tw/us/Battle_Pick",
+        "retrievedAt": "2026-12-14T00:19:03+00:00",
+        "sha256": "371d55d7c81225ded1cf3bcc2030a91cc134224485b2dddca6817153b13711ab",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe3": {
+        "url": "https://poe2db.tw/us/Bearded_Axe",
+        "retrievedAt": "2026-12-14T07:25:13+00:00",
+        "sha256": "6fc082be968130dbdee84214fb9650c0ef39c5616977dfb14e4ec1c1a4e94bcb",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace3Cruel": {
+        "url": "https://poe2db.tw/us/Blacksmith_Maul",
+        "retrievedAt": "2026-12-14T00:19:04+00:00",
+        "sha256": "fe92e15079dd7132d827a3c6285984ddf80d3cc7c3fd5ee63f5ab3a6fd4bcb44",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear11": {
+        "url": "https://poe2db.tw/us/Bladed_Spear",
+        "retrievedAt": "2026-12-14T00:19:04+00:00",
+        "sha256": "a34de4b99a972499e2d8ed1aeb6c28c98756b205f739af037b56ccf41bc8acce",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe9": {
+        "url": "https://poe2db.tw/us/Boarding_Hatchet",
+        "retrievedAt": "2026-12-14T07:25:14+00:00",
+        "sha256": "e7a0cad7c6bf0f8b063591aefb97c2051101da0f383f9b4df7657654d48630bb",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow7": {
+        "url": "https://poe2db.tw/us/Bombard_Crossbow",
+        "retrievedAt": "2026-12-14T00:19:04+00:00",
+        "sha256": "31f8359d13def56cbc687579bcb04df31e9dec335427d5e89c78a51fa3e93692",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear6Cruel": {
+        "url": "https://poe2db.tw/us/Branched_Spear",
+        "retrievedAt": "2026-12-14T07:25:14+00:00",
+        "sha256": "2bf477f02ff193c7a0c2ecb22672c9c0cb7ee36cc596ae1ebb6dc90e6c20d66e",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap5": {
+        "url": "https://poe2db.tw/us/Brazier_Trap",
+        "retrievedAt": "2026-12-14T00:32:33+00:00",
+        "sha256": "d4a298689e6164d099e354502f39bf663677ebc6ccf26f77eb0a69a55f105470",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear8": {
+        "url": "https://poe2db.tw/us/Broad_Spear",
+        "retrievedAt": "2026-12-14T07:25:14+00:00",
+        "sha256": "92ced1907a87fbdba9bd0fe6eddacf6ad4cc20e17ea99bd539904dfb3d9ab67d",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace2Cruel": {
+        "url": "https://poe2db.tw/us/Calescent_Hammer",
+        "retrievedAt": "2026-12-14T00:19:05+00:00",
+        "sha256": "9c6650efd9673f6bf5bad6219231bf6fb30c92494255a60cb6ca5f787433b9c5",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow7Cruel": {
+        "url": "https://poe2db.tw/us/Cannonade_Crossbow",
+        "retrievedAt": "2026-12-14T00:19:05+00:00",
+        "sha256": "42e5d894109eb6d4459fd00c06e947b89345160c4494866c758a70f323c38679",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe7": {
+        "url": "https://poe2db.tw/us/Carving_Hatchet",
+        "retrievedAt": "2026-12-14T07:25:14+00:00",
+        "sha256": "a315c2604aafaba43084fb272635ec3df224b4dd62bf87d056adb3c1a1f47402",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe11": {
+        "url": "https://poe2db.tw/us/Ceremonial_Halberd",
+        "retrievedAt": "2026-12-14T07:25:14+00:00",
+        "sha256": "47035897d667bda9cd5150c091d62c1dd58c6269877a3cb4c18fdc2eca909356",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail2": {
+        "url": "https://poe2db.tw/us/Chain_Flail",
+        "retrievedAt": "2026-12-14T07:25:15+00:00",
+        "sha256": "5f7e4c528205fdbfcc4d9b00b147d24bc64e532c5a25c7aa05382cb2d4520193",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger12": {
+        "url": "https://poe2db.tw/us/Charged_Dirk",
+        "retrievedAt": "2026-12-14T00:32:34+00:00",
+        "sha256": "7eaccd83b339041037cb5ee65b167a6abd7bd77a60f7fc1874df5206c0a0eabe",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword5": {
+        "url": "https://poe2db.tw/us/Charred_Shortsword",
+        "retrievedAt": "2026-12-14T00:32:34+00:00",
+        "sha256": "a33948be5ab49b996a85b0847987d6a64d424c2a58f959053236d49431c13627",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow10Endgame": {
+        "url": "https://poe2db.tw/us/Chieftain_Bow",
+        "retrievedAt": "2026-12-14T07:25:15+00:00",
+        "sha256": "638759dd79bf6bd3587a15c1eb6df15320b4cacff0671995798f9dddf4e9ab9b",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff6": {
+        "url": "https://poe2db.tw/us/Chiming_Staff",
+        "retrievedAt": "2026-12-14T07:25:15+00:00",
+        "sha256": "568ffab235edd194a814fae3cc99c9133307576cd5057dde8813f7ba9848faf3",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre12": {
+        "url": "https://poe2db.tw/us/Chronal_Sceptre",
+        "retrievedAt": "2026-12-14T07:25:15+00:00",
+        "sha256": "cca8978210c0f157580cedb7a3f9c651820e6d4e900e08955119cc2d6aa5ab12",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman3": {
+        "url": "https://poe2db.tw/us/Cinderbark_Talisman",
+        "retrievedAt": "2026-12-14T07:25:16+00:00",
+        "sha256": "dd4b641454f7471b48957e65b286e3179275bc07ac6797d79ef84f0789cdaa59",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Flasks/FourCharm13": {
+        "url": "https://poe2db.tw/us/Cleansing_Charm",
+        "retrievedAt": "2026-12-14T07:25:15+00:00",
+        "sha256": "9dd9c070aa41ca6fb3c1cec97a4e9f40a47958e8edc520d4ba4b7426c7f7adec",
+        "rarities": [
+          "normal",
+          "magic",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Relics/SanctumRelic2x2": {
+        "url": "https://poe2db.tw/us/Coffer_Relic",
+        "retrievedAt": "2026-12-14T07:25:16+00:00",
+        "sha256": "cfa9b07d164c69321bea1f2296dda038f7c8904e71c5ee876ecf600a314228f1",
+        "rarities": [
+          "magic",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Flasks/FourFlaskLife6": {
+        "url": "https://poe2db.tw/us/Colossal_Life_Flask",
+        "retrievedAt": "2026-12-14T07:25:16+00:00",
+        "sha256": "4759996fb3f86e3c5067f3d64cda1e91dc724c584ef49c69fbd9515acb94bf10",
+        "rarities": [
+          "normal",
+          "magic",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Flasks/FourFlaskMana6": {
+        "url": "https://poe2db.tw/us/Colossal_Mana_Flask",
+        "retrievedAt": "2026-12-14T07:25:16+00:00",
+        "sha256": "59aa1cf272a1b518301b9b4c155b1175ec843926b1a2bb63214a3c064679ebc5",
+        "rarities": [
+          "normal",
+          "magic",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman13": {
+        "url": "https://poe2db.tw/us/Condemned_Talisman",
+        "retrievedAt": "2026-12-14T07:25:16+00:00",
+        "sha256": "0656e316231facd6baccb45293a44674da2ddabff517cb9017012f871aa8a116",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap8": {
+        "url": "https://poe2db.tw/us/Conduit_Trap",
+        "retrievedAt": "2026-12-14T00:32:35+00:00",
+        "sha256": "feefbfc1099f92a65346c29048a12bc9217733d5beeac3bf31bad684a90f561f",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/BodyArmours/FourBodyStr14": {
+        "url": "https://poe2db.tw/us/Conqueror_Plate",
+        "retrievedAt": "2026-12-14T00:19:05+00:00",
+        "sha256": "e4114f103e0e4485a259516c6ea0a3ff9ddd6e7b2ad484487c574cd4c002bd92",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowUnique1": {
+        "url": "https://poe2db.tw/us/Conscripted_Instrument",
+        "retrievedAt": "2026-12-14T07:25:16+00:00",
+        "sha256": "d7f19406c215a42f9375b18018f9183d8c9889d8afd0daecb59f9631f850fd77",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace8": {
+        "url": "https://poe2db.tw/us/Construct_Hammer",
+        "retrievedAt": "2026-12-14T00:19:05+00:00",
+        "sha256": "4e8a7b38f2263956e232cd311d86a3dd8b95bae5f8ed8e9dfadc68474bf00690",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrInt12": {
+        "url": "https://poe2db.tw/us/Corvus_Mantle",
+        "retrievedAt": "2026-12-14T00:19:05+00:00",
+        "sha256": "2029226f6abe5949c16c9e96e2697abecaf50ea6dc92b6b67f0d1250153e555e",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear3Cruel": {
+        "url": "https://poe2db.tw/us/Coursing_Spear",
+        "retrievedAt": "2026-12-14T07:25:17+00:00",
+        "sha256": "c209eccbf4e27af5e0b54f9b17f3bc58d67933e3203425cd2b5a292a97224e3f",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSwordUnique1": {
+        "url": "https://poe2db.tw/us/Covetous_Blade",
+        "retrievedAt": "2026-12-14T00:32:35+00:00",
+        "sha256": "899b3790376aad1b9d50c43d0694b8ce6b9e24030d314907a8d2f1d4b10e5a91",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff4": {
+        "url": "https://poe2db.tw/us/Crackling_Quarterstaff",
+        "retrievedAt": "2026-12-14T00:19:05+00:00",
+        "sha256": "0affcf8ca53f3aa92758a58103200b6c77c1071172d84423497dfc846d071e59",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe6": {
+        "url": "https://poe2db.tw/us/Crescent_Axe",
+        "retrievedAt": "2026-12-14T07:25:17+00:00",
+        "sha256": "a05bb5678e202d29a6b693fa609e02c7b8852668a713985828a37e3e27f2bfb1",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger2": {
+        "url": "https://poe2db.tw/us/Crone_Knife",
+        "retrievedAt": "2026-12-14T00:32:35+00:00",
+        "sha256": "26b0b64ddb1fbb668cbed7e25cf9bbac029642af2835525032962100ec0108b8",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear9": {
+        "url": "https://poe2db.tw/us/Crossblade_Spear",
+        "retrievedAt": "2026-12-14T00:19:05+00:00",
+        "sha256": "5add591b0de59444d8a3916af64c3f08f6034966b274666d3a567fa36d8034fa",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw1": {
+        "url": "https://poe2db.tw/us/Crude_Claw",
+        "retrievedAt": "2026-12-14T07:25:17+00:00",
+        "sha256": "118dd3c3d343bd9c8ae9412129a49b69dd7735d5ff9035f07c271ceac170489a",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace8": {
+        "url": "https://poe2db.tw/us/Crumbling_Maul",
+        "retrievedAt": "2026-12-14T07:25:17+00:00",
+        "sha256": "b75efe28183a3c63976a4c20e9dc0d04fb3c33e7493d4d73724bcb67b6b91522",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow7": {
+        "url": "https://poe2db.tw/us/Cultist_Bow",
+        "retrievedAt": "2026-12-14T07:25:17+00:00",
+        "sha256": "b948dc2d3007a47fd4bb0936083c3307df72bdc1c4651dc464e66d7c5e9ba308",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace5": {
+        "url": "https://poe2db.tw/us/Cultist_Greathammer",
+        "retrievedAt": "2026-12-14T07:25:17+00:00",
+        "sha256": "b362b9f37694806c1e049930c3d49ca64353e32769a35c848114240e2788b39a",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow11": {
+        "url": "https://poe2db.tw/us/Cumbrous_Crossbow",
+        "retrievedAt": "2026-12-14T07:25:18+00:00",
+        "sha256": "172ca20c0a2c550e815078dfe075ce326a6bcc66fa67234801312447d4e82e15",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword9": {
+        "url": "https://poe2db.tw/us/Cutlass",
+        "retrievedAt": "2026-12-14T00:32:35+00:00",
+        "sha256": "9f1dee2f846e6f6cbab53c972dbd7fc5b82f53798e2600bcec64af6236e1fa61",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword15": {
+        "url": "https://poe2db.tw/us/Dark_Blade",
+        "retrievedAt": "2026-12-14T00:32:36+00:00",
+        "sha256": "1de5f6cb89ec67c49d6d6cc3e927ae21c268941fa21faba246eee6442a3f227a",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre9": {
+        "url": "https://poe2db.tw/us/Devotional_Sceptre",
+        "retrievedAt": "2026-12-14T07:25:18+00:00",
+        "sha256": "e036acfc0fc8a7ec2f3d2d1b8ec93bfbdb185753ce7e801deee34490712f7b98",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre7": {
+        "url": "https://poe2db.tw/us/Devouring_Sceptre",
+        "retrievedAt": "2026-12-14T07:25:18+00:00",
+        "sha256": "ddf4586f02d4f1d9402b89736b3a22c739914dcda8cf7db0ae134e69f75ca68e",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace8Cruel": {
+        "url": "https://poe2db.tw/us/Disintegrating_Maul",
+        "retrievedAt": "2026-12-14T07:25:18+00:00",
+        "sha256": "859bfbc976d1dd3ddcf78afa1493802b2341c4b903e231dc7a5158ce2a47e370",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Flasks/FourCharm4": {
+        "url": "https://poe2db.tw/us/Dousing_Charm",
+        "retrievedAt": "2026-12-14T07:25:18+00:00",
+        "sha256": "05bc2f64f3f2fec76cdeba755252d6ae13a6bf91f7282d55ab52b93096ae3507",
+        "rarities": [
+          "normal",
+          "magic",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe13": {
+        "url": "https://poe2db.tw/us/Dread_Hatchet",
+        "retrievedAt": "2026-12-14T07:25:19+00:00",
+        "sha256": "5ac6076c60ebd46800b105257e286b12df3ea23b686e8bb5342b4aabfd1662b9",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff4": {
+        "url": "https://poe2db.tw/us/Druidic_Staff",
+        "retrievedAt": "2026-12-14T07:25:19+00:00",
+        "sha256": "79e462244bc6901634c90b781714b86740f49e64eed7849df9b9736205ba8676",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow6": {
+        "url": "https://poe2db.tw/us/Dualstring_Bow",
+        "retrievedAt": "2026-12-14T07:25:19+00:00",
+        "sha256": "9bf805b74b66f12169527e74ef2b196fa97b652edc25aea78a5f325a5538556b",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe1": {
+        "url": "https://poe2db.tw/us/Dull_Hatchet",
+        "retrievedAt": "2026-12-14T07:25:19+00:00",
+        "sha256": "ad8cb77e79905e4bfb1ea3301dd5e11779f2c0e51603d595bdc568bef6ee638a",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow5": {
+        "url": "https://poe2db.tw/us/Dyad_Crossbow",
+        "retrievedAt": "2026-12-14T00:19:06+00:00",
+        "sha256": "f067519947f26b18924c3118cab14214029fd50444b643410433e2434e9b379b",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw6": {
+        "url": "https://poe2db.tw/us/Edged_Claw",
+        "retrievedAt": "2026-12-14T07:25:20+00:00",
+        "sha256": "21d9d7db2b3dc59666f51365768b9e2109678ee0b6126cb7ce270b3f81ffd07b",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe5": {
+        "url": "https://poe2db.tw/us/Elegant_Glaive",
+        "retrievedAt": "2026-12-14T07:25:19+00:00",
+        "sha256": "c3f5803b509e0f6af1991ea6d252852d39b709371f948dea047c5ea68e4611e4",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe10": {
+        "url": "https://poe2db.tw/us/Ember_Greataxe",
+        "retrievedAt": "2026-12-14T07:25:20+00:00",
+        "sha256": "2ad251abb88ea4883d43332dc21318ea79fc7790b973a7fdc05f3c5cf729beb5",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/BodyArmours/FourBodyInt15": {
+        "url": "https://poe2db.tw/us/Enlightened_Robe",
+        "retrievedAt": "2026-12-14T00:19:06+00:00",
+        "sha256": "734e8169ff37e42d3d4261f3a654a5690226f95087229f8660e887fa2d9bbb66",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/Daggers/EtherealBlade1": {
+        "url": "https://poe2db.tw/us/Ethereal_Blade",
+        "retrievedAt": "2026-12-14T00:32:37+00:00",
+        "sha256": "e07325a09dbcd4e811a932093f6097c143080e63449c0508434217c2f992ca47",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe3": {
+        "url": "https://poe2db.tw/us/Executioner_Greataxe",
+        "retrievedAt": "2026-12-14T07:25:20+00:00",
+        "sha256": "0b34be98dfe144e9a3f0d700705402d52094c533ae576a6aa65921c0b418f6dd",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe4": {
+        "url": "https://poe2db.tw/us/Extended_Cleaver",
+        "retrievedAt": "2026-12-14T07:25:20+00:00",
+        "sha256": "61f1dc9491ed0b1c71cb1b4c2cc33d6b251c58571fd5ef3a8994d2c7770a325a",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow13Endgame": {
+        "url": "https://poe2db.tw/us/Extravagant_Crossbow",
+        "retrievedAt": "2026-12-14T07:25:20+00:00",
+        "sha256": "7edfcbb122cfff7625a8ee4c0f290db8ae1e85c0eaffea5e9727941c98edee8b",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman4": {
+        "url": "https://poe2db.tw/us/Familial_Talisman",
+        "retrievedAt": "2026-12-14T07:25:20+00:00",
+        "sha256": "5514e0f9afe256d177e21ae1a04a3e37117494c1746fcb2db26923ab54e0cc7a",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman4Endgame": {
+        "url": "https://poe2db.tw/us/Fang_Talisman",
+        "retrievedAt": "2026-12-14T07:25:20+00:00",
+        "sha256": "384db89ddb3a3726057f744aca7cd71cb2deae83039222848494d84bcd0f4465",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/Boots/FourBootsDexUnique1": {
+        "url": "https://poe2db.tw/us/Featherweight_Boots",
+        "retrievedAt": "2026-12-14T07:25:21+00:00",
+        "sha256": "2172919a230c1c86b4f42ec054513ce3c028c85a9a2ef0eebf50784631419e13",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/Gloves/FourGlovesDexIntAscendancy": {
+        "url": "https://poe2db.tw/us/Fists_of_Stone",
+        "retrievedAt": "2026-12-14T07:25:21+00:00",
+        "sha256": "a9ac9156bfa9504ef4bcf24cd19fb45e0da06da6dca084a2f13fa7b94f5e674f",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace3": {
+        "url": "https://poe2db.tw/us/Forge_Maul",
+        "retrievedAt": "2026-12-14T00:19:07+00:00",
+        "sha256": "3efed80baa92913684343b64974fef1fd7d625c94130a8e6af35f43ba2705abb",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw4": {
+        "url": "https://poe2db.tw/us/Forked_Claw",
+        "retrievedAt": "2026-12-14T07:25:21+00:00",
+        "sha256": "9e577bbaaa6d9dfe6ccbeabdd78d4c4c06942ff0f07b1cca365997855ae6fbc2",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear6": {
+        "url": "https://poe2db.tw/us/Forked_Spear",
+        "retrievedAt": "2026-12-14T07:25:21+00:00",
+        "sha256": "9cedb847950783414ad12cf2b3f833086bc03e9eaab356791fb9fad6c9dd2a08",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand9": {
+        "url": "https://poe2db.tw/us/Frigid_Wand",
+        "retrievedAt": "2026-12-14T07:25:22+00:00",
+        "sha256": "838fb6d8bd1a93861538a080c18d670fdf836e5e3386fdb2b6fa23be75e82814",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe10": {
+        "url": "https://poe2db.tw/us/Fury_Cleaver",
+        "retrievedAt": "2026-12-14T07:25:22+00:00",
+        "sha256": "41082e05e5604e5004541a16cbcfb81a1d70c60ec0a2e31dfebd2365a1db5a13",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman7Cruel": {
+        "url": "https://poe2db.tw/us/Fury_Talisman",
+        "retrievedAt": "2026-12-14T07:25:22+00:00",
+        "sha256": "7583e17adb90c7ebaa1a33ed85524d57cf5d636171c0178fb3154b1771e12a92",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Flasks/FourFlaskLife7": {
+        "url": "https://poe2db.tw/us/Gargantuan_Life_Flask",
+        "retrievedAt": "2026-12-14T07:25:22+00:00",
+        "sha256": "ef0d0a0fc1eff5c438060f6650b414105082cefa5d5aec5e850e9258b30951b9",
+        "rarities": [
+          "normal",
+          "magic",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Flasks/FourFlaskMana7": {
+        "url": "https://poe2db.tw/us/Gargantuan_Mana_Flask",
+        "retrievedAt": "2026-12-14T07:25:22+00:00",
+        "sha256": "9de819dd3b92e1a6f9e80b4dfc4a75e9901289f4291dba16209b58b110400f8e",
+        "rarities": [
+          "normal",
+          "magic",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrDexIntBase": {
+        "url": "https://poe2db.tw/us/Garment",
+        "retrievedAt": "2026-12-14T07:25:23+00:00",
+        "sha256": "7abcea4ae2b2e0f26b7f2da2c0bf669e07320aa0678e7ffd3cfd44ca59af093f",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff2": {
+        "url": "https://poe2db.tw/us/Gelid_Staff",
+        "retrievedAt": "2026-12-14T07:25:23+00:00",
+        "sha256": "002f865624f468c41e48a64d9b0a482bdff72b0070f4d11afc09911c804314fc",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Flasks/FourFlaskLife5": {
+        "url": "https://poe2db.tw/us/Giant_Life_Flask",
+        "retrievedAt": "2026-12-14T07:25:23+00:00",
+        "sha256": "18c929702cb60662a50fd0595678b3cc0c3342c3162dd3e7cef12eca0d82168c",
+        "rarities": [
+          "normal",
+          "magic",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Flasks/FourFlaskMana5": {
+        "url": "https://poe2db.tw/us/Giant_Mana_Flask",
+        "retrievedAt": "2026-12-14T07:25:23+00:00",
+        "sha256": "64dea61b0bf38896548ec4585d336f44857d0bf0a3859aed3f3915bcfa34e19e",
+        "rarities": [
+          "normal",
+          "magic",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/Shields/FourShieldStrUnique1": {
+        "url": "https://poe2db.tw/us/Glacial_Fortress",
+        "retrievedAt": "2026-12-14T07:25:28+00:00",
+        "sha256": "0e79fe70032081776ad2aa2b34cb9124ce5810d3f7f1dee43ffc42710166d2d9",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/items/Weapons/OneHandWeapons/OneHandSwords/OneHandSwordDemigods1": {
+        "url": "https://poe2db.tw/us/Golden_Blade",
+        "retrievedAt": "2026-12-14T00:32:37+00:00",
+        "sha256": "410d4332d946fb6191a0c35800b5775f71b240139094b413a677f443e6760314",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSwordDemigod": {
+        "url": "https://poe2db.tw/us/Golden_Blade",
+        "retrievedAt": "2026-12-14T00:32:37+00:00",
+        "sha256": "410d4332d946fb6191a0c35800b5775f71b240139094b413a677f443e6760314",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/Gloves/GlovesDemigods1": {
+        "url": "https://poe2db.tw/us/Golden_Bracers",
+        "retrievedAt": "2026-12-14T07:25:24+00:00",
+        "sha256": "f43b9c8d85435cba836967a3f32f8f07992b4dce78195d8e4b870aea94b9600b",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/Gloves/FourGlovesDemigod": {
+        "url": "https://poe2db.tw/us/Golden_Bracers",
+        "retrievedAt": "2026-12-14T07:25:24+00:00",
+        "sha256": "f43b9c8d85435cba836967a3f32f8f07992b4dce78195d8e4b870aea94b9600b",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/Boots/BootsDemigods1": {
+        "url": "https://poe2db.tw/us/Golden_Caligae",
+        "retrievedAt": "2026-12-14T07:25:24+00:00",
+        "sha256": "9f0391afef6a6272356f435737547b40cc3ad14a889bc9242eaefa067c2526a9",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Flasks/FourCharm12": {
+        "url": "https://poe2db.tw/us/Golden_Charm",
+        "retrievedAt": "2026-12-14T07:25:24+00:00",
+        "sha256": "22665f8396368a6a1a691a7a06433713e5e9914f5b159802b45ebc06eabb72b2",
+        "rarities": [
+          "normal",
+          "magic",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/Shields/ShieldDemigods": {
+        "url": "https://poe2db.tw/us/Golden_Flame",
+        "retrievedAt": "2026-12-14T07:25:24+00:00",
+        "sha256": "23f63d285637e7ec8fb23aa9b2cb1aa95c3e18b547005e7a320faa7002940116",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/Boots/FourBootsDemigod": {
+        "url": "https://poe2db.tw/us/Golden_Greaves",
+        "retrievedAt": "2026-12-14T07:25:24+00:00",
+        "sha256": "d2842d7ddd8d5a554435965751a3cfcd99137d2f52a85dbf8090eb41f6ef07c9",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Rings/RingDemigods1": {
+        "url": "https://poe2db.tw/us/Golden_Hoop",
+        "retrievedAt": "2026-12-14T07:25:25+00:00",
+        "sha256": "6090dfb0114cae5d7d3e4b98432f352fec2dc53241cfd3b17ceca8f7485ae4d9",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/BodyArmours/BodyDemigods1": {
+        "url": "https://poe2db.tw/us/Golden_Mantle",
+        "retrievedAt": "2026-12-14T07:25:25+00:00",
+        "sha256": "005bc38f40e64540f0d9825fc93dff1b936187ef74ba2b46cc484e9c0a215bd2",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Belts/BeltDemigods1": {
+        "url": "https://poe2db.tw/us/Golden_Obi",
+        "retrievedAt": "2026-12-14T07:25:25+00:00",
+        "sha256": "d3e5f1f4012b67b4b564254fa3232963421669462b807d1bb61cba756fd9fea9",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/BodyArmours/FourBodyDemigod": {
+        "url": "https://poe2db.tw/us/Golden_Plate",
+        "retrievedAt": "2026-12-14T07:25:25+00:00",
+        "sha256": "69cf0039f9865c62f02a051c8e728f0e69ffc88f469f118c0a8dffbc15570121",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/Shields/FourShieldDemigod": {
+        "url": "https://poe2db.tw/us/Golden_Shield",
+        "retrievedAt": "2026-12-14T07:25:26+00:00",
+        "sha256": "3f643dac78b17e4722623a6037e4e29e5e687aa185c758c0401c904cc2770cf4",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/Helmets/HelmetDemigods1": {
+        "url": "https://poe2db.tw/us/Golden_Visage",
+        "retrievedAt": "2026-12-14T07:25:26+00:00",
+        "sha256": "710d1f8c7772ca3eac84a80bf5ffb1fad79f2ba8e50e14d72ee56161dd22bf63",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/Helmets/FourHelmetDemigod": {
+        "url": "https://poe2db.tw/us/Golden_Visage",
+        "retrievedAt": "2026-12-14T07:25:26+00:00",
+        "sha256": "710d1f8c7772ca3eac84a80bf5ffb1fad79f2ba8e50e14d72ee56161dd22bf63",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/Helmets/HelmetWreath1": {
+        "url": "https://poe2db.tw/us/Golden_Wreath",
+        "retrievedAt": "2026-12-14T07:25:26+00:00",
+        "sha256": "25e40dd9d6646d0c570a4ae264030e1e197ac91558bf432bc932dcf931d20b5c",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/Boots/FourBootsStrDexInt1": {
+        "url": "https://poe2db.tw/us/Grand_Cuisses",
+        "retrievedAt": "2026-12-14T07:25:26+00:00",
+        "sha256": "8416d56fac30746313773f7b2495f502919f38e07bd892841ae2e5c43b99a104",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Flasks/FourFlaskLife4": {
+        "url": "https://poe2db.tw/us/Grand_Life_Flask",
+        "retrievedAt": "2026-12-14T07:25:26+00:00",
+        "sha256": "0b7a71a2631c6312268326743e74ff2bc2be0a19903c839535f3dd58b14a71b5",
+        "rarities": [
+          "normal",
+          "magic",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Flasks/FourFlaskMana4": {
+        "url": "https://poe2db.tw/us/Grand_Mana_Flask",
+        "retrievedAt": "2026-12-14T07:25:27+00:00",
+        "sha256": "a7017fb56839bd1a096fc7b0cdc0e6831bccd5ec43ddc1db0ee0f0a0fb639b3d",
+        "rarities": [
+          "normal",
+          "magic",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/Gloves/FourGlovesStrDexInt1": {
+        "url": "https://poe2db.tw/us/Grand_Manchettes",
+        "retrievedAt": "2026-12-14T07:25:27+00:00",
+        "sha256": "b24f75bb052e91ef078851c2516eb7c989952be6c4c5b82b018e00715cf39062",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrDexInt1": {
+        "url": "https://poe2db.tw/us/Grand_Regalia",
+        "retrievedAt": "2026-12-14T07:25:27+00:00",
+        "sha256": "bf7e21b4d2097791e2438e79ec26ccce701a248d345b2dc6c17f99a592c2d22b",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/Helmets/FourHelmetStrDexInt1": {
+        "url": "https://poe2db.tw/us/Grand_Visage",
+        "retrievedAt": "2026-12-14T07:25:27+00:00",
+        "sha256": "78a7188003d45ab80c9db902b6ceea1fe5730134a7c056a80936c91b47c7d2b5",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrDexInt3": {
+        "url": "https://poe2db.tw/us/Grasping_Mail",
+        "retrievedAt": "2026-12-14T07:25:28+00:00",
+        "sha256": "6800346048d5cd5d9b7f4813401e3f6588077919df27459d38c04d324a0de968",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail12": {
+        "url": "https://poe2db.tw/us/Great_Flail",
+        "retrievedAt": "2026-12-14T07:25:28+00:00",
+        "sha256": "fbd36428ac9c29b3fb7960710c2b16a62fa412ef17709dc5fd644bc08b7554cd",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Flasks/FourFlaskLife3": {
+        "url": "https://poe2db.tw/us/Greater_Life_Flask",
+        "retrievedAt": "2026-12-14T07:25:28+00:00",
+        "sha256": "ad7384f1043f2d0ccb813c8f00d7b68d979efe6d6789fd80f66923fd389c77dc",
+        "rarities": [
+          "normal",
+          "magic",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Flasks/FourFlaskMana3": {
+        "url": "https://poe2db.tw/us/Greater_Mana_Flask",
+        "retrievedAt": "2026-12-14T07:25:29+00:00",
+        "sha256": "a27dd3fdb7ac73916a0921d4ba5ee82eafdf7d441b2d653d554789a3d499d3ba",
+        "rarities": [
+          "normal",
+          "magic",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Flasks/FourCharm5": {
+        "url": "https://poe2db.tw/us/Grounding_Charm",
+        "retrievedAt": "2026-12-14T07:25:30+00:00",
+        "sha256": "29d2da43ccbf4b230cbba1f7c006b59e4caf647bbca55ce1cdf8e71c703c64b8",
+        "rarities": [
+          "normal",
+          "magic",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail9": {
+        "url": "https://poe2db.tw/us/Guarded_Flail",
+        "retrievedAt": "2026-12-14T07:25:30+00:00",
+        "sha256": "84e1ecadf5673bf84450892f847f60bcebb4dfa7a4515a43568f2ecedfac7888",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff8Cruel": {
+        "url": "https://poe2db.tw/us/Guardian_Quarterstaff",
+        "retrievedAt": "2026-12-14T00:19:07+00:00",
+        "sha256": "a8ed58ca3c275b5dba725c5364f99bda50b331607d93975c75962a1d88b217cb",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear9Endgame": {
+        "url": "https://poe2db.tw/us/Guardian_Spear",
+        "retrievedAt": "2026-12-14T07:25:30+00:00",
+        "sha256": "0fd72487afcb0326f1e02ce2f875d773f6934b57984c06f3111d7591f38fa81b",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear1": {
+        "url": "https://poe2db.tw/us/Hardwood_Spear",
+        "retrievedAt": "2026-12-14T07:25:30+00:00",
+        "sha256": "13fed5110e19c3d13b93568828d7562b1e42169eb2baa58c45dd2390cc727dd6",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBowUnique1": {
+        "url": "https://poe2db.tw/us/Heartwood_Shortbow",
+        "retrievedAt": "2026-12-14T07:25:30+00:00",
+        "sha256": "2bb8b3baa234732a6b6bafb2da86e5f483c27c0b475bdabc8dc6694669dc8003",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap10Endgame": {
+        "url": "https://poe2db.tw/us/Heavy_Trap",
+        "retrievedAt": "2026-12-14T00:32:38+00:00",
+        "sha256": "324aeb6bd99e1a3c439c98753fea6df401679e6a1dec9f287df3d5a7e35818df",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff9": {
+        "url": "https://poe2db.tw/us/Hefty_Quarterstaff",
+        "retrievedAt": "2026-12-14T00:19:07+00:00",
+        "sha256": "ea5ec19f91fc4047aab2baf36efdd1730ae2993d47bac9e83f62e7a99dcb3cdd",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear13": {
+        "url": "https://poe2db.tw/us/Helix_Spear",
+        "retrievedAt": "2026-12-14T00:19:07+00:00",
+        "sha256": "be290e9e03d2db107d974b683d23feea0bdf1e58817e6c5878ce4c1ec2af97ad",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrDex11": {
+        "url": "https://poe2db.tw/us/Heroic_Armour",
+        "retrievedAt": "2026-12-14T00:19:08+00:00",
+        "sha256": "418d3476f4ab9a314cd1f90e020b29ac6c87dbc06b46bf575a32d56410aa9b62",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger2Endgame": {
+        "url": "https://poe2db.tw/us/Hexed_Blade",
+        "retrievedAt": "2026-12-14T00:32:38+00:00",
+        "sha256": "13e10482317b04e5764d93bbd3d4022848bd9321d34bd856972026b95dcb21d8",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail3": {
+        "url": "https://poe2db.tw/us/Holy_Flail",
+        "retrievedAt": "2026-12-14T07:25:30+00:00",
+        "sha256": "9322fb3bfb8d6e43f2b3e819ca4a94c6013ef2c8de65d0f679ace26855b78c92",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe2": {
+        "url": "https://poe2db.tw/us/Hook_Axe",
+        "retrievedAt": "2026-12-14T07:25:31+00:00",
+        "sha256": "b8af8e3bb8ac80fd3097424317a3166cbd54b29dca50fc5fe21e29a2deeea9e3",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw8": {
+        "url": "https://poe2db.tw/us/Hooked_Claw",
+        "retrievedAt": "2026-12-14T07:25:31+00:00",
+        "sha256": "8131719c3cd62d234a496c2708adfc6f7736a447b6a6d348ca6ed023fadc75fd",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman6Cruel": {
+        "url": "https://poe2db.tw/us/Howling_Talisman",
+        "retrievedAt": "2026-12-14T07:25:31+00:00",
+        "sha256": "66b3a02de274ec5b267210422e31d387aeacf9ec1790e4dbfb43b75c3ad55fae",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword3Endgame": {
+        "url": "https://poe2db.tw/us/Hungering_Longsword",
+        "retrievedAt": "2026-12-14T00:32:39+00:00",
+        "sha256": "ad29e3a5582a0a807705d2ce650b98eb07eb927dad39507cf6b2ce83d8a215cb",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear3": {
+        "url": "https://poe2db.tw/us/Hunting_Spear",
+        "retrievedAt": "2026-12-14T07:25:31+00:00",
+        "sha256": "57428aba34fae86fc6818d6a98cac237c0a1f245035db07e89586de7e8366a88",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail10": {
+        "url": "https://poe2db.tw/us/Icicle_Flail",
+        "retrievedAt": "2026-12-14T07:25:31+00:00",
+        "sha256": "802d51a67cf0c14e7ab52525cd16bffebf1f7cdd5ab98a2726c91efa0a482fb1",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff9": {
+        "url": "https://poe2db.tw/us/Icicle_Staff",
+        "retrievedAt": "2026-12-14T07:25:32+00:00",
+        "sha256": "a314171342ed07898730a44b6fd580381e105a2a033a12dd8ff5fa5f875e6b13",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Relics/SanctumRelic4x1": {
+        "url": "https://poe2db.tw/us/Incense_Relic",
+        "retrievedAt": "2026-12-14T07:25:32+00:00",
+        "sha256": "e2bf1053721502660360e3f994f7a10ea568df2949eb65b89914636a752b9c57",
+        "rarities": [
+          "magic",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow9Endgame": {
+        "url": "https://poe2db.tw/us/Infernal_Crossbow",
+        "retrievedAt": "2026-12-14T07:25:32+00:00",
+        "sha256": "051c8052477019bfa8735ba6332fde3bb6b16dcf1fcc3edb8a0e8bc7dd01e5c2",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow6Endgame": {
+        "url": "https://poe2db.tw/us/Intricate_Crossbow",
+        "retrievedAt": "2026-12-14T07:25:32+00:00",
+        "sha256": "d962bcd8c2d3b6acf267b286eea33d341968d2f41b0e144c7e0d845df3702624",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail4": {
+        "url": "https://poe2db.tw/us/Iron_Flail",
+        "retrievedAt": "2026-12-14T07:25:33+00:00",
+        "sha256": "a425d10f370769245b10570350b4ada10d14729c7c0dd8464c2a47e413eaf274",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear2": {
+        "url": "https://poe2db.tw/us/Ironhead_Spear",
+        "retrievedAt": "2026-12-14T07:25:33+00:00",
+        "sha256": "8da16c44273caed9e9e575edfcb48f6640686ed3a15ac6c47db0a9422992bd77",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace2Endgame": {
+        "url": "https://poe2db.tw/us/Ironwood_Greathammer",
+        "retrievedAt": "2026-12-14T00:19:08+00:00",
+        "sha256": "e7f5d43d884dfb160aa13819f5ad042e7d98d4b1c85888d2c4d0d58a2ae7ffcf",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace10": {
+        "url": "https://poe2db.tw/us/Jade_Club",
+        "retrievedAt": "2026-12-14T00:19:08+00:00",
+        "sha256": "6dc627c24e9ef6eff268517c28ab8c71a224cd2c4713771ebcc1c6ff7e2b72ca",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe8": {
+        "url": "https://poe2db.tw/us/Jagged_Greataxe",
+        "retrievedAt": "2026-12-14T07:25:33+00:00",
+        "sha256": "16d9ebf28fd972d53d3dc530b75a49c35a2492e10f8bfffd6c9fb6f2aae038fe",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear7Cruel": {
+        "url": "https://poe2db.tw/us/Jagged_Spear",
+        "retrievedAt": "2026-12-14T07:25:33+00:00",
+        "sha256": "84d74805c2e089840009dff6720d8ed5498d83de4f0811041c2fd295aacdd5ce",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace14": {
+        "url": "https://poe2db.tw/us/Kalguuran_Forgehammer",
+        "retrievedAt": "2026-12-14T07:25:33+00:00",
+        "sha256": "ef81f287b4531e776e4a1933bea2f46293ee73f12f54af4d95b4e87ad5027600",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword10Endgame": {
+        "url": "https://poe2db.tw/us/Kalguuran_Shortsword",
+        "retrievedAt": "2026-12-14T00:32:39+00:00",
+        "sha256": "e95111cabd0345a256fb883c34e0850b3466a5e8f53d87d56b8adca6c272f292",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap10": {
+        "url": "https://poe2db.tw/us/Lead_Trap",
+        "retrievedAt": "2026-12-14T00:32:40+00:00",
+        "sha256": "bd6d8b202ff6bd025fa335dbe43b768e6de28d7eeaceab23a8032fdf107e484c",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Flasks/FourFlaskLife1": {
+        "url": "https://poe2db.tw/us/Lesser_Life_Flask",
+        "retrievedAt": "2026-12-14T07:25:36+00:00",
+        "sha256": "df5b0e568fc2dc13c2e72a5f36eecb054d10678992693561009cdeb094a83dbd",
+        "rarities": [
+          "normal",
+          "magic",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Flasks/FourFlaskMana1": {
+        "url": "https://poe2db.tw/us/Lesser_Mana_Flask",
+        "retrievedAt": "2026-12-14T07:25:36+00:00",
+        "sha256": "a13c851ed064338c94ab0862b68736a17a893d4e544c60b5e5a1b31200885b57",
+        "rarities": [
+          "normal",
+          "magic",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe2": {
+        "url": "https://poe2db.tw/us/Light_Halberd",
+        "retrievedAt": "2026-12-14T07:25:36+00:00",
+        "sha256": "90d8808bb5c06a98ba879907439a3ea9d053d3e75212e3973584d34580fc3fcb",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Belts/FourBeltUnique1": {
+        "url": "https://poe2db.tw/us/Loaded_Belt",
+        "retrievedAt": "2026-12-14T07:25:37+00:00",
+        "sha256": "7484843c487628cd2122f8e544aea00eeba43ab02896cdbd0f6f01f80e9328bd",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff2": {
+        "url": "https://poe2db.tw/us/Long_Quarterstaff",
+        "retrievedAt": "2026-12-14T00:19:08+00:00",
+        "sha256": "8d8eab4ccf53c2b3b9e35ba42e64a4c2ffe6e0b16e8537fa95ecfb9022e8dd65",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre3": {
+        "url": "https://poe2db.tw/us/Lupine_Sceptre",
+        "retrievedAt": "2026-12-14T07:25:37+00:00",
+        "sha256": "2259c0035c18f3c0fd804e144efb2e9c9a77af9a1fa013380d5f4bf6fc29277b",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrDexUnique1": {
+        "url": "https://poe2db.tw/us/Maji_Platemail",
+        "retrievedAt": "2026-12-14T07:25:38+00:00",
+        "sha256": "5e205f17ad2a048e62142a3681b9769b0b315bc07e95cde1cdd9cd48996d9907",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear8Cruel": {
+        "url": "https://poe2db.tw/us/Massive_Spear",
+        "retrievedAt": "2026-12-14T07:25:37+00:00",
+        "sha256": "07ce46d842be3a9b440e665240d2a3db6e7fafaa4c44f49860152c6f02d2b57e",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap11": {
+        "url": "https://poe2db.tw/us/Medallion_Trap",
+        "retrievedAt": "2026-12-14T00:32:41+00:00",
+        "sha256": "3f5e4576f3b1286f9abe2b487b70f13c9486274ca70f006e40a96c24868879e9",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Flasks/FourFlaskLife2": {
+        "url": "https://poe2db.tw/us/Medium_Life_Flask",
+        "retrievedAt": "2026-12-14T07:25:38+00:00",
+        "sha256": "65167ce0396d62b7803568d7abb08ea3ecf2a6e0c677f5a2d3c3036f7465a8e2",
+        "rarities": [
+          "normal",
+          "magic",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Flasks/FourFlaskMana2": {
+        "url": "https://poe2db.tw/us/Medium_Mana_Flask",
+        "retrievedAt": "2026-12-14T07:25:38+00:00",
+        "sha256": "a6c5d49544388617d2815c2530c0b80a446bf19ee63dfe96121cf9b38a79bf90",
+        "rarities": [
+          "normal",
+          "magic",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword9Endgame": {
+        "url": "https://poe2db.tw/us/Messer",
+        "retrievedAt": "2026-12-14T00:32:41+00:00",
+        "sha256": "bef402bb1338e5269b1939d216374f4f60203329175ba5c2406be88c0c1a12c8",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace2Endgame": {
+        "url": "https://poe2db.tw/us/Molten_Hammer",
+        "retrievedAt": "2026-12-14T00:19:08+00:00",
+        "sha256": "1969ddd68ca8b2c2906973deff301c6b60787938244937546a3f200294b64c83",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword5Endgame": {
+        "url": "https://poe2db.tw/us/Molten_Shortsword",
+        "retrievedAt": "2026-12-14T00:32:42+00:00",
+        "sha256": "ad35cfdcc587a1d1abd1f05011788bfcb4f7c7a53db3bd562575f5678777fff9",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword17": {
+        "url": "https://poe2db.tw/us/Montante",
+        "retrievedAt": "2026-12-14T00:32:42+00:00",
+        "sha256": "5aa0e0e5f4c304fa660ac737bb615d7a3751db0c445d7053d5f2ba63fb816d46",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe12": {
+        "url": "https://poe2db.tw/us/Monument_Greataxe",
+        "retrievedAt": "2026-12-14T07:25:39+00:00",
+        "sha256": "d0a972ec85a52917f708431aad5f325591d0cf9b74d963d49be5178c6c1c2b08",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword3Endgame": {
+        "url": "https://poe2db.tw/us/Mortuary_Sword",
+        "retrievedAt": "2026-12-14T00:32:42+00:00",
+        "sha256": "09e4d491fe6bd3dce5f1e034ad42625deededae519199ce702b20d253704af0a",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace2": {
+        "url": "https://poe2db.tw/us/Oak_Greathammer",
+        "retrievedAt": "2026-12-14T00:19:08+00:00",
+        "sha256": "04df0003c30387b01ff3263911da4f058b1c5c72a43c3201b4a32eb3c8213fff",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre5": {
+        "url": "https://poe2db.tw/us/Ochre_Sceptre",
+        "retrievedAt": "2026-12-14T07:25:39+00:00",
+        "sha256": "42d618c9c53073df304c325c0083a76af8444b3e529eba4600e9e00125b4789d",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear2Endgame": {
+        "url": "https://poe2db.tw/us/Orichalcum_Spear",
+        "retrievedAt": "2026-12-14T07:25:39+00:00",
+        "sha256": "4c6ced6e98b4a5f2fae166c0800a902b423442d79d6916f869c0a38214c161b3",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/Shields/FourShieldDex11": {
+        "url": "https://poe2db.tw/us/Ornate_Buckler",
+        "retrievedAt": "2026-12-14T07:25:40+00:00",
+        "sha256": "451b69960b6db30bc43568310d7c1d7cd20d1f48eee60b13dd8445e32b3950b4",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/Shields/FourShieldDex3Endgame": {
+        "url": "https://poe2db.tw/us/Ornate_Buckler",
+        "retrievedAt": "2026-12-14T07:25:40+00:00",
+        "sha256": "451b69960b6db30bc43568310d7c1d7cd20d1f48eee60b13dd8445e32b3950b4",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword12Endgame": {
+        "url": "https://poe2db.tw/us/Ornate_Longsword",
+        "retrievedAt": "2026-12-14T00:32:43+00:00",
+        "sha256": "b99f481318485d9577b22426f79d1a5a579db37f85bce6c2765d7b8481c4b619",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/BodyArmours/FourBodyStr6Endgame": {
+        "url": "https://poe2db.tw/us/Ornate_Plate",
+        "retrievedAt": "2026-12-14T07:25:39+00:00",
+        "sha256": "2e1a00e0fd3d11182133b3239606d0700a2f83bcde2b571d73e9269946fa6422",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrIntUnique1": {
+        "url": "https://poe2db.tw/us/Ornate_Ringmail",
+        "retrievedAt": "2026-12-14T07:25:40+00:00",
+        "sha256": "d9739a2a4d68b7aed63494c5ac5e6eb9c347c6c550aaa4aa3d429a208d8d2216",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff11": {
+        "url": "https://poe2db.tw/us/Paralysing_Staff",
+        "retrievedAt": "2026-12-14T00:19:09+00:00",
+        "sha256": "8314ec05a3cb2121c1f31d95ec3964c206aa3db7a6d485509eec74ab7b8bfe02",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw2": {
+        "url": "https://poe2db.tw/us/Pict_Claw",
+        "retrievedAt": "2026-12-14T07:25:41+00:00",
+        "sha256": "b88f68a9c283ed199cb4fcc3d6f4ef44dccc2d0b8556f90a508b39e73d47bbb2",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw12": {
+        "url": "https://poe2db.tw/us/Piercing_Claw",
+        "retrievedAt": "2026-12-14T07:25:42+00:00",
+        "sha256": "6efb1fdefd4bffed6dc6937db65828fd6f6b1a5a6873acf436db53f3e035d1c6",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow10": {
+        "url": "https://poe2db.tw/us/Piercing_Crossbow",
+        "retrievedAt": "2026-12-14T00:19:09+00:00",
+        "sha256": "a6bb99faacf5f06fde4bb902add94995bdb516efd9013b2c661d90b3d8a940bf",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff11Endgame": {
+        "url": "https://poe2db.tw/us/Pious_Quarterstaff",
+        "retrievedAt": "2026-12-14T07:25:41+00:00",
+        "sha256": "1961f0faff3a8e4a9332767e96efdbcf5da72888990a206f666d8c96e983717b",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw5": {
+        "url": "https://poe2db.tw/us/Plated_Claw",
+        "retrievedAt": "2026-12-14T07:25:41+00:00",
+        "sha256": "71cd32a237d71cd3697b06ea52df53a03f21eb4f24322ce2e2556e15641a10c4",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/BodyArmours/FourBodyDexIntUnique1": {
+        "url": "https://poe2db.tw/us/Primal_Markings",
+        "retrievedAt": "2026-12-14T07:25:42+00:00",
+        "sha256": "01609de19dd9c57ea2f6493a0334dbd819255fdc3d66ccb9d1c331e4285966ea",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman6": {
+        "url": "https://poe2db.tw/us/Primal_Talisman",
+        "retrievedAt": "2026-12-14T07:25:42+00:00",
+        "sha256": "11a08965c8f8950decc76f4ed62d0475ae682be15f8ea65ae3e6c4b53b3c3183",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSwordUnique3": {
+        "url": "https://poe2db.tw/us/Primordial_Blade",
+        "retrievedAt": "2026-12-14T00:32:44+00:00",
+        "sha256": "d70b920246629d7e061d5ab59987e06c07bdcbd2962e1da740196a932eb13d86",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe12": {
+        "url": "https://poe2db.tw/us/Profane_Cleaver",
+        "retrievedAt": "2026-12-14T07:25:42+00:00",
+        "sha256": "3db8ddb4766932170eb2c2ff100b7d14f38b6da2e08905609d1b9f65a20ae51f",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear6Endgame": {
+        "url": "https://poe2db.tw/us/Pronged_Spear",
+        "retrievedAt": "2026-12-14T07:25:43+00:00",
+        "sha256": "48bac6cc22e0002574235309d0bee07ea4254bdc1d3b96d0a6a2d417cedd2ae9",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/AssassinCoins/AssassinCoin1": {
+        "url": "https://poe2db.tw/us/Prosperos_Coin",
+        "retrievedAt": "2026-12-14T07:25:43+00:00",
+        "sha256": "8cc3461e61aac5d720cdc9dfd5f2905395a1efb6b8f87b0d3723fdea63ee2aa4",
+        "rarities": [
+          "magic"
+        ]
+      },
+      "Metadata/Items/AssassinCoins/AssassinCoin2": {
+        "url": "https://poe2db.tw/us/Prosperos_Coin",
+        "retrievedAt": "2026-12-14T07:25:43+00:00",
+        "sha256": "8cc3461e61aac5d720cdc9dfd5f2905395a1efb6b8f87b0d3723fdea63ee2aa4",
+        "rarities": [
+          "magic"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow3Cruel": {
+        "url": "https://poe2db.tw/us/Protector_Bow",
+        "retrievedAt": "2026-12-14T07:25:43+00:00",
+        "sha256": "85e0d0521edcb745e5a64c66de634a69c219868f6e8261e80b2f45b020130792",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff5": {
+        "url": "https://poe2db.tw/us/Pyrophyte_Staff",
+        "retrievedAt": "2026-12-14T07:25:43+00:00",
+        "sha256": "be53d2147de6606ce44b99ebfd11200e5e5602f97cb9f91b7cc853dd16d263ee",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman7": {
+        "url": "https://poe2db.tw/us/Rabid_Talisman",
+        "retrievedAt": "2026-12-14T07:25:43+00:00",
+        "sha256": "e9a6fb572b96a6463aa156fe2d7a69ee64b81c72855b7b86bb37061fe7cde8e7",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw9": {
+        "url": "https://poe2db.tw/us/Razorglass_Claw",
+        "retrievedAt": "2026-12-14T07:25:43+00:00",
+        "sha256": "10c1093d8cc776a0873ad666cf675e3bf65610433dffffde6ef6b147fe6a0270",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff2Cruel": {
+        "url": "https://poe2db.tw/us/Reaching_Quarterstaff",
+        "retrievedAt": "2026-12-14T07:25:43+00:00",
+        "sha256": "ff8fd8145dd8b09f984b13b01ac4a44cbb1dc274f12ec39a6d2b2d85e47e10c8",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff8": {
+        "url": "https://poe2db.tw/us/Reaping_Staff",
+        "retrievedAt": "2026-12-14T07:25:43+00:00",
+        "sha256": "110f861b845f47f4354f703a89dd462095c1caf0c1e807412143689025626e4d",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe9": {
+        "url": "https://poe2db.tw/us/Reaver_Glaive",
+        "retrievedAt": "2026-12-14T07:25:44+00:00",
+        "sha256": "dde54d890c382fe1d1a89db36173d71820782487761de15313a45d76be7b123b",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe7": {
+        "url": "https://poe2db.tw/us/Rending_Halberd",
+        "retrievedAt": "2026-12-14T07:25:44+00:00",
+        "sha256": "5196aa8a83121d9092ca2d8feac9712f26f78114de87efa239a19afb16899b8d",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrInt11": {
+        "url": "https://poe2db.tw/us/Revered_Vestments",
+        "retrievedAt": "2026-12-14T00:19:09+00:00",
+        "sha256": "855c184e8097d355ee91a782caf28effa5ddabbe931c262dfa6ff0eacb9b11e2",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Rings/FourRingBase": {
+        "url": "https://poe2db.tw/us/Ring",
+        "retrievedAt": "2026-12-14T07:25:44+00:00",
+        "sha256": "8be8062f304d6c6eb22397a75dbcb8aa3f17c82258b4234d9cb4494c0282073b",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail8": {
+        "url": "https://poe2db.tw/us/Ring_Flail",
+        "retrievedAt": "2026-12-14T07:25:44+00:00",
+        "sha256": "abb927239088b290a521ee418155b39258926a5d112a2c392d0ac3f3dd918f97",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff10": {
+        "url": "https://poe2db.tw/us/Roaring_Staff",
+        "retrievedAt": "2026-12-14T07:25:44+00:00",
+        "sha256": "266b958a590c6cd849da847db9c8a251730492e578d5d56c2456d274931d43e7",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman11": {
+        "url": "https://poe2db.tw/us/Roaring_Talisman",
+        "retrievedAt": "2026-12-14T07:25:44+00:00",
+        "sha256": "4b03f6db6558a4f7021fd10ac8c9d7df3287db23a218e1f75173a9deb3f982a8",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique5": {
+        "url": "https://poe2db.tw/us/Rotwood_Oar",
+        "retrievedAt": "2026-12-14T07:25:45+00:00",
+        "sha256": "a69bd8a0e36804cf234d2cdf9029323a8176403789b7d8090a2822f1509df717",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Flasks/FourCharm8": {
+        "url": "https://poe2db.tw/us/Ruby_Charm",
+        "retrievedAt": "2026-12-14T07:25:45+00:00",
+        "sha256": "94fc87e98a67afc8517769b3744ee6eee20164bcb45be17d3158ad38543ed2b2",
+        "rarities": [
+          "normal",
+          "magic",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrDexInt3Verisium9": {
+        "url": "https://poe2db.tw/us/Runefathers_Grasping_Mail",
+        "retrievedAt": "2026-12-14T07:25:45+00:00",
+        "sha256": "f508dbf8dab38012e0f442203b0eadf658964bdddaa19c9a9e908d91240a8dfe",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique2": {
+        "url": "https://poe2db.tw/us/Runic_Fork",
+        "retrievedAt": "2026-12-14T07:25:45+00:00",
+        "sha256": "be696a08b0420724cbf9197b5fca68451c78154b4b30dff69687275a0be89932",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword10": {
+        "url": "https://poe2db.tw/us/Runic_Shortsword",
+        "retrievedAt": "2026-12-14T00:32:45+00:00",
+        "sha256": "6a0c0377c58a4091be100e767437bd4b4b520a7479e0ec9e1f0b6132ebd598dc",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe8": {
+        "url": "https://poe2db.tw/us/Sacrificial_Axe",
+        "retrievedAt": "2026-12-14T07:25:45+00:00",
+        "sha256": "e29f52b3752167a06402a3f9fcd93e4d7552bee2eddc9248df8bfbce0541c633",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrDexInt2": {
+        "url": "https://poe2db.tw/us/Sacrificial_Regalia",
+        "retrievedAt": "2026-12-14T07:25:46+00:00",
+        "sha256": "7aad2c46d59347692f6ff344bc5e25da14d9afd2a54f41b4c13ccb2e9d26b995",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword3": {
+        "url": "https://poe2db.tw/us/Sanctuary_Sword",
+        "retrievedAt": "2026-12-14T00:32:45+00:00",
+        "sha256": "6ef7a259bd7dd0b9ecddab4012d91f36a9fcd7041f176dad7e6bf5bfe4ffcabc",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Flasks/FourCharm9": {
+        "url": "https://poe2db.tw/us/Sapphire_Charm",
+        "retrievedAt": "2026-12-14T07:25:46+00:00",
+        "sha256": "ac1165a3b17d0b866b4ed1b43f40cd04e6d29579d5e32ca8de1f6e4bff698abf",
+        "rarities": [
+          "normal",
+          "magic",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe6": {
+        "url": "https://poe2db.tw/us/Savage_Greataxe",
+        "retrievedAt": "2026-12-14T07:25:46+00:00",
+        "sha256": "b386d5a5aa246147c16cf1c7121c1c4c54c9ee2c10db0782c439d2c63db3ef28",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Amulets/FourAmuletUnique2": {
+        "url": "https://poe2db.tw/us/Scarlet_Pendant",
+        "retrievedAt": "2026-12-14T07:25:46+00:00",
+        "sha256": "b8ce8b6b848a04369362c2f40eefb4ae93eba3d45f390729946960c3eec3b357",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear10": {
+        "url": "https://poe2db.tw/us/Seaglass_Spear",
+        "retrievedAt": "2026-12-14T00:19:12+00:00",
+        "sha256": "3b80d3a4419247a80812342799e36dc16f42b3b0cb8d57aba10eff8bc0cd77f5",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Relics/SanctumRelic2x1": {
+        "url": "https://poe2db.tw/us/Seal_Relic",
+        "retrievedAt": "2026-12-14T07:25:46+00:00",
+        "sha256": "3c1ca184483db7b89f9789e57939fecf7c8dbd2ccf18a83a7a515d7422944124",
+        "rarities": [
+          "magic",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand9b": {
+        "url": "https://poe2db.tw/us/Searing_Wand",
+        "retrievedAt": "2026-12-14T07:25:46+00:00",
+        "sha256": "021e16e1da089ddccb7e384faf8cf680d4310de87ae93a1766af99afeaec5d38",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw10": {
+        "url": "https://poe2db.tw/us/Sharktooth_Claw",
+        "retrievedAt": "2026-12-14T07:25:46+00:00",
+        "sha256": "b6b4eac1a5ad4c7af4e526c9e7ccf2d53f017fb47be1fc7662c286e1c2afcc00",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptreUnique1": {
+        "url": "https://poe2db.tw/us/Shrine_Sceptre",
+        "retrievedAt": "2026-12-14T07:25:47+00:00",
+        "sha256": "dc51fc2e2f0eb60503fc8b2510efe75a573478c3df73e60179b242649c6ec9b9",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Flasks/FourCharm7": {
+        "url": "https://poe2db.tw/us/Silver_Charm",
+        "retrievedAt": "2026-12-14T07:25:47+00:00",
+        "sha256": "e4c21a933221e656eddab8f3b392fcbc99320c0e9af0df9637999673e834593f",
+        "rarities": [
+          "normal",
+          "magic",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff9Endgame": {
+        "url": "https://poe2db.tw/us/Skullcrusher_Quarterstaff",
+        "retrievedAt": "2026-12-14T00:19:12+00:00",
+        "sha256": "a2972a443cf63a6d1cf05eb2a2a5db023d60b94fdae672479bd5e65d3006164b",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail6": {
+        "url": "https://poe2db.tw/us/Slender_Flail",
+        "retrievedAt": "2026-12-14T07:25:47+00:00",
+        "sha256": "edfc5b76fcd1267004eeb12c4f52dc6da8a043036cd3aa484593f3658c74e3df",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace2": {
+        "url": "https://poe2db.tw/us/Smithing_Hammer",
+        "retrievedAt": "2026-12-14T00:19:12+00:00",
+        "sha256": "82ebab76821bb75adf6398dd4f65f1a012bdd9b21b20a853d591dad15b2d2cb8",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace2Cruel": {
+        "url": "https://poe2db.tw/us/Snakewood_Greathammer",
+        "retrievedAt": "2026-12-14T07:25:47+00:00",
+        "sha256": "f6426474ece6fc71ec8d2a6e4e94870e52f2e8c7e5183486d6019feb4f5f5700",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear4Endgame": {
+        "url": "https://poe2db.tw/us/Soaring_Spear",
+        "retrievedAt": "2026-12-14T00:19:12+00:00",
+        "sha256": "d91dc32a8614c9d786ddf4de798b6da669097b4f25d2b3536bbfe719feeb4731",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear7Endgame": {
+        "url": "https://poe2db.tw/us/Spiked_Spear",
+        "retrievedAt": "2026-12-14T07:25:48+00:00",
+        "sha256": "95ba1b8b4f4110c552a7b189a83367ab34e3fe09699d910ff6dfe911919f038a",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail1": {
+        "url": "https://poe2db.tw/us/Splintered_Flail",
+        "retrievedAt": "2026-12-14T07:25:48+00:00",
+        "sha256": "dab70e1abee2cc6d5169bb38b68414f68b46b0f97cdecdaa8afd2a89e4702067",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe1": {
+        "url": "https://poe2db.tw/us/Splitting_Greataxe",
+        "retrievedAt": "2026-12-14T07:25:48+00:00",
+        "sha256": "de5f2c1071355abfb100d62e9fd62f99a1b33fdf5b9e71c775b9fb98cae42bc0",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear3Endgame": {
+        "url": "https://poe2db.tw/us/Stalking_Spear",
+        "retrievedAt": "2026-12-14T07:25:48+00:00",
+        "sha256": "3f9d93a6536490cf34d4cef6d6601a75d6b8c5403912997c0e9372eb4a7d7d70",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Flasks/FourCharm2": {
+        "url": "https://poe2db.tw/us/Staunching_Charm",
+        "retrievedAt": "2026-12-14T07:25:48+00:00",
+        "sha256": "18f7cb9940f566620e32a00563b47a7b19d80c571d97fb3e2510b7891dab2bb5",
+        "rarities": [
+          "normal",
+          "magic",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear2Cruel": {
+        "url": "https://poe2db.tw/us/Steelhead_Spear",
+        "retrievedAt": "2026-12-14T07:25:48+00:00",
+        "sha256": "981a9109323b460f56ad1264008c5a87dabf674f29ccb792c6b97782db806b03",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Flasks/FourCharm6": {
+        "url": "https://poe2db.tw/us/Stone_Charm",
+        "retrievedAt": "2026-12-14T07:25:48+00:00",
+        "sha256": "a448aa6f0e582fbdb6eb12a95544ae85b0ac33702ff6151fa76e0da47e5fb1ca",
+        "rarities": [
+          "normal",
+          "magic",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail7": {
+        "url": "https://poe2db.tw/us/Stone_Flail",
+        "retrievedAt": "2026-12-14T07:25:48+00:00",
+        "sha256": "ba6bc4ac1296d46db98f730bfd173c281752954a462804dd2e37c5660b12ced4",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger12Endgame": {
+        "url": "https://poe2db.tw/us/Storm_Dagger",
+        "retrievedAt": "2026-12-14T00:32:47+00:00",
+        "sha256": "020545e56c6ff6616e1aca1256245150defdf6c5b7664ce09a5bb2c1027f1e23",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff2Endgame": {
+        "url": "https://poe2db.tw/us/Striking_Quarterstaff",
+        "retrievedAt": "2026-12-14T00:19:13+00:00",
+        "sha256": "b97f6b835b04e8162ee6bc21e47754113da0086101633228a7c71e6d7fa696d1",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear12": {
+        "url": "https://poe2db.tw/us/Striking_Spear",
+        "retrievedAt": "2026-12-14T07:25:49+00:00",
+        "sha256": "7d6473c66d43f11684a71d3f50f57add532f1d7bf282dc3d6d61e3b79d9e05a7",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace8Cruel": {
+        "url": "https://poe2db.tw/us/Structured_Hammer",
+        "retrievedAt": "2026-12-14T00:19:13+00:00",
+        "sha256": "589f4c8aed39c371315bca450533051a9c05cc2811740d1c622b8d3f5f3c364f",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear5Cruel": {
+        "url": "https://poe2db.tw/us/Swift_Spear",
+        "retrievedAt": "2026-12-14T00:19:13+00:00",
+        "sha256": "5803a5d16ffa53416cb8f31e9ecbfcbd22f6248112034e61a189b77bba33fc77",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/BodyArmours/FourBodyDex3Endgame": {
+        "url": "https://poe2db.tw/us/Swiftstalker_Coat",
+        "retrievedAt": "2026-12-14T07:25:49+00:00",
+        "sha256": "5a0b9edd3eb38702832fab12d48d4cc39546f37c837c00f5604fa93c9542fab4",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw13": {
+        "url": "https://poe2db.tw/us/Talon_Claw",
+        "retrievedAt": "2026-12-14T07:25:50+00:00",
+        "sha256": "79482b3a1ea81fb1d57acf4b51356cd63f1d966491c0855ba25d66191f9fc2d7",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Relics/SanctumRelic3x1": {
+        "url": "https://poe2db.tw/us/Tapestry_Relic",
+        "retrievedAt": "2026-12-14T07:25:50+00:00",
+        "sha256": "bc4781a9df992368954c2e18e43e9a83808c0f5353c2278a3ed808bef15bc315",
+        "rarities": [
+          "magic",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow2Cruel": {
+        "url": "https://poe2db.tw/us/Taut_Crossbow",
+        "retrievedAt": "2026-12-14T07:25:50+00:00",
+        "sha256": "c8f9734c3ab936fae30c5abdd5142cf580d1e545e2f351ae7e8e2d54f7bf2ba6",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail11": {
+        "url": "https://poe2db.tw/us/Tearing_Flail",
+        "retrievedAt": "2026-12-14T07:25:50+00:00",
+        "sha256": "5af67336db12d2821a607e284666c2dde2adddb94370b19a454499162bcd0a28",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear12Endgame": {
+        "url": "https://poe2db.tw/us/Temple_Spear",
+        "retrievedAt": "2026-12-14T07:25:50+00:00",
+        "sha256": "6f2000f2683da5d43dd3014ca1cce831bd6e7c769d1785c75dcf1bd8319e2250",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/Helmets/FourHelmetStrIntUnique1": {
+        "url": "https://poe2db.tw/us/Tenebrous_Crown",
+        "retrievedAt": "2026-12-14T07:25:50+00:00",
+        "sha256": "e9e1cf10bb7312e6c453598e24faa1094bf74adadc00cbfe17158e76fdfe4ad0",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow2": {
+        "url": "https://poe2db.tw/us/Tense_Crossbow",
+        "retrievedAt": "2026-12-14T00:19:13+00:00",
+        "sha256": "89c4b8d75f6f78e581758089582f546582666a025ab239693076e6029a6dff03",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/Gloves/FourGlovesStrIntUnique1": {
+        "url": "https://poe2db.tw/us/Tethering_Bands",
+        "retrievedAt": "2026-12-14T07:25:50+00:00",
+        "sha256": "4f2a65a697844f3ee6a445b9b338a443a9f5ec7edf2032aa7286b794338ec83b",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Flasks/FourCharm1": {
+        "url": "https://poe2db.tw/us/Thawing_Charm",
+        "retrievedAt": "2026-12-14T07:25:51+00:00",
+        "sha256": "13dbe711852f876214aec53e8e781b7f9d368bdab26d8aeade740d275354ae58",
+        "rarities": [
+          "normal",
+          "magic",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman9Endgame": {
+        "url": "https://poe2db.tw/us/Thunder_Talisman",
+        "retrievedAt": "2026-12-14T07:25:51+00:00",
+        "sha256": "e860e741cfdae18b608f3573b2fa519cefd9a4fc120bb77eaa15b2ae70c6a445",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Jewels/JewelTimeless": {
+        "url": "https://poe2db.tw/us/Timeless_Jewel",
+        "retrievedAt": "2026-12-14T07:25:51+00:00",
+        "sha256": "3cab3d250acd67a18cc0eec7cfcf296941277639fa729e319661458b6c07eb09",
+        "rarities": [
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Flasks/FourCharm10": {
+        "url": "https://poe2db.tw/us/Topaz_Charm",
+        "retrievedAt": "2026-12-14T07:25:51+00:00",
+        "sha256": "08c020177f5a7a690dbf14560d1c5f0c38571244007869c159f37181ad2225ca",
+        "rarities": [
+          "normal",
+          "magic",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand10": {
+        "url": "https://poe2db.tw/us/Torture_Wand",
+        "retrievedAt": "2026-12-14T07:25:51+00:00",
+        "sha256": "0d7fc521fa7f4d393bdbca43b74de6eb98802040af4ef96ef4433ddc651956d2",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace10": {
+        "url": "https://poe2db.tw/us/Totemic_Greatclub",
+        "retrievedAt": "2026-12-14T07:25:52+00:00",
+        "sha256": "eb4cb983f933ffc553f5af83f9053ca394e418c598a1243f065f69b44cd0351c",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrDex12a": {
+        "url": "https://poe2db.tw/us/Tournament_Mail",
+        "retrievedAt": "2026-12-14T07:25:52+00:00",
+        "sha256": "7bb757ab39cdecb62e25dfaccf54cbdc6bab8e01868c88069b4e86a950d38f29",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrDex12b": {
+        "url": "https://poe2db.tw/us/Tournament_Mail",
+        "retrievedAt": "2026-12-14T07:25:52+00:00",
+        "sha256": "7bb757ab39cdecb62e25dfaccf54cbdc6bab8e01868c88069b4e86a950d38f29",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrDex12c": {
+        "url": "https://poe2db.tw/us/Tournament_Mail",
+        "retrievedAt": "2026-12-14T07:25:52+00:00",
+        "sha256": "7bb757ab39cdecb62e25dfaccf54cbdc6bab8e01868c88069b4e86a950d38f29",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Flasks/FourFlaskLife8": {
+        "url": "https://poe2db.tw/us/Transcendent_Life_Flask",
+        "retrievedAt": "2026-12-14T07:25:52+00:00",
+        "sha256": "c63299730b9cd58cdbc1df86a1be691e5a71253500d34fdc1e82a526025ed20e",
+        "rarities": [
+          "normal",
+          "magic",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Flasks/FourFlaskMana8": {
+        "url": "https://poe2db.tw/us/Transcendent_Mana_Flask",
+        "retrievedAt": "2026-12-14T07:25:52+00:00",
+        "sha256": "f18b5ce6f35b014d5caeb1b062bfe6e5a3cfe8566ca49a338261b663682ec5fa",
+        "rarities": [
+          "normal",
+          "magic",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow14Endgame": {
+        "url": "https://poe2db.tw/us/Trarthan_Cannon",
+        "retrievedAt": "2026-12-14T07:25:52+00:00",
+        "sha256": "dcc0744c876ad7f3079b5e8f0881d1798177796abee5190ddcf4906b6c1ed153",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword12": {
+        "url": "https://poe2db.tw/us/Twilight_Longsword",
+        "retrievedAt": "2026-12-14T00:32:47+00:00",
+        "sha256": "5cfd4953dcc479437fa0abe76f286e8576500b9bfdc0d39ae56e167aa87e88d9",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow6Cruel": {
+        "url": "https://poe2db.tw/us/Twin_Bow",
+        "retrievedAt": "2026-12-14T07:25:52+00:00",
+        "sha256": "4a15a0c0e50fcd47a4cae4275a559a49fda2e4492e57ffc122831e14b473edaa",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow5Cruel": {
+        "url": "https://poe2db.tw/us/Twin_Crossbow",
+        "retrievedAt": "2026-12-14T00:19:13+00:00",
+        "sha256": "a0c398dacf29f964078b3142760b65faad37f67cd2676cda0a672adc56080852",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail5": {
+        "url": "https://poe2db.tw/us/Twin_Flail",
+        "retrievedAt": "2026-12-14T07:25:53+00:00",
+        "sha256": "c6eef2faaef75c1a7d87591936a439c79bd048cb8945f83ba13342ef8569f932",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique1": {
+        "url": "https://poe2db.tw/us/Twisted_Wand",
+        "retrievedAt": "2026-12-14T07:25:53+00:00",
+        "sha256": "7ba40dea9280fb1a0f804a0f232ea19f3c04984e693c83899f8b2b9c805fe750",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Rings/FourRing13b": {
+        "url": "https://poe2db.tw/us/Two-Stone_Ring",
+        "retrievedAt": "2026-12-14T07:25:53+00:00",
+        "sha256": "4bcb35055a54ed404aa7c6cc194a653d845be146528d195da6579f876b5a2eb2",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Rings/FourRing13c": {
+        "url": "https://poe2db.tw/us/Two-Stone_Ring",
+        "retrievedAt": "2026-12-14T07:25:53+00:00",
+        "sha256": "4bcb35055a54ed404aa7c6cc194a653d845be146528d195da6579f876b5a2eb2",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Flasks/FourFlaskLife9": {
+        "url": "https://poe2db.tw/us/Ultimate_Life_Flask",
+        "retrievedAt": "2026-12-14T07:25:53+00:00",
+        "sha256": "ab7ba2afdac50b3aa73588491653cef6e71a274eb477654858c64e60d0bb60cd",
+        "rarities": [
+          "normal",
+          "magic",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Flasks/FourFlaskMana9": {
+        "url": "https://poe2db.tw/us/Ultimate_Mana_Flask",
+        "retrievedAt": "2026-12-14T07:25:53+00:00",
+        "sha256": "c383139db911e880accf424acd010fad42c49c8d2d946ad9aae0e587890a60df",
+        "rarities": [
+          "normal",
+          "magic",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/BodyArmours/FourBodyDexInt12": {
+        "url": "https://poe2db.tw/us/Umbral_Garb",
+        "retrievedAt": "2026-12-14T07:25:54+00:00",
+        "sha256": "caffd9375eba0290a0410daf2628612d8749dcdd46126c5034d2628b1985c6f0",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Relics/SanctumRelic1x2": {
+        "url": "https://poe2db.tw/us/Urn_Relic",
+        "retrievedAt": "2026-12-14T07:25:54+00:00",
+        "sha256": "f705aab666e4d934f38519ea0a27882b8575d8c6e76f2a67ac2a1cca42f1e3ac",
+        "rarities": [
+          "magic",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword3": {
+        "url": "https://poe2db.tw/us/Vampiric_Longsword",
+        "retrievedAt": "2026-12-14T00:32:48+00:00",
+        "sha256": "27c316273891ab17ba2e18c1ca20ba77f921344792b9966db432b08188c56207",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Relics/SanctumRelic1x4": {
+        "url": "https://poe2db.tw/us/Vase_Relic",
+        "retrievedAt": "2026-12-14T07:25:54+00:00",
+        "sha256": "8e5730e90de2d0eeead1d1288ff22daff3e4c4f68808e35b4423b647583a08b7",
+        "rarities": [
+          "magic",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Armours/Shields/FourShieldStrDexUnique1": {
+        "url": "https://poe2db.tw/us/Venerable_Defender",
+        "retrievedAt": "2026-12-14T07:25:54+00:00",
+        "sha256": "de421c3e6c44deeb89d63f4c2c2dd64defbd05c92a10e835a56eacef793307b1",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Amulets/FourAmuletUnique1": {
+        "url": "https://poe2db.tw/us/Veridical_Chain",
+        "retrievedAt": "2026-12-14T07:25:54+00:00",
+        "sha256": "67086b4a9974538582f5c95248a8f17c94bb61312f18ee1a310bc0abddfa1cb7",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe13": {
+        "url": "https://poe2db.tw/us/Vile_Greataxe",
+        "retrievedAt": "2026-12-14T07:25:55+00:00",
+        "sha256": "8159ec67987411b4a88b8e77fdf3eb48336529fa7d7f15fbb6cbf770517999c2",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff3": {
+        "url": "https://poe2db.tw/us/Voltaic_Staff",
+        "retrievedAt": "2026-12-14T07:25:55+00:00",
+        "sha256": "9ac46a7cb7bdc8c745699d6a607936eb8ea85975dbfba815487dfa5ac57b7334",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap8Endgame": {
+        "url": "https://poe2db.tw/us/Voltaic_Trap",
+        "retrievedAt": "2026-12-14T00:32:47+00:00",
+        "sha256": "5991b6c2bddbfdb69c12311f13efad8b310e6eace9410aff22b16c1995e0f323",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman9": {
+        "url": "https://poe2db.tw/us/Voltfang_Talisman",
+        "retrievedAt": "2026-12-14T00:19:14+00:00",
+        "sha256": "e7999c7a846a8d166c0f5837ed87586ed777367cda3243d113236ac45034b6c1",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear5": {
+        "url": "https://poe2db.tw/us/War_Spear",
+        "retrievedAt": "2026-12-14T00:19:14+00:00",
+        "sha256": "8a6b0d6480074e786224e9595b159028555269f5691edb369e1d754bc799567c",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow12Endgame": {
+        "url": "https://poe2db.tw/us/Warbow",
+        "retrievedAt": "2026-12-14T07:25:55+00:00",
+        "sha256": "22bd776f901f170ccb323e8d893457456cd0b535b42f73619de43be6d6e99652",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow3": {
+        "url": "https://poe2db.tw/us/Warden_Bow",
+        "retrievedAt": "2026-12-14T07:25:55+00:00",
+        "sha256": "c81027b47ef31d7cf4856104bb741c653a40cf993ea6119514df7278a1951987",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffUnique1": {
+        "url": "https://poe2db.tw/us/Warding_Quarterstaff",
+        "retrievedAt": "2026-12-14T07:25:55+00:00",
+        "sha256": "742ff9415d4314e3b62229e912fe94aa532696fad1961924c533ef416201772a",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace5": {
+        "url": "https://poe2db.tw/us/Warpick",
+        "retrievedAt": "2026-12-14T00:19:14+00:00",
+        "sha256": "f7ab12b42e9bfab7c96d89c9998dbfe0ceb66bef7c3324637ea87ad54d20f947",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear4": {
+        "url": "https://poe2db.tw/us/Winged_Spear",
+        "retrievedAt": "2026-12-14T00:19:14+00:00",
+        "sha256": "470ecccc138bbe7666b8dafd167d814cd5eb4c01d26936276ff0cb9f7124286b",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand1": {
+        "url": "https://poe2db.tw/us/Withered_Wand",
+        "retrievedAt": "2026-12-14T07:25:55+00:00",
+        "sha256": "7d1798224ada42a704798ea3456ffdedda283c14bc11ae572fc2f955c0d68f63",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw3": {
+        "url": "https://poe2db.tw/us/Wolfbone_Claw",
+        "retrievedAt": "2026-12-14T07:25:55+00:00",
+        "sha256": "3081bb6077dab0e4db3df889972f9146bf7945311d301dcaa04485ed9456a4c4",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      },
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace5Cruel": {
+        "url": "https://poe2db.tw/us/Zealot_Greathammer",
+        "retrievedAt": "2026-12-14T07:25:56+00:00",
+        "sha256": "5805b9c0e56ab5071a520f736c12e214ce882d5977bcba152938916e257ce1ca",
+        "rarities": [
+          "normal",
+          "magic",
+          "rare",
+          "unique"
+        ]
+      }
+    }
+  },
   "individualBaseEvidence": {
+    "Trarthan Cannon Crossbow": {
+      "name": "Trarthan Cannon",
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow14Endgame",
+      "url": "https://poe2db.tw/us/Trarthan_Cannon",
+      "retrievedAt": "2026-12-14T07:25:52+00:00",
+      "sha256": "dcc0744c876ad7f3079b5e8f0881d1798177796abee5190ddcf4906b6c1ed153",
+      "rarities": [
+        "normal",
+        "magic",
+        "rare",
+        "unique"
+      ],
+      "properties": {
+        "baseDamage": {
+          "min": 53,
+          "max": 123
+        },
+        "attacksPerSecond": 1.4,
+        "criticalHitChance": 5,
+        "requiredLevel": 65,
+        "implicitText": [
+          "Cannot load or fire Ammunition",
+          "(25—35)% increased Cooldown Recovery Rate for Grenade Skills"
+        ]
+      }
+    },
     "Aegis Quarterstaff": {
       "name": "Aegis Quarterstaff",
       "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff8Endgame",

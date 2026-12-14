@@ -8,8 +8,8 @@
     "sha256": "e9781ff18a80e4cdad8767e9a11755186c53bf3ee3d517b7347e8b9e25d225a0"
   },
   "officialIndexRecheck": {
-    "retrievedAt": "2026-12-14T05:21:23Z",
-    "sha256": "c51bae0144032d4b933613ef420de36370038f85ccfb79f39fba2e8c5526d719",
+    "retrievedAt": "2026-12-14T07:22:44+00:00",
+    "sha256": "6e5cc756c5936592d33f981f8b9c4666d271c550b79394f7a6039612a292f8fd",
     "latestPatchPostId": 6360,
     "latestHotfix": 8
   },

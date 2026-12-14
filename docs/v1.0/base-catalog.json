@@ -2982,7 +2982,10 @@
     },
     {
       "previousName": "Trarthan Cannon Crossbow",
-      "additionalImplicitText": "15-25% increased Cooldown Recovery Rate for Grenade Skills"
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow14Endgame",
+      "name": "Trarthan Cannon",
+      "additionalImplicitText": "25-35% increased Cooldown Recovery Rate for Grenade Skills",
+      "affectsExistingItems": false
     },
     {
       "previousName": "Twin Crossbow",

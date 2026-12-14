@@ -97,6 +97,46 @@ export function compareRoster(external, registrations, individualEvidence, class
   }
 }
 
+// Allowed rarity and an entry in a data export do not establish that the item drops.
+export function reviewIdentities(published, registrations, evidence, coins) {
+  const { pageById, unmodifiableIds } = evidence
+  const registered = new Set(Object.values(registrations).map(({ id }) => id))
+  const known = new Map()
+  const statuses = Object.create(null)
+  for (const entry of published) {
+    const { metadataId, name, acquisition } = entry
+    assert(!known.has(metadataId), `Duplicate published identity: ${metadataId}`)
+    const page = pageById[metadataId]
+    let status
+    if (acquisition === 'no-longer-obtainable') status = 'historical'
+    else if (registered.has(metadataId)) status = 'registered'
+    else if (unmodifiableIds.includes(metadataId)) status = 'unmodifiable'
+    else if (coins.includes(metadataId)) status = 'ascendancy-coin'
+    else if (metadataId.includes('Verisium') && /^Rune(forged|mastered) /.test(name))
+      status = 'conditional-upgrade'
+    else if (page) status = 'acquisition-unverified'
+    else {
+      assert(evidence.indexOnly[metadataId], `Unclassified published ID: ${metadataId}`)
+      status = 'index-only'
+    }
+    known.set(metadataId, { status, page, reason: evidence.indexOnly[metadataId] })
+    statuses[status] = (statuses[status] ?? 0) + 1
+  }
+  for (const { id } of Object.values(registrations))
+    assert(known.has(id), `Registered ID missing from external index: ${id}`)
+  const additional = []
+  for (const [id, page] of Object.entries(pageById)) {
+    assert.match(page.sha256, /^[a-f0-9]{64}$/, id)
+    assert(page.rarities.length > 0 && page.url.startsWith('https://poe2db.tw/us/'), id)
+    if (known.has(id)) continue
+    assert(id.startsWith('Metadata/Items/Relics/'), `Unexpected source-only item: ${id}`)
+    additional.push({ metadataId: id, page, status: 'acquisition-unverified' })
+  }
+  for (const id of [...unmodifiableIds, ...coins, ...Object.keys(evidence.indexOnly)])
+    assert(known.has(id), `Orphaned classification: ${id}`)
+  return { statuses, additional, known }
+}
+
 export function includeLegacyRegistrations(topBases, legacyPolicies, baseNames) {
   const registrations = { ...topBases }
   const ids = new Set(Object.values(topBases).map(({ id }) => id))
@@ -160,6 +200,10 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
     }),
   }))
   const published = publishedIdComparison.flatMap(({ entries }) => entries)
+  const patch = read(new URL('../docs/v1.0/patch-evidence.json', import.meta.url))
+  const review = reviewIdentities(published, registrations, evidence.variantReview,
+    patch.externalChecks.prosperosCoin.observed.metadataIds)
+  for (const entry of published) entry.review = review.known.get(entry.metadataId)
   const externalIds = new Set(published.map(({ metadataId }) => metadataId))
   const registeredWithoutPublishedId = Object.values(registrations)
     .filter(({ id }) => !externalIds.has(id)).map(({ key, id, name }) => ({ key, id, name }))
@@ -172,11 +216,14 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
   if (mode === '--write') writeFileSync(output, JSON.stringify({
     ...candidate, rosterComparison, materialComparison, publishedIdComparison,
     registeredWithoutPublishedId, ordinaryPoolEvidence,
+    identityStatus: review.statuses, outsideIndex: review.additional,
   }, null, 2) + '\n', { flag: 'wx' })
   const matched = candidate.bases.filter((base) => base.status === 'changed').length
   const unmatched = candidate.pending.filter((base) => base.status === 'unmatched').length
   const added = [...candidate.bases, ...candidate.pending].filter((base) => base.status === 'added').length
   console.log(`1.0 base candidate: ${added} added, ${matched} linked changes, ${unmatched} changes pending metadata ID`)
+  console.log('Published identities by assessment:', JSON.stringify(review.statuses))
+  console.log('Additional sources outside the published index:', review.additional.length)
   const counts = Object.create(null)
   for (const { entries } of rosterComparison.classes)
     for (const { status, occurrences } of entries)

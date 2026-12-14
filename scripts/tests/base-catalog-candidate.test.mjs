@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { readdirSync, readFileSync } from 'node:fs'
 import { test } from 'node:test'
-import { buildCandidate, compareRoster, includeLegacyRegistrations } from '../base-catalog-candidate.mjs'
+import { buildCandidate, compareRoster, includeLegacyRegistrations, reviewIdentities } from '../base-catalog-candidate.mjs'
 import { readBaseCard } from '../base-audit/poe2db-base-card.mjs'
 
 const read = (relative) => JSON.parse(readFileSync(new URL(relative, import.meta.url), 'utf8'))
@@ -207,4 +207,28 @@ test('retains the ordinary gate for each Jewel with unresolved game weights', ()
   }
   assert.equal(expected.length, 8)
   assert.deepEqual(new Set(pendingPoolBaseIds), new Set(expected))
+})
+
+test('accounts for primary, upgraded, source-only and unmodifiable IDs separately', () => {
+  const evidence = read('../../docs/v1.0/external-roster.json')
+  const { observed } = read('../../docs/v1.0/patch-evidence.json').externalChecks.prosperosCoin
+  const entries = evidence.pathOfBuildingBaseIndex.files.flatMap(({ entries }) =>
+    entries.map(([name, , metadataId]) => ({ name, metadataId })))
+  const { legacy } = read('../../backend/src/main/resources/catalog/base-policies.json')
+  const registered = includeLegacyRegistrations(
+    read('../../backend/src/main/resources/catalog/top-bases.json'), legacy, baseline)
+  const review = (rows) => reviewIdentities(rows, registered, evidence.variantReview, observed.metadataIds)
+  const result = review(entries)
+  assert.equal(result.known.size, 1910)
+  assert.equal(result.statuses['ascendancy-coin'], 2)
+  assert.equal(result.statuses['conditional-upgrade'], 794)
+  assert.equal(result.statuses.unmodifiable, 2)
+  assert.equal(result.additional.length, 7)
+  assert.throws(() => review([...entries, entries[0]]), /Duplicate published/)
+  assert.throws(() => review([...entries, { ...entries[0], metadataId: 'unknown' }]), /Unclassified/)
+  const cannon = buildCandidate(baseline, release).bases.find(({ name }) => name === 'Trarthan Cannon')
+  const page = evidence.individualBaseEvidence['Trarthan Cannon Crossbow']
+  assert.equal(cannon.metadataId, page.metadataId)
+  assert.equal(cannon.affectsExistingItems, false)
+  assert.equal(cannon.additionalImplicitText, page.properties.implicitText[1].replace('(25—35)', '25-35'))
 })
