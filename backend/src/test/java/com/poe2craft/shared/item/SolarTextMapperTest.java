@@ -49,14 +49,14 @@ class SolarTextMapperTest {
 
   private String text(String explicit) {
     return "Item Class: Amulets\n"
-               + "Rarity: Rare\n"
-               + "Test Item\n"
-               + "Solar Amulet\n"
-               + "--------\n"
-               + "Item Level: 82\n"
-               + "--------\n"
-               + "+15 to Spirit (implicit)\n"
-               + "--------\n"
+        + "Rarity: Rare\n"
+        + "Test Item\n"
+        + "Solar Amulet\n"
+        + "--------\n"
+        + "Item Level: 82\n"
+        + "--------\n"
+        + "+15 to Spirit (implicit)\n"
+        + "--------\n"
         + explicit;
   }
 
