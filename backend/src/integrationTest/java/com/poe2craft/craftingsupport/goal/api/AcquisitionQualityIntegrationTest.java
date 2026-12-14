@@ -124,10 +124,19 @@ class AcquisitionQualityIntegrationTest {
     assertThat(raw(finalItem, FIRE)).isPositive();
   }
 
-  /** 일반 빈 베이스에서는 희귀 승급 뒤 균열 상한을 열고, 품질 작업 이후 다른 제작 옵션을 완성한다. */
+  /** 분열된 균열 상한을 다른 제작 옵션으로 교환하는 구버전 경로를 제시하지 않는다. */
   @Test
-  void ordinaryQualityFromNormalCanTradeTheCapForCraftedDefences() throws Exception {
+  void ordinaryQualityFromNormalCannotTradeTheFracturedCapForCraftedDefences() throws Exception {
     var input = request(true, row(DEFENCES, "percent", null, null));
+    var result = calculate(input, "");
+    assertThat(result.required("routes")).isEmpty();
+    assertThat(result.at("/diagnostics/stage").asText()).isEqualTo("NO_VERIFIED_ROUTES");
+  }
+
+  /** 일반 상태에서 희귀 승급 후 분열 상한과 냉기 저항을 함께 보존한다. */
+  @Test
+  void ordinaryQualityFromNormalPreservesTheFracturedCap() throws Exception {
+    var input = request(true, row(COLD, "percent", null, null));
     var result = calculate(input, "");
     var route = ordinary(result);
     int at = stepIndex(route, "QUALITY_40");
@@ -139,16 +148,21 @@ class AcquisitionQualityIntegrationTest {
     assertThat(before.required("rarity").asText()).isEqualTo("RARE");
     assertThat(raw(before, QualityLimitRules.STAT_ID)).isEqualTo(20);
     var finished = frame(result, route, steps.size() - 1);
-    assertThat(raw(finished, QualityLimitRules.STAT_ID)).isZero();
-    assertThat(raw(finished, DEFENCES)).isPositive();
+    assertThat(raw(finished, QualityLimitRules.STAT_ID)).isEqualTo(20);
+    assertThat(finished.required("explicits").valueStream())
+        .anyMatch(
+            m ->
+                m.path("fractured").asBoolean()
+                    && m.path("modifierId").asText().equals(QualityLimitRules.BREACH_ID));
+    assertThat(raw(finished, COLD)).isPositive();
     assertThat(steps.valueStream().skip(at + 1).map(s -> s.required("action").asText()))
-        .contains("PERFECT_ESSENCE_ENHANCEMENT");
+        .doesNotContain("PERFECT_ESSENCE_ENHANCEMENT");
   }
 
-  /** 희귀 상한 보유 상태에서 지정한 기폭제의 타입·품질이 작업·고정 재생·상한 제거 후 재입력까지 이어진다. */
+  /** 희귀 상한 보유 상태에서 지정한 기폭제의 타입·품질이 작업·고정 재생·분열 상한을 보존한 재입력까지 이어진다. */
   @Test
   void typedQualitySurvivesTheCapAndReplaysTheSameRoute() throws Exception {
-    var input = request(true, row(DEFENCES, "percent", null, null));
+    var input = request(true, row(COLD, "percent", null, null));
     var item = (ObjectNode) input.required("item");
     item.put("rarity", "RARE");
     item.withArray("explicits")
@@ -157,7 +171,7 @@ class AcquisitionQualityIntegrationTest {
                 new ModifierInstance(
                     QualityLimitRules.BREACH_ID,
                     Map.of(QualityLimitRules.STAT_ID, 20L),
-                    false,
+                    true,
                     true)))
         .add(json.valueToTree(new ModifierInstance("amulet:suffix:of-the-seal", Map.of(COLD, 6L))));
     input.put("qualityCatalyst", "Xophs_Catalyst");
@@ -169,9 +183,14 @@ class AcquisitionQualityIntegrationTest {
     assertThat(after.at("/catalystQuality/type").asText()).isEqualTo("XOPH");
     assertThat(after.at("/catalystQuality/amount").asInt()).isEqualTo(40);
     var finished = frame(result, route, route.required("steps").size() - 1);
-    assertThat(raw(finished, QualityLimitRules.STAT_ID)).isZero();
+    assertThat(raw(finished, QualityLimitRules.STAT_ID)).isEqualTo(20);
+    assertThat(finished.required("explicits").valueStream())
+        .anyMatch(
+            m ->
+                m.path("fractured").asBoolean()
+                    && m.path("modifierId").asText().equals(QualityLimitRules.BREACH_ID));
     assertThat(finished.required("catalystQuality")).isEqualTo(after.required("catalystQuality"));
-    assertThat(raw(finished, DEFENCES)).isPositive();
+    assertThat(raw(finished, COLD)).isEqualTo(6);
     var fixed = input.deepCopy();
     fixed.set("cardIndex", route.required("cardIndex"));
     var fixedSteps = fixed.putArray("steps");
@@ -227,7 +246,7 @@ class AcquisitionQualityIntegrationTest {
     input.put("qualityCatalyst", "Xophs_Catalyst");
     ((ObjectNode) input.at("/goal/general")).remove("quality");
     assertThat(send(input, "", status().isUnprocessableEntity()).at("/issues/0/code").asText())
-        .isEqualTo("QUALITY_40_REQUIRED");
+        .isEqualTo("QUALITY_GOAL_REQUIRED");
 
     assertThat(
             send(rareQualityOnly("belt"), "", status().isUnprocessableEntity())
