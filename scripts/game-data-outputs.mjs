@@ -955,7 +955,8 @@ export function gameDataOutputs(versionDirectory) {
     for (const [id, { previousId }] of Object.entries(ordinary.definitions)) {
       if (previousId) (ordinaryModifierReplacements[previousId] ??= []).push(id)
     }
-    backend('catalog/release-availability.json', { ...availability, ordinaryModifierReplacements })
+    backend('catalog/ordinary-modifier-replacements.json', ordinaryModifierReplacements)
+    backend('catalog/release-availability.json', availability)
     browser('releaseAvailability.json', availability)
   }
   for (const file of allFiles(path.join(directory, 'i18n'))) {

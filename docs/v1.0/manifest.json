@@ -6398,7 +6398,7 @@
     },
     {
       "path": "ruleset-v1.json",
-      "sha256": "c14850052a8f2be7717fd9abd3712746464bcfa02261f7ffa38986a54b4bb641"
+      "sha256": "79bc0ea029e4f595251d02f0671012e14d5886f99f81d87e175020ab823f448c"
     },
     {
       "path": "verified-ordinary-pools.json",
@@ -8147,6 +8147,10 @@
       "sha256": "3d3f6836431dcaa31baea76b2cb16581f0ccd4696f6cf5b9706fcd77ea222b2f"
     },
     {
+      "runtimePath": "backend/src/main/resources/catalog/ordinary-modifier-replacements.json",
+      "sha256": "a31f2f58d7373095f494f3385a8dfa3c724df3e4c899b1d4f14749e6180dec5b"
+    },
+    {
       "runtimePath": "backend/src/main/resources/catalog/ornate-belt/catalog.json",
       "sha256": "44dc24d9e7ed18000aee3899ea9380793efcf78ef72bb1e3c04646e36dba4e54"
     },
@@ -8404,7 +8408,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/release-availability.json",
-      "sha256": "86dc0028236a345e21321f621c2568d3125d360679e9b9f2b6f23dd87846e29b"
+      "sha256": "748ed18aa112ae6ff12b5ff7e2e3f10c6d579c0fca9fae122072ba68d935d26e"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/rhoahide-coat/catalog.json",
@@ -9496,7 +9500,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/ruleset-v1.json",
-      "sha256": "c14850052a8f2be7717fd9abd3712746464bcfa02261f7ffa38986a54b4bb641"
+      "sha256": "79bc0ea029e4f595251d02f0671012e14d5886f99f81d87e175020ab823f448c"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/supported-base-sets-v1.json",

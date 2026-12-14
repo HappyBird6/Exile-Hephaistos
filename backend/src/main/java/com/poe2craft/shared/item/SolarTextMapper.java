@@ -1,6 +1,10 @@
 package com.poe2craft.shared.item;
 
+import com.fasterxml.jackson.databind.JsonNode;
 import com.poe2craft.shared.item.text.ItemModels;
+import com.poe2craft.shared.json.BundledJson;
+import com.poe2craft.shared.ruleset.SealedResources;
+import java.io.IOException;
 import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.HashSet;
@@ -333,6 +337,7 @@ public final class SolarTextMapper {
         var firstTags = comparisonTags(catalog, first);
         boolean sameEffect =
             matches.stream()
+                .skip(1)
                 .allMatch(
                     candidate -> {
                       var other = catalog.find(candidate.modifierId()).orElseThrow();
@@ -495,7 +500,10 @@ public final class SolarTextMapper {
   private static Set<String> comparisonTags(ItemCatalog catalog, ModifierDefinition definition) {
     if (!definition.tags().contains("retired_1_0")) return definition.tags();
     var replacement =
-        CatalogReleaseAvailability.ordinaryModifierReplacements(definition.id())
+        OrdinaryReplacements.BY_PREVIOUS_ID
+            .path(definition.id())
+            .valueStream()
+            .map(JsonNode::textValue)
             .flatMap(id -> catalog.find(id).stream())
             .filter(current -> current.weight() > 0 && sameEffectShape(definition, current))
             .findFirst()
@@ -504,6 +512,21 @@ public final class SolarTextMapper {
     var tags = new HashSet<>(definition.tags());
     tags.remove("retired_1_0");
     return tags;
+  }
+
+  /** 저장된 옵션을 현행 옵션과 비교할 때만 봉인된 대응 목록을 읽는다. */
+  private static final class OrdinaryReplacements {
+    /** 구버전 옵션 ID별 현행 후보 목록이다. */
+    private static final JsonNode BY_PREVIOUS_ID = load();
+
+    /** 가져오기에서 사용하는 대응 목록을 읽고, 번들이 손상되거나 누락되면 예외를 던진다. */
+    private static JsonNode load() {
+      try (var input = SealedResources.open("/catalog/ordinary-modifier-replacements.json")) {
+        return BundledJson.mapper().readTree(input);
+      } catch (IOException e) {
+        throw new IllegalStateException("Cannot read ordinary modifier replacements", e);
+      }
+    }
   }
 
   /**

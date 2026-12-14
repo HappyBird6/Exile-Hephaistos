@@ -152,7 +152,8 @@ test('keeps published ordinary weights separate from class pages with placeholde
 test('uses verified ordinary weights and tags in the server catalog and unblocks the exact bases', () => {
   const { profiles, tagsBySourceId, definitions } = read('../../docs/v1.0/verified-ordinary-pools.json')
   const catalog = '../../backend/src/main/resources/catalog/'
-  const { pendingPoolBaseIds, ordinaryModifierReplacements } = read(`${catalog}release-availability.json`)
+  const { pendingPoolBaseIds } = read(`${catalog}release-availability.json`)
+  const ordinaryModifierReplacements = read(`${catalog}ordinary-modifier-replacements.json`)
   const pending = new Set(pendingPoolBaseIds)
   const expectedReplacements = new Map()
   for (const [id, { previousId }] of Object.entries(definitions)) {
