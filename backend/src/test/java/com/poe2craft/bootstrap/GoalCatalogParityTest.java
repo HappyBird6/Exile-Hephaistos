@@ -464,6 +464,8 @@ class GoalCatalogParityTest {
             goalCatalog.stats().stream()
                 .map(GoalCatalog.Stat::statId)
                 .collect(java.util.stream.Collectors.toSet());
+        var current = new HashSet<String>();
+        var retired = new HashSet<String>();
         for (var modifier : source.modifiers().values())
           for (var stat : modifier.stats()) {
             // Each synthetic display field belongs to one concrete option. Ordinary source IDs
@@ -474,8 +476,12 @@ class GoalCatalogParityTest {
                   stat.equals(modifier.stats().getFirst())
                       ? modifier.id()
                       : modifier.id() + "/" + key;
-            assertThat(ids).contains(GoalCatalogIndex.id(modifier.layer().name(), key));
+            var destination = modifier.tags().contains("retired_1_0") ? retired : current;
+            destination.add(GoalCatalogIndex.id(modifier.layer().name(), key));
           }
+        // 같은 스탯이 현행 정의에 남은 경우에만 이전 스탯 키를 새 목표에 노출한다.
+        retired.removeAll(current);
+        assertThat(ids).as(source.base().id()).containsAll(current).noneMatch(retired::contains);
       }
     }
     var service = new GoalFilterService(index);
