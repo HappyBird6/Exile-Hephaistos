@@ -93,13 +93,20 @@ class CommonDesecrationGraphTest {
       assertThat(graph.complete()).isTrue();
       var strategy = graph.strategy(100);
       for (int i = 0; i < 32; i++) strategy.refine();
-      assertThat(strategy.result(preparedNodes.getFirst().id()).status()).isEqualTo("PROVEN_ZERO");
+      var preparedId = preparedNodes.getFirst().id();
+      assertThat(strategy.result(preparedId).status()).isEqualTo("ACTION_CERTIFIED");
+      assertThat(strategy.result(preparedId).value().lower().numerator().signum()).isPositive();
       assertThat(graph.methods())
-          .noneMatch(
+          .filteredOn(
               m ->
-                  preparedNodes.stream().anyMatch(n -> n.id() == m.source())
+                  m.source() == preparedId
                       && m.template().initial().isEmpty()
-                      && m.template().cycle().getFirst().currency() == WorkbenchCurrency.EXALTED);
+                      && m.template().cycle().getFirst().currency() == WorkbenchCurrency.EXALTED)
+          .isNotEmpty()
+          .allSatisfy(
+              m ->
+                  assertThat(m.template().cycle().getFirst().purpose())
+                      .isEqualTo(AutomaticCurrencyPolicy.Purpose.LAST_RESORT_EXALTED));
     }
   }
 

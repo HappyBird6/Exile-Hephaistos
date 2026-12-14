@@ -325,7 +325,19 @@ class AutomaticRefinementsTest {
                     c.initial().isEmpty()
                         && c.cycle().getFirst().currency() == WorkbenchCurrency.EXALTED)
             .toList();
-    assertThat(exalt).isEmpty();
+    assertThat(exalt)
+        .singleElement()
+        .satisfies(
+            choice -> {
+              assertThat(choice.cycle())
+                  .singleElement()
+                  .satisfies(
+                      action -> {
+                        assertThat(action.purpose())
+                            .isEqualTo(AutomaticCurrencyPolicy.Purpose.LAST_RESORT_EXALTED);
+                        assertThat(action.omens()).isEmpty();
+                      });
+            });
   }
 
   @Test
@@ -353,6 +365,18 @@ class AutomaticRefinementsTest {
                     c.initial().isEmpty()
                         && c.cycle().getFirst().currency() == WorkbenchCurrency.EXALTED)
             .toList();
-    assertThat(exalt).isEmpty();
+    assertThat(exalt)
+        .singleElement()
+        .satisfies(
+            choice -> {
+              assertThat(choice.cycle())
+                  .singleElement()
+                  .satisfies(
+                      action -> {
+                        assertThat(action.purpose())
+                            .isEqualTo(AutomaticCurrencyPolicy.Purpose.LAST_RESORT_EXALTED);
+                        assertThat(action.omens()).isEmpty();
+                      });
+            });
   }
 }

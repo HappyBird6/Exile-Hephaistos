@@ -33,8 +33,8 @@ import org.junit.jupiter.api.Test;
  * <ul>
  *   <li>{@code abstractQualityWorkDoesNotConsumeASelectedCatalystOrRequireCapRemoval()}: 이름에 명시한
  *       시나리오의 실제 결과·보존 상태를 기대값과 비교한다.
- *   <li>{@code removingCapBeforeWorkIsUnresolvedButAfterWorkPreservesTheCheckpoint()}: 이름에 명시한
- *       시나리오의 실제 결과·보존 상태를 기대값과 비교한다.
+ *   <li>{@code replacementCannotConsumeTheBreachCraftBeforeOrAfterQualityWork()}: 이름에 명시한 시나리오의 실제
+ *       결과·보존 상태를 기대값과 비교한다.
  * </ul>
  */
 class AutomaticQualityWorkTest {
@@ -89,7 +89,7 @@ class AutomaticQualityWorkTest {
   }
 
   @Test
-  void removingCapBeforeWorkIsUnresolvedButAfterWorkPreservesTheCheckpoint() {
+  void replacementCannotConsumeTheBreachCraftBeforeOrAfterQualityWork() {
     var action =
         new AutomaticCraftingAction(
             WorkbenchCurrency.PERFECT_ESSENCE_ENHANCEMENT,
@@ -112,16 +112,14 @@ class AutomaticQualityWorkTest {
         execution.beginCycle();
         while (!execution.atBoundary()) execution.step(1);
         var point = execution.observation();
-        var kind = complete ? Exit.GOAL : Exit.UNRESOLVED;
+        assertThat(point.exits().get(Exit.GOAL)).isEmpty();
         assertThat(
-                point.exits().get(kind).values().stream()
+                point.exits().get(Exit.UNRESOLVED).values().stream()
                     .reduce(CertifiedInterval.zero(64), CertifiedInterval::add)
                     .contains(Fraction.ONE))
             .isTrue();
-        if (complete)
-          assertThat(point.exits().get(Exit.GOAL).keySet())
-              .allMatch(AutomaticMethodExecution.State::quality40);
-        else assertThat(execution.unresolvedReasons()).contains("QUALITY_CAP_REMOVAL_BEFORE_40");
+        assertThat(execution.unresolvedReasons())
+            .containsExactly("Crafted modifier limit reached.");
       }
   }
 }
