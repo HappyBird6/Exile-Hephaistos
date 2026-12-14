@@ -44,15 +44,34 @@ class ItemCatalogTest {
   private final ItemCatalog catalog = ItemCatalogLoader.loadDefault();
 
   @Test
-  void everyOrdinaryRowUsesItsPublishedWeightOrTheEstimatedPlaceholderWeight() throws Exception {
+  void activeSolarPoolUsesVerifiedWeightsAndPreservesRetiredRows() {
+    var rows = catalog.modifiers().values();
+    assertThat(rows).hasSize(240);
+    assertThat(rows)
+        .filteredOn(m -> m.weight() > 0)
+        .hasSize(212)
+        .noneMatch(m -> m.tags().contains("retired_1_0"));
+    assertThat(catalog.metadata().prefixWeight()).isEqualTo(72200);
+    assertThat(catalog.metadata().suffixWeight()).isEqualTo(102300);
+    assertThat(catalog.metadata().weightPolicy()).isEqualTo("VERIFIED_1_0_ORDINARY_WEIGHTS");
+  }
+
+  @Test
+  void archivedOrdinaryRowsMatchTheirPublishedOrModeledPlaceholderWeights() throws Exception {
+    var catalog =
+        com.poe2craft.shared.crafting.domain.HistoricalCatalogFixture.forBase(
+            this.catalog.base().id());
     JsonNode raw;
     try (var input = resource("base.raw.json")) {
       raw = new ObjectMapper().readTree(input);
     }
     assertThat(raw).hasSize(209);
-    assertThat(catalog.modifiers()).hasSize(218);
-    assertThat(catalog.metadata().prefixCount()).isEqualTo(85);
-    assertThat(catalog.metadata().suffixCount()).isEqualTo(132);
+    assertThat(catalog.modifiers()).hasSize(254);
+    assertThat(catalog.modifiers().values())
+        .filteredOn(d -> d.id().startsWith("amulet:") || d.id().equals(SolarAmulet.IMPLICIT_ID))
+        .hasSize(218);
+    assertThat(catalog.metadata().prefixCount()).isEqualTo(99);
+    assertThat(catalog.metadata().suffixCount()).isEqualTo(154);
     assertThat(catalog.metadata().prefixWeight()).isEqualTo(72200);
     assertThat(catalog.metadata().suffixWeight()).isEqualTo(98150);
     var matched = new HashSet<String>();
@@ -99,7 +118,10 @@ class ItemCatalogTest {
   }
 
   @Test
-  void everyStatRangeMatchesItsSavedDetailAndKnownTierExamples() throws Exception {
+  void archivedStatRangesMatchTheirSavedDetailAndKnownTierExamples() throws Exception {
+    var catalog =
+        com.poe2craft.shared.crafting.domain.HistoricalCatalogFixture.forBase(
+            this.catalog.base().id());
     JsonNode details;
     try (var input = resource("details.raw.json")) {
       details = new ObjectMapper().readTree(input);
@@ -108,7 +130,8 @@ class ItemCatalogTest {
       var definition = catalog.find(row.get("id").asText()).orElseThrow();
       var matcher =
           java.util.regex.Pattern.compile(
-                  "<li>(.*?) <span class=\"badge bg-primary\">(-?\\d+) <span class=\"ndash\">—</span> (-?\\d+)</span>")
+                  "<li>(.*?) <span class=\"badge bg-primary\">(-?\\d+) <span"
+                      + " class=\"ndash\">—</span> (-?\\d+)</span>")
               .matcher(row.get("statsHtml").asText());
       var expected = new ArrayList<ModifierDefinition.StatRange>();
       while (matcher.find()) {

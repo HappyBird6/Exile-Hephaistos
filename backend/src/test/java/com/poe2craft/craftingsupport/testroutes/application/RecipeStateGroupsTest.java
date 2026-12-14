@@ -22,7 +22,7 @@ import org.junit.jupiter.api.Test;
 /** 후속 제작 결과가 같은 비목표 티어만 묶고 절사의 징조·수치 목표·분열에는 실제 차이를 보존한다. */
 class RecipeStateGroupsTest {
   private final RecipeTransitionsTest fixture = new RecipeTransitionsTest();
-  private final String upperLife = "amulet:prefix:virile";
+  private final String upperLife = "ordinary:1.0:amulets:IncreasedLife8";
   private final ItemState lower = fixture.item(ItemState.Rarity.RARE, fixture.life);
   private final ItemState upper = fixture.item(ItemState.Rarity.RARE, upperLife);
 
@@ -78,7 +78,11 @@ class RecipeStateGroupsTest {
   /** 카오스 주문 레벨이 +7로 고정된 지팡이와 +5~6인 지팡이는 Divine 사용 가능 여부가 다르다. */
   @Test
   void fixedAndRerollableNonTargetStaffTiersStaySeparate() {
-    var catalog = ItemCatalogLoader.loadTopBase("perching-staff");
+    // These two same-family suffixes have been retired in 1.0. Only the archived
+    // catalog actually rolls both the fixed +7 and the variable +5–6 tiers.
+    var catalog =
+        com.poe2craft.shared.crafting.domain.HistoricalCatalogFixture.forBase(
+            ItemCatalogLoader.loadTopBase("perching-staff").base().id());
     var workbench = new WorkbenchSimulator(catalog, new CraftingEngine(catalog));
     var stat = "chaos_spell_skill_gem_level_+";
     var fixedMod =
@@ -116,7 +120,7 @@ class RecipeStateGroupsTest {
     var card = new RouteCards.Card(List.of(goal), 0);
     var targets = goal.tiers().keySet();
     // 같은 제거 레벨의 두 티어를 가진 풀에서 티어 압축과 AB/BA 질량 합산을 함께 검증한다.
-    var alias = "amulet:prefix:robust";
+    var alias = "ordinary:1.0:amulets:IncreasedLife6";
     var level = fixture.catalog.find(fixture.life).orElseThrow().requiredItemLevel();
     var definitions =
         fixture.catalog.modifiers().values().stream()
@@ -242,8 +246,8 @@ class RecipeStateGroupsTest {
                     .anyMatch(
                         m ->
                             m.modifierId().equals(fixture.life)
-                                && m.values().get("base_maximum_life") >= 99);
-    for (long value : List.of(85L, 99L)) {
+                                && m.values().get("base_maximum_life") >= 119);
+    for (long value : List.of(100L, 119L)) {
       var magic =
           RecipeStateGroups.withAffixes(
               shape,
@@ -276,7 +280,7 @@ class RecipeStateGroupsTest {
               .map(r -> r.steps().stream().map(RecipeRoutePlanner.Step::action).toList())
               .toList();
       assertThat(actions).doesNotContain(List.of("DIVINE", "REGAL"));
-      if (value < 99) {
+      if (value < 119) {
         assertThat(actions).contains(List.of("REGAL", "DIVINE"));
       } else {
         assertThat(actions).contains(List.of("REGAL")).doesNotContain(List.of("REGAL", "DIVINE"));
