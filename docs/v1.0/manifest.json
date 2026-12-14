@@ -6974,7 +6974,7 @@
     },
     {
       "path": "game-data/crafting/goalfilter/release-stat-units.json",
-      "sha256": "66a391bdc27a990864e68753e1199e33107b9581a050e8423f1956ab56c3bc4f"
+      "sha256": "438679a524fc260f8cf8f27656fe0e8c727804e39b36302daee592be84822164"
     },
     {
       "path": "game-data/sources.json",
@@ -6998,11 +6998,15 @@
     },
     {
       "path": "ruleset-v1.json",
-      "sha256": "d4be627e007a3ae8f3c54466c3abb8547bb8e4ca6cb3d9f9435c70da32f84e52"
+      "sha256": "f3124b7dc11081032c31c3bbd71584d2cedab90b855b5132be89ceb8656ea442"
     },
     {
       "path": "verified-ordinary-pools.json",
       "sha256": "ff05417978d27c9c2fc35ee3dde50df9b462cc7485ff179cbf71fa8603be804a"
+    },
+    {
+      "path": "verified-reveal-pools.json",
+      "sha256": "632fa247ea441c3b3ec01d593f7ffbe650d73dabd45015cb27187c7e40a6b43b"
     }
   ],
   "generated": [
@@ -10348,7 +10352,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/goalfilter/definitions-v1.json",
-      "sha256": "8ece4211a98f032be58759b34b2dd6278a59c2ee4f0dda78b6b3e59054fbe510"
+      "sha256": "49c20994806122c1b51220081a7de6ba2b7e7cab7272403a199b92fbcd6d100b"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/goalfilter/definitions-v3-readonly.json",
@@ -10388,7 +10392,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/ruleset-v1.json",
-      "sha256": "d4be627e007a3ae8f3c54466c3abb8547bb8e4ca6cb3d9f9435c70da32f84e52"
+      "sha256": "f3124b7dc11081032c31c3bbd71584d2cedab90b855b5132be89ceb8656ea442"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/supported-base-sets-v1.json",

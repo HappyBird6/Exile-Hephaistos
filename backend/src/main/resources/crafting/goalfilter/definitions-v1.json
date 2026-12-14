@@ -1713,6 +1713,205 @@
       "label": "Surpassing Chance for Your Slams to Cause an Aftershock",
       "unit": "percent",
       "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "fire_and_cold_damage_resistance_%",
+      "label": "Fire and Cold Resistances",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "flask_charges_gained_+%",
+      "label": "Increased Flask Charges Gained",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "flask_charges_used_+%",
+      "label": "Reduced Flask Charges Used",
+      "unit": "percent",
+      "evaluationOnly": true,
+      "sourceDivisor": -1
+    },
+    {
+      "sourceStatId": "flask_life_recovery_rate_+%",
+      "label": "Increased Flask Life Recovery Rate",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "flask_life_to_recover_+%",
+      "label": "Increased Life Recovery from Flasks",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "flask_mana_recovery_rate_+%",
+      "label": "Increased Flask Mana Recovery Rate",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "flask_mana_to_recover_+%",
+      "label": "Increased Mana Recovery from Flasks",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "flask_recovery_amount_%_to_recover_instantly",
+      "label": "Flask Recovery Applied Instantly",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "gain_X_glory_when_an_enemy_is_killed",
+      "label": "Glory per Kill",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "generate_x_charges_for_any_flask_per_minute",
+      "label": "Flask Charges per Second",
+      "unit": "flat",
+      "evaluationOnly": true,
+      "sourceDivisor": 60
+    },
+    {
+      "sourceStatId": "glory_generated_on_kill",
+      "label": "Glory Generated on Kill",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "grenade_skill_cooldown_count_+",
+      "label": "Additional Grenade Cooldown Uses",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "grenade_skill_number_of_additional_projectiles",
+      "label": "Additional Grenade Projectiles",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "hit_damage_freeze_multiplier_+%",
+      "label": "Increased Freeze Buildup",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "hit_damage_stun_multiplier_+%",
+      "label": "Increased Stun Buildup",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "ignite_chance_+%",
+      "label": "Increased Flammability Magnitude",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "ignite_magnitude_+%",
+      "label": "Increased Ignite Magnitude",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "inflicted_poison_magnitude_+%",
+      "label": "Increased Magnitude of Inflicted Poisons",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "life_regeneration_rate_per_minute_%",
+      "label": "Maximum Life Regenerated per Second",
+      "unit": "percent",
+      "evaluationOnly": true,
+      "sourceDivisor": 60
+    },
+    {
+      "sourceStatId": "local_additional_attack_chain_chance_%",
+      "label": "Chance to Chain an Additional Time",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_ambushing_strikes_inflict_corrupted_blood_%_damage_dealt",
+      "label": "Ambushing Hit Damage Inflicted as Corrupted Blood",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_attribute_requirements_+%",
+      "label": "Reduced Attribute Requirements",
+      "unit": "percent",
+      "evaluationOnly": true,
+      "sourceDivisor": -1
+    },
+    {
+      "sourceStatId": "local_aura_grant_%_base_attack_damage_to_nearby_allies",
+      "label": "Rally Weapon Damage",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_base_evasion_rating",
+      "label": "Evasion Rating",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_base_stun_duration_+%",
+      "label": "Increased Stun Duration",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_explode_on_kill_with_crit_%_physical_damage_to_deal",
+      "label": "Critical Kill Explosion Physical Damage as a Percentage of Life",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_extract_up_to_X_additional_impale_stacks_on_hit",
+      "label": "Additional Impales Extracted on Hit",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_life_leech_from_physical_damage_permyriad",
+      "label": "Physical Damage Leeched as Life",
+      "unit": "percent",
+      "evaluationOnly": true,
+      "sourceDivisor": 100
+    },
+    {
+      "sourceStatId": "local_mana_leech_from_physical_damage_permyriad",
+      "label": "Physical Damage Leeched as Mana",
+      "unit": "percent",
+      "evaluationOnly": true,
+      "sourceDivisor": 100
+    },
+    {
+      "sourceStatId": "local_projectile_speed_+%",
+      "label": "Increased Projectile Speed",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "movement_speed_penalty_+%_while_performing_action",
+      "label": "Reduced Movement Speed Penalty while Using Skills",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "projectile_attack_range_+%",
+      "label": "Reduced Projectile Range",
+      "unit": "percent",
+      "evaluationOnly": true,
+      "sourceDivisor": -1
     }
   ],
   "pseudos": [

@@ -610,3 +610,21 @@ test('every new weapon binds its reviewed manual reveal list, without weighted r
   }
   assert.equal(used.size, 68)
 })
+
+test('numeric goal units use the source scaling without authorizing new probability laws', () => {
+  const rows = JSON.parse(fs.readFileSync(path.join(repository, 'backend/src/main/resources/crafting/goalfilter/definitions-v1.json'))).stats
+  for (const [id, unit, raw, displayed] of [
+    ['local_life_leech_from_physical_damage_permyriad', 'percent', 690, 6.9],
+    ['local_mana_leech_from_physical_damage_permyriad', 'percent', 590, 5.9],
+    ['generate_x_charges_for_any_flask_per_minute', 'flat', 21, 0.35],
+    ['life_regeneration_rate_per_minute_%', 'percent', 90, 1.5],
+    ['local_attribute_requirements_+%', 'percent', -15, 15],
+    ['flask_charges_used_+%', 'percent', -10, 10],
+    ['local_base_evasion_rating', 'flat', 8, 8],
+  ]) {
+    const stat = rows.find(row => row.sourceStatId === id)
+    assert.equal(stat.evaluationOnly, true)
+    assert.equal(stat.unit, unit)
+    assert.equal(raw / (stat.sourceDivisor ?? 1), displayed)
+  }
+})
