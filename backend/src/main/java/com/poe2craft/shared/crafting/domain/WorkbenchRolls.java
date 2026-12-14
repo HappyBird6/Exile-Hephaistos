@@ -91,6 +91,19 @@ final class WorkbenchRolls {
               "Published ordinary weights of 1 are modeled as 250 per tier."));
       return;
     }
+    if (catalog.metadata().weightPolicy().equals("VERIFIED_1_0_ORDINARY_WEIGHTS")) {
+      assumptions.add(
+          new Assumption(
+              "verified-1.0-ordinary-weights",
+              "eligible ordinary modifier",
+              candidates.size(),
+              candidates.stream().map(ModifierDefinition::id).sorted().toList(),
+              null,
+              null,
+              catalog.metadata().sourceUrl(),
+              "Selection uses cross-checked 1.0 weights after family, side and level restrictions."));
+      return;
+    }
     if (catalog.metadata().usesIndividualWeights()) {
       if (ReviewedBoots.supports(catalog.base().id())
           || ReviewedBodies.supports(catalog.base().id())

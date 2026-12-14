@@ -1697,6 +1697,16 @@
       "id": "s009f",
       "sourceKey": "damage_over_time_+%",
       "retired": false
+    },
+    {
+      "id": "s009g",
+      "sourceKey": "chance_to_gain_1_more_power_charge_%",
+      "retired": false
+    },
+    {
+      "id": "s009h",
+      "sourceKey": "local_critical_strike_chance_+%",
+      "retired": false
     }
   ]
 }

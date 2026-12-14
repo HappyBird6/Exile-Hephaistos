@@ -2667,6 +2667,11 @@
       "id": "f00et",
       "sourceKey": "DamageOverTime",
       "retired": false
+    },
+    {
+      "id": "f00eu",
+      "sourceKey": "AdditionalChargeChance",
+      "retired": false
     }
   ]
 }

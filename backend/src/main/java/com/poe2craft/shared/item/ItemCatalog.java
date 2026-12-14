@@ -188,7 +188,8 @@ public final class ItemCatalog {
       long suffixWeight) {
     /** 일반 후보의 개별 가중치를 사용하는 카탈로그. */
     public boolean usesIndividualWeights() {
-      return weightPolicy.equals("POE2DB_AS_PUBLISHED")
+      return weightPolicy.equals("VERIFIED_1_0_ORDINARY_WEIGHTS")
+          || weightPolicy.equals("POE2DB_AS_PUBLISHED")
           || weightPolicy.equals("POE2DB_WITH_MODELED_PLACEHOLDERS");
     }
 

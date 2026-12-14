@@ -16,6 +16,57 @@ export function catalogSourceDirectory(directory, release = catalogRelease(direc
   return path.resolve(directory, '..', 'v' + release.baseVersion)
 }
 
+export function verifiedOrdinaryPools(directory) {
+  const file = path.join(directory, 'verified-ordinary-pools.json')
+  const source = fs.existsSync(file) ? read(file) : { definitions: {}, profiles: {} }
+  const byBase = new Map()
+  for (const [key, profile] of Object.entries(source.profiles)) {
+    const weights = new Map()
+    const sourceIds = new Set()
+    for (const [sourceId, id, weight] of profile.entries) {
+      assert(sourceId && id && !sourceIds.has(sourceId) && !weights.has(id), `${key}:${sourceId}`)
+      assert(Number.isSafeInteger(weight) && weight > 1, `${key}:${sourceId}: unverified weight`)
+      sourceIds.add(sourceId)
+      weights.set(id, weight)
+    }
+    assert(weights.size && profile.baseIds.length, key)
+    for (const baseId of profile.baseIds) {
+      assert(!byBase.has(baseId), `Duplicate reviewed ordinary pool: ${baseId}`)
+      byBase.set(baseId, { ...profile, weights })
+    }
+  }
+  return { definitions: source.definitions, byBase }
+}
+
+export function applyVerifiedOrdinaryPool(document, profile, definitions) {
+  const { weights, source } = profile
+  const known = new Set(document.modifiers.map(({ id }) => id))
+  document.modifiers = document.modifiers.map((modifier) => {
+    if (weights.has(modifier.id)) {
+      assert(modifier.layer === 'EXPLICIT' && !modifier.tags.includes('retired_1_0'), modifier.id)
+      return { ...modifier, weight: weights.get(modifier.id) }
+    }
+    if (modifier.layer !== 'EXPLICIT' || modifier.weight === 0) return modifier
+    return { ...modifier, weight: 0, tags: [...modifier.tags, 'retired_1_0'] }
+  })
+  for (const [id, weight] of weights) {
+    if (known.has(id)) continue
+    assert(definitions[id], `Missing verified modifier: ${id}`)
+    document.modifiers.push({ ...definitions[id].definition, weight })
+  }
+  const actual = document.modifiers.filter(({ weight }) => weight > 0)
+  assert.equal(actual.length, weights.size, document.base.id)
+  assert(actual.some(({ affixType }) => affixType === 'PREFIX'), document.base.id)
+  assert(actual.some(({ affixType }) => affixType === 'SUFFIX'), document.base.id)
+  document.metadata = {
+    ...document.metadata,
+    sourceUrl: source.url,
+    retrievedAt: source.retrievedAt,
+    rawSha256: source.sha256,
+    weightPolicy: 'VERIFIED_1_0_ORDINARY_WEIGHTS',
+  }
+}
+
 export function validateReleaseFamilies(release, families) {
   const registered = new Set(families)
   for (const family of [

@@ -20,6 +20,19 @@ import java.util.zip.GZIPInputStream;
 
 /** 이전 배포 시점의 카탈로그와 모델을 저장 결과 읽기에만 사용한다. */
 public final class PriorReleaseSearchCatalog {
+  // 일반 옵션 풀을 개방하기 전에 사용한 1.0 규칙 식별자.
+  private static final String V10_E119 =
+      "reviewed-equipment-1.0-v3-20ce2ffe843b17996f104fcb2f1c5c6bc3e6e6e58c0a7e4ae37a14bc8651335c";
+
+  /** 일반 옵션 풀 반영 전의 자료를 과거 자동 제작 결과 조회에 사용한다. */
+  private static final class ReleaseE119Archive {
+    static final Archive VALUE =
+        load(
+            V10_E119,
+            "e119cd4a",
+            "8bb94822f447b59d27231f4e1b9753a167a603781b85b9eb42204a3af056ef40");
+  }
+
   // Hotfix 8 베이스 데이터 반영 직전의 배포 규칙 식별자.
   private static final String V10_DC610C26 =
       "reviewed-equipment-1.0-v3-b4aea88d34f66bea1428294c160df1f5e908f3637b84fe0e06fb646ab93118cd";
@@ -95,7 +108,8 @@ public final class PriorReleaseSearchCatalog {
         || V10_23DE.equals(identity)
         || V10_2412.equals(identity)
         || V10_BD7F.equals(identity)
-        || V10_DC610C26.equals(identity);
+        || V10_DC610C26.equals(identity)
+        || V10_E119.equals(identity);
   }
 
   /** 원본 출처, 베이스·스냅샷, 목표 판본을 확인한 뒤 당시의 표시 자료를 반환한다. */
@@ -110,6 +124,7 @@ public final class PriorReleaseSearchCatalog {
           case V10_2412 -> Release2412Archive.VALUE;
           case V10_BD7F -> ReleaseBd7fArchive.VALUE;
           case V10_DC610C26 -> ReleaseDc610c26Archive.VALUE;
+          case V10_E119 -> ReleaseE119Archive.VALUE;
           default -> throw new IllegalArgumentException("Unarchived ruleset");
         };
     var item = request.start().item();

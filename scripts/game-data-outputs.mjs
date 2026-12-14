@@ -3,7 +3,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { isDeepStrictEqual } from 'node:util'
 import { catalogResolver, dataFiles, jsonBytes } from './catalog-data.mjs'
-import { catalogRelease, catalogSourceDirectory, releaseAugmentText, releaseBaseDisplay, releaseImplicit, releaseModifiers, releasePoolMetadata, releaseReplacement, replaceRuneNumber, validateReleaseFamilies } from './catalog-release.mjs'
+import { applyVerifiedOrdinaryPool, catalogRelease, catalogSourceDirectory, releaseAugmentText, releaseBaseDisplay, releaseImplicit, releaseModifiers, releasePoolMetadata, releaseReplacement, replaceRuneNumber, validateReleaseFamilies, verifiedOrdinaryPools } from './catalog-release.mjs'
 import { buildCandidate } from './base-catalog-candidate.mjs'
 import { expandModifierData } from './modifier-data.mjs'
 
@@ -58,6 +58,7 @@ const policyFields = [
 // Concrete compatibility projections. Files under docs are the only editable source.
 export function gameDataOutputs(versionDirectory) {
   const release = catalogRelease(versionDirectory)
+  const ordinary = release ? verifiedOrdinaryPools(versionDirectory) : { byBase: new Map(), definitions: {} }
   const directory = catalogSourceDirectory(versionDirectory, release)
   const outputs = new Map()
   const consumed = new Set()
@@ -305,6 +306,9 @@ export function gameDataOutputs(versionDirectory) {
   let availability
   if (release) {
     validateReleaseFamilies(release, [...bases.values()].map(({ file }) => catalogFamily(file)))
+    for (const id of ordinary.byBase.keys()) {
+      assert(bases.has(id) && release.pendingOrdinaryPools.includes(catalogFamily(bases.get(id).file)), id)
+    }
     const { baseVersion, source, pendingRuneIds, pendingCurrencyIds, fluxes } = release
     availability = {
       dataVersion: path.basename(versionDirectory).slice(1),
@@ -321,8 +325,8 @@ export function gameDataOutputs(versionDirectory) {
         ...baseChanges.filter((row) => !own(baseKeys, row.metadataId)),
       ],
       pendingMaterialByBase: {},
-      pendingPoolBaseIds: [...bases].filter(([, { file }]) =>
-        release.pendingOrdinaryPools.includes(catalogFamily(file)),
+      pendingPoolBaseIds: [...bases].filter(([id, { file }]) =>
+        release.pendingOrdinaryPools.includes(catalogFamily(file)) && !ordinary.byBase.has(id),
       ).map(([id]) => id),
     }
   }
@@ -362,17 +366,24 @@ export function gameDataOutputs(versionDirectory) {
     value = expand(relative, value)
     if (release && value.base) {
       const original = value.modifiers
+      const reviewedPool = ordinary.byBase.get(value.base.id)
       value.modifiers = releaseModifiers(release, catalogFamily(file), original)
+      if (reviewedPool) {
+        // Older definitions still identify real saved rolls, including the previous critical tiers.
+        const remainingIds = new Set(value.modifiers.map(({ id }) => id))
+        value.modifiers.push(...original.filter(({ id, weight }) => weight > 0 && !remainingIds.has(id)))
+        applyVerifiedOrdinaryPool(value, reviewedPool, ordinary.definitions)
+      }
       const previous = new Map(original.map((modifier) => [modifier.id, modifier]))
       for (const modifier of value.modifiers) {
         const before = previous.get(modifier.id)
-        if (modifier.text === before.text) continue
+        if (!before || modifier.text === before.text) continue
         if (rangeUpdates.has(modifier.id))
           assert.deepEqual(rangeUpdates.get(modifier.id).stats, modifier.stats, modifier.id)
         rangeUpdates.set(modifier.id, modifier)
       }
       const remaining = new Set(value.modifiers.filter(d => !d.tags.includes('retired_1_0')).map(d => d.id))
-      const namedStats = release.pendingNamedStats?.[catalogFamily(file)] ?? []
+      const namedStats = reviewedPool ? [] : release.pendingNamedStats?.[catalogFamily(file)] ?? []
       const pending = original.filter(d => !remaining.has(d.id) && d.weight > 0
         && d.stats.length === 1 && namedStats.includes(d.stats[0].id))
       if (pending.length) {
@@ -388,7 +399,7 @@ export function gameDataOutputs(versionDirectory) {
       }
       removedByPool.set(path.basename(path.dirname(file)), new Set(original.filter(modifier => !remaining.has(modifier.id)).map(modifier => modifier.id)))
       releasePoolMetadata(value)
-      if (relative.startsWith('jewels/') &&
+      if (!reviewedPool && relative.startsWith('jewels/') &&
           release.pendingOrdinaryPools.includes('jewels'))
         value.metadata.weightPolicy = 'PENDING_1_0_POOL'
     }
@@ -936,6 +947,14 @@ export function gameDataOutputs(versionDirectory) {
       }
       emit('frontend/src/shared/i18n/' + relative, value)
     } else if (release && relative === 'modifierTemplates.json') {
+      for (const [id, { definition, display }] of Object.entries(ordinary.definitions)) {
+        assert(!value.definitions[id], `Duplicate verified modifier template: ${id}`)
+        const { locales, ...binding } = display
+        assert.deepEqual(Object.keys(locales).sort(), Object.keys(value.templates).sort(), id)
+        const template = `release.${id}`
+        value.definitions[id] = { ...binding, template, stats: definition.stats, englishText: definition.text }
+        for (const [locale, text] of Object.entries(locales)) value.templates[locale][template] = text
+      }
       for (const [id, modifier] of rangeUpdates) {
         const definition = value.definitions[id]
         assert(definition && definition.values.length === 1 && modifier.stats.length === 1, id)

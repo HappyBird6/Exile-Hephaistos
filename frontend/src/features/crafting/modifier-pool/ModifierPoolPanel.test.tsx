@@ -111,8 +111,14 @@ function show(
     },
   )
 }
-it('keeps each affix denominator intact during search and shows tier probabilities against that same pool', () => {
-  show()
+it('keeps the verified 1.0 denominator intact during search and shows tier probabilities against that same pool', () => {
+  show({
+    ...catalog,
+    metadata: {
+      ...catalog.metadata,
+      weightPolicy: 'VERIFIED_1_0_ORDINARY_WEIGHTS',
+    },
+  })
   const prefix = screen.getByRole('region', { name: 'Prefixes' })
   expect(within(prefix).getByText('Total weight 200')).toBeVisible()
   const life = [...prefix.querySelectorAll('details')].find((d) =>

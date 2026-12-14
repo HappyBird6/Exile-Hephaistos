@@ -67668,6 +67668,1269 @@
       "template": "base-audit.refined-breach-ring.implicit",
       "sourceCode": "https://poe2db.tw/us/Refined_Breach_Ring"
     },
+    "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance1": {
+      "values": [
+        "(10—16)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_critical_strike_chance_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LocalIncreasedCriticalStrikeChance1",
+      "template": "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance1",
+      "stats": [
+        {
+          "id": "local_critical_strike_chance_+%",
+          "min": 10,
+          "max": 16
+        }
+      ],
+      "englishText": "(10—16)% increased Critical Hit Chance"
+    },
+    "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance2": {
+      "values": [
+        "(17—26)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_critical_strike_chance_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LocalIncreasedCriticalStrikeChance2",
+      "template": "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance2",
+      "stats": [
+        {
+          "id": "local_critical_strike_chance_+%",
+          "min": 17,
+          "max": 26
+        }
+      ],
+      "englishText": "(17—26)% increased Critical Hit Chance"
+    },
+    "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance3": {
+      "values": [
+        "(27—36)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_critical_strike_chance_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LocalIncreasedCriticalStrikeChance3",
+      "template": "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance3",
+      "stats": [
+        {
+          "id": "local_critical_strike_chance_+%",
+          "min": 27,
+          "max": 36
+        }
+      ],
+      "englishText": "(27—36)% increased Critical Hit Chance"
+    },
+    "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance4": {
+      "values": [
+        "(37—46)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_critical_strike_chance_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LocalIncreasedCriticalStrikeChance4",
+      "template": "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance4",
+      "stats": [
+        {
+          "id": "local_critical_strike_chance_+%",
+          "min": 37,
+          "max": 46
+        }
+      ],
+      "englishText": "(37—46)% increased Critical Hit Chance"
+    },
+    "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance5": {
+      "values": [
+        "(47—56)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_critical_strike_chance_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LocalIncreasedCriticalStrikeChance5",
+      "template": "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance5",
+      "stats": [
+        {
+          "id": "local_critical_strike_chance_+%",
+          "min": 47,
+          "max": 56
+        }
+      ],
+      "englishText": "(47—56)% increased Critical Hit Chance"
+    },
+    "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance6": {
+      "values": [
+        "(57—66)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_critical_strike_chance_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LocalIncreasedCriticalStrikeChance6",
+      "template": "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance6",
+      "stats": [
+        {
+          "id": "local_critical_strike_chance_+%",
+          "min": 57,
+          "max": 66
+        }
+      ],
+      "englishText": "(57—66)% increased Critical Hit Chance"
+    },
+    "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand2": {
+      "values": [
+        "(5—8)",
+        "(9—14)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_minimum_added_physical_damage",
+          "divisor": 1
+        },
+        {
+          "id": "local_maximum_added_physical_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LocalAddedPhysicalDamageTwoHand2",
+      "template": "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand2",
+      "stats": [
+        {
+          "id": "local_maximum_added_physical_damage",
+          "min": 9,
+          "max": 14
+        },
+        {
+          "id": "local_minimum_added_physical_damage",
+          "min": 5,
+          "max": 8
+        }
+      ],
+      "englishText": "Adds (5—8) to (9—14) Physical Damage"
+    },
+    "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand3": {
+      "values": [
+        "(7—11)",
+        "(14—21)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_minimum_added_physical_damage",
+          "divisor": 1
+        },
+        {
+          "id": "local_maximum_added_physical_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LocalAddedPhysicalDamageTwoHand3",
+      "template": "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand3",
+      "stats": [
+        {
+          "id": "local_maximum_added_physical_damage",
+          "min": 14,
+          "max": 21
+        },
+        {
+          "id": "local_minimum_added_physical_damage",
+          "min": 7,
+          "max": 11
+        }
+      ],
+      "englishText": "Adds (7—11) to (14—21) Physical Damage"
+    },
+    "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand4": {
+      "values": [
+        "(10—16)",
+        "(18—28)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_minimum_added_physical_damage",
+          "divisor": 1
+        },
+        {
+          "id": "local_maximum_added_physical_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LocalAddedPhysicalDamageTwoHand4",
+      "template": "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand4",
+      "stats": [
+        {
+          "id": "local_maximum_added_physical_damage",
+          "min": 18,
+          "max": 28
+        },
+        {
+          "id": "local_minimum_added_physical_damage",
+          "min": 10,
+          "max": 16
+        }
+      ],
+      "englishText": "Adds (10—16) to (18—28) Physical Damage"
+    },
+    "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand5": {
+      "values": [
+        "(13—20)",
+        "(23—34)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_minimum_added_physical_damage",
+          "divisor": 1
+        },
+        {
+          "id": "local_maximum_added_physical_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LocalAddedPhysicalDamageTwoHand5",
+      "template": "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand5",
+      "stats": [
+        {
+          "id": "local_maximum_added_physical_damage",
+          "min": 23,
+          "max": 34
+        },
+        {
+          "id": "local_minimum_added_physical_damage",
+          "min": 13,
+          "max": 20
+        }
+      ],
+      "englishText": "Adds (13—20) to (23—34) Physical Damage"
+    },
+    "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand6": {
+      "values": [
+        "(17—27)",
+        "(30—45)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_minimum_added_physical_damage",
+          "divisor": 1
+        },
+        {
+          "id": "local_maximum_added_physical_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LocalAddedPhysicalDamageTwoHand6",
+      "template": "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand6",
+      "stats": [
+        {
+          "id": "local_maximum_added_physical_damage",
+          "min": 30,
+          "max": 45
+        },
+        {
+          "id": "local_minimum_added_physical_damage",
+          "min": 17,
+          "max": 27
+        }
+      ],
+      "englishText": "Adds (17—27) to (30—45) Physical Damage"
+    },
+    "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand7": {
+      "values": [
+        "(21—32)",
+        "(36—54)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_minimum_added_physical_damage",
+          "divisor": 1
+        },
+        {
+          "id": "local_maximum_added_physical_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LocalAddedPhysicalDamageTwoHand7",
+      "template": "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand7",
+      "stats": [
+        {
+          "id": "local_maximum_added_physical_damage",
+          "min": 36,
+          "max": 54
+        },
+        {
+          "id": "local_minimum_added_physical_damage",
+          "min": 21,
+          "max": 32
+        }
+      ],
+      "englishText": "Adds (21—32) to (36—54) Physical Damage"
+    },
+    "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand8": {
+      "values": [
+        "(27—41)",
+        "(46—69)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_minimum_added_physical_damage",
+          "divisor": 1
+        },
+        {
+          "id": "local_maximum_added_physical_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LocalAddedPhysicalDamageTwoHand8",
+      "template": "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand8",
+      "stats": [
+        {
+          "id": "local_maximum_added_physical_damage",
+          "min": 46,
+          "max": 69
+        },
+        {
+          "id": "local_minimum_added_physical_damage",
+          "min": 27,
+          "max": 41
+        }
+      ],
+      "englishText": "Adds (27—41) to (46—69) Physical Damage"
+    },
+    "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand9": {
+      "values": [
+        "(34—51)",
+        "(58—86)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_minimum_added_physical_damage",
+          "divisor": 1
+        },
+        {
+          "id": "local_maximum_added_physical_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LocalAddedPhysicalDamageTwoHand9",
+      "template": "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand9",
+      "stats": [
+        {
+          "id": "local_maximum_added_physical_damage",
+          "min": 58,
+          "max": 86
+        },
+        {
+          "id": "local_minimum_added_physical_damage",
+          "min": 34,
+          "max": 51
+        }
+      ],
+      "englishText": "Adds (34—51) to (58—86) Physical Damage"
+    },
+    "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand2": {
+      "values": [
+        "(5—9)",
+        "(9—15)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_minimum_added_fire_damage",
+          "divisor": 1
+        },
+        {
+          "id": "local_maximum_added_fire_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LocalAddedFireDamageTwoHand2",
+      "template": "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand2",
+      "stats": [
+        {
+          "id": "local_maximum_added_fire_damage",
+          "min": 9,
+          "max": 15
+        },
+        {
+          "id": "local_minimum_added_fire_damage",
+          "min": 5,
+          "max": 9
+        }
+      ],
+      "englishText": "Adds (5—9) to (9—15) Fire Damage"
+    },
+    "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand3": {
+      "values": [
+        "(10—16)",
+        "(17—26)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_minimum_added_fire_damage",
+          "divisor": 1
+        },
+        {
+          "id": "local_maximum_added_fire_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LocalAddedFireDamageTwoHand3",
+      "template": "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand3",
+      "stats": [
+        {
+          "id": "local_maximum_added_fire_damage",
+          "min": 17,
+          "max": 26
+        },
+        {
+          "id": "local_minimum_added_fire_damage",
+          "min": 10,
+          "max": 16
+        }
+      ],
+      "englishText": "Adds (10—16) to (17—26) Fire Damage"
+    },
+    "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand4": {
+      "values": [
+        "(17—25)",
+        "(27—39)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_minimum_added_fire_damage",
+          "divisor": 1
+        },
+        {
+          "id": "local_maximum_added_fire_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LocalAddedFireDamageTwoHand4",
+      "template": "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand4",
+      "stats": [
+        {
+          "id": "local_maximum_added_fire_damage",
+          "min": 27,
+          "max": 39
+        },
+        {
+          "id": "local_minimum_added_fire_damage",
+          "min": 17,
+          "max": 25
+        }
+      ],
+      "englishText": "Adds (17—25) to (27—39) Fire Damage"
+    },
+    "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand5": {
+      "values": [
+        "(27—34)",
+        "(41—52)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_minimum_added_fire_damage",
+          "divisor": 1
+        },
+        {
+          "id": "local_maximum_added_fire_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LocalAddedFireDamageTwoHand5",
+      "template": "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand5",
+      "stats": [
+        {
+          "id": "local_maximum_added_fire_damage",
+          "min": 41,
+          "max": 52
+        },
+        {
+          "id": "local_minimum_added_fire_damage",
+          "min": 27,
+          "max": 34
+        }
+      ],
+      "englishText": "Adds (27—34) to (41—52) Fire Damage"
+    },
+    "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand6": {
+      "values": [
+        "(36—49)",
+        "(54—74)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_minimum_added_fire_damage",
+          "divisor": 1
+        },
+        {
+          "id": "local_maximum_added_fire_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LocalAddedFireDamageTwoHand6",
+      "template": "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand6",
+      "stats": [
+        {
+          "id": "local_maximum_added_fire_damage",
+          "min": 54,
+          "max": 74
+        },
+        {
+          "id": "local_minimum_added_fire_damage",
+          "min": 36,
+          "max": 49
+        }
+      ],
+      "englishText": "Adds (36—49) to (54—74) Fire Damage"
+    },
+    "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand7": {
+      "values": [
+        "(51—64)",
+        "(77—98)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_minimum_added_fire_damage",
+          "divisor": 1
+        },
+        {
+          "id": "local_maximum_added_fire_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LocalAddedFireDamageTwoHand7",
+      "template": "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand7",
+      "stats": [
+        {
+          "id": "local_maximum_added_fire_damage",
+          "min": 77,
+          "max": 98
+        },
+        {
+          "id": "local_minimum_added_fire_damage",
+          "min": 51,
+          "max": 64
+        }
+      ],
+      "englishText": "Adds (51—64) to (77—98) Fire Damage"
+    },
+    "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand8_": {
+      "values": [
+        "(67—89)",
+        "(102—137)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_minimum_added_fire_damage",
+          "divisor": 1
+        },
+        {
+          "id": "local_maximum_added_fire_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LocalAddedFireDamageTwoHand8_",
+      "template": "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand8_",
+      "stats": [
+        {
+          "id": "local_maximum_added_fire_damage",
+          "min": 102,
+          "max": 137
+        },
+        {
+          "id": "local_minimum_added_fire_damage",
+          "min": 67,
+          "max": 89
+        }
+      ],
+      "englishText": "Adds (67—89) to (102—137) Fire Damage"
+    },
+    "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand9": {
+      "values": [
+        "(93—119)",
+        "(142—182)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_minimum_added_fire_damage",
+          "divisor": 1
+        },
+        {
+          "id": "local_maximum_added_fire_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LocalAddedFireDamageTwoHand9",
+      "template": "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand9",
+      "stats": [
+        {
+          "id": "local_maximum_added_fire_damage",
+          "min": 142,
+          "max": 182
+        },
+        {
+          "id": "local_minimum_added_fire_damage",
+          "min": 93,
+          "max": 119
+        }
+      ],
+      "englishText": "Adds (93—119) to (142—182) Fire Damage"
+    },
+    "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand10": {
+      "values": [
+        "(123—143)",
+        "(187—216)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_minimum_added_fire_damage",
+          "divisor": 1
+        },
+        {
+          "id": "local_maximum_added_fire_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LocalAddedFireDamageTwoHand10",
+      "template": "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand10",
+      "stats": [
+        {
+          "id": "local_maximum_added_fire_damage",
+          "min": 187,
+          "max": 216
+        },
+        {
+          "id": "local_minimum_added_fire_damage",
+          "min": 123,
+          "max": 143
+        }
+      ],
+      "englishText": "Adds (123—143) to (187—216) Fire Damage"
+    },
+    "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand2": {
+      "values": [
+        "(5—8)",
+        "(8—13)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_minimum_added_cold_damage",
+          "divisor": 1
+        },
+        {
+          "id": "local_maximum_added_cold_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LocalAddedColdDamageTwoHand2",
+      "template": "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand2",
+      "stats": [
+        {
+          "id": "local_maximum_added_cold_damage",
+          "min": 8,
+          "max": 13
+        },
+        {
+          "id": "local_minimum_added_cold_damage",
+          "min": 5,
+          "max": 8
+        }
+      ],
+      "englishText": "Adds (5—8) to (8—13) Cold Damage"
+    },
+    "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand3": {
+      "values": [
+        "(9—13)",
+        "(14—22)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_minimum_added_cold_damage",
+          "divisor": 1
+        },
+        {
+          "id": "local_maximum_added_cold_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LocalAddedColdDamageTwoHand3",
+      "template": "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand3",
+      "stats": [
+        {
+          "id": "local_maximum_added_cold_damage",
+          "min": 14,
+          "max": 22
+        },
+        {
+          "id": "local_minimum_added_cold_damage",
+          "min": 9,
+          "max": 13
+        }
+      ],
+      "englishText": "Adds (9—13) to (14—22) Cold Damage"
+    },
+    "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand4": {
+      "values": [
+        "(15—22)",
+        "(23—32)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_minimum_added_cold_damage",
+          "divisor": 1
+        },
+        {
+          "id": "local_maximum_added_cold_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LocalAddedColdDamageTwoHand4",
+      "template": "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand4",
+      "stats": [
+        {
+          "id": "local_maximum_added_cold_damage",
+          "min": 23,
+          "max": 32
+        },
+        {
+          "id": "local_minimum_added_cold_damage",
+          "min": 15,
+          "max": 22
+        }
+      ],
+      "englishText": "Adds (15—22) to (23—32) Cold Damage"
+    },
+    "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand5": {
+      "values": [
+        "(23—28)",
+        "(35—43)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_minimum_added_cold_damage",
+          "divisor": 1
+        },
+        {
+          "id": "local_maximum_added_cold_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LocalAddedColdDamageTwoHand5",
+      "template": "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand5",
+      "stats": [
+        {
+          "id": "local_maximum_added_cold_damage",
+          "min": 35,
+          "max": 43
+        },
+        {
+          "id": "local_minimum_added_cold_damage",
+          "min": 23,
+          "max": 28
+        }
+      ],
+      "englishText": "Adds (23—28) to (35—43) Cold Damage"
+    },
+    "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand6": {
+      "values": [
+        "(29—40)",
+        "(45—61)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_minimum_added_cold_damage",
+          "divisor": 1
+        },
+        {
+          "id": "local_maximum_added_cold_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LocalAddedColdDamageTwoHand6",
+      "template": "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand6",
+      "stats": [
+        {
+          "id": "local_maximum_added_cold_damage",
+          "min": 45,
+          "max": 61
+        },
+        {
+          "id": "local_minimum_added_cold_damage",
+          "min": 29,
+          "max": 40
+        }
+      ],
+      "englishText": "Adds (29—40) to (45—61) Cold Damage"
+    },
+    "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand7": {
+      "values": [
+        "(42—53)",
+        "(64—81)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_minimum_added_cold_damage",
+          "divisor": 1
+        },
+        {
+          "id": "local_maximum_added_cold_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LocalAddedColdDamageTwoHand7",
+      "template": "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand7",
+      "stats": [
+        {
+          "id": "local_maximum_added_cold_damage",
+          "min": 64,
+          "max": 81
+        },
+        {
+          "id": "local_minimum_added_cold_damage",
+          "min": 42,
+          "max": 53
+        }
+      ],
+      "englishText": "Adds (42—53) to (64—81) Cold Damage"
+    },
+    "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand8": {
+      "values": [
+        "(55—74)",
+        "(84—111)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_minimum_added_cold_damage",
+          "divisor": 1
+        },
+        {
+          "id": "local_maximum_added_cold_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LocalAddedColdDamageTwoHand8",
+      "template": "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand8",
+      "stats": [
+        {
+          "id": "local_maximum_added_cold_damage",
+          "min": 84,
+          "max": 111
+        },
+        {
+          "id": "local_minimum_added_cold_damage",
+          "min": 55,
+          "max": 74
+        }
+      ],
+      "englishText": "Adds (55—74) to (84—111) Cold Damage"
+    },
+    "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand9": {
+      "values": [
+        "(77—98)",
+        "(115—148)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_minimum_added_cold_damage",
+          "divisor": 1
+        },
+        {
+          "id": "local_maximum_added_cold_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LocalAddedColdDamageTwoHand9",
+      "template": "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand9",
+      "stats": [
+        {
+          "id": "local_maximum_added_cold_damage",
+          "min": 115,
+          "max": 148
+        },
+        {
+          "id": "local_minimum_added_cold_damage",
+          "min": 77,
+          "max": 98
+        }
+      ],
+      "englishText": "Adds (77—98) to (115—148) Cold Damage"
+    },
+    "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand10": {
+      "values": [
+        "(102—114)",
+        "(154—173)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_minimum_added_cold_damage",
+          "divisor": 1
+        },
+        {
+          "id": "local_maximum_added_cold_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LocalAddedColdDamageTwoHand10",
+      "template": "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand10",
+      "stats": [
+        {
+          "id": "local_maximum_added_cold_damage",
+          "min": 154,
+          "max": 173
+        },
+        {
+          "id": "local_minimum_added_cold_damage",
+          "min": 102,
+          "max": 114
+        }
+      ],
+      "englishText": "Adds (102—114) to (154—173) Cold Damage"
+    },
+    "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand1_": {
+      "values": [
+        "1",
+        "(6—10)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "divisor": 1
+        },
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LocalAddedLightningDamageTwoHand1_",
+      "template": "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand1_",
+      "stats": [
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "min": 6,
+          "max": 10
+        },
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "englishText": "Adds 1 to (6—10) Lightning Damage"
+    },
+    "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand2": {
+      "values": [
+        "(1—2)",
+        "(17—25)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "divisor": 1
+        },
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LocalAddedLightningDamageTwoHand2",
+      "template": "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand2",
+      "stats": [
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "min": 17,
+          "max": 25
+        },
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 2
+        }
+      ],
+      "englishText": "Adds (1—2) to (17—25) Lightning Damage"
+    },
+    "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand3": {
+      "values": [
+        "(1—3)",
+        "(28—40)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "divisor": 1
+        },
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LocalAddedLightningDamageTwoHand3",
+      "template": "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand3",
+      "stats": [
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "min": 28,
+          "max": 40
+        },
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 3
+        }
+      ],
+      "englishText": "Adds (1—3) to (28—40) Lightning Damage"
+    },
+    "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand4": {
+      "values": [
+        "(1—4)",
+        "(48—70)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "divisor": 1
+        },
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LocalAddedLightningDamageTwoHand4",
+      "template": "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand4",
+      "stats": [
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "min": 48,
+          "max": 70
+        },
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 4
+        }
+      ],
+      "englishText": "Adds (1—4) to (48—70) Lightning Damage"
+    },
+    "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand5": {
+      "values": [
+        "(1—4)",
+        "(73—81)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "divisor": 1
+        },
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LocalAddedLightningDamageTwoHand5",
+      "template": "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand5",
+      "stats": [
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "min": 73,
+          "max": 81
+        },
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 4
+        }
+      ],
+      "englishText": "Adds (1—4) to (73—81) Lightning Damage"
+    },
+    "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand6": {
+      "values": [
+        "(1—6)",
+        "(85—112)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "divisor": 1
+        },
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LocalAddedLightningDamageTwoHand6",
+      "template": "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand6",
+      "stats": [
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "min": 85,
+          "max": 112
+        },
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 6
+        }
+      ],
+      "englishText": "Adds (1—6) to (85—112) Lightning Damage"
+    },
+    "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand7": {
+      "values": [
+        "(1—8)",
+        "(117—149)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "divisor": 1
+        },
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LocalAddedLightningDamageTwoHand7",
+      "template": "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand7",
+      "stats": [
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "min": 117,
+          "max": 149
+        },
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 8
+        }
+      ],
+      "englishText": "Adds (1—8) to (117—149) Lightning Damage"
+    },
+    "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand8": {
+      "values": [
+        "(1—12)",
+        "(154—212)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "divisor": 1
+        },
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LocalAddedLightningDamageTwoHand8",
+      "template": "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand8",
+      "stats": [
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "min": 154,
+          "max": 212
+        },
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 12
+        }
+      ],
+      "englishText": "Adds (1—12) to (154—212) Lightning Damage"
+    },
+    "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand9": {
+      "values": [
+        "(1—15)",
+        "(219—275)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "divisor": 1
+        },
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LocalAddedLightningDamageTwoHand9",
+      "template": "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand9",
+      "stats": [
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "min": 219,
+          "max": 275
+        },
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 15
+        }
+      ],
+      "englishText": "Adds (1—15) to (219—275) Lightning Damage"
+    },
+    "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand10": {
+      "values": [
+        "(1—18)",
+        "(283—328)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "divisor": 1
+        },
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LocalAddedLightningDamageTwoHand10",
+      "template": "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand10",
+      "stats": [
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "min": 283,
+          "max": 328
+        },
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 18
+        }
+      ],
+      "englishText": "Adds (1—18) to (283—328) Lightning Damage"
+    },
+    "ordinary:1.0:quarterstaves:ChanceForAdditionalPower1": {
+      "values": [
+        "(30—50)"
+      ],
+      "valueStats": [
+        {
+          "id": "chance_to_gain_1_more_power_charge_%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "ChanceForAdditionalPower1",
+      "template": "release.ordinary:1.0:quarterstaves:ChanceForAdditionalPower1",
+      "stats": [
+        {
+          "id": "chance_to_gain_1_more_power_charge_%",
+          "min": 30,
+          "max": 50
+        }
+      ],
+      "englishText": "(30—50)% chance when you gain a Power Charge to gain an additional Power Charge"
+    },
     "blackfire-crossbow:implicit:ignite-magnitude": {
       "stats": [
         {
@@ -79593,6 +80856,178 @@
         "name": "Refined Breach Ring",
         "template": "+25% to Maximum Quality"
       },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance1": {
+        "name": "of Menace",
+        "template": "{v0}% increased Critical Hit Chance"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance2": {
+        "name": "of Havoc",
+        "template": "{v0}% increased Critical Hit Chance"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance3": {
+        "name": "of Disaster",
+        "template": "{v0}% increased Critical Hit Chance"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance4": {
+        "name": "of Calamity",
+        "template": "{v0}% increased Critical Hit Chance"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance5": {
+        "name": "of Ruin",
+        "template": "{v0}% increased Critical Hit Chance"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance6": {
+        "name": "of Unmaking",
+        "template": "{v0}% increased Critical Hit Chance"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand2": {
+        "name": "Burnished",
+        "template": "Adds {v0} to {v1} Physical Damage"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand3": {
+        "name": "Polished",
+        "template": "Adds {v0} to {v1} Physical Damage"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand4": {
+        "name": "Honed",
+        "template": "Adds {v0} to {v1} Physical Damage"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand5": {
+        "name": "Gleaming",
+        "template": "Adds {v0} to {v1} Physical Damage"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand6": {
+        "name": "Annealed",
+        "template": "Adds {v0} to {v1} Physical Damage"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand7": {
+        "name": "Razor-sharp",
+        "template": "Adds {v0} to {v1} Physical Damage"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand8": {
+        "name": "Tempered",
+        "template": "Adds {v0} to {v1} Physical Damage"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand9": {
+        "name": "Flaring",
+        "template": "Adds {v0} to {v1} Physical Damage"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand2": {
+        "name": "Smouldering",
+        "template": "Adds {v0} to {v1} Fire Damage"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand3": {
+        "name": "Smoking",
+        "template": "Adds {v0} to {v1} Fire Damage"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand4": {
+        "name": "Burning",
+        "template": "Adds {v0} to {v1} Fire Damage"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand5": {
+        "name": "Flaming",
+        "template": "Adds {v0} to {v1} Fire Damage"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand6": {
+        "name": "Scorching",
+        "template": "Adds {v0} to {v1} Fire Damage"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand7": {
+        "name": "Incinerating",
+        "template": "Adds {v0} to {v1} Fire Damage"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand8_": {
+        "name": "Blasting",
+        "template": "Adds {v0} to {v1} Fire Damage"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand9": {
+        "name": "Cremating",
+        "template": "Adds {v0} to {v1} Fire Damage"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand10": {
+        "name": "Carbonising",
+        "template": "Adds {v0} to {v1} Fire Damage"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand2": {
+        "name": "Chilled",
+        "template": "Adds {v0} to {v1} Cold Damage"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand3": {
+        "name": "Icy",
+        "template": "Adds {v0} to {v1} Cold Damage"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand4": {
+        "name": "Frigid",
+        "template": "Adds {v0} to {v1} Cold Damage"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand5": {
+        "name": "Freezing",
+        "template": "Adds {v0} to {v1} Cold Damage"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand6": {
+        "name": "Frozen",
+        "template": "Adds {v0} to {v1} Cold Damage"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand7": {
+        "name": "Glaciated",
+        "template": "Adds {v0} to {v1} Cold Damage"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand8": {
+        "name": "Polar",
+        "template": "Adds {v0} to {v1} Cold Damage"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand9": {
+        "name": "Entombing",
+        "template": "Adds {v0} to {v1} Cold Damage"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand10": {
+        "name": "Crystalising",
+        "template": "Adds {v0} to {v1} Cold Damage"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand1_": {
+        "name": "Humming",
+        "template": "Adds {v0} to {v1} Lightning Damage"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand2": {
+        "name": "Buzzing",
+        "template": "Adds {v0} to {v1} Lightning Damage"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand3": {
+        "name": "Snapping",
+        "template": "Adds {v0} to {v1} Lightning Damage"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand4": {
+        "name": "Crackling",
+        "template": "Adds {v0} to {v1} Lightning Damage"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand5": {
+        "name": "Sparking",
+        "template": "Adds {v0} to {v1} Lightning Damage"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand6": {
+        "name": "Arcing",
+        "template": "Adds {v0} to {v1} Lightning Damage"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand7": {
+        "name": "Shocking",
+        "template": "Adds {v0} to {v1} Lightning Damage"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand8": {
+        "name": "Discharging",
+        "template": "Adds {v0} to {v1} Lightning Damage"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand9": {
+        "name": "Electrocuting",
+        "template": "Adds {v0} to {v1} Lightning Damage"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand10": {
+        "name": "Vapourising",
+        "template": "Adds {v0} to {v1} Lightning Damage"
+      },
+      "release.ordinary:1.0:quarterstaves:ChanceForAdditionalPower1": {
+        "name": "of Power",
+        "template": "{v0}% chance when you gain a Power Charge to gain an additional Power Charge"
+      },
       "release.blackfire-crossbow:implicit:ignite-magnitude": {
         "name": "Ignite Magnitude",
         "template": "{v0}% increased Ignite Magnitude"
@@ -91310,6 +92745,178 @@
       "base-audit.refined-breach-ring.implicit": {
         "name": "제련된 균열 반지",
         "template": "최대 퀄리티 +25%"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance1": {
+        "name": "- 위험",
+        "template": "치명타 확률 {v0}% 증가"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance2": {
+        "name": "- 혼란",
+        "template": "치명타 확률 {v0}% 증가"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance3": {
+        "name": "- 재난",
+        "template": "치명타 확률 {v0}% 증가"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance4": {
+        "name": "- 대재난",
+        "template": "치명타 확률 {v0}% 증가"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance5": {
+        "name": "- 폐허",
+        "template": "치명타 확률 {v0}% 증가"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance6": {
+        "name": "- 멸망",
+        "template": "치명타 확률 {v0}% 증가"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand2": {
+        "name": "윤이 나는",
+        "template": "물리 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand3": {
+        "name": "광택 나는",
+        "template": "물리 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand4": {
+        "name": "연마한",
+        "template": "물리 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand5": {
+        "name": "번뜩이는",
+        "template": "물리 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand6": {
+        "name": "담금질한",
+        "template": "물리 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand7": {
+        "name": "날이 선",
+        "template": "물리 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand8": {
+        "name": "단조한",
+        "template": "물리 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand9": {
+        "name": "빛을 뿜는",
+        "template": "물리 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand2": {
+        "name": "그을린",
+        "template": "화염 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand3": {
+        "name": "연기 나는",
+        "template": "화염 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand4": {
+        "name": "불타는",
+        "template": "화염 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand5": {
+        "name": "불을 뿜는",
+        "template": "화염 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand6": {
+        "name": "작열하는",
+        "template": "화염 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand7": {
+        "name": "소각하는",
+        "template": "화염 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand8_": {
+        "name": "폭발하는",
+        "template": "화염 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand9": {
+        "name": "화장하는",
+        "template": "화염 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand10": {
+        "name": "탄화한",
+        "template": "화염 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand2": {
+        "name": "냉각된",
+        "template": "냉기 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand3": {
+        "name": "얼음 같은",
+        "template": "냉기 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand4": {
+        "name": "차디찬",
+        "template": "냉기 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand5": {
+        "name": "동결의",
+        "template": "냉기 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand6": {
+        "name": "얼어붙은",
+        "template": "냉기 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand7": {
+        "name": "빙하의",
+        "template": "냉기 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand8": {
+        "name": "극지의",
+        "template": "냉기 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand9": {
+        "name": "얼음 무덤의",
+        "template": "냉기 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand10": {
+        "name": "결정화하는",
+        "template": "냉기 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand1_": {
+        "name": "윙윙대는",
+        "template": "번개 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand2": {
+        "name": "웅웅대는",
+        "template": "번개 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand3": {
+        "name": "타닥대는",
+        "template": "번개 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand4": {
+        "name": "치직대는",
+        "template": "번개 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand5": {
+        "name": "전기불꽃의",
+        "template": "번개 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand6": {
+        "name": "전호의",
+        "template": "번개 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand7": {
+        "name": "감전의",
+        "template": "번개 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand8": {
+        "name": "방전의",
+        "template": "번개 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand9": {
+        "name": "전기 처형의",
+        "template": "번개 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand10": {
+        "name": "증발의",
+        "template": "번개 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quarterstaves:ChanceForAdditionalPower1": {
+        "name": "- 권능",
+        "template": "권능 충전 획득 시 {v0}% 확률로 권능 충전 1개 추가 획득"
       },
       "release.blackfire-crossbow:implicit:ignite-magnitude": {
         "name": "Ignite Magnitude",
@@ -103029,6 +104636,178 @@
         "name": "精炼裂隙戒指",
         "template": "品质上限 +25%"
       },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance1": {
+        "name": "威胁之",
+        "template": "暴击率提高 {v0}%"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance2": {
+        "name": "浩劫之",
+        "template": "暴击率提高 {v0}%"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance3": {
+        "name": "灾害之",
+        "template": "暴击率提高 {v0}%"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance4": {
+        "name": "灾难之",
+        "template": "暴击率提高 {v0}%"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance5": {
+        "name": "灭绝之",
+        "template": "暴击率提高 {v0}%"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance6": {
+        "name": "解构之",
+        "template": "暴击率提高 {v0}%"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand2": {
+        "name": "磨光的",
+        "template": "附加 {v0} - {v1} 物理伤害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand3": {
+        "name": "抛光的",
+        "template": "附加 {v0} - {v1} 物理伤害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand4": {
+        "name": "砥砺的",
+        "template": "附加 {v0} - {v1} 物理伤害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand5": {
+        "name": "熠熠的",
+        "template": "附加 {v0} - {v1} 物理伤害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand6": {
+        "name": "韧炼的",
+        "template": "附加 {v0} - {v1} 物理伤害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand7": {
+        "name": "锋利的",
+        "template": "附加 {v0} - {v1} 物理伤害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand8": {
+        "name": "锻炼的",
+        "template": "附加 {v0} - {v1} 物理伤害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand9": {
+        "name": "迸出的",
+        "template": "附加 {v0} - {v1} 物理伤害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand2": {
+        "name": "闷烧的",
+        "template": "附加 {v0} - {v1} 火焰伤害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand3": {
+        "name": "冒烟的",
+        "template": "附加 {v0} - {v1} 火焰伤害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand4": {
+        "name": "燃烧的",
+        "template": "附加 {v0} - {v1} 火焰伤害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand5": {
+        "name": "烈火的",
+        "template": "附加 {v0} - {v1} 火焰伤害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand6": {
+        "name": "酷热的",
+        "template": "附加 {v0} - {v1} 火焰伤害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand7": {
+        "name": "焚烧的",
+        "template": "附加 {v0} - {v1} 火焰伤害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand8_": {
+        "name": "爆破的",
+        "template": "附加 {v0} - {v1} 火焰伤害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand9": {
+        "name": "火化的",
+        "template": "附加 {v0} - {v1} 火焰伤害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand10": {
+        "name": "焦化的",
+        "template": "附加 {v0} - {v1} 火焰伤害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand2": {
+        "name": "冰缓的",
+        "template": "附加 {v0} - {v1} 冰霜伤害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand3": {
+        "name": "结冰的",
+        "template": "附加 {v0} - {v1} 冰霜伤害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand4": {
+        "name": "寒风的",
+        "template": "附加 {v0} - {v1} 冰霜伤害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand5": {
+        "name": "冰冻的",
+        "template": "附加 {v0} - {v1} 冰霜伤害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand6": {
+        "name": "冻结的",
+        "template": "附加 {v0} - {v1} 冰霜伤害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand7": {
+        "name": "冰河的",
+        "template": "附加 {v0} - {v1} 冰霜伤害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand8": {
+        "name": "极地的",
+        "template": "附加 {v0} - {v1} 冰霜伤害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand9": {
+        "name": "埋葬的",
+        "template": "附加 {v0} - {v1} 冰霜伤害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand10": {
+        "name": "晶化的",
+        "template": "附加 {v0} - {v1} 冰霜伤害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand1_": {
+        "name": "低鸣的",
+        "template": "附加 {v0} - {v1} 闪电伤害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand2": {
+        "name": "嗡嗡的",
+        "template": "附加 {v0} - {v1} 闪电伤害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand3": {
+        "name": "捕捉的",
+        "template": "附加 {v0} - {v1} 闪电伤害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand4": {
+        "name": "劈哩啪啦的",
+        "template": "附加 {v0} - {v1} 闪电伤害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand5": {
+        "name": "火花的",
+        "template": "附加 {v0} - {v1} 闪电伤害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand6": {
+        "name": "电弧的",
+        "template": "附加 {v0} - {v1} 闪电伤害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand7": {
+        "name": "感电的",
+        "template": "附加 {v0} - {v1} 闪电伤害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand8": {
+        "name": "放电的",
+        "template": "附加 {v0} - {v1} 闪电伤害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand9": {
+        "name": "电殛的",
+        "template": "附加 {v0} - {v1} 闪电伤害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand10": {
+        "name": "汽化的",
+        "template": "附加 {v0} - {v1} 闪电伤害"
+      },
+      "release.ordinary:1.0:quarterstaves:ChanceForAdditionalPower1": {
+        "name": "暴击之",
+        "template": "获得暴击球时有 {v0}% 的几率额外获得一个暴击球"
+      },
       "release.blackfire-crossbow:implicit:ignite-magnitude": {
         "name": "Ignite Magnitude",
         "template": "点燃幅度提高 {v0}%"
@@ -114746,6 +116525,178 @@
       "base-audit.refined-breach-ring.implicit": {
         "name": "精製裂痕戒指",
         "template": "+25%最大品質"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance1": {
+        "name": "威脅之",
+        "template": "增加{v0}%暴擊率"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance2": {
+        "name": "浩劫之",
+        "template": "增加{v0}%暴擊率"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance3": {
+        "name": "災害之",
+        "template": "增加{v0}%暴擊率"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance4": {
+        "name": "血禍之",
+        "template": "增加{v0}%暴擊率"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance5": {
+        "name": "滅絕之",
+        "template": "增加{v0}%暴擊率"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance6": {
+        "name": "奪位之",
+        "template": "增加{v0}%暴擊率"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand2": {
+        "name": "磨光的",
+        "template": "附加{v0}至{v1}物理傷害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand3": {
+        "name": "拋光的",
+        "template": "附加{v0}至{v1}物理傷害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand4": {
+        "name": "砥礪的",
+        "template": "附加{v0}至{v1}物理傷害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand5": {
+        "name": "熠熠的",
+        "template": "附加{v0}至{v1}物理傷害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand6": {
+        "name": "韌煉的",
+        "template": "附加{v0}至{v1}物理傷害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand7": {
+        "name": "鋒利的",
+        "template": "附加{v0}至{v1}物理傷害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand8": {
+        "name": "鍛煉的",
+        "template": "附加{v0}至{v1}物理傷害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand9": {
+        "name": "迸出的",
+        "template": "附加{v0}至{v1}物理傷害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand2": {
+        "name": "悶燒的",
+        "template": "附加{v0}至{v1}火焰傷害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand3": {
+        "name": "冒煙的",
+        "template": "附加{v0}至{v1}火焰傷害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand4": {
+        "name": "燃燒的",
+        "template": "附加{v0}至{v1}火焰傷害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand5": {
+        "name": "火焰的",
+        "template": "附加{v0}至{v1}火焰傷害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand6": {
+        "name": "酷熱的",
+        "template": "附加{v0}至{v1}火焰傷害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand7": {
+        "name": "焚燒的",
+        "template": "附加{v0}至{v1}火焰傷害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand8_": {
+        "name": "爆破的",
+        "template": "附加{v0}至{v1}火焰傷害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand9": {
+        "name": "火化的",
+        "template": "附加{v0}至{v1}火焰傷害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand10": {
+        "name": "碳化的",
+        "template": "附加{v0}至{v1}火焰傷害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand2": {
+        "name": "冷凍的",
+        "template": "附加{v0}至{v1}冰冷傷害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand3": {
+        "name": "結冰的",
+        "template": "附加{v0}至{v1}冰冷傷害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand4": {
+        "name": "寒風的",
+        "template": "附加{v0}至{v1}冰冷傷害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand5": {
+        "name": "急凍的",
+        "template": "附加{v0}至{v1}冰冷傷害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand6": {
+        "name": "冰凍",
+        "template": "附加{v0}至{v1}冰冷傷害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand7": {
+        "name": "冰河的",
+        "template": "附加{v0}至{v1}冰冷傷害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand8": {
+        "name": "極地的",
+        "template": "附加{v0}至{v1}冰冷傷害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand9": {
+        "name": "埋葬的",
+        "template": "附加{v0}至{v1}冰冷傷害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand10": {
+        "name": "晶化的",
+        "template": "附加{v0}至{v1}冰冷傷害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand1_": {
+        "name": "低鳴的",
+        "template": "附加{v0}至{v1}閃電傷害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand2": {
+        "name": "嗡嗡的",
+        "template": "附加{v0}至{v1}閃電傷害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand3": {
+        "name": "捕捉的",
+        "template": "附加{v0}至{v1}閃電傷害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand4": {
+        "name": "劈哩啪啦的",
+        "template": "附加{v0}至{v1}閃電傷害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand5": {
+        "name": "火花的",
+        "template": "附加{v0}至{v1}閃電傷害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand6": {
+        "name": "電弧的",
+        "template": "附加{v0}至{v1}閃電傷害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand7": {
+        "name": "電震的",
+        "template": "附加{v0}至{v1}閃電傷害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand8": {
+        "name": "放電的",
+        "template": "附加{v0}至{v1}閃電傷害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand9": {
+        "name": "電極的",
+        "template": "附加{v0}至{v1}閃電傷害"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand10": {
+        "name": "心臟不跳的",
+        "template": "附加{v0}至{v1}閃電傷害"
+      },
+      "release.ordinary:1.0:quarterstaves:ChanceForAdditionalPower1": {
+        "name": "暴擊之",
+        "template": "當你獲得一顆暴擊球時，有{v0}%機率獲得一顆額外的暴擊球"
       },
       "release.blackfire-crossbow:implicit:ignite-magnitude": {
         "name": "Ignite Magnitude",
@@ -126465,6 +128416,178 @@
         "name": "洗練されたブリーチリング",
         "template": "品質の最大値 +25%"
       },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance1": {
+        "name": "脅威の",
+        "template": "クリティカルヒット率が{v0}%増加する"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance2": {
+        "name": "混乱の",
+        "template": "クリティカルヒット率が{v0}%増加する"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance3": {
+        "name": "災害の",
+        "template": "クリティカルヒット率が{v0}%増加する"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance4": {
+        "name": "災厄の",
+        "template": "クリティカルヒット率が{v0}%増加する"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance5": {
+        "name": "破滅の",
+        "template": "クリティカルヒット率が{v0}%増加する"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance6": {
+        "name": "消滅の",
+        "template": "クリティカルヒット率が{v0}%増加する"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand2": {
+        "name": "艶出しされた",
+        "template": "{v0}から{v1}の物理ダメージを追加する"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand3": {
+        "name": "磨かれた",
+        "template": "{v0}から{v1}の物理ダメージを追加する"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand4": {
+        "name": "研ぎ澄まされた",
+        "template": "{v0}から{v1}の物理ダメージを追加する"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand5": {
+        "name": "光沢帯びた",
+        "template": "{v0}から{v1}の物理ダメージを追加する"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand6": {
+        "name": "鍛えられた",
+        "template": "{v0}から{v1}の物理ダメージを追加する"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand7": {
+        "name": "鋭利な",
+        "template": "{v0}から{v1}の物理ダメージを追加する"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand8": {
+        "name": "鍛錬された",
+        "template": "{v0}から{v1}の物理ダメージを追加する"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand9": {
+        "name": "猛烈な",
+        "template": "{v0}から{v1}の物理ダメージを追加する"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand2": {
+        "name": "燻る",
+        "template": "{v0}から{v1}の火ダメージを追加する"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand3": {
+        "name": "発煙する",
+        "template": "{v0}から{v1}の火ダメージを追加する"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand4": {
+        "name": "燃える",
+        "template": "{v0}から{v1}の火ダメージを追加する"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand5": {
+        "name": "燃え立つ",
+        "template": "{v0}から{v1}の火ダメージを追加する"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand6": {
+        "name": "焼き焦がす",
+        "template": "{v0}から{v1}の火ダメージを追加する"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand7": {
+        "name": "焼却する",
+        "template": "{v0}から{v1}の火ダメージを追加する"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand8_": {
+        "name": "爆破する",
+        "template": "{v0}から{v1}の火ダメージを追加する"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand9": {
+        "name": "火葬する",
+        "template": "{v0}から{v1}の火ダメージを追加する"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand10": {
+        "name": "炭化する",
+        "template": "{v0}から{v1}の火ダメージを追加する"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand2": {
+        "name": "冷えた",
+        "template": "{v0}から{v1}の冷気ダメージを追加する"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand3": {
+        "name": "凍った",
+        "template": "{v0}から{v1}の冷気ダメージを追加する"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand4": {
+        "name": "凍える",
+        "template": "{v0}から{v1}の冷気ダメージを追加する"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand5": {
+        "name": "凍りつく",
+        "template": "{v0}から{v1}の冷気ダメージを追加する"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand6": {
+        "name": "凍結した",
+        "template": "{v0}から{v1}の冷気ダメージを追加する"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand7": {
+        "name": "氷結した",
+        "template": "{v0}から{v1}の冷気ダメージを追加する"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand8": {
+        "name": "極地の",
+        "template": "{v0}から{v1}の冷気ダメージを追加する"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand9": {
+        "name": "氷葬する",
+        "template": "{v0}から{v1}の冷気ダメージを追加する"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand10": {
+        "name": "結晶化する",
+        "template": "{v0}から{v1}の冷気ダメージを追加する"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand1_": {
+        "name": "電音の",
+        "template": "{v0}から{v1}の雷ダメージを追加する"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand2": {
+        "name": "電鳴の",
+        "template": "{v0}から{v1}の雷ダメージを追加する"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand3": {
+        "name": "雷音の",
+        "template": "{v0}から{v1}の雷ダメージを追加する"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand4": {
+        "name": "雷鳴の",
+        "template": "{v0}から{v1}の雷ダメージを追加する"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand5": {
+        "name": "電光走る",
+        "template": "{v0}から{v1}の雷ダメージを追加する"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand6": {
+        "name": "電弧する",
+        "template": "{v0}から{v1}の雷ダメージを追加する"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand7": {
+        "name": "電撃の",
+        "template": "{v0}から{v1}の雷ダメージを追加する"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand8": {
+        "name": "放電する",
+        "template": "{v0}から{v1}の雷ダメージを追加する"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand9": {
+        "name": "感電する",
+        "template": "{v0}から{v1}の雷ダメージを追加する"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand10": {
+        "name": "電殺する",
+        "template": "{v0}から{v1}の雷ダメージを追加する"
+      },
+      "release.ordinary:1.0:quarterstaves:ChanceForAdditionalPower1": {
+        "name": "力強さの",
+        "template": "パワーチャージを獲得する時に{v0}%の確率でパワーチャージを追加で1個獲得する"
+      },
       "release.blackfire-crossbow:implicit:ignite-magnitude": {
         "name": "Ignite Magnitude",
         "template": "発火の強度が{v0}%増加する"
@@ -138182,6 +140305,178 @@
       "base-audit.refined-breach-ring.implicit": {
         "name": "Anillo de fisura refinado",
         "template": "+25% a la calidad máxima"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance1": {
+        "name": "de amenaza",
+        "template": "Probabilidad de impacto crítico aumentada un {v0}%"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance2": {
+        "name": "de lío",
+        "template": "Probabilidad de impacto crítico aumentada un {v0}%"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance3": {
+        "name": "de desastre",
+        "template": "Probabilidad de impacto crítico aumentada un {v0}%"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance4": {
+        "name": "de calamidad",
+        "template": "Probabilidad de impacto crítico aumentada un {v0}%"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance5": {
+        "name": "de ruina",
+        "template": "Probabilidad de impacto crítico aumentada un {v0}%"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance6": {
+        "name": "de desintegración",
+        "template": "Probabilidad de impacto crítico aumentada un {v0}%"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand2": {
+        "name": "bruñido",
+        "template": "Agrega de {v0} a {v1} de daño físico"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand3": {
+        "name": "pulido",
+        "template": "Agrega de {v0} a {v1} de daño físico"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand4": {
+        "name": "aguzado",
+        "template": "Agrega de {v0} a {v1} de daño físico"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand5": {
+        "name": "deslumbrante",
+        "template": "Agrega de {v0} a {v1} de daño físico"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand6": {
+        "name": "recocido",
+        "template": "Agrega de {v0} a {v1} de daño físico"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand7": {
+        "name": "filoso",
+        "template": "Agrega de {v0} a {v1} de daño físico"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand8": {
+        "name": "templado",
+        "template": "Agrega de {v0} a {v1} de daño físico"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand9": {
+        "name": "fulgente",
+        "template": "Agrega de {v0} a {v1} de daño físico"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand2": {
+        "name": "ardiente",
+        "template": "Agrega de {v0} a {v1} de daño de fuego"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand3": {
+        "name": "humeante",
+        "template": "Agrega de {v0} a {v1} de daño de fuego"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand4": {
+        "name": "candente",
+        "template": "Agrega de {v0} a {v1} de daño de fuego"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand5": {
+        "name": "llameante",
+        "template": "Agrega de {v0} a {v1} de daño de fuego"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand6": {
+        "name": "abrasador",
+        "template": "Agrega de {v0} a {v1} de daño de fuego"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand7": {
+        "name": "incinerador",
+        "template": "Agrega de {v0} a {v1} de daño de fuego"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand8_": {
+        "name": "explosivo",
+        "template": "Agrega de {v0} a {v1} de daño de fuego"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand9": {
+        "name": "crematorio",
+        "template": "Agrega de {v0} a {v1} de daño de fuego"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand10": {
+        "name": "carbonizador",
+        "template": "Agrega de {v0} a {v1} de daño de fuego"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand2": {
+        "name": "frío",
+        "template": "Agrega de {v0} a {v1} de daño de hielo"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand3": {
+        "name": "helado",
+        "template": "Agrega de {v0} a {v1} de daño de hielo"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand4": {
+        "name": "frígido",
+        "template": "Agrega de {v0} a {v1} de daño de hielo"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand5": {
+        "name": "congelante",
+        "template": "Agrega de {v0} a {v1} de daño de hielo"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand6": {
+        "name": "congelado",
+        "template": "Agrega de {v0} a {v1} de daño de hielo"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand7": {
+        "name": "glacial",
+        "template": "Agrega de {v0} a {v1} de daño de hielo"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand8": {
+        "name": "Polar",
+        "template": "Agrega de {v0} a {v1} de daño de hielo"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand9": {
+        "name": "sepultante",
+        "template": "Agrega de {v0} a {v1} de daño de hielo"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand10": {
+        "name": "cristalizador",
+        "template": "Agrega de {v0} a {v1} de daño de hielo"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand1_": {
+        "name": "vibrante",
+        "template": "Agrega de {v0} a {v1} de daño de rayo"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand2": {
+        "name": "zumbante",
+        "template": "Agrega de {v0} a {v1} de daño de rayo"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand3": {
+        "name": "chasqueante",
+        "template": "Agrega de {v0} a {v1} de daño de rayo"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand4": {
+        "name": "chisporroteante",
+        "template": "Agrega de {v0} a {v1} de daño de rayo"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand5": {
+        "name": "chispeante",
+        "template": "Agrega de {v0} a {v1} de daño de rayo"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand6": {
+        "name": "relampagueante",
+        "template": "Agrega de {v0} a {v1} de daño de rayo"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand7": {
+        "name": "impactante",
+        "template": "Agrega de {v0} a {v1} de daño de rayo"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand8": {
+        "name": "descargador",
+        "template": "Agrega de {v0} a {v1} de daño de rayo"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand9": {
+        "name": "electrocutante",
+        "template": "Agrega de {v0} a {v1} de daño de rayo"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand10": {
+        "name": "vaporizante",
+        "template": "Agrega de {v0} a {v1} de daño de rayo"
+      },
+      "release.ordinary:1.0:quarterstaves:ChanceForAdditionalPower1": {
+        "name": "de poder",
+        "template": "{v0}% de probabilidad cuando ganas una carga de poder de ganar una carga de poder adicional"
       },
       "release.blackfire-crossbow:implicit:ignite-magnitude": {
         "name": "Ignite Magnitude",
@@ -149901,6 +152196,178 @@
         "name": "Очищенное кольцо Разлома",
         "template": "+25% к максимальному качеству"
       },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance1": {
+        "name": "угрозы",
+        "template": "{v0}% повышение шанса критического удара"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance2": {
+        "name": "погрома",
+        "template": "{v0}% повышение шанса критического удара"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance3": {
+        "name": "разрухи",
+        "template": "{v0}% повышение шанса критического удара"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance4": {
+        "name": "бедствия",
+        "template": "{v0}% повышение шанса критического удара"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance5": {
+        "name": "катастрофы",
+        "template": "{v0}% повышение шанса критического удара"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance6": {
+        "name": "небытия",
+        "template": "{v0}% повышение шанса критического удара"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand2": {
+        "name": "Болезненный",
+        "template": "Добавляет от {v0} до {v1} физического урона"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand3": {
+        "name": "Ранящий",
+        "template": "Добавляет от {v0} до {v1} физического урона"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand4": {
+        "name": "Разрубающий",
+        "template": "Добавляет от {v0} до {v1} физического урона"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand5": {
+        "name": "Калечащий",
+        "template": "Добавляет от {v0} до {v1} физического урона"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand6": {
+        "name": "Убийственный",
+        "template": "Добавляет от {v0} до {v1} физического урона"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand7": {
+        "name": "Карающий",
+        "template": "Добавляет от {v0} до {v1} физического урона"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand8": {
+        "name": "Сокрушающий",
+        "template": "Добавляет от {v0} до {v1} физического урона"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand9": {
+        "name": "Смертельный",
+        "template": "Добавляет от {v0} до {v1} физического урона"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand2": {
+        "name": "Тлеющий",
+        "template": "Добавляет от {v0} до {v1} урона от огня"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand3": {
+        "name": "Дымящийся",
+        "template": "Добавляет от {v0} до {v1} урона от огня"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand4": {
+        "name": "Горящий",
+        "template": "Добавляет от {v0} до {v1} урона от огня"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand5": {
+        "name": "Пылающий",
+        "template": "Добавляет от {v0} до {v1} урона от огня"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand6": {
+        "name": "Опаляющий",
+        "template": "Добавляет от {v0} до {v1} урона от огня"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand7": {
+        "name": "Сжигающий",
+        "template": "Добавляет от {v0} до {v1} урона от огня"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand8_": {
+        "name": "Пламенный",
+        "template": "Добавляет от {v0} до {v1} урона от огня"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand9": {
+        "name": "Кремирующий",
+        "template": "Добавляет от {v0} до {v1} урона от огня"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand10": {
+        "name": "Обугливающий",
+        "template": "Добавляет от {v0} до {v1} урона от огня"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand2": {
+        "name": "Охлаждающий",
+        "template": "Добавляет от {v0} до {v1} урона от холода"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand3": {
+        "name": "Остужающий",
+        "template": "Добавляет от {v0} до {v1} урона от холода"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand4": {
+        "name": "Холодный",
+        "template": "Добавляет от {v0} до {v1} урона от холода"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand5": {
+        "name": "Замораживающий",
+        "template": "Добавляет от {v0} до {v1} урона от холода"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand6": {
+        "name": "Морозный",
+        "template": "Добавляет от {v0} до {v1} урона от холода"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand7": {
+        "name": "Ледяной",
+        "template": "Добавляет от {v0} до {v1} урона от холода"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand8": {
+        "name": "Обмораживающий",
+        "template": "Добавляет от {v0} до {v1} урона от холода"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand9": {
+        "name": "Леденящий",
+        "template": "Добавляет от {v0} до {v1} урона от холода"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand10": {
+        "name": "Кристаллизующий",
+        "template": "Добавляет от {v0} до {v1} урона от холода"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand1_": {
+        "name": "Покалывающий",
+        "template": "Добавляет от {v0} до {v1} урона от молнии"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand2": {
+        "name": "Потрескивающий",
+        "template": "Добавляет от {v0} до {v1} урона от молнии"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand3": {
+        "name": "Искристый",
+        "template": "Добавляет от {v0} до {v1} урона от молнии"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand4": {
+        "name": "Пульсирующий",
+        "template": "Добавляет от {v0} до {v1} урона от молнии"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand5": {
+        "name": "Искрящийся",
+        "template": "Добавляет от {v0} до {v1} урона от молнии"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand6": {
+        "name": "Громовой",
+        "template": "Добавляет от {v0} до {v1} урона от молнии"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand7": {
+        "name": "Шоковый",
+        "template": "Добавляет от {v0} до {v1} урона от молнии"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand8": {
+        "name": "Грозовой",
+        "template": "Добавляет от {v0} до {v1} урона от молнии"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand9": {
+        "name": "Испепеляющий",
+        "template": "Добавляет от {v0} до {v1} урона от молнии"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand10": {
+        "name": "Испаряющий",
+        "template": "Добавляет от {v0} до {v1} урона от молнии"
+      },
+      "release.ordinary:1.0:quarterstaves:ChanceForAdditionalPower1": {
+        "name": "энергии",
+        "template": "{v0}% шанс при получении вами заряда энергии получить дополнительный заряд энергии"
+      },
       "release.blackfire-crossbow:implicit:ignite-magnitude": {
         "name": "Ignite Magnitude",
         "template": "Увеличение силы поджога на {v0}%"
@@ -161618,6 +164085,178 @@
       "base-audit.refined-breach-ring.implicit": {
         "name": "Refined Breach Ring",
         "template": "ค่าคุณภาพสูงสุด +25%"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance1": {
+        "name": "of Menace",
+        "template": "เพิ่มโอกาสปะทะคริติคอล {v0}%"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance2": {
+        "name": "of Havoc",
+        "template": "เพิ่มโอกาสปะทะคริติคอล {v0}%"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance3": {
+        "name": "of Disaster",
+        "template": "เพิ่มโอกาสปะทะคริติคอล {v0}%"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance4": {
+        "name": "of Calamity",
+        "template": "เพิ่มโอกาสปะทะคริติคอล {v0}%"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance5": {
+        "name": "of Ruin",
+        "template": "เพิ่มโอกาสปะทะคริติคอล {v0}%"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance6": {
+        "name": "of Unmaking",
+        "template": "เพิ่มโอกาสปะทะคริติคอล {v0}%"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand2": {
+        "name": "Burnished",
+        "template": "เสริมความเสียหาย กายภาพ {v0} ถึง {v1}"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand3": {
+        "name": "Polished",
+        "template": "เสริมความเสียหาย กายภาพ {v0} ถึง {v1}"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand4": {
+        "name": "Honed",
+        "template": "เสริมความเสียหาย กายภาพ {v0} ถึง {v1}"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand5": {
+        "name": "Gleaming",
+        "template": "เสริมความเสียหาย กายภาพ {v0} ถึง {v1}"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand6": {
+        "name": "Annealed",
+        "template": "เสริมความเสียหาย กายภาพ {v0} ถึง {v1}"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand7": {
+        "name": "Razor-sharp",
+        "template": "เสริมความเสียหาย กายภาพ {v0} ถึง {v1}"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand8": {
+        "name": "Tempered",
+        "template": "เสริมความเสียหาย กายภาพ {v0} ถึง {v1}"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand9": {
+        "name": "Flaring",
+        "template": "เสริมความเสียหาย กายภาพ {v0} ถึง {v1}"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand2": {
+        "name": "Smouldering",
+        "template": "เสริมความเสียหาย ไฟ {v0} ถึง {v1}"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand3": {
+        "name": "Smoking",
+        "template": "เสริมความเสียหาย ไฟ {v0} ถึง {v1}"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand4": {
+        "name": "Burning",
+        "template": "เสริมความเสียหาย ไฟ {v0} ถึง {v1}"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand5": {
+        "name": "Flaming",
+        "template": "เสริมความเสียหาย ไฟ {v0} ถึง {v1}"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand6": {
+        "name": "Scorching",
+        "template": "เสริมความเสียหาย ไฟ {v0} ถึง {v1}"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand7": {
+        "name": "Incinerating",
+        "template": "เสริมความเสียหาย ไฟ {v0} ถึง {v1}"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand8_": {
+        "name": "Blasting",
+        "template": "เสริมความเสียหาย ไฟ {v0} ถึง {v1}"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand9": {
+        "name": "Cremating",
+        "template": "เสริมความเสียหาย ไฟ {v0} ถึง {v1}"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand10": {
+        "name": "Carbonising",
+        "template": "เสริมความเสียหาย ไฟ {v0} ถึง {v1}"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand2": {
+        "name": "Chilled",
+        "template": "เสริมความเสียหาย น้ำแข็ง {v0} ถึง {v1}"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand3": {
+        "name": "Icy",
+        "template": "เสริมความเสียหาย น้ำแข็ง {v0} ถึง {v1}"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand4": {
+        "name": "Frigid",
+        "template": "เสริมความเสียหาย น้ำแข็ง {v0} ถึง {v1}"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand5": {
+        "name": "Freezing",
+        "template": "เสริมความเสียหาย น้ำแข็ง {v0} ถึง {v1}"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand6": {
+        "name": "Frozen",
+        "template": "เสริมความเสียหาย น้ำแข็ง {v0} ถึง {v1}"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand7": {
+        "name": "Glaciated",
+        "template": "เสริมความเสียหาย น้ำแข็ง {v0} ถึง {v1}"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand8": {
+        "name": "Polar",
+        "template": "เสริมความเสียหาย น้ำแข็ง {v0} ถึง {v1}"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand9": {
+        "name": "Entombing",
+        "template": "เสริมความเสียหาย น้ำแข็ง {v0} ถึง {v1}"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand10": {
+        "name": "Crystalising",
+        "template": "เสริมความเสียหาย น้ำแข็ง {v0} ถึง {v1}"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand1_": {
+        "name": "Humming",
+        "template": "เสริมความเสียหาย สายฟ้า {v0} ถึง {v1}"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand2": {
+        "name": "Buzzing",
+        "template": "เสริมความเสียหาย สายฟ้า {v0} ถึง {v1}"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand3": {
+        "name": "Snapping",
+        "template": "เสริมความเสียหาย สายฟ้า {v0} ถึง {v1}"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand4": {
+        "name": "Crackling",
+        "template": "เสริมความเสียหาย สายฟ้า {v0} ถึง {v1}"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand5": {
+        "name": "Sparking",
+        "template": "เสริมความเสียหาย สายฟ้า {v0} ถึง {v1}"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand6": {
+        "name": "Arcing",
+        "template": "เสริมความเสียหาย สายฟ้า {v0} ถึง {v1}"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand7": {
+        "name": "Shocking",
+        "template": "เสริมความเสียหาย สายฟ้า {v0} ถึง {v1}"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand8": {
+        "name": "Discharging",
+        "template": "เสริมความเสียหาย สายฟ้า {v0} ถึง {v1}"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand9": {
+        "name": "Electrocuting",
+        "template": "เสริมความเสียหาย สายฟ้า {v0} ถึง {v1}"
+      },
+      "release.ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand10": {
+        "name": "Vapourising",
+        "template": "เสริมความเสียหาย สายฟ้า {v0} ถึง {v1}"
+      },
+      "release.ordinary:1.0:quarterstaves:ChanceForAdditionalPower1": {
+        "name": "of Power",
+        "template": "มีโอกาสได้รับ Power Charge เพิ่มเติม 1 ลูก {v0}% เมื่อคุณได้รับ Power Charge"
       },
       "release.blackfire-crossbow:implicit:ignite-magnitude": {
         "name": "Ignite Magnitude",

@@ -17897,6 +17897,221 @@
       "id": "m02rf",
       "sourceKey": "reveal:AbyssModWandUlamanPrefixDamageOverTime",
       "retired": false
+    },
+    {
+      "id": "m02rg",
+      "sourceKey": "ordinary:1.0:quarterstaves:ChanceForAdditionalPower1",
+      "retired": false
+    },
+    {
+      "id": "m02rh",
+      "sourceKey": "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand10",
+      "retired": false
+    },
+    {
+      "id": "m02ri",
+      "sourceKey": "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand2",
+      "retired": false
+    },
+    {
+      "id": "m02rj",
+      "sourceKey": "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand3",
+      "retired": false
+    },
+    {
+      "id": "m02rk",
+      "sourceKey": "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand4",
+      "retired": false
+    },
+    {
+      "id": "m02rl",
+      "sourceKey": "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand5",
+      "retired": false
+    },
+    {
+      "id": "m02rm",
+      "sourceKey": "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand6",
+      "retired": false
+    },
+    {
+      "id": "m02rn",
+      "sourceKey": "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand7",
+      "retired": false
+    },
+    {
+      "id": "m02ro",
+      "sourceKey": "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand8",
+      "retired": false
+    },
+    {
+      "id": "m02rp",
+      "sourceKey": "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand9",
+      "retired": false
+    },
+    {
+      "id": "m02rq",
+      "sourceKey": "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand10",
+      "retired": false
+    },
+    {
+      "id": "m02rr",
+      "sourceKey": "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand2",
+      "retired": false
+    },
+    {
+      "id": "m02rs",
+      "sourceKey": "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand3",
+      "retired": false
+    },
+    {
+      "id": "m02rt",
+      "sourceKey": "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand4",
+      "retired": false
+    },
+    {
+      "id": "m02ru",
+      "sourceKey": "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand5",
+      "retired": false
+    },
+    {
+      "id": "m02rv",
+      "sourceKey": "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand6",
+      "retired": false
+    },
+    {
+      "id": "m02rw",
+      "sourceKey": "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand7",
+      "retired": false
+    },
+    {
+      "id": "m02rx",
+      "sourceKey": "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand8_",
+      "retired": false
+    },
+    {
+      "id": "m02ry",
+      "sourceKey": "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand9",
+      "retired": false
+    },
+    {
+      "id": "m02rz",
+      "sourceKey": "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand10",
+      "retired": false
+    },
+    {
+      "id": "m02s0",
+      "sourceKey": "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand1_",
+      "retired": false
+    },
+    {
+      "id": "m02s1",
+      "sourceKey": "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand2",
+      "retired": false
+    },
+    {
+      "id": "m02s2",
+      "sourceKey": "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand3",
+      "retired": false
+    },
+    {
+      "id": "m02s3",
+      "sourceKey": "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand4",
+      "retired": false
+    },
+    {
+      "id": "m02s4",
+      "sourceKey": "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand5",
+      "retired": false
+    },
+    {
+      "id": "m02s5",
+      "sourceKey": "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand6",
+      "retired": false
+    },
+    {
+      "id": "m02s6",
+      "sourceKey": "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand7",
+      "retired": false
+    },
+    {
+      "id": "m02s7",
+      "sourceKey": "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand8",
+      "retired": false
+    },
+    {
+      "id": "m02s8",
+      "sourceKey": "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand9",
+      "retired": false
+    },
+    {
+      "id": "m02s9",
+      "sourceKey": "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand2",
+      "retired": false
+    },
+    {
+      "id": "m02sa",
+      "sourceKey": "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand3",
+      "retired": false
+    },
+    {
+      "id": "m02sb",
+      "sourceKey": "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand4",
+      "retired": false
+    },
+    {
+      "id": "m02sc",
+      "sourceKey": "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand5",
+      "retired": false
+    },
+    {
+      "id": "m02sd",
+      "sourceKey": "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand6",
+      "retired": false
+    },
+    {
+      "id": "m02se",
+      "sourceKey": "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand7",
+      "retired": false
+    },
+    {
+      "id": "m02sf",
+      "sourceKey": "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand8",
+      "retired": false
+    },
+    {
+      "id": "m02sg",
+      "sourceKey": "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand9",
+      "retired": false
+    },
+    {
+      "id": "m02sh",
+      "sourceKey": "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance1",
+      "retired": false
+    },
+    {
+      "id": "m02si",
+      "sourceKey": "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance2",
+      "retired": false
+    },
+    {
+      "id": "m02sj",
+      "sourceKey": "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance3",
+      "retired": false
+    },
+    {
+      "id": "m02sk",
+      "sourceKey": "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance4",
+      "retired": false
+    },
+    {
+      "id": "m02sl",
+      "sourceKey": "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance5",
+      "retired": false
+    },
+    {
+      "id": "m02sm",
+      "sourceKey": "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance6",
+      "retired": false
     }
   ]
 }

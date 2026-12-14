@@ -168,7 +168,7 @@ export function synchronize(root, write = false) {
   const source = catalogSourceDirectory(directory, release)
   const sourceFiles = ['game-data', 'i18n'].flatMap(folder => files(path.join(source, folder)))
   if (release) sourceFiles.push(
-    ...['base-catalog.json', 'crafting-changes.json', 'external-roster.json', 'ordinary-pool-evidence.json', 'patch-evidence.json', 'ruleset-v1.json']
+    ...['base-catalog.json', 'crafting-changes.json', 'external-roster.json', 'ordinary-pool-evidence.json', 'patch-evidence.json', 'ruleset-v1.json', 'verified-ordinary-pools.json']
       .map(file => path.join(directory, file)),
     ...['game-data', 'i18n'].flatMap(folder => files(path.join(directory, folder))),
   )

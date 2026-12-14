@@ -286,6 +286,7 @@ export function ModifierPoolPanel({
                 side.kind === 'ordinary' &&
                 !ordinaryPending &&
                 [
+                  'VERIFIED_1_0_ORDINARY_WEIGHTS',
                   'POE2DB_AS_PUBLISHED',
                   'POE2DB_WITH_MODELED_PLACEHOLDERS',
                 ].includes(snapshot.catalog.metadata.weightPolicy ?? '')

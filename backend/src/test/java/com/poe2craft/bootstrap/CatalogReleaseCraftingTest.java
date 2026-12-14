@@ -15,6 +15,8 @@ import com.poe2craft.craftingsupport.search.api.PathSearchErrors;
 import com.poe2craft.craftingsupport.testroutes.application.TestRouteService;
 import com.poe2craft.shared.crafting.domain.AbyssCraftingState;
 import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
+import com.poe2craft.shared.crafting.domain.WorkbenchOmen;
+import com.poe2craft.shared.item.CatalogReleaseAvailability;
 import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ItemStateValidator;
 import com.poe2craft.shared.item.ManualRevealCatalog;
@@ -33,6 +35,74 @@ import org.springframework.test.web.servlet.setup.MockMvcBuilders;
 
 /** 같은 1.0 작업대 아이템을 제작지원 및 기존 탐색 요청 경계로 보내 검증한다. */
 class CatalogReleaseCraftingTest {
+  /** 일반 추첨·방향 징조·보관 옵션이 같은 육척봉 카탈로그에서 각각 올바르게 동작한다. */
+  @Test
+  void quarterstaffUsesVerifiedLevelAndWeightWhileKeepingOldRolls() {
+    var config = new CatalogConfiguration();
+    var solar = config.itemCatalog(config.workbenchDefinitions());
+    var workbench =
+        config.workbenchService(
+            solar, config.workbenchSimulator(solar, config.craftingEngine(solar)));
+    var initial = workbench.initial("steelpoint-quarterstaff", 73).state();
+    var item =
+        new ItemState(
+            initial.snapshotId(),
+            initial.baseItemId(),
+            73,
+            ItemState.Rarity.RARE,
+            initial.implicits(),
+            List.of(),
+            Set.of());
+    var simulator = workbench.simulator(item);
+    var choice = "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance6";
+    var legacy = "crude-bow:suffix:of-unmaking";
+    var omen = Set.of(WorkbenchOmen.DEXTRAL_EXALTATION.id());
+    var below =
+        new ItemState(
+            item.snapshotId(),
+            item.baseItemId(),
+            72,
+            item.rarity(),
+            item.implicits(),
+            List.of(),
+            Set.of());
+    assertThat(simulator.exaltChoices(below, WorkbenchCurrency.EXALTED, omen))
+        .noneMatch(row -> row.modifierId().equals(choice));
+    var choices = simulator.exaltChoices(item, WorkbenchCurrency.EXALTED, omen);
+    assertThat(choices).noneMatch(row -> row.modifierId().equals(legacy));
+    assertThat(choices)
+        .filteredOn(row -> row.modifierId().equals(choice))
+        .singleElement()
+        .satisfies(row -> assertThat(row.probability()).isEqualTo(125.0 / 57450.0));
+    var oldRoll = new ModifierInstance(legacy, Map.of("local_critical_strike_chance", 500L));
+    var saved =
+        new ItemState(
+            item.snapshotId(),
+            item.baseItemId(),
+            73,
+            item.rarity(),
+            item.implicits(),
+            List.of(oldRoll),
+            Set.of());
+    assertThat(new ItemStateValidator(simulator.catalog()).validate(saved)).isEmpty();
+    assertThat(simulator.exaltChoices(saved, WorkbenchCurrency.EXALTED, omen))
+        .noneMatch(row -> row.modifierId().equals(choice));
+    var staffs =
+        workbench.reviewedCatalogs().stream()
+            .filter(catalog -> catalog.base().id().contains("/FourQuarterstaff"))
+            .toList();
+    assertThat(staffs)
+        .hasSize(18)
+        .allSatisfy(
+            catalog -> {
+              assertThat(CatalogReleaseAvailability.poolPending(catalog.base().id())).isFalse();
+              assertThat(
+                      catalog.modifiers().values().stream()
+                          .filter(modifier -> modifier.weight() > 0))
+                  .hasSize(153);
+            });
+  }
+
   @Test
   void allTenWandsRevealOnlyTheNewDamageOverTimeOptionAndKeepOldStoredRolls() {
     var config = new CatalogConfiguration();

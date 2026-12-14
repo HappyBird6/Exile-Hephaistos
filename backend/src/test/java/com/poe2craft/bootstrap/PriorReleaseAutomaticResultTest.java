@@ -116,6 +116,24 @@ class PriorReleaseAutomaticResultTest {
   }
 
   @Test
+  void readsE119SolarAmuletResultBeforeOrdinaryPoolActivation() throws Exception {
+    var bytes = fixture("automatic-e119cd4a");
+    var identity =
+        json.readTree(bytes)
+            .required("request")
+            .required("start")
+            .required("provenance")
+            .required("rulesetIdentity")
+            .asText();
+    assertThat(identity).contains("20ce2ffe").isNotEqualTo(RulesetManifestLoader.load().identity());
+    var view = readOnlyJob(bytes);
+    var expected = json.readTree(fixture("view-e119cd4a"));
+    var actual = json.readTree(json.writeValueAsBytes(view));
+    for (var field : java.util.List.of("complete", "operations", "nodes", "methods", "candidates"))
+      assertThat(actual.required(field)).as(field).isEqualTo(expected.required(field));
+  }
+
+  @Test
   void countsExpectedChaosInUnpublishedObservationsAndPolicy() throws Exception {
     var saved = (ObjectNode) json.readTree(fixture("automatic-23de"));
     saved.put("status", "PAUSED");

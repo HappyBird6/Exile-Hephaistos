@@ -10769,18 +10769,6 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff8Endgame": {
       "fixed": {
-        "LESSER_ESSENCE_ABRASION": [
-          "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_FLAMES": [
-          "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_ICE": [
-          "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -10791,18 +10779,6 @@
           "stocky-mitts:suffix:of-the-lynx",
           "attuned-wand:suffix:of-the-student"
         ],
-        "ESSENCE_ABRASION": [
-          "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-        ],
-        "ESSENCE_FLAMES": [
-          "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-        ],
-        "ESSENCE_ICE": [
-          "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-        ],
-        "ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -10812,18 +10788,6 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-falcon",
           "attuned-wand:suffix:of-the-augur"
-        ],
-        "GREATER_ESSENCE_ABRASION": [
-          "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_FLAMES": [
-          "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_ICE": [
-          "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -10863,18 +10827,6 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff4Endgame": {
       "fixed": {
-        "LESSER_ESSENCE_ABRASION": [
-          "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_FLAMES": [
-          "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_ICE": [
-          "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -10885,18 +10837,6 @@
           "stocky-mitts:suffix:of-the-lynx",
           "attuned-wand:suffix:of-the-student"
         ],
-        "ESSENCE_ABRASION": [
-          "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-        ],
-        "ESSENCE_FLAMES": [
-          "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-        ],
-        "ESSENCE_ICE": [
-          "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-        ],
-        "ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -10906,18 +10846,6 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-falcon",
           "attuned-wand:suffix:of-the-augur"
-        ],
-        "GREATER_ESSENCE_ABRASION": [
-          "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_FLAMES": [
-          "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_ICE": [
-          "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -10957,18 +10885,6 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff10Endgame": {
       "fixed": {
-        "LESSER_ESSENCE_ABRASION": [
-          "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_FLAMES": [
-          "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_ICE": [
-          "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -10979,18 +10895,6 @@
           "stocky-mitts:suffix:of-the-lynx",
           "attuned-wand:suffix:of-the-student"
         ],
-        "ESSENCE_ABRASION": [
-          "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-        ],
-        "ESSENCE_FLAMES": [
-          "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-        ],
-        "ESSENCE_ICE": [
-          "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-        ],
-        "ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -11000,18 +10904,6 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-falcon",
           "attuned-wand:suffix:of-the-augur"
-        ],
-        "GREATER_ESSENCE_ABRASION": [
-          "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_FLAMES": [
-          "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_ICE": [
-          "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -24560,18 +24452,6 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff10": {
       "fixed": {
-        "LESSER_ESSENCE_ABRASION": [
-          "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_FLAMES": [
-          "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_ICE": [
-          "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -24582,18 +24462,6 @@
           "stocky-mitts:suffix:of-the-lynx",
           "attuned-wand:suffix:of-the-student"
         ],
-        "ESSENCE_ABRASION": [
-          "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-        ],
-        "ESSENCE_FLAMES": [
-          "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-        ],
-        "ESSENCE_ICE": [
-          "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-        ],
-        "ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -24603,18 +24471,6 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-falcon",
           "attuned-wand:suffix:of-the-augur"
-        ],
-        "GREATER_ESSENCE_ABRASION": [
-          "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_FLAMES": [
-          "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_ICE": [
-          "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -53571,18 +53427,6 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff1": {
       "fixed": {
-        "LESSER_ESSENCE_ABRASION": [
-          "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_FLAMES": [
-          "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_ICE": [
-          "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -53593,18 +53437,6 @@
           "stocky-mitts:suffix:of-the-lynx",
           "attuned-wand:suffix:of-the-student"
         ],
-        "ESSENCE_ABRASION": [
-          "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-        ],
-        "ESSENCE_FLAMES": [
-          "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-        ],
-        "ESSENCE_ICE": [
-          "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-        ],
-        "ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -53614,18 +53446,6 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-falcon",
           "attuned-wand:suffix:of-the-augur"
-        ],
-        "GREATER_ESSENCE_ABRASION": [
-          "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_FLAMES": [
-          "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_ICE": [
-          "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -53665,18 +53485,6 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3": {
       "fixed": {
-        "LESSER_ESSENCE_ABRASION": [
-          "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_FLAMES": [
-          "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_ICE": [
-          "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -53687,18 +53495,6 @@
           "stocky-mitts:suffix:of-the-lynx",
           "attuned-wand:suffix:of-the-student"
         ],
-        "ESSENCE_ABRASION": [
-          "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-        ],
-        "ESSENCE_FLAMES": [
-          "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-        ],
-        "ESSENCE_ICE": [
-          "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-        ],
-        "ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -53708,18 +53504,6 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-falcon",
           "attuned-wand:suffix:of-the-augur"
-        ],
-        "GREATER_ESSENCE_ABRASION": [
-          "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_FLAMES": [
-          "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_ICE": [
-          "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -53759,18 +53543,6 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff5": {
       "fixed": {
-        "LESSER_ESSENCE_ABRASION": [
-          "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_FLAMES": [
-          "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_ICE": [
-          "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -53781,18 +53553,6 @@
           "stocky-mitts:suffix:of-the-lynx",
           "attuned-wand:suffix:of-the-student"
         ],
-        "ESSENCE_ABRASION": [
-          "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-        ],
-        "ESSENCE_FLAMES": [
-          "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-        ],
-        "ESSENCE_ICE": [
-          "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-        ],
-        "ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -53802,18 +53562,6 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-falcon",
           "attuned-wand:suffix:of-the-augur"
-        ],
-        "GREATER_ESSENCE_ABRASION": [
-          "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_FLAMES": [
-          "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_ICE": [
-          "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -53853,18 +53601,6 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff6": {
       "fixed": {
-        "LESSER_ESSENCE_ABRASION": [
-          "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_FLAMES": [
-          "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_ICE": [
-          "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -53875,18 +53611,6 @@
           "stocky-mitts:suffix:of-the-lynx",
           "attuned-wand:suffix:of-the-student"
         ],
-        "ESSENCE_ABRASION": [
-          "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-        ],
-        "ESSENCE_FLAMES": [
-          "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-        ],
-        "ESSENCE_ICE": [
-          "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-        ],
-        "ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -53896,18 +53620,6 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-falcon",
           "attuned-wand:suffix:of-the-augur"
-        ],
-        "GREATER_ESSENCE_ABRASION": [
-          "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_FLAMES": [
-          "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_ICE": [
-          "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -53947,18 +53659,6 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff7": {
       "fixed": {
-        "LESSER_ESSENCE_ABRASION": [
-          "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_FLAMES": [
-          "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_ICE": [
-          "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -53969,18 +53669,6 @@
           "stocky-mitts:suffix:of-the-lynx",
           "attuned-wand:suffix:of-the-student"
         ],
-        "ESSENCE_ABRASION": [
-          "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-        ],
-        "ESSENCE_FLAMES": [
-          "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-        ],
-        "ESSENCE_ICE": [
-          "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-        ],
-        "ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -53990,18 +53678,6 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-falcon",
           "attuned-wand:suffix:of-the-augur"
-        ],
-        "GREATER_ESSENCE_ABRASION": [
-          "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_FLAMES": [
-          "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_ICE": [
-          "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -54041,18 +53717,6 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff11": {
       "fixed": {
-        "LESSER_ESSENCE_ABRASION": [
-          "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_FLAMES": [
-          "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_ICE": [
-          "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -54063,18 +53727,6 @@
           "stocky-mitts:suffix:of-the-lynx",
           "attuned-wand:suffix:of-the-student"
         ],
-        "ESSENCE_ABRASION": [
-          "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-        ],
-        "ESSENCE_FLAMES": [
-          "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-        ],
-        "ESSENCE_ICE": [
-          "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-        ],
-        "ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -54084,18 +53736,6 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-falcon",
           "attuned-wand:suffix:of-the-augur"
-        ],
-        "GREATER_ESSENCE_ABRASION": [
-          "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_FLAMES": [
-          "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_ICE": [
-          "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -54135,18 +53775,6 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff12": {
       "fixed": {
-        "LESSER_ESSENCE_ABRASION": [
-          "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_FLAMES": [
-          "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_ICE": [
-          "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -54157,18 +53785,6 @@
           "stocky-mitts:suffix:of-the-lynx",
           "attuned-wand:suffix:of-the-student"
         ],
-        "ESSENCE_ABRASION": [
-          "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-        ],
-        "ESSENCE_FLAMES": [
-          "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-        ],
-        "ESSENCE_ICE": [
-          "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-        ],
-        "ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -54178,18 +53794,6 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-falcon",
           "attuned-wand:suffix:of-the-augur"
-        ],
-        "GREATER_ESSENCE_ABRASION": [
-          "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_FLAMES": [
-          "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_ICE": [
-          "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -54229,18 +53833,6 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff13": {
       "fixed": {
-        "LESSER_ESSENCE_ABRASION": [
-          "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_FLAMES": [
-          "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_ICE": [
-          "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -54251,18 +53843,6 @@
           "stocky-mitts:suffix:of-the-lynx",
           "attuned-wand:suffix:of-the-student"
         ],
-        "ESSENCE_ABRASION": [
-          "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-        ],
-        "ESSENCE_FLAMES": [
-          "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-        ],
-        "ESSENCE_ICE": [
-          "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-        ],
-        "ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -54272,18 +53852,6 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-falcon",
           "attuned-wand:suffix:of-the-augur"
-        ],
-        "GREATER_ESSENCE_ABRASION": [
-          "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_FLAMES": [
-          "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_ICE": [
-          "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -54323,18 +53891,6 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3Cruel": {
       "fixed": {
-        "LESSER_ESSENCE_ABRASION": [
-          "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_FLAMES": [
-          "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_ICE": [
-          "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -54345,18 +53901,6 @@
           "stocky-mitts:suffix:of-the-lynx",
           "attuned-wand:suffix:of-the-student"
         ],
-        "ESSENCE_ABRASION": [
-          "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-        ],
-        "ESSENCE_FLAMES": [
-          "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-        ],
-        "ESSENCE_ICE": [
-          "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-        ],
-        "ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -54366,18 +53910,6 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-falcon",
           "attuned-wand:suffix:of-the-augur"
-        ],
-        "GREATER_ESSENCE_ABRASION": [
-          "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_FLAMES": [
-          "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_ICE": [
-          "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -54417,18 +53949,6 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff5Cruel": {
       "fixed": {
-        "LESSER_ESSENCE_ABRASION": [
-          "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_FLAMES": [
-          "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_ICE": [
-          "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -54439,18 +53959,6 @@
           "stocky-mitts:suffix:of-the-lynx",
           "attuned-wand:suffix:of-the-student"
         ],
-        "ESSENCE_ABRASION": [
-          "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-        ],
-        "ESSENCE_FLAMES": [
-          "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-        ],
-        "ESSENCE_ICE": [
-          "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-        ],
-        "ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -54460,18 +53968,6 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-falcon",
           "attuned-wand:suffix:of-the-augur"
-        ],
-        "GREATER_ESSENCE_ABRASION": [
-          "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_FLAMES": [
-          "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_ICE": [
-          "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -54511,18 +54007,6 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff7Cruel": {
       "fixed": {
-        "LESSER_ESSENCE_ABRASION": [
-          "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_FLAMES": [
-          "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_ICE": [
-          "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -54533,18 +54017,6 @@
           "stocky-mitts:suffix:of-the-lynx",
           "attuned-wand:suffix:of-the-student"
         ],
-        "ESSENCE_ABRASION": [
-          "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-        ],
-        "ESSENCE_FLAMES": [
-          "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-        ],
-        "ESSENCE_ICE": [
-          "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-        ],
-        "ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -54554,18 +54026,6 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-falcon",
           "attuned-wand:suffix:of-the-augur"
-        ],
-        "GREATER_ESSENCE_ABRASION": [
-          "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_FLAMES": [
-          "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_ICE": [
-          "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -54605,18 +54065,6 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3Endgame": {
       "fixed": {
-        "LESSER_ESSENCE_ABRASION": [
-          "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_FLAMES": [
-          "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_ICE": [
-          "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -54627,18 +54075,6 @@
           "stocky-mitts:suffix:of-the-lynx",
           "attuned-wand:suffix:of-the-student"
         ],
-        "ESSENCE_ABRASION": [
-          "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-        ],
-        "ESSENCE_FLAMES": [
-          "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-        ],
-        "ESSENCE_ICE": [
-          "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-        ],
-        "ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -54648,18 +54084,6 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-falcon",
           "attuned-wand:suffix:of-the-augur"
-        ],
-        "GREATER_ESSENCE_ABRASION": [
-          "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_FLAMES": [
-          "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_ICE": [
-          "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -54699,18 +54123,6 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff5Endgame": {
       "fixed": {
-        "LESSER_ESSENCE_ABRASION": [
-          "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_FLAMES": [
-          "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_ICE": [
-          "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -54721,18 +54133,6 @@
           "stocky-mitts:suffix:of-the-lynx",
           "attuned-wand:suffix:of-the-student"
         ],
-        "ESSENCE_ABRASION": [
-          "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-        ],
-        "ESSENCE_FLAMES": [
-          "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-        ],
-        "ESSENCE_ICE": [
-          "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-        ],
-        "ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -54742,18 +54142,6 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-falcon",
           "attuned-wand:suffix:of-the-augur"
-        ],
-        "GREATER_ESSENCE_ABRASION": [
-          "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_FLAMES": [
-          "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_ICE": [
-          "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"
@@ -54793,18 +54181,6 @@
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff7Endgame": {
       "fixed": {
-        "LESSER_ESSENCE_ABRASION": [
-          "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_FLAMES": [
-          "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_ICE": [
-          "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-        ],
-        "LESSER_ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-        ],
         "LESSER_ESSENCE_BATTLE": [
           "crude-bow:prefix:focused"
         ],
@@ -54815,18 +54191,6 @@
           "stocky-mitts:suffix:of-the-lynx",
           "attuned-wand:suffix:of-the-student"
         ],
-        "ESSENCE_ABRASION": [
-          "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-        ],
-        "ESSENCE_FLAMES": [
-          "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-        ],
-        "ESSENCE_ICE": [
-          "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-        ],
-        "ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-        ],
         "ESSENCE_BATTLE": [
           "crude-bow:prefix:consistent"
         ],
@@ -54836,18 +54200,6 @@
         "ESSENCE_INFINITE": [
           "stocky-mitts:suffix:of-the-falcon",
           "attuned-wand:suffix:of-the-augur"
-        ],
-        "GREATER_ESSENCE_ABRASION": [
-          "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_FLAMES": [
-          "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_ICE": [
-          "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-        ],
-        "GREATER_ESSENCE_ELECTRICITY": [
-          "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
         ],
         "GREATER_ESSENCE_BATTLE": [
           "crude-bow:prefix:hunter-s"

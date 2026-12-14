@@ -1,15 +1,15 @@
 {
   "metadata": {
     "snapshotId": "poe2db-aegis-quarterstaff-20261005-8df2a2f45a692d67",
-    "retrievedAt": "2026-10-05T08:05:45.520Z",
-    "sourceUrl": "https://poe2db.tw/us/Quarterstaves",
-    "weightPolicy": "POE2DB_AS_PUBLISHED",
-    "rawSha256": "657a547ca92a2267f16d689ae67d47c1470bc86752b2cef7c59ad07ccf20adfa",
+    "retrievedAt": "2026-12-14T02:04:10+00:00",
+    "sourceUrl": "https://poe2db.tw/us/Quarterstaves#ModifiersCalc",
+    "weightPolicy": "VERIFIED_1_0_ORDINARY_WEIGHTS",
+    "rawSha256": "693ff3b1db1e3e627ee8e209f4d62423192eda8e1faa266fb1d92a1e5e1ad07a",
     "detailsSha256": "ffd9368982262c98526e6b04788f983aa65f28741c2eea861b3639688d8eeafd",
-    "prefixCount": 75,
-    "suffixCount": 85,
+    "prefixCount": 111,
+    "suffixCount": 98,
     "prefixWeight": 44655,
-    "suffixWeight": 62775
+    "suffixWeight": 61150
   },
   "base": {
     "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff8Endgame",
@@ -556,7 +556,7 @@
         "PhysicalDamage"
       ],
       "requiredItemLevel": 8,
-      "weight": 1000,
+      "weight": 0,
       "tier": 8,
       "text": "Adds (5—8) to (10—15) Physical Damage",
       "stats": [
@@ -574,7 +574,8 @@
       "tags": [
         "damage",
         "physical",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalAddedPhysicalDamageTwoHand2"
     },
@@ -587,7 +588,7 @@
         "PhysicalDamage"
       ],
       "requiredItemLevel": 16,
-      "weight": 1000,
+      "weight": 0,
       "tier": 7,
       "text": "Adds (8—12) to (15—22) Physical Damage",
       "stats": [
@@ -605,7 +606,8 @@
       "tags": [
         "damage",
         "physical",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalAddedPhysicalDamageTwoHand3"
     },
@@ -618,7 +620,7 @@
         "PhysicalDamage"
       ],
       "requiredItemLevel": 33,
-      "weight": 1000,
+      "weight": 0,
       "tier": 6,
       "text": "Adds (11—17) to (20—30) Physical Damage",
       "stats": [
@@ -636,7 +638,8 @@
       "tags": [
         "damage",
         "physical",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalAddedPhysicalDamageTwoHand4"
     },
@@ -649,7 +652,7 @@
         "PhysicalDamage"
       ],
       "requiredItemLevel": 46,
-      "weight": 1000,
+      "weight": 0,
       "tier": 5,
       "text": "Adds (14—21) to (25—37) Physical Damage",
       "stats": [
@@ -667,7 +670,8 @@
       "tags": [
         "damage",
         "physical",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalAddedPhysicalDamageTwoHand5"
     },
@@ -680,7 +684,7 @@
         "PhysicalDamage"
       ],
       "requiredItemLevel": 54,
-      "weight": 600,
+      "weight": 0,
       "tier": 4,
       "text": "Adds (19—29) to (33—49) Physical Damage",
       "stats": [
@@ -698,7 +702,8 @@
       "tags": [
         "damage",
         "physical",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalAddedPhysicalDamageTwoHand6"
     },
@@ -711,7 +716,7 @@
         "PhysicalDamage"
       ],
       "requiredItemLevel": 60,
-      "weight": 400,
+      "weight": 0,
       "tier": 3,
       "text": "Adds (23—35) to (39—59) Physical Damage",
       "stats": [
@@ -729,7 +734,8 @@
       "tags": [
         "damage",
         "physical",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalAddedPhysicalDamageTwoHand7"
     },
@@ -742,7 +748,7 @@
         "PhysicalDamage"
       ],
       "requiredItemLevel": 65,
-      "weight": 200,
+      "weight": 0,
       "tier": 2,
       "text": "Adds (29—44) to (50—75) Physical Damage",
       "stats": [
@@ -760,7 +766,8 @@
       "tags": [
         "damage",
         "physical",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalAddedPhysicalDamageTwoHand8"
     },
@@ -773,7 +780,7 @@
         "PhysicalDamage"
       ],
       "requiredItemLevel": 75,
-      "weight": 100,
+      "weight": 0,
       "tier": 1,
       "text": "Adds (37—55) to (63—94) Physical Damage",
       "stats": [
@@ -791,7 +798,8 @@
       "tags": [
         "damage",
         "physical",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalAddedPhysicalDamageTwoHand9"
     },
@@ -836,7 +844,7 @@
         "FireDamage"
       ],
       "requiredItemLevel": 8,
-      "weight": 800,
+      "weight": 0,
       "tier": 9,
       "text": "Adds (6—9) to (10—16) Fire Damage",
       "stats": [
@@ -855,7 +863,8 @@
         "damage",
         "elemental",
         "fire",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalAddedFireDamageTwoHand2"
     },
@@ -868,7 +877,7 @@
         "FireDamage"
       ],
       "requiredItemLevel": 16,
-      "weight": 800,
+      "weight": 0,
       "tier": 8,
       "text": "Adds (11—17) to (19—28) Fire Damage",
       "stats": [
@@ -887,7 +896,8 @@
         "damage",
         "elemental",
         "fire",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalAddedFireDamageTwoHand3"
     },
@@ -900,7 +910,7 @@
         "FireDamage"
       ],
       "requiredItemLevel": 33,
-      "weight": 800,
+      "weight": 0,
       "tier": 7,
       "text": "Adds (19—27) to (30—42) Fire Damage",
       "stats": [
@@ -919,7 +929,8 @@
         "damage",
         "elemental",
         "fire",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalAddedFireDamageTwoHand4"
     },
@@ -932,7 +943,7 @@
         "FireDamage"
       ],
       "requiredItemLevel": 46,
-      "weight": 800,
+      "weight": 0,
       "tier": 6,
       "text": "Adds (30—37) to (45—56) Fire Damage",
       "stats": [
@@ -951,7 +962,8 @@
         "damage",
         "elemental",
         "fire",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalAddedFireDamageTwoHand5"
     },
@@ -964,7 +976,7 @@
         "FireDamage"
       ],
       "requiredItemLevel": 54,
-      "weight": 800,
+      "weight": 0,
       "tier": 5,
       "text": "Adds (39—53) to (59—80) Fire Damage",
       "stats": [
@@ -983,7 +995,8 @@
         "damage",
         "elemental",
         "fire",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalAddedFireDamageTwoHand6"
     },
@@ -996,7 +1009,7 @@
         "FireDamage"
       ],
       "requiredItemLevel": 60,
-      "weight": 480,
+      "weight": 0,
       "tier": 4,
       "text": "Adds (56—70) to (84—107) Fire Damage",
       "stats": [
@@ -1015,7 +1028,8 @@
         "damage",
         "elemental",
         "fire",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalAddedFireDamageTwoHand7"
     },
@@ -1028,7 +1042,7 @@
         "FireDamage"
       ],
       "requiredItemLevel": 65,
-      "weight": 320,
+      "weight": 0,
       "tier": 3,
       "text": "Adds (73—97) to (112—149) Fire Damage",
       "stats": [
@@ -1047,7 +1061,8 @@
         "damage",
         "elemental",
         "fire",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FLocalAddedFireDamageTwoHand8_"
     },
@@ -1060,7 +1075,7 @@
         "FireDamage"
       ],
       "requiredItemLevel": 75,
-      "weight": 200,
+      "weight": 0,
       "tier": 2,
       "text": "Adds (102—130) to (155—198) Fire Damage",
       "stats": [
@@ -1079,7 +1094,8 @@
         "damage",
         "elemental",
         "fire",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalAddedFireDamageTwoHand9"
     },
@@ -1092,7 +1108,7 @@
         "FireDamage"
       ],
       "requiredItemLevel": 81,
-      "weight": 80,
+      "weight": 0,
       "tier": 1,
       "text": "Adds (135—156) to (205—236) Fire Damage",
       "stats": [
@@ -1111,7 +1127,8 @@
         "damage",
         "elemental",
         "fire",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalAddedFireDamageTwoHand10"
     },
@@ -1156,7 +1173,7 @@
         "ColdDamage"
       ],
       "requiredItemLevel": 8,
-      "weight": 900,
+      "weight": 0,
       "tier": 9,
       "text": "Adds (5—8) to (9—14) Cold Damage",
       "stats": [
@@ -1175,7 +1192,8 @@
         "damage",
         "elemental",
         "cold",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalAddedColdDamageTwoHand2"
     },
@@ -1188,7 +1206,7 @@
         "ColdDamage"
       ],
       "requiredItemLevel": 16,
-      "weight": 900,
+      "weight": 0,
       "tier": 8,
       "text": "Adds (10—14) to (15—23) Cold Damage",
       "stats": [
@@ -1207,7 +1225,8 @@
         "damage",
         "elemental",
         "cold",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalAddedColdDamageTwoHand3"
     },
@@ -1220,7 +1239,7 @@
         "ColdDamage"
       ],
       "requiredItemLevel": 33,
-      "weight": 900,
+      "weight": 0,
       "tier": 7,
       "text": "Adds (16—23) to (25—35) Cold Damage",
       "stats": [
@@ -1239,7 +1258,8 @@
         "damage",
         "elemental",
         "cold",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalAddedColdDamageTwoHand4"
     },
@@ -1252,7 +1272,7 @@
         "ColdDamage"
       ],
       "requiredItemLevel": 46,
-      "weight": 900,
+      "weight": 0,
       "tier": 6,
       "text": "Adds (25—30) to (38—46) Cold Damage",
       "stats": [
@@ -1271,7 +1291,8 @@
         "damage",
         "elemental",
         "cold",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalAddedColdDamageTwoHand5"
     },
@@ -1284,7 +1305,7 @@
         "ColdDamage"
       ],
       "requiredItemLevel": 54,
-      "weight": 900,
+      "weight": 0,
       "tier": 5,
       "text": "Adds (32—43) to (49—66) Cold Damage",
       "stats": [
@@ -1303,7 +1324,8 @@
         "damage",
         "elemental",
         "cold",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalAddedColdDamageTwoHand6"
     },
@@ -1316,7 +1338,7 @@
         "ColdDamage"
       ],
       "requiredItemLevel": 60,
-      "weight": 540,
+      "weight": 0,
       "tier": 4,
       "text": "Adds (46—57) to (70—88) Cold Damage",
       "stats": [
@@ -1335,7 +1357,8 @@
         "damage",
         "elemental",
         "cold",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalAddedColdDamageTwoHand7"
     },
@@ -1348,7 +1371,7 @@
         "ColdDamage"
       ],
       "requiredItemLevel": 65,
-      "weight": 360,
+      "weight": 0,
       "tier": 3,
       "text": "Adds (60—80) to (92—121) Cold Damage",
       "stats": [
@@ -1367,7 +1390,8 @@
         "damage",
         "elemental",
         "cold",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalAddedColdDamageTwoHand8"
     },
@@ -1380,7 +1404,7 @@
         "ColdDamage"
       ],
       "requiredItemLevel": 75,
-      "weight": 225,
+      "weight": 0,
       "tier": 2,
       "text": "Adds (84—107) to (126—161) Cold Damage",
       "stats": [
@@ -1399,7 +1423,8 @@
         "damage",
         "elemental",
         "cold",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalAddedColdDamageTwoHand9"
     },
@@ -1412,7 +1437,7 @@
         "ColdDamage"
       ],
       "requiredItemLevel": 81,
-      "weight": 90,
+      "weight": 0,
       "tier": 1,
       "text": "Adds (112—124) to (168—189) Cold Damage",
       "stats": [
@@ -1431,7 +1456,8 @@
         "damage",
         "elemental",
         "cold",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalAddedColdDamageTwoHand10"
     },
@@ -1444,7 +1470,7 @@
         "LightningDamage"
       ],
       "requiredItemLevel": 1,
-      "weight": 1100,
+      "weight": 0,
       "tier": 10,
       "text": "Adds 1 to (7—10) Lightning Damage",
       "stats": [
@@ -1463,7 +1489,8 @@
         "damage",
         "elemental",
         "lightning",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FLocalAddedLightningDamageTwoHand1_"
     },
@@ -1476,7 +1503,7 @@
         "LightningDamage"
       ],
       "requiredItemLevel": 8,
-      "weight": 1100,
+      "weight": 0,
       "tier": 9,
       "text": "Adds (1—2) to (19—27) Lightning Damage",
       "stats": [
@@ -1495,7 +1522,8 @@
         "damage",
         "elemental",
         "lightning",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalAddedLightningDamageTwoHand2"
     },
@@ -1508,7 +1536,7 @@
         "LightningDamage"
       ],
       "requiredItemLevel": 16,
-      "weight": 1100,
+      "weight": 0,
       "tier": 8,
       "text": "Adds (1—3) to (31—43) Lightning Damage",
       "stats": [
@@ -1527,7 +1555,8 @@
         "damage",
         "elemental",
         "lightning",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalAddedLightningDamageTwoHand3"
     },
@@ -1540,7 +1569,7 @@
         "LightningDamage"
       ],
       "requiredItemLevel": 33,
-      "weight": 1100,
+      "weight": 0,
       "tier": 7,
       "text": "Adds (1—4) to (53—76) Lightning Damage",
       "stats": [
@@ -1559,7 +1588,8 @@
         "damage",
         "elemental",
         "lightning",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalAddedLightningDamageTwoHand4"
     },
@@ -1572,7 +1602,7 @@
         "LightningDamage"
       ],
       "requiredItemLevel": 46,
-      "weight": 1100,
+      "weight": 0,
       "tier": 6,
       "text": "Adds (1—4) to (80—88) Lightning Damage",
       "stats": [
@@ -1591,7 +1621,8 @@
         "damage",
         "elemental",
         "lightning",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalAddedLightningDamageTwoHand5"
     },
@@ -1604,7 +1635,7 @@
         "LightningDamage"
       ],
       "requiredItemLevel": 54,
-      "weight": 1100,
+      "weight": 0,
       "tier": 5,
       "text": "Adds (1—6) to (93—122) Lightning Damage",
       "stats": [
@@ -1623,7 +1654,8 @@
         "damage",
         "elemental",
         "lightning",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalAddedLightningDamageTwoHand6"
     },
@@ -1636,7 +1668,7 @@
         "LightningDamage"
       ],
       "requiredItemLevel": 60,
-      "weight": 660,
+      "weight": 0,
       "tier": 4,
       "text": "Adds (1—8) to (128—162) Lightning Damage",
       "stats": [
@@ -1655,7 +1687,8 @@
         "damage",
         "elemental",
         "lightning",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalAddedLightningDamageTwoHand7"
     },
@@ -1668,7 +1701,7 @@
         "LightningDamage"
       ],
       "requiredItemLevel": 65,
-      "weight": 440,
+      "weight": 0,
       "tier": 3,
       "text": "Adds (1—13) to (168—231) Lightning Damage",
       "stats": [
@@ -1687,7 +1720,8 @@
         "damage",
         "elemental",
         "lightning",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalAddedLightningDamageTwoHand8"
     },
@@ -1700,7 +1734,7 @@
         "LightningDamage"
       ],
       "requiredItemLevel": 75,
-      "weight": 275,
+      "weight": 0,
       "tier": 2,
       "text": "Adds (1—16) to (239—300) Lightning Damage",
       "stats": [
@@ -1719,7 +1753,8 @@
         "damage",
         "elemental",
         "lightning",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalAddedLightningDamageTwoHand9"
     },
@@ -1732,7 +1767,7 @@
         "LightningDamage"
       ],
       "requiredItemLevel": 81,
-      "weight": 110,
+      "weight": 0,
       "tier": 1,
       "text": "Adds (1—19) to (310—358) Lightning Damage",
       "stats": [
@@ -1751,7 +1786,8 @@
         "damage",
         "elemental",
         "lightning",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalAddedLightningDamageTwoHand10"
     },
@@ -3667,7 +3703,7 @@
         "StunDurationIncreasePercent"
       ],
       "requiredItemLevel": 5,
-      "weight": 1000,
+      "weight": 0,
       "tier": 6,
       "text": "(11—13)% increased Stun Duration",
       "stats": [
@@ -3677,7 +3713,9 @@
           "max": 13
         }
       ],
-      "tags": [],
+      "tags": [
+        "retired_1_0"
+      ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/tw/Poe_Data_Mods_hover/b1257933bb8151b70f4d3835e7b51b4bb74886f688f735581dedadb130ae559c"
     },
     {
@@ -3689,7 +3727,7 @@
         "StunDurationIncreasePercent"
       ],
       "requiredItemLevel": 18,
-      "weight": 1000,
+      "weight": 0,
       "tier": 5,
       "text": "(14—16)% increased Stun Duration",
       "stats": [
@@ -3699,7 +3737,9 @@
           "max": 16
         }
       ],
-      "tags": [],
+      "tags": [
+        "retired_1_0"
+      ],
       "sourceUrl": "https://poe2db.tw/kr/hover?s=Data%5CMods%2FStunDuration2"
     },
     {
@@ -3711,7 +3751,7 @@
         "StunDurationIncreasePercent"
       ],
       "requiredItemLevel": 30,
-      "weight": 1000,
+      "weight": 0,
       "tier": 4,
       "text": "(17—19)% increased Stun Duration",
       "stats": [
@@ -3721,7 +3761,9 @@
           "max": 19
         }
       ],
-      "tags": [],
+      "tags": [
+        "retired_1_0"
+      ],
       "sourceUrl": "https://poe2db.tw/jp/hover?s=Data%5CMods%2FStunDuration3"
     },
     {
@@ -3733,7 +3775,7 @@
         "StunDurationIncreasePercent"
       ],
       "requiredItemLevel": 44,
-      "weight": 1000,
+      "weight": 0,
       "tier": 3,
       "text": "(20—22)% increased Stun Duration",
       "stats": [
@@ -3743,7 +3785,9 @@
           "max": 22
         }
       ],
-      "tags": [],
+      "tags": [
+        "retired_1_0"
+      ],
       "sourceUrl": "https://poe2db.tw/jp/hover?s=Data%5CMods%2FStunDuration4"
     },
     {
@@ -3755,7 +3799,7 @@
         "StunDurationIncreasePercent"
       ],
       "requiredItemLevel": 58,
-      "weight": 1000,
+      "weight": 0,
       "tier": 2,
       "text": "(23—26)% increased Stun Duration",
       "stats": [
@@ -3765,7 +3809,9 @@
           "max": 26
         }
       ],
-      "tags": [],
+      "tags": [
+        "retired_1_0"
+      ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/tw/Poe_Data_Mods_hover/24e0a1959ec63e7642826c2a43de1e5cd827860a8e2ae440d0f346e3a08722f2"
     },
     {
@@ -3777,7 +3823,7 @@
         "StunDurationIncreasePercent"
       ],
       "requiredItemLevel": 71,
-      "weight": 1000,
+      "weight": 0,
       "tier": 1,
       "text": "(27—30)% increased Stun Duration",
       "stats": [
@@ -3787,7 +3833,9 @@
           "max": 30
         }
       ],
-      "tags": [],
+      "tags": [
+        "retired_1_0"
+      ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/tw/Poe_Data_Mods_hover/53da4cba9de19beff63c2cc9e6cece71f7978d29bb570f6154a241b582292a96"
     },
     {
@@ -4306,6 +4354,1478 @@
       ],
       "tags": [],
       "sourceUrl": "https://poe2db.tw/us/Aegis_Quarterstaff"
+    },
+    {
+      "id": "crude-bow:suffix:of-menace",
+      "name": "of Menace",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeChanceIncrease"
+      ],
+      "requiredItemLevel": 1,
+      "weight": 0,
+      "tier": 6,
+      "text": "+(1.01—1.5)% to Critical Hit Chance",
+      "stats": [
+        {
+          "id": "local_critical_strike_chance",
+          "min": 101,
+          "max": 150
+        }
+      ],
+      "tags": [
+        "attack",
+        "critical",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalCriticalStrikeChance1"
+    },
+    {
+      "id": "crude-bow:suffix:of-havoc",
+      "name": "of Havoc",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeChanceIncrease"
+      ],
+      "requiredItemLevel": 20,
+      "weight": 0,
+      "tier": 5,
+      "text": "+(1.51—2.1)% to Critical Hit Chance",
+      "stats": [
+        {
+          "id": "local_critical_strike_chance",
+          "min": 151,
+          "max": 210
+        }
+      ],
+      "tags": [
+        "attack",
+        "critical",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalCriticalStrikeChance2"
+    },
+    {
+      "id": "crude-bow:suffix:of-disaster",
+      "name": "of Disaster",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeChanceIncrease"
+      ],
+      "requiredItemLevel": 30,
+      "weight": 0,
+      "tier": 4,
+      "text": "+(2.11—2.7)% to Critical Hit Chance",
+      "stats": [
+        {
+          "id": "local_critical_strike_chance",
+          "min": 211,
+          "max": 270
+        }
+      ],
+      "tags": [
+        "attack",
+        "critical",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalCriticalStrikeChance3"
+    },
+    {
+      "id": "crude-bow:suffix:of-calamity",
+      "name": "of Calamity",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeChanceIncrease"
+      ],
+      "requiredItemLevel": 44,
+      "weight": 0,
+      "tier": 3,
+      "text": "+(3.11—3.8)% to Critical Hit Chance",
+      "stats": [
+        {
+          "id": "local_critical_strike_chance",
+          "min": 311,
+          "max": 380
+        }
+      ],
+      "tags": [
+        "attack",
+        "critical",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalCriticalStrikeChance4"
+    },
+    {
+      "id": "crude-bow:suffix:of-ruin",
+      "name": "of Ruin",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeChanceIncrease"
+      ],
+      "requiredItemLevel": 59,
+      "weight": 0,
+      "tier": 2,
+      "text": "+(3.81—4.4)% to Critical Hit Chance",
+      "stats": [
+        {
+          "id": "local_critical_strike_chance",
+          "min": 381,
+          "max": 440
+        }
+      ],
+      "tags": [
+        "attack",
+        "critical",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalCriticalStrikeChance5"
+    },
+    {
+      "id": "crude-bow:suffix:of-unmaking",
+      "name": "of Unmaking",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeChanceIncrease"
+      ],
+      "requiredItemLevel": 73,
+      "weight": 0,
+      "tier": 1,
+      "text": "+(4.41—5)% to Critical Hit Chance",
+      "stats": [
+        {
+          "id": "local_critical_strike_chance",
+          "min": 441,
+          "max": 500
+        }
+      ],
+      "tags": [
+        "attack",
+        "critical",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalCriticalStrikeChance6"
+    },
+    {
+      "id": "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance1",
+      "name": "of Menace",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeChanceIncrease"
+      ],
+      "requiredItemLevel": 1,
+      "tier": 6,
+      "text": "(10—16)% increased Critical Hit Chance",
+      "stats": [
+        {
+          "id": "local_critical_strike_chance_+%",
+          "min": 10,
+          "max": 16
+        }
+      ],
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quarterstaves#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance2",
+      "name": "of Havoc",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeChanceIncrease"
+      ],
+      "requiredItemLevel": 20,
+      "tier": 5,
+      "text": "(17—26)% increased Critical Hit Chance",
+      "stats": [
+        {
+          "id": "local_critical_strike_chance_+%",
+          "min": 17,
+          "max": 26
+        }
+      ],
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quarterstaves#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance3",
+      "name": "of Disaster",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeChanceIncrease"
+      ],
+      "requiredItemLevel": 30,
+      "tier": 4,
+      "text": "(27—36)% increased Critical Hit Chance",
+      "stats": [
+        {
+          "id": "local_critical_strike_chance_+%",
+          "min": 27,
+          "max": 36
+        }
+      ],
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quarterstaves#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance4",
+      "name": "of Calamity",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeChanceIncrease"
+      ],
+      "requiredItemLevel": 44,
+      "tier": 3,
+      "text": "(37—46)% increased Critical Hit Chance",
+      "stats": [
+        {
+          "id": "local_critical_strike_chance_+%",
+          "min": 37,
+          "max": 46
+        }
+      ],
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quarterstaves#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance5",
+      "name": "of Ruin",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeChanceIncrease"
+      ],
+      "requiredItemLevel": 59,
+      "tier": 2,
+      "text": "(47—56)% increased Critical Hit Chance",
+      "stats": [
+        {
+          "id": "local_critical_strike_chance_+%",
+          "min": 47,
+          "max": 56
+        }
+      ],
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quarterstaves#ModifiersCalc",
+      "weight": 250
+    },
+    {
+      "id": "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance6",
+      "name": "of Unmaking",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeChanceIncrease"
+      ],
+      "requiredItemLevel": 73,
+      "tier": 1,
+      "text": "(57—66)% increased Critical Hit Chance",
+      "stats": [
+        {
+          "id": "local_critical_strike_chance_+%",
+          "min": 57,
+          "max": 66
+        }
+      ],
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quarterstaves#ModifiersCalc",
+      "weight": 125
+    },
+    {
+      "id": "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand2",
+      "name": "Burnished",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "PhysicalDamage"
+      ],
+      "requiredItemLevel": 8,
+      "tier": 8,
+      "text": "Adds (5—8) to (9—14) Physical Damage",
+      "stats": [
+        {
+          "id": "local_maximum_added_physical_damage",
+          "min": 9,
+          "max": 14
+        },
+        {
+          "id": "local_minimum_added_physical_damage",
+          "min": 5,
+          "max": 8
+        }
+      ],
+      "tags": [
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quarterstaves#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand3",
+      "name": "Polished",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "PhysicalDamage"
+      ],
+      "requiredItemLevel": 16,
+      "tier": 7,
+      "text": "Adds (7—11) to (14—21) Physical Damage",
+      "stats": [
+        {
+          "id": "local_maximum_added_physical_damage",
+          "min": 14,
+          "max": 21
+        },
+        {
+          "id": "local_minimum_added_physical_damage",
+          "min": 7,
+          "max": 11
+        }
+      ],
+      "tags": [
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quarterstaves#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand4",
+      "name": "Honed",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "PhysicalDamage"
+      ],
+      "requiredItemLevel": 33,
+      "tier": 6,
+      "text": "Adds (10—16) to (18—28) Physical Damage",
+      "stats": [
+        {
+          "id": "local_maximum_added_physical_damage",
+          "min": 18,
+          "max": 28
+        },
+        {
+          "id": "local_minimum_added_physical_damage",
+          "min": 10,
+          "max": 16
+        }
+      ],
+      "tags": [
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quarterstaves#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand5",
+      "name": "Gleaming",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "PhysicalDamage"
+      ],
+      "requiredItemLevel": 46,
+      "tier": 5,
+      "text": "Adds (13—20) to (23—34) Physical Damage",
+      "stats": [
+        {
+          "id": "local_maximum_added_physical_damage",
+          "min": 23,
+          "max": 34
+        },
+        {
+          "id": "local_minimum_added_physical_damage",
+          "min": 13,
+          "max": 20
+        }
+      ],
+      "tags": [
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quarterstaves#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand6",
+      "name": "Annealed",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "PhysicalDamage"
+      ],
+      "requiredItemLevel": 54,
+      "tier": 4,
+      "text": "Adds (17—27) to (30—45) Physical Damage",
+      "stats": [
+        {
+          "id": "local_maximum_added_physical_damage",
+          "min": 30,
+          "max": 45
+        },
+        {
+          "id": "local_minimum_added_physical_damage",
+          "min": 17,
+          "max": 27
+        }
+      ],
+      "tags": [
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quarterstaves#ModifiersCalc",
+      "weight": 600
+    },
+    {
+      "id": "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand7",
+      "name": "Razor-sharp",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "PhysicalDamage"
+      ],
+      "requiredItemLevel": 60,
+      "tier": 3,
+      "text": "Adds (21—32) to (36—54) Physical Damage",
+      "stats": [
+        {
+          "id": "local_maximum_added_physical_damage",
+          "min": 36,
+          "max": 54
+        },
+        {
+          "id": "local_minimum_added_physical_damage",
+          "min": 21,
+          "max": 32
+        }
+      ],
+      "tags": [
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quarterstaves#ModifiersCalc",
+      "weight": 400
+    },
+    {
+      "id": "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand8",
+      "name": "Tempered",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "PhysicalDamage"
+      ],
+      "requiredItemLevel": 65,
+      "tier": 2,
+      "text": "Adds (27—41) to (46—69) Physical Damage",
+      "stats": [
+        {
+          "id": "local_maximum_added_physical_damage",
+          "min": 46,
+          "max": 69
+        },
+        {
+          "id": "local_minimum_added_physical_damage",
+          "min": 27,
+          "max": 41
+        }
+      ],
+      "tags": [
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quarterstaves#ModifiersCalc",
+      "weight": 200
+    },
+    {
+      "id": "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand9",
+      "name": "Flaring",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "PhysicalDamage"
+      ],
+      "requiredItemLevel": 75,
+      "tier": 1,
+      "text": "Adds (34—51) to (58—86) Physical Damage",
+      "stats": [
+        {
+          "id": "local_maximum_added_physical_damage",
+          "min": 58,
+          "max": 86
+        },
+        {
+          "id": "local_minimum_added_physical_damage",
+          "min": 34,
+          "max": 51
+        }
+      ],
+      "tags": [
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quarterstaves#ModifiersCalc",
+      "weight": 100
+    },
+    {
+      "id": "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand2",
+      "name": "Smouldering",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "FireDamage"
+      ],
+      "requiredItemLevel": 8,
+      "tier": 9,
+      "text": "Adds (5—9) to (9—15) Fire Damage",
+      "stats": [
+        {
+          "id": "local_maximum_added_fire_damage",
+          "min": 9,
+          "max": 15
+        },
+        {
+          "id": "local_minimum_added_fire_damage",
+          "min": 5,
+          "max": 9
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quarterstaves#ModifiersCalc",
+      "weight": 800
+    },
+    {
+      "id": "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand3",
+      "name": "Smoking",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "FireDamage"
+      ],
+      "requiredItemLevel": 16,
+      "tier": 8,
+      "text": "Adds (10—16) to (17—26) Fire Damage",
+      "stats": [
+        {
+          "id": "local_maximum_added_fire_damage",
+          "min": 17,
+          "max": 26
+        },
+        {
+          "id": "local_minimum_added_fire_damage",
+          "min": 10,
+          "max": 16
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quarterstaves#ModifiersCalc",
+      "weight": 800
+    },
+    {
+      "id": "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand4",
+      "name": "Burning",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "FireDamage"
+      ],
+      "requiredItemLevel": 33,
+      "tier": 7,
+      "text": "Adds (17—25) to (27—39) Fire Damage",
+      "stats": [
+        {
+          "id": "local_maximum_added_fire_damage",
+          "min": 27,
+          "max": 39
+        },
+        {
+          "id": "local_minimum_added_fire_damage",
+          "min": 17,
+          "max": 25
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quarterstaves#ModifiersCalc",
+      "weight": 800
+    },
+    {
+      "id": "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand5",
+      "name": "Flaming",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "FireDamage"
+      ],
+      "requiredItemLevel": 46,
+      "tier": 6,
+      "text": "Adds (27—34) to (41—52) Fire Damage",
+      "stats": [
+        {
+          "id": "local_maximum_added_fire_damage",
+          "min": 41,
+          "max": 52
+        },
+        {
+          "id": "local_minimum_added_fire_damage",
+          "min": 27,
+          "max": 34
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quarterstaves#ModifiersCalc",
+      "weight": 800
+    },
+    {
+      "id": "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand6",
+      "name": "Scorching",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "FireDamage"
+      ],
+      "requiredItemLevel": 54,
+      "tier": 5,
+      "text": "Adds (36—49) to (54—74) Fire Damage",
+      "stats": [
+        {
+          "id": "local_maximum_added_fire_damage",
+          "min": 54,
+          "max": 74
+        },
+        {
+          "id": "local_minimum_added_fire_damage",
+          "min": 36,
+          "max": 49
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quarterstaves#ModifiersCalc",
+      "weight": 800
+    },
+    {
+      "id": "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand7",
+      "name": "Incinerating",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "FireDamage"
+      ],
+      "requiredItemLevel": 60,
+      "tier": 4,
+      "text": "Adds (51—64) to (77—98) Fire Damage",
+      "stats": [
+        {
+          "id": "local_maximum_added_fire_damage",
+          "min": 77,
+          "max": 98
+        },
+        {
+          "id": "local_minimum_added_fire_damage",
+          "min": 51,
+          "max": 64
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quarterstaves#ModifiersCalc",
+      "weight": 480
+    },
+    {
+      "id": "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand8_",
+      "name": "Blasting",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "FireDamage"
+      ],
+      "requiredItemLevel": 65,
+      "tier": 3,
+      "text": "Adds (67—89) to (102—137) Fire Damage",
+      "stats": [
+        {
+          "id": "local_maximum_added_fire_damage",
+          "min": 102,
+          "max": 137
+        },
+        {
+          "id": "local_minimum_added_fire_damage",
+          "min": 67,
+          "max": 89
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quarterstaves#ModifiersCalc",
+      "weight": 320
+    },
+    {
+      "id": "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand9",
+      "name": "Cremating",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "FireDamage"
+      ],
+      "requiredItemLevel": 75,
+      "tier": 2,
+      "text": "Adds (93—119) to (142—182) Fire Damage",
+      "stats": [
+        {
+          "id": "local_maximum_added_fire_damage",
+          "min": 142,
+          "max": 182
+        },
+        {
+          "id": "local_minimum_added_fire_damage",
+          "min": 93,
+          "max": 119
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quarterstaves#ModifiersCalc",
+      "weight": 200
+    },
+    {
+      "id": "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand10",
+      "name": "Carbonising",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "FireDamage"
+      ],
+      "requiredItemLevel": 81,
+      "tier": 1,
+      "text": "Adds (123—143) to (187—216) Fire Damage",
+      "stats": [
+        {
+          "id": "local_maximum_added_fire_damage",
+          "min": 187,
+          "max": 216
+        },
+        {
+          "id": "local_minimum_added_fire_damage",
+          "min": 123,
+          "max": 143
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quarterstaves#ModifiersCalc",
+      "weight": 80
+    },
+    {
+      "id": "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand2",
+      "name": "Chilled",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ColdDamage"
+      ],
+      "requiredItemLevel": 8,
+      "tier": 9,
+      "text": "Adds (5—8) to (8—13) Cold Damage",
+      "stats": [
+        {
+          "id": "local_maximum_added_cold_damage",
+          "min": 8,
+          "max": 13
+        },
+        {
+          "id": "local_minimum_added_cold_damage",
+          "min": 5,
+          "max": 8
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quarterstaves#ModifiersCalc",
+      "weight": 900
+    },
+    {
+      "id": "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand3",
+      "name": "Icy",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ColdDamage"
+      ],
+      "requiredItemLevel": 16,
+      "tier": 8,
+      "text": "Adds (9—13) to (14—22) Cold Damage",
+      "stats": [
+        {
+          "id": "local_maximum_added_cold_damage",
+          "min": 14,
+          "max": 22
+        },
+        {
+          "id": "local_minimum_added_cold_damage",
+          "min": 9,
+          "max": 13
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quarterstaves#ModifiersCalc",
+      "weight": 900
+    },
+    {
+      "id": "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand4",
+      "name": "Frigid",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ColdDamage"
+      ],
+      "requiredItemLevel": 33,
+      "tier": 7,
+      "text": "Adds (15—22) to (23—32) Cold Damage",
+      "stats": [
+        {
+          "id": "local_maximum_added_cold_damage",
+          "min": 23,
+          "max": 32
+        },
+        {
+          "id": "local_minimum_added_cold_damage",
+          "min": 15,
+          "max": 22
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quarterstaves#ModifiersCalc",
+      "weight": 900
+    },
+    {
+      "id": "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand5",
+      "name": "Freezing",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ColdDamage"
+      ],
+      "requiredItemLevel": 46,
+      "tier": 6,
+      "text": "Adds (23—28) to (35—43) Cold Damage",
+      "stats": [
+        {
+          "id": "local_maximum_added_cold_damage",
+          "min": 35,
+          "max": 43
+        },
+        {
+          "id": "local_minimum_added_cold_damage",
+          "min": 23,
+          "max": 28
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quarterstaves#ModifiersCalc",
+      "weight": 900
+    },
+    {
+      "id": "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand6",
+      "name": "Frozen",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ColdDamage"
+      ],
+      "requiredItemLevel": 54,
+      "tier": 5,
+      "text": "Adds (29—40) to (45—61) Cold Damage",
+      "stats": [
+        {
+          "id": "local_maximum_added_cold_damage",
+          "min": 45,
+          "max": 61
+        },
+        {
+          "id": "local_minimum_added_cold_damage",
+          "min": 29,
+          "max": 40
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quarterstaves#ModifiersCalc",
+      "weight": 900
+    },
+    {
+      "id": "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand7",
+      "name": "Glaciated",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ColdDamage"
+      ],
+      "requiredItemLevel": 60,
+      "tier": 4,
+      "text": "Adds (42—53) to (64—81) Cold Damage",
+      "stats": [
+        {
+          "id": "local_maximum_added_cold_damage",
+          "min": 64,
+          "max": 81
+        },
+        {
+          "id": "local_minimum_added_cold_damage",
+          "min": 42,
+          "max": 53
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quarterstaves#ModifiersCalc",
+      "weight": 540
+    },
+    {
+      "id": "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand8",
+      "name": "Polar",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ColdDamage"
+      ],
+      "requiredItemLevel": 65,
+      "tier": 3,
+      "text": "Adds (55—74) to (84—111) Cold Damage",
+      "stats": [
+        {
+          "id": "local_maximum_added_cold_damage",
+          "min": 84,
+          "max": 111
+        },
+        {
+          "id": "local_minimum_added_cold_damage",
+          "min": 55,
+          "max": 74
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quarterstaves#ModifiersCalc",
+      "weight": 360
+    },
+    {
+      "id": "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand9",
+      "name": "Entombing",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ColdDamage"
+      ],
+      "requiredItemLevel": 75,
+      "tier": 2,
+      "text": "Adds (77—98) to (115—148) Cold Damage",
+      "stats": [
+        {
+          "id": "local_maximum_added_cold_damage",
+          "min": 115,
+          "max": 148
+        },
+        {
+          "id": "local_minimum_added_cold_damage",
+          "min": 77,
+          "max": 98
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quarterstaves#ModifiersCalc",
+      "weight": 225
+    },
+    {
+      "id": "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand10",
+      "name": "Crystalising",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ColdDamage"
+      ],
+      "requiredItemLevel": 81,
+      "tier": 1,
+      "text": "Adds (102—114) to (154—173) Cold Damage",
+      "stats": [
+        {
+          "id": "local_maximum_added_cold_damage",
+          "min": 154,
+          "max": 173
+        },
+        {
+          "id": "local_minimum_added_cold_damage",
+          "min": 102,
+          "max": 114
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quarterstaves#ModifiersCalc",
+      "weight": 90
+    },
+    {
+      "id": "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand1_",
+      "name": "Humming",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LightningDamage"
+      ],
+      "requiredItemLevel": 1,
+      "tier": 10,
+      "text": "Adds 1 to (6—10) Lightning Damage",
+      "stats": [
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "min": 6,
+          "max": 10
+        },
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quarterstaves#ModifiersCalc",
+      "weight": 1100
+    },
+    {
+      "id": "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand2",
+      "name": "Buzzing",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LightningDamage"
+      ],
+      "requiredItemLevel": 8,
+      "tier": 9,
+      "text": "Adds (1—2) to (17—25) Lightning Damage",
+      "stats": [
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "min": 17,
+          "max": 25
+        },
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 2
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quarterstaves#ModifiersCalc",
+      "weight": 1100
+    },
+    {
+      "id": "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand3",
+      "name": "Snapping",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LightningDamage"
+      ],
+      "requiredItemLevel": 16,
+      "tier": 8,
+      "text": "Adds (1—3) to (28—40) Lightning Damage",
+      "stats": [
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "min": 28,
+          "max": 40
+        },
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 3
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quarterstaves#ModifiersCalc",
+      "weight": 1100
+    },
+    {
+      "id": "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand4",
+      "name": "Crackling",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LightningDamage"
+      ],
+      "requiredItemLevel": 33,
+      "tier": 7,
+      "text": "Adds (1—4) to (48—70) Lightning Damage",
+      "stats": [
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "min": 48,
+          "max": 70
+        },
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 4
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quarterstaves#ModifiersCalc",
+      "weight": 1100
+    },
+    {
+      "id": "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand5",
+      "name": "Sparking",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LightningDamage"
+      ],
+      "requiredItemLevel": 46,
+      "tier": 6,
+      "text": "Adds (1—4) to (73—81) Lightning Damage",
+      "stats": [
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "min": 73,
+          "max": 81
+        },
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 4
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quarterstaves#ModifiersCalc",
+      "weight": 1100
+    },
+    {
+      "id": "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand6",
+      "name": "Arcing",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LightningDamage"
+      ],
+      "requiredItemLevel": 54,
+      "tier": 5,
+      "text": "Adds (1—6) to (85—112) Lightning Damage",
+      "stats": [
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "min": 85,
+          "max": 112
+        },
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 6
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quarterstaves#ModifiersCalc",
+      "weight": 1100
+    },
+    {
+      "id": "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand7",
+      "name": "Shocking",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LightningDamage"
+      ],
+      "requiredItemLevel": 60,
+      "tier": 4,
+      "text": "Adds (1—8) to (117—149) Lightning Damage",
+      "stats": [
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "min": 117,
+          "max": 149
+        },
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 8
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quarterstaves#ModifiersCalc",
+      "weight": 660
+    },
+    {
+      "id": "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand8",
+      "name": "Discharging",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LightningDamage"
+      ],
+      "requiredItemLevel": 65,
+      "tier": 3,
+      "text": "Adds (1—12) to (154—212) Lightning Damage",
+      "stats": [
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "min": 154,
+          "max": 212
+        },
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 12
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quarterstaves#ModifiersCalc",
+      "weight": 440
+    },
+    {
+      "id": "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand9",
+      "name": "Electrocuting",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LightningDamage"
+      ],
+      "requiredItemLevel": 75,
+      "tier": 2,
+      "text": "Adds (1—15) to (219—275) Lightning Damage",
+      "stats": [
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "min": 219,
+          "max": 275
+        },
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 15
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quarterstaves#ModifiersCalc",
+      "weight": 275
+    },
+    {
+      "id": "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand10",
+      "name": "Vapourising",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LightningDamage"
+      ],
+      "requiredItemLevel": 81,
+      "tier": 1,
+      "text": "Adds (1—18) to (283—328) Lightning Damage",
+      "stats": [
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "min": 283,
+          "max": 328
+        },
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 18
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quarterstaves#ModifiersCalc",
+      "weight": 110
+    },
+    {
+      "id": "ordinary:1.0:quarterstaves:ChanceForAdditionalPower1",
+      "name": "of Power",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "AdditionalChargeChance"
+      ],
+      "requiredItemLevel": 50,
+      "tier": 1,
+      "text": "(30—50)% chance when you gain a Power Charge to gain an additional Power Charge",
+      "stats": [
+        {
+          "id": "chance_to_gain_1_more_power_charge_%",
+          "min": 30,
+          "max": 50
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Quarterstaves#ModifiersCalc",
+      "weight": 500
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "identity": "game-ids-v1-3f12b43c3bd2a66bb1c0b7c12e07d14950de46e1da92c040f50dd37054c76dc1",
+  "identity": "game-ids-v1-2289e732ea6d222fae03832183eaa85a87b721aa4470fcbe2d7a1ab9dfd941da",
   "domains": {
     "actions": {
       "c0001": "ADAPTIVE_ALLOY",
@@ -2468,7 +2468,8 @@
       "f00eq": "InflictedPoisonMagnitude",
       "f00er": "LocalMeleeStrikeRange",
       "f00es": "SunderFullyBrokenArmour",
-      "f00et": "DamageOverTime"
+      "f00et": "DamageOverTime",
+      "f00eu": "AdditionalChargeChance"
     },
     "itemClasses": {
       "k0001": "Amulet",
@@ -6083,7 +6084,50 @@
       "m02rc": "spiked-club:implicit:strike-range",
       "m02rd": "toxic-quiver:implicit:poison-magnitude",
       "m02re": "equipment:prefix:alloy-accuracy-critical-chance-hybrid1",
-      "m02rf": "reveal:AbyssModWandUlamanPrefixDamageOverTime"
+      "m02rf": "reveal:AbyssModWandUlamanPrefixDamageOverTime",
+      "m02rg": "ordinary:1.0:quarterstaves:ChanceForAdditionalPower1",
+      "m02rh": "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand10",
+      "m02ri": "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand2",
+      "m02rj": "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand3",
+      "m02rk": "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand4",
+      "m02rl": "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand5",
+      "m02rm": "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand6",
+      "m02rn": "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand7",
+      "m02ro": "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand8",
+      "m02rp": "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand9",
+      "m02rq": "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand10",
+      "m02rr": "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand2",
+      "m02rs": "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand3",
+      "m02rt": "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand4",
+      "m02ru": "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand5",
+      "m02rv": "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand6",
+      "m02rw": "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand7",
+      "m02rx": "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand8_",
+      "m02ry": "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand9",
+      "m02rz": "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand10",
+      "m02s0": "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand1_",
+      "m02s1": "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand2",
+      "m02s2": "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand3",
+      "m02s3": "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand4",
+      "m02s4": "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand5",
+      "m02s5": "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand6",
+      "m02s6": "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand7",
+      "m02s7": "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand8",
+      "m02s8": "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand9",
+      "m02s9": "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand2",
+      "m02sa": "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand3",
+      "m02sb": "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand4",
+      "m02sc": "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand5",
+      "m02sd": "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand6",
+      "m02se": "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand7",
+      "m02sf": "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand8",
+      "m02sg": "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand9",
+      "m02sh": "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance1",
+      "m02si": "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance2",
+      "m02sj": "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance3",
+      "m02sk": "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance4",
+      "m02sl": "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance5",
+      "m02sm": "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance6"
     },
     "pseudos": {
       "p0001": "total_cold_resistance",
@@ -6432,7 +6476,9 @@
       "s009c": "local_melee_strike_range_+%",
       "s009d": "rain_skill_number_of_additional_projectiles",
       "s009e": "sunder_fully_broken_armour_on_hit_chance_%",
-      "s009f": "damage_over_time_+%"
+      "s009f": "damage_over_time_+%",
+      "s009g": "chance_to_gain_1_more_power_charge_%",
+      "s009h": "local_critical_strike_chance_+%"
     },
     "tags": {
       "t0001": "ailment",
