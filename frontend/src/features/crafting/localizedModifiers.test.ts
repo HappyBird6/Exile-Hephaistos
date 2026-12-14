@@ -33,6 +33,23 @@ function definition(id: keyof typeof catalog.definitions): Definition {
 }
 
 describe('verified modifier display templates', () => {
+  it('renders flask charges per second from the exact stored per-minute roll', () => {
+    const d = definition('ordinary:1.0:belts:BeltFlaskChargeGeneration2')
+    expect(d.stats).toEqual([
+      { id: 'generate_x_charges_for_any_flask_per_minute', min: 22, max: 25 },
+    ])
+    expect(localizedModifierChoiceText(d, 'en')).toBe(
+      'Flasks gain (0.37—0.42) charges per Second',
+    )
+    expect(
+      localizedModifierText(
+        d,
+        { generate_x_charges_for_any_flask_per_minute: 24 },
+        'en',
+      ),
+    ).toBe('Flasks gain 0.4 charges per Second')
+  })
+
   it('keeps compound placeholders and exact reveal decimals in picker labels', () => {
     const compound = definition('stocky-mitts:prefix:oyster-s')
     expect(localizedModifierChoiceText(compound, 'en', true)).toBe(
@@ -131,7 +148,12 @@ describe('verified modifier display templates', () => {
     )
     const added = (id: string) => /^(staves|maji-talisman):/.test(id)
     expect(allIds.filter((id) => id.startsWith('genesis:'))).toHaveLength(151)
-    const ids = allIds.filter((id) => !added(id) && !id.startsWith('genesis:'))
+    const ids = allIds.filter(
+      (id) =>
+        !added(id) &&
+        !id.startsWith('genesis:') &&
+        !id.startsWith('ordinary:1.0:'),
+    )
     // 131 source-new Staff ordinary definitions, two special targets, and Maji implicit.
     expect(allIds.filter(added)).toHaveLength(134)
     expect(

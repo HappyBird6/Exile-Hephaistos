@@ -1,15 +1,15 @@
 {
   "metadata": {
     "snapshotId": "poe2db-vitalic-ring-20261004-d1cec0e59fb46796",
-    "retrievedAt": "2026-10-04T20:54:51.823Z",
-    "sourceUrl": "https://poe2db.tw/us/Rings",
-    "weightPolicy": "POE2DB_AS_PUBLISHED",
-    "rawSha256": "504b72aa3d45ba8bc8793c17b1c4059a215a9ea50e63fdc5b1ffee08e65079f0",
+    "retrievedAt": "2026-12-14T02:04:10+00:00",
+    "sourceUrl": "https://poe2db.tw/us/Rings#ModifiersCalc",
+    "weightPolicy": "VERIFIED_1_0_ORDINARY_WEIGHTS",
+    "rawSha256": "b3307a652826ce192fed8c23613050b0f9cb661e3496ff8f6ea18252288761da",
     "detailsSha256": "2e975578f8f195c17e6efe328b1c8c02344ef73cd597c40161a9d2a539ce04a9",
-    "prefixCount": 83,
-    "suffixCount": 100,
-    "prefixWeight": 59500,
-    "suffixWeight": 87100
+    "prefixCount": 127,
+    "suffixCount": 110,
+    "prefixWeight": 69500,
+    "suffixWeight": 92100
   },
   "base": {
     "id": "Metadata/Items/Rings/FourRingB2",
@@ -1816,7 +1816,7 @@
         "IncreasedLife"
       ],
       "requiredItemLevel": 33,
-      "weight": 1000,
+      "weight": 0,
       "tier": 4,
       "text": "+(60—69) to maximum Life",
       "stats": [
@@ -1828,7 +1828,8 @@
       ],
       "tags": [
         "resource",
-        "life"
+        "life",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FIncreasedLife5"
     },
@@ -1841,7 +1842,7 @@
         "IncreasedLife"
       ],
       "requiredItemLevel": 38,
-      "weight": 1000,
+      "weight": 0,
       "tier": 3,
       "text": "+(70—84) to maximum Life",
       "stats": [
@@ -1853,7 +1854,8 @@
       ],
       "tags": [
         "resource",
-        "life"
+        "life",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FIncreasedLife6"
     },
@@ -1866,7 +1868,7 @@
         "IncreasedLife"
       ],
       "requiredItemLevel": 46,
-      "weight": 1000,
+      "weight": 0,
       "tier": 2,
       "text": "+(85—99) to maximum Life",
       "stats": [
@@ -1878,7 +1880,8 @@
       ],
       "tags": [
         "resource",
-        "life"
+        "life",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FIncreasedLife7"
     },
@@ -1891,7 +1894,7 @@
         "IncreasedLife"
       ],
       "requiredItemLevel": 54,
-      "weight": 1000,
+      "weight": 0,
       "tier": 1,
       "text": "+(100—119) to maximum Life",
       "stats": [
@@ -1903,7 +1906,8 @@
       ],
       "tags": [
         "resource",
-        "life"
+        "life",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FIncreasedLife8"
     },
@@ -4999,6 +5003,1461 @@
         "mana"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FManaRegeneration5"
+    },
+    {
+      "id": "iron-ring:prefix:searing",
+      "name": "Searing",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "FireDamagePercentage"
+      ],
+      "requiredItemLevel": 8,
+      "weight": 0,
+      "tier": 6,
+      "text": "(3—7)% increased Fire Damage",
+      "stats": [
+        {
+          "id": "fire_damage_+%",
+          "min": 3,
+          "max": 7
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FFireDamagePercent1"
+    },
+    {
+      "id": "iron-ring:prefix:sizzling",
+      "name": "Sizzling",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "FireDamagePercentage"
+      ],
+      "requiredItemLevel": 16,
+      "weight": 0,
+      "tier": 5,
+      "text": "(8—12)% increased Fire Damage",
+      "stats": [
+        {
+          "id": "fire_damage_+%",
+          "min": 8,
+          "max": 12
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FFireDamagePercent2"
+    },
+    {
+      "id": "iron-ring:prefix:blistering",
+      "name": "Blistering",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "FireDamagePercentage"
+      ],
+      "requiredItemLevel": 33,
+      "weight": 0,
+      "tier": 4,
+      "text": "(13—17)% increased Fire Damage",
+      "stats": [
+        {
+          "id": "fire_damage_+%",
+          "min": 13,
+          "max": 17
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FFireDamagePercent3"
+    },
+    {
+      "id": "iron-ring:prefix:cauterising",
+      "name": "Cauterising",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "FireDamagePercentage"
+      ],
+      "requiredItemLevel": 46,
+      "weight": 0,
+      "tier": 3,
+      "text": "(18—22)% increased Fire Damage",
+      "stats": [
+        {
+          "id": "fire_damage_+%",
+          "min": 18,
+          "max": 22
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FFireDamagePercent4"
+    },
+    {
+      "id": "iron-ring:prefix:volcanic",
+      "name": "Volcanic",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "FireDamagePercentage"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 2,
+      "text": "(23—26)% increased Fire Damage",
+      "stats": [
+        {
+          "id": "fire_damage_+%",
+          "min": 23,
+          "max": 26
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FFireDamagePercent5"
+    },
+    {
+      "id": "iron-ring:prefix:bitter",
+      "name": "Bitter",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ColdDamagePercentage"
+      ],
+      "requiredItemLevel": 8,
+      "weight": 0,
+      "tier": 6,
+      "text": "(3—7)% increased Cold Damage",
+      "stats": [
+        {
+          "id": "cold_damage_+%",
+          "min": 3,
+          "max": 7
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FColdDamagePercent1"
+    },
+    {
+      "id": "iron-ring:prefix:biting",
+      "name": "Biting",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ColdDamagePercentage"
+      ],
+      "requiredItemLevel": 16,
+      "weight": 0,
+      "tier": 5,
+      "text": "(8—12)% increased Cold Damage",
+      "stats": [
+        {
+          "id": "cold_damage_+%",
+          "min": 8,
+          "max": 12
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FColdDamagePercent2"
+    },
+    {
+      "id": "iron-ring:prefix:alpine",
+      "name": "Alpine",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ColdDamagePercentage"
+      ],
+      "requiredItemLevel": 33,
+      "weight": 0,
+      "tier": 4,
+      "text": "(13—17)% increased Cold Damage",
+      "stats": [
+        {
+          "id": "cold_damage_+%",
+          "min": 13,
+          "max": 17
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FColdDamagePercent3"
+    },
+    {
+      "id": "iron-ring:prefix:snowy",
+      "name": "Snowy",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ColdDamagePercentage"
+      ],
+      "requiredItemLevel": 46,
+      "weight": 0,
+      "tier": 3,
+      "text": "(18—22)% increased Cold Damage",
+      "stats": [
+        {
+          "id": "cold_damage_+%",
+          "min": 18,
+          "max": 22
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FColdDamagePercent4"
+    },
+    {
+      "id": "iron-ring:prefix:hailing",
+      "name": "Hailing",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ColdDamagePercentage"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 2,
+      "text": "(23—26)% increased Cold Damage",
+      "stats": [
+        {
+          "id": "cold_damage_+%",
+          "min": 23,
+          "max": 26
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FColdDamagePercent5"
+    },
+    {
+      "id": "iron-ring:prefix:charged",
+      "name": "Charged",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LightningDamagePercentage"
+      ],
+      "requiredItemLevel": 8,
+      "weight": 0,
+      "tier": 6,
+      "text": "(3—7)% increased Lightning Damage",
+      "stats": [
+        {
+          "id": "lightning_damage_+%",
+          "min": 3,
+          "max": 7
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLightningDamagePercent1"
+    },
+    {
+      "id": "iron-ring:prefix:hissing",
+      "name": "Hissing",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LightningDamagePercentage"
+      ],
+      "requiredItemLevel": 16,
+      "weight": 0,
+      "tier": 5,
+      "text": "(8—12)% increased Lightning Damage",
+      "stats": [
+        {
+          "id": "lightning_damage_+%",
+          "min": 8,
+          "max": 12
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLightningDamagePercent2"
+    },
+    {
+      "id": "iron-ring:prefix:bolting",
+      "name": "Bolting",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LightningDamagePercentage"
+      ],
+      "requiredItemLevel": 33,
+      "weight": 0,
+      "tier": 4,
+      "text": "(13—17)% increased Lightning Damage",
+      "stats": [
+        {
+          "id": "lightning_damage_+%",
+          "min": 13,
+          "max": 17
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLightningDamagePercent3"
+    },
+    {
+      "id": "iron-ring:prefix:coursing",
+      "name": "Coursing",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LightningDamagePercentage"
+      ],
+      "requiredItemLevel": 46,
+      "weight": 0,
+      "tier": 3,
+      "text": "(18—22)% increased Lightning Damage",
+      "stats": [
+        {
+          "id": "lightning_damage_+%",
+          "min": 18,
+          "max": 22
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLightningDamagePercent4"
+    },
+    {
+      "id": "iron-ring:prefix:striking",
+      "name": "Striking",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LightningDamagePercentage"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 2,
+      "text": "(23—26)% increased Lightning Damage",
+      "stats": [
+        {
+          "id": "lightning_damage_+%",
+          "min": 23,
+          "max": 26
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLightningDamagePercent5"
+    },
+    {
+      "id": "iron-ring:prefix:impure",
+      "name": "Impure",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedChaosDamage"
+      ],
+      "requiredItemLevel": 8,
+      "weight": 0,
+      "tier": 6,
+      "text": "(3—7)% increased Chaos Damage",
+      "stats": [
+        {
+          "id": "chaos_damage_+%",
+          "min": 3,
+          "max": 7
+        }
+      ],
+      "tags": [
+        "chaos_damage",
+        "damage",
+        "chaos",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FChaosDamagePercent1"
+    },
+    {
+      "id": "iron-ring:prefix:tainted",
+      "name": "Tainted",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedChaosDamage"
+      ],
+      "requiredItemLevel": 16,
+      "weight": 0,
+      "tier": 5,
+      "text": "(8—12)% increased Chaos Damage",
+      "stats": [
+        {
+          "id": "chaos_damage_+%",
+          "min": 8,
+          "max": 12
+        }
+      ],
+      "tags": [
+        "chaos_damage",
+        "damage",
+        "chaos",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FChaosDamagePercent2"
+    },
+    {
+      "id": "iron-ring:prefix:clouded",
+      "name": "Clouded",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedChaosDamage"
+      ],
+      "requiredItemLevel": 33,
+      "weight": 0,
+      "tier": 4,
+      "text": "(13—17)% increased Chaos Damage",
+      "stats": [
+        {
+          "id": "chaos_damage_+%",
+          "min": 13,
+          "max": 17
+        }
+      ],
+      "tags": [
+        "chaos_damage",
+        "damage",
+        "chaos",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FChaosDamagePercent3"
+    },
+    {
+      "id": "iron-ring:prefix:darkened",
+      "name": "Darkened",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedChaosDamage"
+      ],
+      "requiredItemLevel": 46,
+      "weight": 0,
+      "tier": 3,
+      "text": "(18—22)% increased Chaos Damage",
+      "stats": [
+        {
+          "id": "chaos_damage_+%",
+          "min": 18,
+          "max": 22
+        }
+      ],
+      "tags": [
+        "chaos_damage",
+        "damage",
+        "chaos",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FChaosDamagePercent4"
+    },
+    {
+      "id": "iron-ring:prefix:malignant",
+      "name": "Malignant",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedChaosDamage"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 2,
+      "text": "(23—26)% increased Chaos Damage",
+      "stats": [
+        {
+          "id": "chaos_damage_+%",
+          "min": 23,
+          "max": 26
+        }
+      ],
+      "tags": [
+        "chaos_damage",
+        "damage",
+        "chaos",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FChaosDamagePercent5"
+    },
+    {
+      "id": "iron-ring:suffix:of-talent",
+      "name": "of Talent",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreasedCastSpeed"
+      ],
+      "requiredItemLevel": 1,
+      "weight": 0,
+      "tier": 5,
+      "text": "(9—12)% increased Cast Speed",
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 9,
+          "max": 12
+        }
+      ],
+      "tags": [
+        "caster_speed",
+        "caster",
+        "speed",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FCastSpeedJewellery1"
+    },
+    {
+      "id": "iron-ring:suffix:of-nimbleness",
+      "name": "of Nimbleness",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreasedCastSpeed"
+      ],
+      "requiredItemLevel": 18,
+      "weight": 0,
+      "tier": 4,
+      "text": "(13—15)% increased Cast Speed",
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 13,
+          "max": 15
+        }
+      ],
+      "tags": [
+        "caster_speed",
+        "caster",
+        "speed",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FCastSpeedJewellery2"
+    },
+    {
+      "id": "iron-ring:suffix:of-expertise",
+      "name": "of Expertise",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreasedCastSpeed"
+      ],
+      "requiredItemLevel": 35,
+      "weight": 0,
+      "tier": 3,
+      "text": "(16—18)% increased Cast Speed",
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 16,
+          "max": 18
+        }
+      ],
+      "tags": [
+        "caster_speed",
+        "caster",
+        "speed",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FCastSpeedJewellery3"
+    },
+    {
+      "id": "iron-ring:suffix:of-sortilege",
+      "name": "of Sortilege",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreasedCastSpeed"
+      ],
+      "requiredItemLevel": 51,
+      "weight": 0,
+      "tier": 2,
+      "text": "(19—21)% increased Cast Speed",
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 19,
+          "max": 21
+        }
+      ],
+      "tags": [
+        "caster_speed",
+        "caster",
+        "speed",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FCastSpeedJewellery4"
+    },
+    {
+      "id": "iron-ring:suffix:of-legerdemain",
+      "name": "of Legerdemain",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreasedCastSpeed"
+      ],
+      "requiredItemLevel": 60,
+      "weight": 0,
+      "tier": 1,
+      "text": "(22—24)% increased Cast Speed",
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 22,
+          "max": 24
+        }
+      ],
+      "tags": [
+        "caster_speed",
+        "caster",
+        "speed",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FCastSpeedJewellery5"
+    },
+    {
+      "id": "ordinary:1.0:rings:IncreasedLife5",
+      "name": "Stout",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedLife"
+      ],
+      "requiredItemLevel": 33,
+      "tier": 4,
+      "text": "+(60—79) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 60,
+          "max": 79
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Rings#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:rings:IncreasedLife6",
+      "name": "Robust",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedLife"
+      ],
+      "requiredItemLevel": 38,
+      "tier": 3,
+      "text": "+(80—99) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 80,
+          "max": 99
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Rings#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:rings:IncreasedLife7",
+      "name": "Rotund",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedLife"
+      ],
+      "requiredItemLevel": 46,
+      "tier": 2,
+      "text": "+(100—119) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 100,
+          "max": 119
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Rings#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:rings:IncreasedLife8",
+      "name": "Virile",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedLife"
+      ],
+      "requiredItemLevel": 54,
+      "tier": 1,
+      "text": "+(120—139) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 120,
+          "max": 139
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Rings#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:rings:FireDamagePercent1",
+      "name": "Searing",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "FireDamagePercentage"
+      ],
+      "requiredItemLevel": 8,
+      "tier": 6,
+      "text": "(8—12)% increased Fire Damage",
+      "stats": [
+        {
+          "id": "fire_damage_+%",
+          "min": 8,
+          "max": 12
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Rings#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:rings:FireDamagePercent2",
+      "name": "Sizzling",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "FireDamagePercentage"
+      ],
+      "requiredItemLevel": 16,
+      "tier": 5,
+      "text": "(13—17)% increased Fire Damage",
+      "stats": [
+        {
+          "id": "fire_damage_+%",
+          "min": 13,
+          "max": 17
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Rings#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:rings:FireDamagePercent3",
+      "name": "Blistering",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "FireDamagePercentage"
+      ],
+      "requiredItemLevel": 33,
+      "tier": 4,
+      "text": "(18—22)% increased Fire Damage",
+      "stats": [
+        {
+          "id": "fire_damage_+%",
+          "min": 18,
+          "max": 22
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Rings#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:rings:FireDamagePercent4",
+      "name": "Cauterising",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "FireDamagePercentage"
+      ],
+      "requiredItemLevel": 46,
+      "tier": 3,
+      "text": "(23—28)% increased Fire Damage",
+      "stats": [
+        {
+          "id": "fire_damage_+%",
+          "min": 23,
+          "max": 28
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Rings#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:rings:FireDamagePercent5",
+      "name": "Volcanic",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "FireDamagePercentage"
+      ],
+      "requiredItemLevel": 65,
+      "tier": 2,
+      "text": "(29—34)% increased Fire Damage",
+      "stats": [
+        {
+          "id": "fire_damage_+%",
+          "min": 29,
+          "max": 34
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Rings#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:rings:ColdDamagePercent1",
+      "name": "Bitter",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ColdDamagePercentage"
+      ],
+      "requiredItemLevel": 8,
+      "tier": 6,
+      "text": "(8—12)% increased Cold Damage",
+      "stats": [
+        {
+          "id": "cold_damage_+%",
+          "min": 8,
+          "max": 12
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Rings#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:rings:ColdDamagePercent2",
+      "name": "Biting",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ColdDamagePercentage"
+      ],
+      "requiredItemLevel": 16,
+      "tier": 5,
+      "text": "(13—17)% increased Cold Damage",
+      "stats": [
+        {
+          "id": "cold_damage_+%",
+          "min": 13,
+          "max": 17
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Rings#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:rings:ColdDamagePercent3",
+      "name": "Alpine",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ColdDamagePercentage"
+      ],
+      "requiredItemLevel": 33,
+      "tier": 4,
+      "text": "(18—22)% increased Cold Damage",
+      "stats": [
+        {
+          "id": "cold_damage_+%",
+          "min": 18,
+          "max": 22
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Rings#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:rings:ColdDamagePercent4",
+      "name": "Snowy",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ColdDamagePercentage"
+      ],
+      "requiredItemLevel": 46,
+      "tier": 3,
+      "text": "(23—28)% increased Cold Damage",
+      "stats": [
+        {
+          "id": "cold_damage_+%",
+          "min": 23,
+          "max": 28
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Rings#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:rings:ColdDamagePercent5",
+      "name": "Hailing",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ColdDamagePercentage"
+      ],
+      "requiredItemLevel": 65,
+      "tier": 2,
+      "text": "(29—34)% increased Cold Damage",
+      "stats": [
+        {
+          "id": "cold_damage_+%",
+          "min": 29,
+          "max": 34
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Rings#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:rings:LightningDamagePercent1",
+      "name": "Charged",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LightningDamagePercentage"
+      ],
+      "requiredItemLevel": 8,
+      "tier": 6,
+      "text": "(8—12)% increased Lightning Damage",
+      "stats": [
+        {
+          "id": "lightning_damage_+%",
+          "min": 8,
+          "max": 12
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Rings#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:rings:LightningDamagePercent2",
+      "name": "Hissing",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LightningDamagePercentage"
+      ],
+      "requiredItemLevel": 16,
+      "tier": 5,
+      "text": "(13—17)% increased Lightning Damage",
+      "stats": [
+        {
+          "id": "lightning_damage_+%",
+          "min": 13,
+          "max": 17
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Rings#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:rings:LightningDamagePercent3",
+      "name": "Bolting",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LightningDamagePercentage"
+      ],
+      "requiredItemLevel": 33,
+      "tier": 4,
+      "text": "(18—22)% increased Lightning Damage",
+      "stats": [
+        {
+          "id": "lightning_damage_+%",
+          "min": 18,
+          "max": 22
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Rings#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:rings:LightningDamagePercent4",
+      "name": "Coursing",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LightningDamagePercentage"
+      ],
+      "requiredItemLevel": 46,
+      "tier": 3,
+      "text": "(23—28)% increased Lightning Damage",
+      "stats": [
+        {
+          "id": "lightning_damage_+%",
+          "min": 23,
+          "max": 28
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Rings#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:rings:LightningDamagePercent5",
+      "name": "Striking",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LightningDamagePercentage"
+      ],
+      "requiredItemLevel": 65,
+      "tier": 2,
+      "text": "(29—34)% increased Lightning Damage",
+      "stats": [
+        {
+          "id": "lightning_damage_+%",
+          "min": 29,
+          "max": 34
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Rings#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:rings:ChaosDamagePercent1",
+      "name": "Impure",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedChaosDamage"
+      ],
+      "requiredItemLevel": 8,
+      "tier": 6,
+      "text": "(8—12)% increased Chaos Damage",
+      "stats": [
+        {
+          "id": "chaos_damage_+%",
+          "min": 8,
+          "max": 12
+        }
+      ],
+      "tags": [
+        "chaos_damage",
+        "damage",
+        "chaos"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Rings#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:rings:ChaosDamagePercent2",
+      "name": "Tainted",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedChaosDamage"
+      ],
+      "requiredItemLevel": 16,
+      "tier": 5,
+      "text": "(13—17)% increased Chaos Damage",
+      "stats": [
+        {
+          "id": "chaos_damage_+%",
+          "min": 13,
+          "max": 17
+        }
+      ],
+      "tags": [
+        "chaos_damage",
+        "damage",
+        "chaos"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Rings#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:rings:ChaosDamagePercent3",
+      "name": "Clouded",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedChaosDamage"
+      ],
+      "requiredItemLevel": 33,
+      "tier": 4,
+      "text": "(18—22)% increased Chaos Damage",
+      "stats": [
+        {
+          "id": "chaos_damage_+%",
+          "min": 18,
+          "max": 22
+        }
+      ],
+      "tags": [
+        "chaos_damage",
+        "damage",
+        "chaos"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Rings#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:rings:ChaosDamagePercent4",
+      "name": "Darkened",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedChaosDamage"
+      ],
+      "requiredItemLevel": 46,
+      "tier": 3,
+      "text": "(23—28)% increased Chaos Damage",
+      "stats": [
+        {
+          "id": "chaos_damage_+%",
+          "min": 23,
+          "max": 28
+        }
+      ],
+      "tags": [
+        "chaos_damage",
+        "damage",
+        "chaos"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Rings#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:rings:ChaosDamagePercent5",
+      "name": "Malignant",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedChaosDamage"
+      ],
+      "requiredItemLevel": 65,
+      "tier": 2,
+      "text": "(29—34)% increased Chaos Damage",
+      "stats": [
+        {
+          "id": "chaos_damage_+%",
+          "min": 29,
+          "max": 34
+        }
+      ],
+      "tags": [
+        "chaos_damage",
+        "damage",
+        "chaos"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Rings#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:rings:CastSpeedJewellery1",
+      "name": "of Talent",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreasedCastSpeed"
+      ],
+      "requiredItemLevel": 1,
+      "tier": 5,
+      "text": "(9—12)% increased Cast Speed",
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 9,
+          "max": 12
+        }
+      ],
+      "tags": [
+        "caster_speed",
+        "caster",
+        "speed"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Rings#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:rings:CastSpeedJewellery2",
+      "name": "of Nimbleness",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreasedCastSpeed"
+      ],
+      "requiredItemLevel": 18,
+      "tier": 4,
+      "text": "(13—14)% increased Cast Speed",
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 13,
+          "max": 14
+        }
+      ],
+      "tags": [
+        "caster_speed",
+        "caster",
+        "speed"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Rings#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:rings:CastSpeedJewellery3",
+      "name": "of Expertise",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreasedCastSpeed"
+      ],
+      "requiredItemLevel": 35,
+      "tier": 3,
+      "text": "(15—16)% increased Cast Speed",
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 15,
+          "max": 16
+        }
+      ],
+      "tags": [
+        "caster_speed",
+        "caster",
+        "speed"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Rings#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:rings:CastSpeedJewellery4",
+      "name": "of Sortilege",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreasedCastSpeed"
+      ],
+      "requiredItemLevel": 51,
+      "tier": 2,
+      "text": "(17—18)% increased Cast Speed",
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 17,
+          "max": 18
+        }
+      ],
+      "tags": [
+        "caster_speed",
+        "caster",
+        "speed"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Rings#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:rings:CastSpeedJewellery5",
+      "name": "of Legerdemain",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreasedCastSpeed"
+      ],
+      "requiredItemLevel": 60,
+      "tier": 1,
+      "text": "(19—20)% increased Cast Speed",
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 19,
+          "max": 20
+        }
+      ],
+      "tags": [
+        "caster_speed",
+        "caster",
+        "speed"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Rings#ModifiersCalc",
+      "weight": 1000
     }
   ]
 }

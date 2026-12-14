@@ -651,7 +651,7 @@
     {
       "id": "f003m",
       "sourceKey": "DamageWithWeaponTypeSkill",
-      "retired": true
+      "retired": false
     },
     {
       "id": "f003n",

@@ -1,15 +1,15 @@
 {
   "metadata": {
     "snapshotId": "poe2db-bloodstone-amulet-20261004-dc4593826df1ecfe",
-    "retrievedAt": "2026-10-04T21:52:32.728Z",
+    "retrievedAt": "2026-12-14T02:04:10+00:00",
     "sourceUrl": "https://poe2db.tw/us/Amulets#ModifiersCalc",
-    "weightPolicy": "POE2DB_WITH_MODELED_PLACEHOLDERS",
-    "rawSha256": "945483629d385e81018be9d807b5262da8ac180b4d8d02db2e44a1bbc6133816",
+    "weightPolicy": "VERIFIED_1_0_ORDINARY_WEIGHTS",
+    "rawSha256": "4848ea5ea3349663108c4c45d2dea4bfe3a9ae923c520abd4037e6792e47dbde",
     "detailsSha256": "d3b9c02395719b8b5bcf6958bb530428d578affa02436fc63158e9b2934775b9",
-    "prefixCount": 79,
-    "suffixCount": 128,
-    "prefixWeight": 67200,
-    "suffixWeight": 96900
+    "prefixCount": 94,
+    "suffixCount": 145,
+    "prefixWeight": 72200,
+    "suffixWeight": 102300
   },
   "base": {
     "id": "Metadata/Items/Amulets/FourAmulet7",
@@ -81,7 +81,7 @@
         "IncreasedLife"
       ],
       "requiredItemLevel": 60,
-      "weight": 1000,
+      "weight": 0,
       "tier": 1,
       "text": "+(120—149) to maximum Life",
       "stats": [
@@ -93,7 +93,8 @@
       ],
       "tags": [
         "resource",
-        "life"
+        "life",
+        "retired_1_0"
       ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/dd7a7f3839381bb31ea44197b01e1739aae2884cafc205d98bc3107b8243f170"
     },
@@ -1460,7 +1461,7 @@
         "IncreasedLife"
       ],
       "requiredItemLevel": 38,
-      "weight": 1000,
+      "weight": 0,
       "tier": 4,
       "text": "+(70—84) to maximum Life",
       "stats": [
@@ -1472,7 +1473,8 @@
       ],
       "tags": [
         "resource",
-        "life"
+        "life",
+        "retired_1_0"
       ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/72a00abccf75cc0c4f91fe969e6fd13df8cc361c59cdc53f6f3b6e9121549c9b"
     },
@@ -1485,7 +1487,7 @@
         "IncreasedLife"
       ],
       "requiredItemLevel": 46,
-      "weight": 1000,
+      "weight": 0,
       "tier": 3,
       "text": "+(85—99) to maximum Life",
       "stats": [
@@ -1497,7 +1499,8 @@
       ],
       "tags": [
         "resource",
-        "life"
+        "life",
+        "retired_1_0"
       ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/23bda55be13599a91446f74c6d8cee65ada6ee7fb9189c68412270cf7a727ab8"
     },
@@ -1684,7 +1687,7 @@
         "IncreasedLife"
       ],
       "requiredItemLevel": 33,
-      "weight": 1000,
+      "weight": 0,
       "tier": 5,
       "text": "+(60—69) to maximum Life",
       "stats": [
@@ -1696,7 +1699,8 @@
       ],
       "tags": [
         "resource",
-        "life"
+        "life",
+        "retired_1_0"
       ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/d752a62fa20288c77271d8cbeab0b651e666c4930e165cf836d05db9fcd9394a"
     },
@@ -1834,7 +1838,7 @@
         "IncreasedLife"
       ],
       "requiredItemLevel": 54,
-      "weight": 1000,
+      "weight": 0,
       "tier": 2,
       "text": "+(100—119) to maximum Life",
       "stats": [
@@ -1846,7 +1850,8 @@
       ],
       "tags": [
         "resource",
-        "life"
+        "life",
+        "retired_1_0"
       ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/3f57c4674caee503d336b56076492bd1a225e6e868b8fa1348e17e3e01e4204e"
     },
@@ -2130,7 +2135,7 @@
         "IncreaseSocketedGemLevel"
       ],
       "requiredItemLevel": 5,
-      "weight": 500,
+      "weight": 0,
       "tier": 4,
       "text": "+1 to Level of all Melee Skills",
       "stats": [
@@ -2141,7 +2146,8 @@
         }
       ],
       "tags": [
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/e7b8b8b2df9bd8d657c723824f1a74781e8ffd14a32e5987f8a59d25b4f9dd5a"
     },
@@ -2763,7 +2769,7 @@
         "IncreasedCastSpeed"
       ],
       "requiredItemLevel": 66,
-      "weight": 250,
+      "weight": 800,
       "tier": 1,
       "text": "(21—24)% increased Cast Speed",
       "stats": [
@@ -3042,7 +3048,7 @@
         "IncreaseSocketedGemLevel"
       ],
       "requiredItemLevel": 5,
-      "weight": 500,
+      "weight": 0,
       "tier": 4,
       "text": "+1 to Level of all Projectile Skills",
       "stats": [
@@ -3052,7 +3058,9 @@
           "max": 1
         }
       ],
-      "tags": [],
+      "tags": [
+        "retired_1_0"
+      ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/0ba3ba83cc850b2f4fbc9d3f0fe8cd896805e371c5083142b24f1c0a4ae58ea4"
     },
     {
@@ -4637,7 +4645,7 @@
         "IncreaseSocketedGemLevel"
       ],
       "requiredItemLevel": 5,
-      "weight": 500,
+      "weight": 0,
       "tier": 4,
       "text": "+1 to Level of all Minion Skills",
       "stats": [
@@ -4649,7 +4657,8 @@
       ],
       "tags": [
         "minion",
-        "gem"
+        "gem",
+        "retired_1_0"
       ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/2a6db74d3ee0241b06688c02e02bac4a11aa89736c76af38735e8f4ae350a415"
     },
@@ -5006,7 +5015,7 @@
         "CriticalStrikeChanceIncrease"
       ],
       "requiredItemLevel": 72,
-      "weight": 125,
+      "weight": 0,
       "tier": 1,
       "text": "(35—38)% increased Critical Hit Chance",
       "stats": [
@@ -5017,7 +5026,8 @@
         }
       ],
       "tags": [
-        "critical"
+        "critical",
+        "retired_1_0"
       ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/fa1655825ad9f816b7c81a6e1d57abdffc8519803e08718a5856351af61f1641"
     },
@@ -5265,6 +5275,822 @@
         "life"
       ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/40860a76d011f0918266e5a06a56eff6efdf13fbfada3bb62337fdb37c1d7056"
+    },
+    {
+      "id": "amulet:prefix:adept-s",
+      "name": "Adept's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "SpellDamage"
+      ],
+      "requiredItemLevel": 16,
+      "weight": 0,
+      "tier": 5,
+      "text": "(8—12)% increased Spell Damage",
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "min": 8,
+          "max": 12
+        }
+      ],
+      "tags": [
+        "caster_damage",
+        "damage",
+        "caster",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/6443062ca0d6a21a37b0bbe2b2488e887943433cb18e0376104c11ca718225c7"
+    },
+    {
+      "id": "amulet:prefix:apprentice-s",
+      "name": "Apprentice's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "SpellDamage"
+      ],
+      "requiredItemLevel": 1,
+      "weight": 0,
+      "tier": 6,
+      "text": "(3—7)% increased Spell Damage",
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "min": 3,
+          "max": 7
+        }
+      ],
+      "tags": [
+        "caster_damage",
+        "damage",
+        "caster",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/6272c0dcbe7baeb92238481921e5630bd20373f16d4cd9f167230de9f5438401"
+    },
+    {
+      "id": "amulet:prefix:occultist-s",
+      "name": "Occultist's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "SpellDamage"
+      ],
+      "requiredItemLevel": 60,
+      "weight": 0,
+      "tier": 2,
+      "text": "(23—26)% increased Spell Damage",
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "min": 23,
+          "max": 26
+        }
+      ],
+      "tags": [
+        "caster_damage",
+        "damage",
+        "caster",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/c29f958e88662d679799a873aaead4919cf0a85ab48f747bd488c2a618317d03"
+    },
+    {
+      "id": "amulet:prefix:professor-s",
+      "name": "Professor's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "SpellDamage"
+      ],
+      "requiredItemLevel": 46,
+      "weight": 0,
+      "tier": 3,
+      "text": "(18—22)% increased Spell Damage",
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "min": 18,
+          "max": 22
+        }
+      ],
+      "tags": [
+        "caster_damage",
+        "damage",
+        "caster",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/c88f8372e444b0eb87e0353bcaa61e641a295111745f13710926b82007b97272"
+    },
+    {
+      "id": "amulet:prefix:scholar-s",
+      "name": "Scholar's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "SpellDamage"
+      ],
+      "requiredItemLevel": 33,
+      "weight": 0,
+      "tier": 4,
+      "text": "(13—17)% increased Spell Damage",
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "min": 13,
+          "max": 17
+        }
+      ],
+      "tags": [
+        "caster_damage",
+        "damage",
+        "caster",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/37a60ad0633de0b95930d64aada668dcf3c3b6581b88de11d30273f6182b64d6"
+    },
+    {
+      "id": "amulet:suffix:of-expertise",
+      "name": "of Expertise",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreasedCastSpeed"
+      ],
+      "requiredItemLevel": 35,
+      "weight": 0,
+      "tier": 4,
+      "text": "(16—18)% increased Cast Speed",
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 16,
+          "max": 18
+        }
+      ],
+      "tags": [
+        "caster_speed",
+        "caster",
+        "speed",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/f9cc8f99556243f02c9baa675a2194675f3e3424efa8f0c0a9136202b0911f42"
+    },
+    {
+      "id": "amulet:suffix:of-legerdemain",
+      "name": "of Legerdemain",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreasedCastSpeed"
+      ],
+      "requiredItemLevel": 60,
+      "weight": 0,
+      "tier": 2,
+      "text": "(22—24)% increased Cast Speed",
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 22,
+          "max": 24
+        }
+      ],
+      "tags": [
+        "caster_speed",
+        "caster",
+        "speed",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/56cbcdff75a80460516122be1cb70f4e19a750f486a7d40e5b8cc3c042b322be"
+    },
+    {
+      "id": "amulet:suffix:of-nimbleness",
+      "name": "of Nimbleness",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreasedCastSpeed"
+      ],
+      "requiredItemLevel": 18,
+      "weight": 0,
+      "tier": 5,
+      "text": "(13—15)% increased Cast Speed",
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 13,
+          "max": 15
+        }
+      ],
+      "tags": [
+        "caster_speed",
+        "caster",
+        "speed",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/02d5526dc9d3ef201b2f7a321a6b6d617a95946041628e7c1fe91469367e716c"
+    },
+    {
+      "id": "amulet:suffix:of-sortilege",
+      "name": "of Sortilege",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreasedCastSpeed"
+      ],
+      "requiredItemLevel": 51,
+      "weight": 0,
+      "tier": 3,
+      "text": "(19—21)% increased Cast Speed",
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 19,
+          "max": 21
+        }
+      ],
+      "tags": [
+        "caster_speed",
+        "caster",
+        "speed",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/a8caa30e06b7ef98060fd9da655d6f1bb0fc2168904f2d4ffbede7b2b7549fb7"
+    },
+    {
+      "id": "amulet:suffix:of-talent",
+      "name": "of Talent",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreasedCastSpeed"
+      ],
+      "requiredItemLevel": 1,
+      "weight": 0,
+      "tier": 6,
+      "text": "(9—12)% increased Cast Speed",
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 9,
+          "max": 12
+        }
+      ],
+      "tags": [
+        "caster_speed",
+        "caster",
+        "speed",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/701779b3951899b9d6d8d0636a59d2c5a9ab24cca1d4cd13a3a03917f50ebd36"
+    },
+    {
+      "id": "ordinary:1.0:amulets:IncreasedLife5",
+      "name": "Stout",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedLife"
+      ],
+      "requiredItemLevel": 33,
+      "tier": 5,
+      "text": "+(60—79) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 60,
+          "max": 79
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Amulets#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:amulets:IncreasedLife6",
+      "name": "Robust",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedLife"
+      ],
+      "requiredItemLevel": 38,
+      "tier": 4,
+      "text": "+(80—99) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 80,
+          "max": 99
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Amulets#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:amulets:IncreasedLife7",
+      "name": "Rotund",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedLife"
+      ],
+      "requiredItemLevel": 46,
+      "tier": 3,
+      "text": "+(100—119) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 100,
+          "max": 119
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Amulets#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:amulets:IncreasedLife8",
+      "name": "Virile",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedLife"
+      ],
+      "requiredItemLevel": 54,
+      "tier": 2,
+      "text": "+(120—139) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 120,
+          "max": 139
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Amulets#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:amulets:IncreasedLife9",
+      "name": "Athlete's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedLife"
+      ],
+      "requiredItemLevel": 60,
+      "tier": 1,
+      "text": "+(140—159) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 140,
+          "max": 159
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Amulets#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:amulets:GlobalMinionSpellSkillGemLevel1",
+      "name": "of the Taskmaster",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 5,
+      "tier": 3,
+      "text": "+1 to Level of all Minion Skills",
+      "stats": [
+        {
+          "id": "minion_skill_gem_level_+",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "tags": [
+        "minion",
+        "gem"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Amulets#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:amulets:GlobalTrapSkillGemLevel1",
+      "name": "of Explosives",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 5,
+      "tier": 3,
+      "text": "+1 to Level of all Trap Skills",
+      "stats": [
+        {
+          "id": "trap_skill_gem_level_+",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Amulets#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:amulets:GlobalTrapSkillGemLevel2",
+      "name": "of Shrapnel",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 41,
+      "tier": 2,
+      "text": "+2 to Level of all Trap Skills",
+      "stats": [
+        {
+          "id": "trap_skill_gem_level_+",
+          "min": 2,
+          "max": 2
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Amulets#ModifiersCalc",
+      "weight": 250
+    },
+    {
+      "id": "ordinary:1.0:amulets:GlobalTrapSkillGemLevel3",
+      "name": "of Sabotage",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 75,
+      "tier": 1,
+      "text": "+3 to Level of all Trap Skills",
+      "stats": [
+        {
+          "id": "trap_skill_gem_level_+",
+          "min": 3,
+          "max": 3
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Amulets#ModifiersCalc",
+      "weight": 100
+    },
+    {
+      "id": "ordinary:1.0:amulets:GlobalMeleeSkillGemLevel1",
+      "name": "of Combat",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 5,
+      "tier": 3,
+      "text": "+1 to Level of all Melee Skills",
+      "stats": [
+        {
+          "id": "melee_skill_gem_level_+",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Amulets#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:amulets:GlobalProjectileSkillGemLevel1",
+      "name": "of the Archer",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 5,
+      "tier": 3,
+      "text": "+1 to Level of all Projectile Skills",
+      "stats": [
+        {
+          "id": "projectile_skill_gem_level_+",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Amulets#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:amulets:CriticalStrikeChance6",
+      "name": "of Unmaking",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeChanceIncrease"
+      ],
+      "requiredItemLevel": 72,
+      "tier": 1,
+      "text": "(35—40)% increased Critical Hit Chance",
+      "stats": [
+        {
+          "id": "critical_strike_chance_+%",
+          "min": 35,
+          "max": 40
+        }
+      ],
+      "tags": [
+        "critical"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Amulets#ModifiersCalc",
+      "weight": 125
+    },
+    {
+      "id": "ordinary:1.0:amulets:SpellDamage1",
+      "name": "Apprentice's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "SpellDamage"
+      ],
+      "requiredItemLevel": 1,
+      "tier": 6,
+      "text": "(9—14)% increased Spell Damage",
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "min": 9,
+          "max": 14
+        }
+      ],
+      "tags": [
+        "caster_damage",
+        "damage",
+        "caster"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Amulets#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:amulets:SpellDamage2",
+      "name": "Adept's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "SpellDamage"
+      ],
+      "requiredItemLevel": 16,
+      "tier": 5,
+      "text": "(15—20)% increased Spell Damage",
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "min": 15,
+          "max": 20
+        }
+      ],
+      "tags": [
+        "caster_damage",
+        "damage",
+        "caster"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Amulets#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:amulets:SpellDamage3",
+      "name": "Scholar's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "SpellDamage"
+      ],
+      "requiredItemLevel": 33,
+      "tier": 4,
+      "text": "(21—26)% increased Spell Damage",
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "min": 21,
+          "max": 26
+        }
+      ],
+      "tags": [
+        "caster_damage",
+        "damage",
+        "caster"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Amulets#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:amulets:SpellDamage4",
+      "name": "Professor's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "SpellDamage"
+      ],
+      "requiredItemLevel": 46,
+      "tier": 3,
+      "text": "(27—32)% increased Spell Damage",
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "min": 27,
+          "max": 32
+        }
+      ],
+      "tags": [
+        "caster_damage",
+        "damage",
+        "caster"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Amulets#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:amulets:SpellDamage5",
+      "name": "Occultist's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "SpellDamage"
+      ],
+      "requiredItemLevel": 60,
+      "tier": 2,
+      "text": "(33—38)% increased Spell Damage",
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "min": 33,
+          "max": 38
+        }
+      ],
+      "tags": [
+        "caster_damage",
+        "damage",
+        "caster"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Amulets#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:amulets:CastSpeedJewellery1",
+      "name": "of Talent",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreasedCastSpeed"
+      ],
+      "requiredItemLevel": 1,
+      "tier": 6,
+      "text": "(9—12)% increased Cast Speed",
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 9,
+          "max": 12
+        }
+      ],
+      "tags": [
+        "caster_speed",
+        "caster",
+        "speed"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Amulets#ModifiersCalc",
+      "weight": 800
+    },
+    {
+      "id": "ordinary:1.0:amulets:CastSpeedJewellery2",
+      "name": "of Nimbleness",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreasedCastSpeed"
+      ],
+      "requiredItemLevel": 18,
+      "tier": 5,
+      "text": "(13—14)% increased Cast Speed",
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 13,
+          "max": 14
+        }
+      ],
+      "tags": [
+        "caster_speed",
+        "caster",
+        "speed"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Amulets#ModifiersCalc",
+      "weight": 800
+    },
+    {
+      "id": "ordinary:1.0:amulets:CastSpeedJewellery3",
+      "name": "of Expertise",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreasedCastSpeed"
+      ],
+      "requiredItemLevel": 35,
+      "tier": 4,
+      "text": "(15—16)% increased Cast Speed",
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 15,
+          "max": 16
+        }
+      ],
+      "tags": [
+        "caster_speed",
+        "caster",
+        "speed"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Amulets#ModifiersCalc",
+      "weight": 800
+    },
+    {
+      "id": "ordinary:1.0:amulets:CastSpeedJewellery4",
+      "name": "of Sortilege",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreasedCastSpeed"
+      ],
+      "requiredItemLevel": 51,
+      "tier": 3,
+      "text": "(17—18)% increased Cast Speed",
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 17,
+          "max": 18
+        }
+      ],
+      "tags": [
+        "caster_speed",
+        "caster",
+        "speed"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Amulets#ModifiersCalc",
+      "weight": 800
+    },
+    {
+      "id": "ordinary:1.0:amulets:CastSpeedJewellery5",
+      "name": "of Legerdemain",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreasedCastSpeed"
+      ],
+      "requiredItemLevel": 60,
+      "tier": 2,
+      "text": "(19—20)% increased Cast Speed",
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 19,
+          "max": 20
+        }
+      ],
+      "tags": [
+        "caster_speed",
+        "caster",
+        "speed"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Amulets#ModifiersCalc",
+      "weight": 800
     }
   ]
 }

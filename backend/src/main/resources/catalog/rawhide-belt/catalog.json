@@ -1,14 +1,14 @@
 {
   "metadata": {
     "snapshotId": "poe2db-rawhide-belt-implicit-v1-d26333b87a17-1.0-implicit",
-    "retrievedAt": "2026-10-03T16:47:38.798Z",
-    "sourceUrl": "https://poe2db.tw/us/Belts",
-    "weightPolicy": "POE2DB_AS_PUBLISHED",
-    "rawSha256": "2ee4229e650b26a3bf08c3c22ba33a847a5359b647c24c6694bf25679fa4f990",
+    "retrievedAt": "2026-12-14T02:04:09+00:00",
+    "sourceUrl": "https://poe2db.tw/us/Belts#ModifiersCalc",
+    "weightPolicy": "VERIFIED_1_0_ORDINARY_WEIGHTS",
+    "rawSha256": "a1ba3f42d2e5811e91cf5844e7f3d3ac829804cc1bdbfae6aca07eff50b27728",
     "detailsSha256": "f122833551ab451f269d991f6f9a0ea470da0813b25603afb930feff21f7d226",
-    "prefixCount": 53,
+    "prefixCount": 75,
     "suffixCount": 82,
-    "prefixWeight": 49600,
+    "prefixWeight": 53600,
     "suffixWeight": 70700
   },
   "base": {
@@ -1201,7 +1201,7 @@
         "IncreasedLife"
       ],
       "requiredItemLevel": 33,
-      "weight": 1000,
+      "weight": 0,
       "tier": 6,
       "text": "+(60—69) to maximum Life",
       "stats": [
@@ -1213,7 +1213,8 @@
       ],
       "tags": [
         "resource",
-        "life"
+        "life",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FIncreasedLife5"
     },
@@ -1226,7 +1227,7 @@
         "IncreasedLife"
       ],
       "requiredItemLevel": 38,
-      "weight": 1000,
+      "weight": 0,
       "tier": 5,
       "text": "+(70—84) to maximum Life",
       "stats": [
@@ -1238,7 +1239,8 @@
       ],
       "tags": [
         "resource",
-        "life"
+        "life",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FIncreasedLife6"
     },
@@ -1251,7 +1253,7 @@
         "IncreasedLife"
       ],
       "requiredItemLevel": 46,
-      "weight": 1000,
+      "weight": 0,
       "tier": 4,
       "text": "+(85—99) to maximum Life",
       "stats": [
@@ -1263,7 +1265,8 @@
       ],
       "tags": [
         "resource",
-        "life"
+        "life",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FIncreasedLife7"
     },
@@ -1276,7 +1279,7 @@
         "IncreasedLife"
       ],
       "requiredItemLevel": 54,
-      "weight": 1000,
+      "weight": 0,
       "tier": 3,
       "text": "+(100—119) to maximum Life",
       "stats": [
@@ -1288,7 +1291,8 @@
       ],
       "tags": [
         "resource",
-        "life"
+        "life",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FIncreasedLife8"
     },
@@ -1301,7 +1305,7 @@
         "IncreasedLife"
       ],
       "requiredItemLevel": 60,
-      "weight": 1000,
+      "weight": 0,
       "tier": 2,
       "text": "+(120—149) to maximum Life",
       "stats": [
@@ -1313,7 +1317,8 @@
       ],
       "tags": [
         "resource",
-        "life"
+        "life",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FIncreasedLife9"
     },
@@ -1326,7 +1331,7 @@
         "IncreasedLife"
       ],
       "requiredItemLevel": 65,
-      "weight": 1000,
+      "weight": 0,
       "tier": 1,
       "text": "+(150—174) to maximum Life",
       "stats": [
@@ -1338,7 +1343,8 @@
       ],
       "tags": [
         "resource",
-        "life"
+        "life",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FIncreasedLife10"
     },
@@ -2497,7 +2503,7 @@
         "BeltFlaskRecoveryRate"
       ],
       "requiredItemLevel": 1,
-      "weight": 800,
+      "weight": 0,
       "tier": 12,
       "text": "(5—10)% increased Flask Life Recovery rate",
       "stats": [
@@ -2510,7 +2516,8 @@
       "tags": [
         "flask",
         "resource",
-        "life"
+        "life",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FBeltFlaskLifeRecoveryRate1"
     },
@@ -2523,7 +2530,7 @@
         "BeltFlaskRecoveryRate"
       ],
       "requiredItemLevel": 16,
-      "weight": 800,
+      "weight": 0,
       "tier": 9,
       "text": "(11—16)% increased Flask Life Recovery rate",
       "stats": [
@@ -2536,7 +2543,8 @@
       "tags": [
         "flask",
         "resource",
-        "life"
+        "life",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FBeltFlaskLifeRecoveryRate2"
     },
@@ -2549,7 +2557,7 @@
         "BeltFlaskRecoveryRate"
       ],
       "requiredItemLevel": 33,
-      "weight": 800,
+      "weight": 0,
       "tier": 7,
       "text": "(17—22)% increased Flask Life Recovery rate",
       "stats": [
@@ -2562,7 +2570,8 @@
       "tags": [
         "flask",
         "resource",
-        "life"
+        "life",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FBeltFlaskLifeRecoveryRate3_"
     },
@@ -2575,7 +2584,7 @@
         "BeltFlaskRecoveryRate"
       ],
       "requiredItemLevel": 46,
-      "weight": 800,
+      "weight": 0,
       "tier": 5,
       "text": "(23—28)% increased Flask Life Recovery rate",
       "stats": [
@@ -2588,7 +2597,8 @@
       "tags": [
         "flask",
         "resource",
-        "life"
+        "life",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FBeltFlaskLifeRecoveryRate4"
     },
@@ -2601,7 +2611,7 @@
         "BeltFlaskRecoveryRate"
       ],
       "requiredItemLevel": 60,
-      "weight": 800,
+      "weight": 0,
       "tier": 3,
       "text": "(29—34)% increased Flask Life Recovery rate",
       "stats": [
@@ -2614,7 +2624,8 @@
       "tags": [
         "flask",
         "resource",
-        "life"
+        "life",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FBeltFlaskLifeRecoveryRate5"
     },
@@ -2653,7 +2664,7 @@
         "BeltFlaskRecoveryRate"
       ],
       "requiredItemLevel": 5,
-      "weight": 800,
+      "weight": 0,
       "tier": 11,
       "text": "(5—10)% increased Flask Mana Recovery rate",
       "stats": [
@@ -2666,7 +2677,8 @@
       "tags": [
         "flask",
         "resource",
-        "mana"
+        "mana",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FBeltFlaskManaRecoveryRate1_"
     },
@@ -2679,7 +2691,7 @@
         "BeltFlaskRecoveryRate"
       ],
       "requiredItemLevel": 11,
-      "weight": 800,
+      "weight": 0,
       "tier": 10,
       "text": "(11—16)% increased Flask Mana Recovery rate",
       "stats": [
@@ -2692,7 +2704,8 @@
       "tags": [
         "flask",
         "resource",
-        "mana"
+        "mana",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FBeltFlaskManaRecoveryRate2"
     },
@@ -2705,7 +2718,7 @@
         "BeltFlaskRecoveryRate"
       ],
       "requiredItemLevel": 26,
-      "weight": 800,
+      "weight": 0,
       "tier": 8,
       "text": "(17—22)% increased Flask Mana Recovery rate",
       "stats": [
@@ -2718,7 +2731,8 @@
       "tags": [
         "flask",
         "resource",
-        "mana"
+        "mana",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FBeltFlaskManaRecoveryRate3_"
     },
@@ -2731,7 +2745,7 @@
         "BeltFlaskRecoveryRate"
       ],
       "requiredItemLevel": 36,
-      "weight": 800,
+      "weight": 0,
       "tier": 6,
       "text": "(23—28)% increased Flask Mana Recovery rate",
       "stats": [
@@ -2744,7 +2758,8 @@
       "tags": [
         "flask",
         "resource",
-        "mana"
+        "mana",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FBeltFlaskManaRecoveryRate4__"
     },
@@ -2757,7 +2772,7 @@
         "BeltFlaskRecoveryRate"
       ],
       "requiredItemLevel": 54,
-      "weight": 800,
+      "weight": 0,
       "tier": 4,
       "text": "(29—34)% increased Flask Mana Recovery rate",
       "stats": [
@@ -2770,7 +2785,8 @@
       "tags": [
         "flask",
         "resource",
-        "mana"
+        "mana",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FBeltFlaskManaRecoveryRate5"
     },
@@ -2783,7 +2799,7 @@
         "BeltFlaskRecoveryRate"
       ],
       "requiredItemLevel": 63,
-      "weight": 800,
+      "weight": 0,
       "tier": 2,
       "text": "(35—40)% increased Flask Mana Recovery rate",
       "stats": [
@@ -2796,7 +2812,8 @@
       "tags": [
         "flask",
         "resource",
-        "mana"
+        "mana",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FBeltFlaskManaRecoveryRate6"
     },
@@ -3495,6 +3512,552 @@
         "charm"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FBeltReducedCharmChargesUsed6"
+    },
+    {
+      "id": "ordinary:1.0:belts:IncreasedLife5",
+      "name": "Stout",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedLife"
+      ],
+      "requiredItemLevel": 33,
+      "tier": 6,
+      "text": "+(60—79) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 60,
+          "max": 79
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Belts#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:belts:IncreasedLife6",
+      "name": "Robust",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedLife"
+      ],
+      "requiredItemLevel": 38,
+      "tier": 5,
+      "text": "+(80—99) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 80,
+          "max": 99
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Belts#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:belts:IncreasedLife7",
+      "name": "Rotund",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedLife"
+      ],
+      "requiredItemLevel": 46,
+      "tier": 4,
+      "text": "+(100—119) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 100,
+          "max": 119
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Belts#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:belts:IncreasedLife8",
+      "name": "Virile",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedLife"
+      ],
+      "requiredItemLevel": 54,
+      "tier": 3,
+      "text": "+(120—139) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 120,
+          "max": 139
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Belts#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:belts:IncreasedLife9",
+      "name": "Athlete's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedLife"
+      ],
+      "requiredItemLevel": 60,
+      "tier": 2,
+      "text": "+(140—159) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 140,
+          "max": 159
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Belts#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:belts:IncreasedLife10",
+      "name": "Fecund",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedLife"
+      ],
+      "requiredItemLevel": 65,
+      "tier": 1,
+      "text": "+(160—179) to maximum Life",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 160,
+          "max": 179
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Belts#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:belts:BeltFlaskLifeRecoveryRate1",
+      "name": "Restoring",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "BeltFlaskRecoveryRate"
+      ],
+      "requiredItemLevel": 1,
+      "tier": 6,
+      "text": "(5—10)% increased Flask Life Recovery rate",
+      "stats": [
+        {
+          "id": "flask_life_recovery_rate_+%",
+          "min": 5,
+          "max": 10
+        }
+      ],
+      "tags": [
+        "flask",
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Belts#ModifiersCalc",
+      "weight": 800
+    },
+    {
+      "id": "ordinary:1.0:belts:BeltFlaskLifeRecoveryRate2",
+      "name": "Recovering",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "BeltFlaskRecoveryRate"
+      ],
+      "requiredItemLevel": 16,
+      "tier": 5,
+      "text": "(11—16)% increased Flask Life Recovery rate",
+      "stats": [
+        {
+          "id": "flask_life_recovery_rate_+%",
+          "min": 11,
+          "max": 16
+        }
+      ],
+      "tags": [
+        "flask",
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Belts#ModifiersCalc",
+      "weight": 800
+    },
+    {
+      "id": "ordinary:1.0:belts:BeltFlaskLifeRecoveryRate3_",
+      "name": "Renewing",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "BeltFlaskRecoveryRate"
+      ],
+      "requiredItemLevel": 33,
+      "tier": 4,
+      "text": "(17—22)% increased Flask Life Recovery rate",
+      "stats": [
+        {
+          "id": "flask_life_recovery_rate_+%",
+          "min": 17,
+          "max": 22
+        }
+      ],
+      "tags": [
+        "flask",
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Belts#ModifiersCalc",
+      "weight": 800
+    },
+    {
+      "id": "ordinary:1.0:belts:BeltFlaskLifeRecoveryRate4",
+      "name": "Refreshing",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "BeltFlaskRecoveryRate"
+      ],
+      "requiredItemLevel": 46,
+      "tier": 3,
+      "text": "(23—28)% increased Flask Life Recovery rate",
+      "stats": [
+        {
+          "id": "flask_life_recovery_rate_+%",
+          "min": 23,
+          "max": 28
+        }
+      ],
+      "tags": [
+        "flask",
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Belts#ModifiersCalc",
+      "weight": 800
+    },
+    {
+      "id": "ordinary:1.0:belts:BeltFlaskLifeRecoveryRate5",
+      "name": "Rejuvenating",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "BeltFlaskRecoveryRate"
+      ],
+      "requiredItemLevel": 60,
+      "tier": 2,
+      "text": "(29—34)% increased Flask Life Recovery rate",
+      "stats": [
+        {
+          "id": "flask_life_recovery_rate_+%",
+          "min": 29,
+          "max": 34
+        }
+      ],
+      "tags": [
+        "flask",
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Belts#ModifiersCalc",
+      "weight": 800
+    },
+    {
+      "id": "ordinary:1.0:belts:BeltFlaskManaRecoveryRate1_",
+      "name": "Affecting",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "BeltFlaskRecoveryRate"
+      ],
+      "requiredItemLevel": 5,
+      "tier": 6,
+      "text": "(5—10)% increased Flask Mana Recovery rate",
+      "stats": [
+        {
+          "id": "flask_mana_recovery_rate_+%",
+          "min": 5,
+          "max": 10
+        }
+      ],
+      "tags": [
+        "flask",
+        "resource",
+        "mana"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Belts#ModifiersCalc",
+      "weight": 800
+    },
+    {
+      "id": "ordinary:1.0:belts:BeltFlaskManaRecoveryRate2",
+      "name": "Stirring",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "BeltFlaskRecoveryRate"
+      ],
+      "requiredItemLevel": 11,
+      "tier": 5,
+      "text": "(11—16)% increased Flask Mana Recovery rate",
+      "stats": [
+        {
+          "id": "flask_mana_recovery_rate_+%",
+          "min": 11,
+          "max": 16
+        }
+      ],
+      "tags": [
+        "flask",
+        "resource",
+        "mana"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Belts#ModifiersCalc",
+      "weight": 800
+    },
+    {
+      "id": "ordinary:1.0:belts:BeltFlaskManaRecoveryRate3_",
+      "name": "Heartening",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "BeltFlaskRecoveryRate"
+      ],
+      "requiredItemLevel": 26,
+      "tier": 4,
+      "text": "(17—22)% increased Flask Mana Recovery rate",
+      "stats": [
+        {
+          "id": "flask_mana_recovery_rate_+%",
+          "min": 17,
+          "max": 22
+        }
+      ],
+      "tags": [
+        "flask",
+        "resource",
+        "mana"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Belts#ModifiersCalc",
+      "weight": 800
+    },
+    {
+      "id": "ordinary:1.0:belts:BeltFlaskManaRecoveryRate4__",
+      "name": "Exciting",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "BeltFlaskRecoveryRate"
+      ],
+      "requiredItemLevel": 36,
+      "tier": 3,
+      "text": "(23—28)% increased Flask Mana Recovery rate",
+      "stats": [
+        {
+          "id": "flask_mana_recovery_rate_+%",
+          "min": 23,
+          "max": 28
+        }
+      ],
+      "tags": [
+        "flask",
+        "resource",
+        "mana"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Belts#ModifiersCalc",
+      "weight": 800
+    },
+    {
+      "id": "ordinary:1.0:belts:BeltFlaskManaRecoveryRate5",
+      "name": "Galvanising",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "BeltFlaskRecoveryRate"
+      ],
+      "requiredItemLevel": 54,
+      "tier": 2,
+      "text": "(29—34)% increased Flask Mana Recovery rate",
+      "stats": [
+        {
+          "id": "flask_mana_recovery_rate_+%",
+          "min": 29,
+          "max": 34
+        }
+      ],
+      "tags": [
+        "flask",
+        "resource",
+        "mana"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Belts#ModifiersCalc",
+      "weight": 800
+    },
+    {
+      "id": "ordinary:1.0:belts:BeltFlaskManaRecoveryRate6",
+      "name": "Inspiring",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "BeltFlaskRecoveryRate"
+      ],
+      "requiredItemLevel": 63,
+      "tier": 1,
+      "text": "(35—40)% increased Flask Mana Recovery rate",
+      "stats": [
+        {
+          "id": "flask_mana_recovery_rate_+%",
+          "min": 35,
+          "max": 40
+        }
+      ],
+      "tags": [
+        "flask",
+        "resource",
+        "mana"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Belts#ModifiersCalc",
+      "weight": 800
+    },
+    {
+      "id": "ordinary:1.0:belts:BeltFlaskChargeGeneration1",
+      "name": "Lush",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "FlaskChargeGeneration"
+      ],
+      "requiredItemLevel": 1,
+      "tier": 5,
+      "text": "Flasks gain (0.3—0.35) charges per Second",
+      "stats": [
+        {
+          "id": "generate_x_charges_for_any_flask_per_minute",
+          "min": 18,
+          "max": 21
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Belts#ModifiersCalc",
+      "weight": 800
+    },
+    {
+      "id": "ordinary:1.0:belts:BeltFlaskChargeGeneration2",
+      "name": "Flourishing",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "FlaskChargeGeneration"
+      ],
+      "requiredItemLevel": 16,
+      "tier": 4,
+      "text": "Flasks gain (0.37—0.42) charges per Second",
+      "stats": [
+        {
+          "id": "generate_x_charges_for_any_flask_per_minute",
+          "min": 22,
+          "max": 25
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Belts#ModifiersCalc",
+      "weight": 800
+    },
+    {
+      "id": "ordinary:1.0:belts:BeltFlaskChargeGeneration3",
+      "name": "Fecund",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "FlaskChargeGeneration"
+      ],
+      "requiredItemLevel": 32,
+      "tier": 3,
+      "text": "Flasks gain (0.43—0.48) charges per Second",
+      "stats": [
+        {
+          "id": "generate_x_charges_for_any_flask_per_minute",
+          "min": 26,
+          "max": 29
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Belts#ModifiersCalc",
+      "weight": 800
+    },
+    {
+      "id": "ordinary:1.0:belts:BeltFlaskChargeGeneration4",
+      "name": "Verdant",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "FlaskChargeGeneration"
+      ],
+      "requiredItemLevel": 55,
+      "tier": 2,
+      "text": "Flasks gain (0.5—0.55) charges per Second",
+      "stats": [
+        {
+          "id": "generate_x_charges_for_any_flask_per_minute",
+          "min": 30,
+          "max": 33
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Belts#ModifiersCalc",
+      "weight": 800
+    },
+    {
+      "id": "ordinary:1.0:belts:BeltFlaskChargeGeneration5",
+      "name": "Sylvan",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "FlaskChargeGeneration"
+      ],
+      "requiredItemLevel": 75,
+      "tier": 1,
+      "text": "Flasks gain (0.57—0.62) charges per Second",
+      "stats": [
+        {
+          "id": "generate_x_charges_for_any_flask_per_minute",
+          "min": 34,
+          "max": 37
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Belts#ModifiersCalc",
+      "weight": 800
     }
   ]
 }

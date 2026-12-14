@@ -8433,7 +8433,7 @@
         },
         "ESSENCE_BODY": {
           "ids": [
-            "iron-ring:prefix:robust"
+            "ordinary:1.0:rings:IncreasedLife6"
           ],
           "level": 38
         },
@@ -8709,13 +8709,13 @@
         },
         "ESSENCE_BODY": {
           "ids": [
-            "amulet:prefix:robust"
+            "ordinary:1.0:amulets:IncreasedLife6"
           ],
           "level": 38
         },
         "GREATER_ESSENCE_BODY": {
           "ids": [
-            "amulet:prefix:rotund"
+            "ordinary:1.0:amulets:IncreasedLife7"
           ],
           "level": 46
         },
@@ -9458,13 +9458,13 @@
         },
         "ESSENCE_BODY": {
           "ids": [
-            "rawhide-belt:prefix:rotund"
+            "ordinary:1.0:belts:IncreasedLife7"
           ],
           "level": 46
         },
         "GREATER_ESSENCE_BODY": {
           "ids": [
-            "rawhide-belt:prefix:virile"
+            "ordinary:1.0:belts:IncreasedLife8"
           ],
           "level": 54
         },
@@ -13651,13 +13651,13 @@
         },
         "ESSENCE_BODY": {
           "ids": [
-            "amulet:prefix:robust"
+            "ordinary:1.0:amulets:IncreasedLife6"
           ],
           "level": 38
         },
         "GREATER_ESSENCE_BODY": {
           "ids": [
-            "amulet:prefix:rotund"
+            "ordinary:1.0:amulets:IncreasedLife7"
           ],
           "level": 46
         },
@@ -13951,18 +13951,6 @@
           ],
           "level": 6
         },
-        "ESSENCE_BODY": {
-          "ids": [
-            "amulet:prefix:robust"
-          ],
-          "level": 38
-        },
-        "GREATER_ESSENCE_BODY": {
-          "ids": [
-            "amulet:prefix:rotund"
-          ],
-          "level": 46
-        },
         "LESSER_ESSENCE_MIND": {
           "ids": [
             "amulet:prefix:azure"
@@ -14231,13 +14219,13 @@
         },
         "ESSENCE_BODY": {
           "ids": [
-            "rawhide-belt:prefix:rotund"
+            "ordinary:1.0:belts:IncreasedLife7"
           ],
           "level": 46
         },
         "GREATER_ESSENCE_BODY": {
           "ids": [
-            "rawhide-belt:prefix:virile"
+            "ordinary:1.0:belts:IncreasedLife8"
           ],
           "level": 54
         },
@@ -14473,7 +14461,7 @@
         },
         "ESSENCE_BODY": {
           "ids": [
-            "iron-ring:prefix:robust"
+            "ordinary:1.0:rings:IncreasedLife6"
           ],
           "level": 38
         },

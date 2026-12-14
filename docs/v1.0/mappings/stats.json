@@ -1777,6 +1777,11 @@
       "id": "s009v",
       "sourceKey": "wand_mod_all_spell_damage_+%_final",
       "retired": false
+    },
+    {
+      "id": "s009w",
+      "sourceKey": "trap_skill_gem_level_+",
+      "retired": false
     }
   ]
 }

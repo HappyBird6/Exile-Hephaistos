@@ -1,15 +1,15 @@
 {
   "metadata": {
     "snapshotId": "poe2db-serrated-quiver-20261005-3714553c373f3f13",
-    "retrievedAt": "2026-10-05T05:29:12.864Z",
-    "sourceUrl": "https://poe2db.tw/us/Quivers",
-    "weightPolicy": "POE2DB_WITH_MODELED_PLACEHOLDERS",
-    "rawSha256": "c1cceb8e6e15bf113fd13fe215d3b42f95386c0c700aec305d9758cb16551729",
+    "retrievedAt": "2026-12-14T02:04:10+00:00",
+    "sourceUrl": "https://poe2db.tw/us/Quivers#ModifiersCalc",
+    "weightPolicy": "VERIFIED_1_0_ORDINARY_WEIGHTS",
+    "rawSha256": "2b4801d7987961fd1c66b3be47aa98d9e029dc2671ff21882c624b48114164e7",
     "detailsSha256": "8fc4fe2b639ace1def9b6486302289c5ee1aef351d064b2ccec0e9e702eab4b1",
-    "prefixCount": 47,
-    "suffixCount": 45,
-    "prefixWeight": 26100,
-    "suffixWeight": 30250
+    "prefixCount": 91,
+    "suffixCount": 46,
+    "prefixWeight": 33100,
+    "suffixWeight": 30500
   },
   "base": {
     "id": "Metadata/Items/Quivers/FourQuiver7",
@@ -502,7 +502,7 @@
         "FireDamage"
       ],
       "requiredItemLevel": 1,
-      "weight": 500,
+      "weight": 0,
       "tier": 9,
       "text": "Adds (1—2) to 3 Fire damage to Attacks",
       "stats": [
@@ -521,7 +521,8 @@
         "damage",
         "elemental",
         "fire",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAddedFireDamage1"
     },
@@ -534,7 +535,7 @@
         "FireDamage"
       ],
       "requiredItemLevel": 8,
-      "weight": 500,
+      "weight": 0,
       "tier": 8,
       "text": "Adds (3—5) to (6—9) Fire damage to Attacks",
       "stats": [
@@ -553,7 +554,8 @@
         "damage",
         "elemental",
         "fire",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAddedFireDamage2"
     },
@@ -566,7 +568,7 @@
         "FireDamage"
       ],
       "requiredItemLevel": 16,
-      "weight": 500,
+      "weight": 0,
       "tier": 7,
       "text": "Adds (6—8) to (10—13) Fire damage to Attacks",
       "stats": [
@@ -585,7 +587,8 @@
         "damage",
         "elemental",
         "fire",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAddedFireDamage3"
     },
@@ -598,7 +601,7 @@
         "FireDamage"
       ],
       "requiredItemLevel": 33,
-      "weight": 500,
+      "weight": 0,
       "tier": 6,
       "text": "Adds (9—11) to (14—17) Fire damage to Attacks",
       "stats": [
@@ -617,7 +620,8 @@
         "damage",
         "elemental",
         "fire",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAddedFireDamage4"
     },
@@ -630,7 +634,7 @@
         "FireDamage"
       ],
       "requiredItemLevel": 46,
-      "weight": 500,
+      "weight": 0,
       "tier": 5,
       "text": "Adds (12—13) to (18—20) Fire damage to Attacks",
       "stats": [
@@ -649,7 +653,8 @@
         "damage",
         "elemental",
         "fire",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAddedFireDamage5"
     },
@@ -662,7 +667,7 @@
         "FireDamage"
       ],
       "requiredItemLevel": 54,
-      "weight": 500,
+      "weight": 0,
       "tier": 4,
       "text": "Adds (11—16) to (21—26) Fire damage to Attacks",
       "stats": [
@@ -681,7 +686,8 @@
         "damage",
         "elemental",
         "fire",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAddedFireDamage6"
     },
@@ -694,7 +700,7 @@
         "FireDamage"
       ],
       "requiredItemLevel": 60,
-      "weight": 400,
+      "weight": 0,
       "tier": 3,
       "text": "Adds (13—19) to (27—32) Fire damage to Attacks",
       "stats": [
@@ -713,7 +719,8 @@
         "damage",
         "elemental",
         "fire",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAddedFireDamage7"
     },
@@ -726,7 +733,7 @@
         "FireDamage"
       ],
       "requiredItemLevel": 65,
-      "weight": 300,
+      "weight": 0,
       "tier": 2,
       "text": "Adds (20—24) to (33—36) Fire damage to Attacks",
       "stats": [
@@ -745,7 +752,8 @@
         "damage",
         "elemental",
         "fire",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAddedFireDamage8"
     },
@@ -791,7 +799,7 @@
         "ColdDamage"
       ],
       "requiredItemLevel": 1,
-      "weight": 500,
+      "weight": 0,
       "tier": 9,
       "text": "Adds 1 to (2—3) Cold damage to Attacks",
       "stats": [
@@ -810,7 +818,8 @@
         "damage",
         "elemental",
         "cold",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAddedColdDamage1"
     },
@@ -823,7 +832,7 @@
         "ColdDamage"
       ],
       "requiredItemLevel": 8,
-      "weight": 500,
+      "weight": 0,
       "tier": 8,
       "text": "Adds (3—4) to (5—8) Cold damage to Attacks",
       "stats": [
@@ -842,7 +851,8 @@
         "damage",
         "elemental",
         "cold",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAddedColdDamage2"
     },
@@ -855,7 +865,7 @@
         "ColdDamage"
       ],
       "requiredItemLevel": 16,
-      "weight": 500,
+      "weight": 0,
       "tier": 7,
       "text": "Adds (5—6) to (9—11) Cold damage to Attacks",
       "stats": [
@@ -874,7 +884,8 @@
         "damage",
         "elemental",
         "cold",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAddedColdDamage3"
     },
@@ -887,7 +898,7 @@
         "ColdDamage"
       ],
       "requiredItemLevel": 33,
-      "weight": 500,
+      "weight": 0,
       "tier": 6,
       "text": "Adds (7—8) to (12—14) Cold damage to Attacks",
       "stats": [
@@ -906,7 +917,8 @@
         "damage",
         "elemental",
         "cold",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAddedColdDamage4"
     },
@@ -919,7 +931,7 @@
         "ColdDamage"
       ],
       "requiredItemLevel": 46,
-      "weight": 500,
+      "weight": 0,
       "tier": 5,
       "text": "Adds (9—10) to (15—17) Cold damage to Attacks",
       "stats": [
@@ -938,7 +950,8 @@
         "damage",
         "elemental",
         "cold",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAddedColdDamage5"
     },
@@ -951,7 +964,7 @@
         "ColdDamage"
       ],
       "requiredItemLevel": 54,
-      "weight": 500,
+      "weight": 0,
       "tier": 4,
       "text": "Adds (11—13) to (18—21) Cold damage to Attacks",
       "stats": [
@@ -970,7 +983,8 @@
         "damage",
         "elemental",
         "cold",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAddedColdDamage6"
     },
@@ -983,7 +997,7 @@
         "ColdDamage"
       ],
       "requiredItemLevel": 60,
-      "weight": 400,
+      "weight": 0,
       "tier": 3,
       "text": "Adds (14—15) to (22—24) Cold damage to Attacks",
       "stats": [
@@ -1002,7 +1016,8 @@
         "damage",
         "elemental",
         "cold",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAddedColdDamage7"
     },
@@ -1015,7 +1030,7 @@
         "ColdDamage"
       ],
       "requiredItemLevel": 65,
-      "weight": 300,
+      "weight": 0,
       "tier": 2,
       "text": "Adds (16—20) to (25—31) Cold damage to Attacks",
       "stats": [
@@ -1034,7 +1049,8 @@
         "damage",
         "elemental",
         "cold",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAddedColdDamage8"
     },
@@ -1080,7 +1096,7 @@
         "LightningDamage"
       ],
       "requiredItemLevel": 1,
-      "weight": 500,
+      "weight": 0,
       "tier": 9,
       "text": "Adds 1 to (4—6) Lightning damage to Attacks",
       "stats": [
@@ -1099,7 +1115,8 @@
         "damage",
         "elemental",
         "lightning",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAddedLightningDamage1"
     },
@@ -1112,7 +1129,7 @@
         "LightningDamage"
       ],
       "requiredItemLevel": 8,
-      "weight": 500,
+      "weight": 0,
       "tier": 8,
       "text": "Adds 1 to (10—15) Lightning damage to Attacks",
       "stats": [
@@ -1131,7 +1148,8 @@
         "damage",
         "elemental",
         "lightning",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAddedLightningDamage2"
     },
@@ -1144,7 +1162,7 @@
         "LightningDamage"
       ],
       "requiredItemLevel": 16,
-      "weight": 500,
+      "weight": 0,
       "tier": 7,
       "text": "Adds 1 to (16—22) Lightning damage to Attacks",
       "stats": [
@@ -1163,7 +1181,8 @@
         "damage",
         "elemental",
         "lightning",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAddedLightningDamage3"
     },
@@ -1176,7 +1195,7 @@
         "LightningDamage"
       ],
       "requiredItemLevel": 33,
-      "weight": 500,
+      "weight": 0,
       "tier": 6,
       "text": "Adds 1 to (23—27) Lightning damage to Attacks",
       "stats": [
@@ -1195,7 +1214,8 @@
         "damage",
         "elemental",
         "lightning",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAddedLightningDamage4"
     },
@@ -1208,7 +1228,7 @@
         "LightningDamage"
       ],
       "requiredItemLevel": 46,
-      "weight": 500,
+      "weight": 0,
       "tier": 5,
       "text": "Adds 1 to (28—32) Lightning damage to Attacks",
       "stats": [
@@ -1227,7 +1247,8 @@
         "damage",
         "elemental",
         "lightning",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAddedLightningDamage5"
     },
@@ -1240,7 +1261,7 @@
         "LightningDamage"
       ],
       "requiredItemLevel": 54,
-      "weight": 500,
+      "weight": 0,
       "tier": 4,
       "text": "Adds (1—2) to (33—40) Lightning damage to Attacks",
       "stats": [
@@ -1259,7 +1280,8 @@
         "damage",
         "elemental",
         "lightning",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAddedLightningDamage6"
     },
@@ -1272,7 +1294,7 @@
         "LightningDamage"
       ],
       "requiredItemLevel": 60,
-      "weight": 400,
+      "weight": 0,
       "tier": 3,
       "text": "Adds (1—2) to (41—47) Lightning damage to Attacks",
       "stats": [
@@ -1291,7 +1313,8 @@
         "damage",
         "elemental",
         "lightning",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAddedLightningDamage7"
     },
@@ -1304,7 +1327,7 @@
         "LightningDamage"
       ],
       "requiredItemLevel": 65,
-      "weight": 300,
+      "weight": 0,
       "tier": 2,
       "text": "Adds (1—3) to (48—59) Lightning damage to Attacks",
       "stats": [
@@ -1323,7 +1346,8 @@
         "damage",
         "elemental",
         "lightning",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAddedLightningDamage8"
     },
@@ -2120,7 +2144,7 @@
         "CriticalStrikeChanceIncrease"
       ],
       "requiredItemLevel": 72,
-      "weight": 125,
+      "weight": 0,
       "tier": 1,
       "text": "(35—40)% increased Critical Hit Chance for Attacks",
       "stats": [
@@ -2132,7 +2156,8 @@
       ],
       "tags": [
         "attack",
-        "critical"
+        "critical",
+        "retired_1_0"
       ],
       "sourceUrl": "https://pathofexile2.com/community/post/683"
     },
@@ -2411,7 +2436,7 @@
         "AdditionalArrows"
       ],
       "requiredItemLevel": 46,
-      "weight": 250,
+      "weight": 500,
       "tier": 2,
       "text": "+(25—40)% Surpassing chance to fire an additional Arrow",
       "stats": [
@@ -2543,6 +2568,1289 @@
         "ailment"
       ],
       "sourceUrl": "https://poe2db.tw/us/Serrated_Quiver"
+    },
+    {
+      "id": "quiver:prefix:darting:ProjectileSpeed1",
+      "name": "Darting",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ProjectileSpeed"
+      ],
+      "requiredItemLevel": 14,
+      "weight": 0,
+      "tier": 5,
+      "text": "(10—17)% increased Projectile Speed",
+      "stats": [
+        {
+          "id": "base_projectile_speed_+%",
+          "min": 10,
+          "max": 17
+        }
+      ],
+      "tags": [
+        "speed",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/kr/hover?s=Data%5CMods%2FProjectileSpeed1"
+    },
+    {
+      "id": "quiver:prefix:brisk:ProjectileSpeed2",
+      "name": "Brisk",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ProjectileSpeed"
+      ],
+      "requiredItemLevel": 27,
+      "weight": 0,
+      "tier": 4,
+      "text": "(18—25)% increased Projectile Speed",
+      "stats": [
+        {
+          "id": "base_projectile_speed_+%",
+          "min": 18,
+          "max": 25
+        }
+      ],
+      "tags": [
+        "speed",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/tw/hover?s=Data%5CMods%2FProjectileSpeed2"
+    },
+    {
+      "id": "quiver:prefix:quick:ProjectileSpeed3",
+      "name": "Quick",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ProjectileSpeed"
+      ],
+      "requiredItemLevel": 41,
+      "weight": 0,
+      "tier": 3,
+      "text": "(26—33)% increased Projectile Speed",
+      "stats": [
+        {
+          "id": "base_projectile_speed_+%",
+          "min": 26,
+          "max": 33
+        }
+      ],
+      "tags": [
+        "speed",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/kr/hover?s=Data%5CMods%2FProjectileSpeed3"
+    },
+    {
+      "id": "quiver:prefix:rapid:ProjectileSpeed4",
+      "name": "Rapid",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ProjectileSpeed"
+      ],
+      "requiredItemLevel": 55,
+      "weight": 0,
+      "tier": 2,
+      "text": "(34—41)% increased Projectile Speed",
+      "stats": [
+        {
+          "id": "base_projectile_speed_+%",
+          "min": 34,
+          "max": 41
+        }
+      ],
+      "tags": [
+        "speed",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/jp/hover?s=Data%5CMods%2FProjectileSpeed4"
+    },
+    {
+      "id": "quiver:prefix:acute:DamageWithBows1",
+      "name": "Acute",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "DamageWithWeaponTypeSkill"
+      ],
+      "requiredItemLevel": 1,
+      "weight": 0,
+      "tier": 6,
+      "text": "(11—20)% increased Damage with Bow Skills",
+      "stats": [
+        {
+          "id": "damage_+%_with_bow_skills",
+          "min": 11,
+          "max": 20
+        }
+      ],
+      "tags": [
+        "damage",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FDamageWithBows1"
+    },
+    {
+      "id": "quiver:prefix:trenchant:DamageWithBows2",
+      "name": "Trenchant",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "DamageWithWeaponTypeSkill"
+      ],
+      "requiredItemLevel": 16,
+      "weight": 0,
+      "tier": 5,
+      "text": "(21—30)% increased Damage with Bow Skills",
+      "stats": [
+        {
+          "id": "damage_+%_with_bow_skills",
+          "min": 21,
+          "max": 30
+        }
+      ],
+      "tags": [
+        "damage",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/kr/hover?s=Data%5CMods%2FDamageWithBows2"
+    },
+    {
+      "id": "quiver:prefix:perforating:DamageWithBows3",
+      "name": "Perforating",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "DamageWithWeaponTypeSkill"
+      ],
+      "requiredItemLevel": 33,
+      "weight": 0,
+      "tier": 4,
+      "text": "(31—36)% increased Damage with Bow Skills",
+      "stats": [
+        {
+          "id": "damage_+%_with_bow_skills",
+          "min": 31,
+          "max": 36
+        }
+      ],
+      "tags": [
+        "damage",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/jp/hover?s=Data%5CMods%2FDamageWithBows3"
+    },
+    {
+      "id": "quiver:prefix:incisive:DamageWithBows4",
+      "name": "Incisive",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "DamageWithWeaponTypeSkill"
+      ],
+      "requiredItemLevel": 46,
+      "weight": 0,
+      "tier": 3,
+      "text": "(37—42)% increased Damage with Bow Skills",
+      "stats": [
+        {
+          "id": "damage_+%_with_bow_skills",
+          "min": 37,
+          "max": 42
+        }
+      ],
+      "tags": [
+        "damage",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/kr/hover?s=Data%5CMods%2FDamageWithBows4"
+    },
+    {
+      "id": "quiver:prefix:lacerating:DamageWithBows5",
+      "name": "Lacerating",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "DamageWithWeaponTypeSkill"
+      ],
+      "requiredItemLevel": 60,
+      "weight": 0,
+      "tier": 2,
+      "text": "(43—50)% increased Damage with Bow Skills",
+      "stats": [
+        {
+          "id": "damage_+%_with_bow_skills",
+          "min": 43,
+          "max": 50
+        }
+      ],
+      "tags": [
+        "damage",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FDamageWithBows5"
+    },
+    {
+      "id": "quiver:prefix:impaling:DamageWithBows6",
+      "name": "Impaling",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "DamageWithWeaponTypeSkill"
+      ],
+      "requiredItemLevel": 81,
+      "weight": 0,
+      "tier": 1,
+      "text": "(51—59)% increased Damage with Bow Skills",
+      "stats": [
+        {
+          "id": "damage_+%_with_bow_skills",
+          "min": 51,
+          "max": 59
+        }
+      ],
+      "tags": [
+        "damage",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FDamageWithBows6"
+    },
+    {
+      "id": "ordinary:1.0:quivers:AddedFireDamage1",
+      "name": "Heated",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "FireDamage"
+      ],
+      "requiredItemLevel": 1,
+      "tier": 8,
+      "text": "Adds (1—2) to 3 Fire damage to Attacks",
+      "stats": [
+        {
+          "id": "attack_maximum_added_fire_damage",
+          "min": 3,
+          "max": 3
+        },
+        {
+          "id": "attack_minimum_added_fire_damage",
+          "min": 1,
+          "max": 2
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quivers#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:quivers:AddedFireDamage2",
+      "name": "Smouldering",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "FireDamage"
+      ],
+      "requiredItemLevel": 8,
+      "tier": 7,
+      "text": "Adds (3—5) to (6—9) Fire damage to Attacks",
+      "stats": [
+        {
+          "id": "attack_maximum_added_fire_damage",
+          "min": 6,
+          "max": 9
+        },
+        {
+          "id": "attack_minimum_added_fire_damage",
+          "min": 3,
+          "max": 5
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quivers#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:quivers:AddedFireDamage3",
+      "name": "Smoking",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "FireDamage"
+      ],
+      "requiredItemLevel": 16,
+      "tier": 6,
+      "text": "Adds (6—8) to (10—13) Fire damage to Attacks",
+      "stats": [
+        {
+          "id": "attack_maximum_added_fire_damage",
+          "min": 10,
+          "max": 13
+        },
+        {
+          "id": "attack_minimum_added_fire_damage",
+          "min": 6,
+          "max": 8
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quivers#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:quivers:AddedFireDamage4",
+      "name": "Burning",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "FireDamage"
+      ],
+      "requiredItemLevel": 33,
+      "tier": 5,
+      "text": "Adds (9—11) to (14—17) Fire damage to Attacks",
+      "stats": [
+        {
+          "id": "attack_maximum_added_fire_damage",
+          "min": 14,
+          "max": 17
+        },
+        {
+          "id": "attack_minimum_added_fire_damage",
+          "min": 9,
+          "max": 11
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quivers#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:quivers:AddedFireDamage5",
+      "name": "Flaming",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "FireDamage"
+      ],
+      "requiredItemLevel": 46,
+      "tier": 4,
+      "text": "Adds (12—13) to (18—20) Fire damage to Attacks",
+      "stats": [
+        {
+          "id": "attack_maximum_added_fire_damage",
+          "min": 18,
+          "max": 20
+        },
+        {
+          "id": "attack_minimum_added_fire_damage",
+          "min": 12,
+          "max": 13
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quivers#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:quivers:AddedFireDamage6",
+      "name": "Scorching",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "FireDamage"
+      ],
+      "requiredItemLevel": 54,
+      "tier": 3,
+      "text": "Adds (11—16) to (21—26) Fire damage to Attacks",
+      "stats": [
+        {
+          "id": "attack_maximum_added_fire_damage",
+          "min": 21,
+          "max": 26
+        },
+        {
+          "id": "attack_minimum_added_fire_damage",
+          "min": 11,
+          "max": 16
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quivers#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:quivers:AddedFireDamage7",
+      "name": "Incinerating",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "FireDamage"
+      ],
+      "requiredItemLevel": 60,
+      "tier": 2,
+      "text": "Adds (13—19) to (27—32) Fire damage to Attacks",
+      "stats": [
+        {
+          "id": "attack_maximum_added_fire_damage",
+          "min": 27,
+          "max": 32
+        },
+        {
+          "id": "attack_minimum_added_fire_damage",
+          "min": 13,
+          "max": 19
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quivers#ModifiersCalc",
+      "weight": 400
+    },
+    {
+      "id": "ordinary:1.0:quivers:AddedFireDamage8",
+      "name": "Blasting",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "FireDamage"
+      ],
+      "requiredItemLevel": 65,
+      "tier": 1,
+      "text": "Adds (20—24) to (33—36) Fire damage to Attacks",
+      "stats": [
+        {
+          "id": "attack_maximum_added_fire_damage",
+          "min": 33,
+          "max": 36
+        },
+        {
+          "id": "attack_minimum_added_fire_damage",
+          "min": 20,
+          "max": 24
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quivers#ModifiersCalc",
+      "weight": 300
+    },
+    {
+      "id": "ordinary:1.0:quivers:AddedColdDamage1",
+      "name": "Frosted",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ColdDamage"
+      ],
+      "requiredItemLevel": 1,
+      "tier": 8,
+      "text": "Adds 1 to (2—3) Cold damage to Attacks",
+      "stats": [
+        {
+          "id": "attack_maximum_added_cold_damage",
+          "min": 2,
+          "max": 3
+        },
+        {
+          "id": "attack_minimum_added_cold_damage",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quivers#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:quivers:AddedColdDamage2",
+      "name": "Chilled",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ColdDamage"
+      ],
+      "requiredItemLevel": 8,
+      "tier": 7,
+      "text": "Adds (3—4) to (5—8) Cold damage to Attacks",
+      "stats": [
+        {
+          "id": "attack_maximum_added_cold_damage",
+          "min": 5,
+          "max": 8
+        },
+        {
+          "id": "attack_minimum_added_cold_damage",
+          "min": 3,
+          "max": 4
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quivers#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:quivers:AddedColdDamage3",
+      "name": "Icy",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ColdDamage"
+      ],
+      "requiredItemLevel": 16,
+      "tier": 6,
+      "text": "Adds (5—6) to (9—11) Cold damage to Attacks",
+      "stats": [
+        {
+          "id": "attack_maximum_added_cold_damage",
+          "min": 9,
+          "max": 11
+        },
+        {
+          "id": "attack_minimum_added_cold_damage",
+          "min": 5,
+          "max": 6
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quivers#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:quivers:AddedColdDamage4",
+      "name": "Frigid",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ColdDamage"
+      ],
+      "requiredItemLevel": 33,
+      "tier": 5,
+      "text": "Adds (7—8) to (12—14) Cold damage to Attacks",
+      "stats": [
+        {
+          "id": "attack_maximum_added_cold_damage",
+          "min": 12,
+          "max": 14
+        },
+        {
+          "id": "attack_minimum_added_cold_damage",
+          "min": 7,
+          "max": 8
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quivers#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:quivers:AddedColdDamage5",
+      "name": "Freezing",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ColdDamage"
+      ],
+      "requiredItemLevel": 46,
+      "tier": 4,
+      "text": "Adds (9—10) to (15—17) Cold damage to Attacks",
+      "stats": [
+        {
+          "id": "attack_maximum_added_cold_damage",
+          "min": 15,
+          "max": 17
+        },
+        {
+          "id": "attack_minimum_added_cold_damage",
+          "min": 9,
+          "max": 10
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quivers#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:quivers:AddedColdDamage6",
+      "name": "Frozen",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ColdDamage"
+      ],
+      "requiredItemLevel": 54,
+      "tier": 3,
+      "text": "Adds (11—13) to (18—21) Cold damage to Attacks",
+      "stats": [
+        {
+          "id": "attack_maximum_added_cold_damage",
+          "min": 18,
+          "max": 21
+        },
+        {
+          "id": "attack_minimum_added_cold_damage",
+          "min": 11,
+          "max": 13
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quivers#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:quivers:AddedColdDamage7",
+      "name": "Glaciated",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ColdDamage"
+      ],
+      "requiredItemLevel": 60,
+      "tier": 2,
+      "text": "Adds (14—15) to (22—24) Cold damage to Attacks",
+      "stats": [
+        {
+          "id": "attack_maximum_added_cold_damage",
+          "min": 22,
+          "max": 24
+        },
+        {
+          "id": "attack_minimum_added_cold_damage",
+          "min": 14,
+          "max": 15
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quivers#ModifiersCalc",
+      "weight": 400
+    },
+    {
+      "id": "ordinary:1.0:quivers:AddedColdDamage8",
+      "name": "Polar",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ColdDamage"
+      ],
+      "requiredItemLevel": 65,
+      "tier": 1,
+      "text": "Adds (16—20) to (25—31) Cold damage to Attacks",
+      "stats": [
+        {
+          "id": "attack_maximum_added_cold_damage",
+          "min": 25,
+          "max": 31
+        },
+        {
+          "id": "attack_minimum_added_cold_damage",
+          "min": 16,
+          "max": 20
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quivers#ModifiersCalc",
+      "weight": 300
+    },
+    {
+      "id": "ordinary:1.0:quivers:AddedLightningDamage1",
+      "name": "Humming",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LightningDamage"
+      ],
+      "requiredItemLevel": 1,
+      "tier": 8,
+      "text": "Adds 1 to (4—6) Lightning damage to Attacks",
+      "stats": [
+        {
+          "id": "attack_maximum_added_lightning_damage",
+          "min": 4,
+          "max": 6
+        },
+        {
+          "id": "attack_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quivers#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:quivers:AddedLightningDamage2",
+      "name": "Buzzing",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LightningDamage"
+      ],
+      "requiredItemLevel": 8,
+      "tier": 7,
+      "text": "Adds 1 to (10—15) Lightning damage to Attacks",
+      "stats": [
+        {
+          "id": "attack_maximum_added_lightning_damage",
+          "min": 10,
+          "max": 15
+        },
+        {
+          "id": "attack_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quivers#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:quivers:AddedLightningDamage3",
+      "name": "Snapping",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LightningDamage"
+      ],
+      "requiredItemLevel": 16,
+      "tier": 6,
+      "text": "Adds 1 to (16—22) Lightning damage to Attacks",
+      "stats": [
+        {
+          "id": "attack_maximum_added_lightning_damage",
+          "min": 16,
+          "max": 22
+        },
+        {
+          "id": "attack_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quivers#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:quivers:AddedLightningDamage4",
+      "name": "Crackling",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LightningDamage"
+      ],
+      "requiredItemLevel": 33,
+      "tier": 5,
+      "text": "Adds 1 to (23—27) Lightning damage to Attacks",
+      "stats": [
+        {
+          "id": "attack_maximum_added_lightning_damage",
+          "min": 23,
+          "max": 27
+        },
+        {
+          "id": "attack_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quivers#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:quivers:AddedLightningDamage5",
+      "name": "Sparking",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LightningDamage"
+      ],
+      "requiredItemLevel": 46,
+      "tier": 4,
+      "text": "Adds 1 to (28—32) Lightning damage to Attacks",
+      "stats": [
+        {
+          "id": "attack_maximum_added_lightning_damage",
+          "min": 28,
+          "max": 32
+        },
+        {
+          "id": "attack_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quivers#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:quivers:AddedLightningDamage6",
+      "name": "Arcing",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LightningDamage"
+      ],
+      "requiredItemLevel": 54,
+      "tier": 3,
+      "text": "Adds (1—2) to (33—40) Lightning damage to Attacks",
+      "stats": [
+        {
+          "id": "attack_maximum_added_lightning_damage",
+          "min": 33,
+          "max": 40
+        },
+        {
+          "id": "attack_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 2
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quivers#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:quivers:AddedLightningDamage7",
+      "name": "Shocking",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LightningDamage"
+      ],
+      "requiredItemLevel": 60,
+      "tier": 2,
+      "text": "Adds (1—2) to (41—47) Lightning damage to Attacks",
+      "stats": [
+        {
+          "id": "attack_maximum_added_lightning_damage",
+          "min": 41,
+          "max": 47
+        },
+        {
+          "id": "attack_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 2
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quivers#ModifiersCalc",
+      "weight": 400
+    },
+    {
+      "id": "ordinary:1.0:quivers:AddedLightningDamage8",
+      "name": "Discharging",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LightningDamage"
+      ],
+      "requiredItemLevel": 65,
+      "tier": 1,
+      "text": "Adds (1—3) to (48—59) Lightning damage to Attacks",
+      "stats": [
+        {
+          "id": "attack_maximum_added_lightning_damage",
+          "min": 48,
+          "max": 59
+        },
+        {
+          "id": "attack_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 3
+        }
+      ],
+      "tags": [
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quivers#ModifiersCalc",
+      "weight": 300
+    },
+    {
+      "id": "ordinary:1.0:quivers:AttackCriticalStrikeChance6",
+      "name": "of Unmaking",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeChanceIncrease"
+      ],
+      "requiredItemLevel": 72,
+      "tier": 1,
+      "text": "(35—38)% increased Critical Hit Chance for Attacks",
+      "stats": [
+        {
+          "id": "attack_critical_strike_chance_+%",
+          "min": 35,
+          "max": 38
+        }
+      ],
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quivers#ModifiersCalc",
+      "weight": 125
+    },
+    {
+      "id": "ordinary:1.0:quivers:ProjectileSpeed1",
+      "name": "Darting",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ProjectileSpeed"
+      ],
+      "requiredItemLevel": 14,
+      "tier": 5,
+      "text": "(10—17)% increased Projectile Speed",
+      "stats": [
+        {
+          "id": "base_projectile_speed_+%",
+          "min": 10,
+          "max": 17
+        }
+      ],
+      "tags": [
+        "speed"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quivers#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:quivers:ProjectileSpeed2",
+      "name": "Brisk",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ProjectileSpeed"
+      ],
+      "requiredItemLevel": 27,
+      "tier": 4,
+      "text": "(18—25)% increased Projectile Speed",
+      "stats": [
+        {
+          "id": "base_projectile_speed_+%",
+          "min": 18,
+          "max": 25
+        }
+      ],
+      "tags": [
+        "speed"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quivers#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:quivers:ProjectileSpeed3",
+      "name": "Quick",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ProjectileSpeed"
+      ],
+      "requiredItemLevel": 41,
+      "tier": 3,
+      "text": "(26—30)% increased Projectile Speed",
+      "stats": [
+        {
+          "id": "base_projectile_speed_+%",
+          "min": 26,
+          "max": 30
+        }
+      ],
+      "tags": [
+        "speed"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quivers#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:quivers:ProjectileSpeed4",
+      "name": "Rapid",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ProjectileSpeed"
+      ],
+      "requiredItemLevel": 55,
+      "tier": 2,
+      "text": "(31—35)% increased Projectile Speed",
+      "stats": [
+        {
+          "id": "base_projectile_speed_+%",
+          "min": 31,
+          "max": 35
+        }
+      ],
+      "tags": [
+        "speed"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quivers#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:quivers:DamageWithBows1",
+      "name": "Acute",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "DamageWithWeaponTypeSkill"
+      ],
+      "requiredItemLevel": 1,
+      "tier": 6,
+      "text": "(11—20)% increased Damage with Bow Skills",
+      "stats": [
+        {
+          "id": "damage_+%_with_bow_skills",
+          "min": 11,
+          "max": 20
+        }
+      ],
+      "tags": [
+        "damage"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quivers#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:quivers:DamageWithBows2",
+      "name": "Trenchant",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "DamageWithWeaponTypeSkill"
+      ],
+      "requiredItemLevel": 16,
+      "tier": 5,
+      "text": "(21—25)% increased Damage with Bow Skills",
+      "stats": [
+        {
+          "id": "damage_+%_with_bow_skills",
+          "min": 21,
+          "max": 25
+        }
+      ],
+      "tags": [
+        "damage"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quivers#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:quivers:DamageWithBows3",
+      "name": "Perforating",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "DamageWithWeaponTypeSkill"
+      ],
+      "requiredItemLevel": 33,
+      "tier": 4,
+      "text": "(26—30)% increased Damage with Bow Skills",
+      "stats": [
+        {
+          "id": "damage_+%_with_bow_skills",
+          "min": 26,
+          "max": 30
+        }
+      ],
+      "tags": [
+        "damage"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quivers#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:quivers:DamageWithBows4",
+      "name": "Incisive",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "DamageWithWeaponTypeSkill"
+      ],
+      "requiredItemLevel": 46,
+      "tier": 3,
+      "text": "(31—35)% increased Damage with Bow Skills",
+      "stats": [
+        {
+          "id": "damage_+%_with_bow_skills",
+          "min": 31,
+          "max": 35
+        }
+      ],
+      "tags": [
+        "damage"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quivers#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:quivers:DamageWithBows5",
+      "name": "Lacerating",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "DamageWithWeaponTypeSkill"
+      ],
+      "requiredItemLevel": 60,
+      "tier": 2,
+      "text": "(36—40)% increased Damage with Bow Skills",
+      "stats": [
+        {
+          "id": "damage_+%_with_bow_skills",
+          "min": 36,
+          "max": 40
+        }
+      ],
+      "tags": [
+        "damage"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quivers#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:quivers:DamageWithBows6",
+      "name": "Impaling",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "DamageWithWeaponTypeSkill"
+      ],
+      "requiredItemLevel": 81,
+      "tier": 1,
+      "text": "(41—45)% increased Damage with Bow Skills",
+      "stats": [
+        {
+          "id": "damage_+%_with_bow_skills",
+          "min": 41,
+          "max": 45
+        }
+      ],
+      "tags": [
+        "damage"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Quivers#ModifiersCalc",
+      "weight": 500
     }
   ]
 }

@@ -16292,6 +16292,546 @@
       "id": "x02ii",
       "sourceKey": "release.ordinary:1.0:wands:WitherEffect2",
       "retired": false
+    },
+    {
+      "id": "x02ij",
+      "sourceKey": "release.ordinary:1.0:amulets:CastSpeedJewellery1",
+      "retired": false
+    },
+    {
+      "id": "x02ik",
+      "sourceKey": "release.ordinary:1.0:amulets:CastSpeedJewellery2",
+      "retired": false
+    },
+    {
+      "id": "x02il",
+      "sourceKey": "release.ordinary:1.0:amulets:CastSpeedJewellery3",
+      "retired": false
+    },
+    {
+      "id": "x02im",
+      "sourceKey": "release.ordinary:1.0:amulets:CastSpeedJewellery4",
+      "retired": false
+    },
+    {
+      "id": "x02in",
+      "sourceKey": "release.ordinary:1.0:amulets:CastSpeedJewellery5",
+      "retired": false
+    },
+    {
+      "id": "x02io",
+      "sourceKey": "release.ordinary:1.0:amulets:CriticalStrikeChance6",
+      "retired": false
+    },
+    {
+      "id": "x02ip",
+      "sourceKey": "release.ordinary:1.0:amulets:GlobalMeleeSkillGemLevel1",
+      "retired": false
+    },
+    {
+      "id": "x02iq",
+      "sourceKey": "release.ordinary:1.0:amulets:GlobalMinionSpellSkillGemLevel1",
+      "retired": false
+    },
+    {
+      "id": "x02ir",
+      "sourceKey": "release.ordinary:1.0:amulets:GlobalProjectileSkillGemLevel1",
+      "retired": false
+    },
+    {
+      "id": "x02is",
+      "sourceKey": "release.ordinary:1.0:amulets:GlobalTrapSkillGemLevel1",
+      "retired": false
+    },
+    {
+      "id": "x02it",
+      "sourceKey": "release.ordinary:1.0:amulets:GlobalTrapSkillGemLevel2",
+      "retired": false
+    },
+    {
+      "id": "x02iu",
+      "sourceKey": "release.ordinary:1.0:amulets:GlobalTrapSkillGemLevel3",
+      "retired": false
+    },
+    {
+      "id": "x02iv",
+      "sourceKey": "release.ordinary:1.0:amulets:IncreasedLife5",
+      "retired": false
+    },
+    {
+      "id": "x02iw",
+      "sourceKey": "release.ordinary:1.0:amulets:IncreasedLife6",
+      "retired": false
+    },
+    {
+      "id": "x02ix",
+      "sourceKey": "release.ordinary:1.0:amulets:IncreasedLife7",
+      "retired": false
+    },
+    {
+      "id": "x02iy",
+      "sourceKey": "release.ordinary:1.0:amulets:IncreasedLife8",
+      "retired": false
+    },
+    {
+      "id": "x02iz",
+      "sourceKey": "release.ordinary:1.0:amulets:IncreasedLife9",
+      "retired": false
+    },
+    {
+      "id": "x02j0",
+      "sourceKey": "release.ordinary:1.0:amulets:SpellDamage1",
+      "retired": false
+    },
+    {
+      "id": "x02j1",
+      "sourceKey": "release.ordinary:1.0:amulets:SpellDamage2",
+      "retired": false
+    },
+    {
+      "id": "x02j2",
+      "sourceKey": "release.ordinary:1.0:amulets:SpellDamage3",
+      "retired": false
+    },
+    {
+      "id": "x02j3",
+      "sourceKey": "release.ordinary:1.0:amulets:SpellDamage4",
+      "retired": false
+    },
+    {
+      "id": "x02j4",
+      "sourceKey": "release.ordinary:1.0:amulets:SpellDamage5",
+      "retired": false
+    },
+    {
+      "id": "x02j5",
+      "sourceKey": "release.ordinary:1.0:belts:BeltFlaskChargeGeneration1",
+      "retired": false
+    },
+    {
+      "id": "x02j6",
+      "sourceKey": "release.ordinary:1.0:belts:BeltFlaskChargeGeneration2",
+      "retired": false
+    },
+    {
+      "id": "x02j7",
+      "sourceKey": "release.ordinary:1.0:belts:BeltFlaskChargeGeneration3",
+      "retired": false
+    },
+    {
+      "id": "x02j8",
+      "sourceKey": "release.ordinary:1.0:belts:BeltFlaskChargeGeneration4",
+      "retired": false
+    },
+    {
+      "id": "x02j9",
+      "sourceKey": "release.ordinary:1.0:belts:BeltFlaskChargeGeneration5",
+      "retired": false
+    },
+    {
+      "id": "x02ja",
+      "sourceKey": "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate1",
+      "retired": false
+    },
+    {
+      "id": "x02jb",
+      "sourceKey": "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate2",
+      "retired": false
+    },
+    {
+      "id": "x02jc",
+      "sourceKey": "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate3_",
+      "retired": false
+    },
+    {
+      "id": "x02jd",
+      "sourceKey": "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate4",
+      "retired": false
+    },
+    {
+      "id": "x02je",
+      "sourceKey": "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate5",
+      "retired": false
+    },
+    {
+      "id": "x02jf",
+      "sourceKey": "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate1_",
+      "retired": false
+    },
+    {
+      "id": "x02jg",
+      "sourceKey": "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate2",
+      "retired": false
+    },
+    {
+      "id": "x02jh",
+      "sourceKey": "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate3_",
+      "retired": false
+    },
+    {
+      "id": "x02ji",
+      "sourceKey": "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate4__",
+      "retired": false
+    },
+    {
+      "id": "x02jj",
+      "sourceKey": "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate5",
+      "retired": false
+    },
+    {
+      "id": "x02jk",
+      "sourceKey": "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate6",
+      "retired": false
+    },
+    {
+      "id": "x02jl",
+      "sourceKey": "release.ordinary:1.0:belts:IncreasedLife10",
+      "retired": false
+    },
+    {
+      "id": "x02jm",
+      "sourceKey": "release.ordinary:1.0:belts:IncreasedLife5",
+      "retired": false
+    },
+    {
+      "id": "x02jn",
+      "sourceKey": "release.ordinary:1.0:belts:IncreasedLife6",
+      "retired": false
+    },
+    {
+      "id": "x02jo",
+      "sourceKey": "release.ordinary:1.0:belts:IncreasedLife7",
+      "retired": false
+    },
+    {
+      "id": "x02jp",
+      "sourceKey": "release.ordinary:1.0:belts:IncreasedLife8",
+      "retired": false
+    },
+    {
+      "id": "x02jq",
+      "sourceKey": "release.ordinary:1.0:belts:IncreasedLife9",
+      "retired": false
+    },
+    {
+      "id": "x02jr",
+      "sourceKey": "release.ordinary:1.0:quivers:AddedColdDamage1",
+      "retired": false
+    },
+    {
+      "id": "x02js",
+      "sourceKey": "release.ordinary:1.0:quivers:AddedColdDamage2",
+      "retired": false
+    },
+    {
+      "id": "x02jt",
+      "sourceKey": "release.ordinary:1.0:quivers:AddedColdDamage3",
+      "retired": false
+    },
+    {
+      "id": "x02ju",
+      "sourceKey": "release.ordinary:1.0:quivers:AddedColdDamage4",
+      "retired": false
+    },
+    {
+      "id": "x02jv",
+      "sourceKey": "release.ordinary:1.0:quivers:AddedColdDamage5",
+      "retired": false
+    },
+    {
+      "id": "x02jw",
+      "sourceKey": "release.ordinary:1.0:quivers:AddedColdDamage6",
+      "retired": false
+    },
+    {
+      "id": "x02jx",
+      "sourceKey": "release.ordinary:1.0:quivers:AddedColdDamage7",
+      "retired": false
+    },
+    {
+      "id": "x02jy",
+      "sourceKey": "release.ordinary:1.0:quivers:AddedColdDamage8",
+      "retired": false
+    },
+    {
+      "id": "x02jz",
+      "sourceKey": "release.ordinary:1.0:quivers:AddedFireDamage1",
+      "retired": false
+    },
+    {
+      "id": "x02k0",
+      "sourceKey": "release.ordinary:1.0:quivers:AddedFireDamage2",
+      "retired": false
+    },
+    {
+      "id": "x02k1",
+      "sourceKey": "release.ordinary:1.0:quivers:AddedFireDamage3",
+      "retired": false
+    },
+    {
+      "id": "x02k2",
+      "sourceKey": "release.ordinary:1.0:quivers:AddedFireDamage4",
+      "retired": false
+    },
+    {
+      "id": "x02k3",
+      "sourceKey": "release.ordinary:1.0:quivers:AddedFireDamage5",
+      "retired": false
+    },
+    {
+      "id": "x02k4",
+      "sourceKey": "release.ordinary:1.0:quivers:AddedFireDamage6",
+      "retired": false
+    },
+    {
+      "id": "x02k5",
+      "sourceKey": "release.ordinary:1.0:quivers:AddedFireDamage7",
+      "retired": false
+    },
+    {
+      "id": "x02k6",
+      "sourceKey": "release.ordinary:1.0:quivers:AddedFireDamage8",
+      "retired": false
+    },
+    {
+      "id": "x02k7",
+      "sourceKey": "release.ordinary:1.0:quivers:AddedLightningDamage1",
+      "retired": false
+    },
+    {
+      "id": "x02k8",
+      "sourceKey": "release.ordinary:1.0:quivers:AddedLightningDamage2",
+      "retired": false
+    },
+    {
+      "id": "x02k9",
+      "sourceKey": "release.ordinary:1.0:quivers:AddedLightningDamage3",
+      "retired": false
+    },
+    {
+      "id": "x02ka",
+      "sourceKey": "release.ordinary:1.0:quivers:AddedLightningDamage4",
+      "retired": false
+    },
+    {
+      "id": "x02kb",
+      "sourceKey": "release.ordinary:1.0:quivers:AddedLightningDamage5",
+      "retired": false
+    },
+    {
+      "id": "x02kc",
+      "sourceKey": "release.ordinary:1.0:quivers:AddedLightningDamage6",
+      "retired": false
+    },
+    {
+      "id": "x02kd",
+      "sourceKey": "release.ordinary:1.0:quivers:AddedLightningDamage7",
+      "retired": false
+    },
+    {
+      "id": "x02ke",
+      "sourceKey": "release.ordinary:1.0:quivers:AddedLightningDamage8",
+      "retired": false
+    },
+    {
+      "id": "x02kf",
+      "sourceKey": "release.ordinary:1.0:quivers:AttackCriticalStrikeChance6",
+      "retired": false
+    },
+    {
+      "id": "x02kg",
+      "sourceKey": "release.ordinary:1.0:quivers:DamageWithBows1",
+      "retired": false
+    },
+    {
+      "id": "x02kh",
+      "sourceKey": "release.ordinary:1.0:quivers:DamageWithBows2",
+      "retired": false
+    },
+    {
+      "id": "x02ki",
+      "sourceKey": "release.ordinary:1.0:quivers:DamageWithBows3",
+      "retired": false
+    },
+    {
+      "id": "x02kj",
+      "sourceKey": "release.ordinary:1.0:quivers:DamageWithBows4",
+      "retired": false
+    },
+    {
+      "id": "x02kk",
+      "sourceKey": "release.ordinary:1.0:quivers:DamageWithBows5",
+      "retired": false
+    },
+    {
+      "id": "x02kl",
+      "sourceKey": "release.ordinary:1.0:quivers:DamageWithBows6",
+      "retired": false
+    },
+    {
+      "id": "x02km",
+      "sourceKey": "release.ordinary:1.0:quivers:ProjectileSpeed1",
+      "retired": false
+    },
+    {
+      "id": "x02kn",
+      "sourceKey": "release.ordinary:1.0:quivers:ProjectileSpeed2",
+      "retired": false
+    },
+    {
+      "id": "x02ko",
+      "sourceKey": "release.ordinary:1.0:quivers:ProjectileSpeed3",
+      "retired": false
+    },
+    {
+      "id": "x02kp",
+      "sourceKey": "release.ordinary:1.0:quivers:ProjectileSpeed4",
+      "retired": false
+    },
+    {
+      "id": "x02kq",
+      "sourceKey": "release.ordinary:1.0:rings:CastSpeedJewellery1",
+      "retired": false
+    },
+    {
+      "id": "x02kr",
+      "sourceKey": "release.ordinary:1.0:rings:CastSpeedJewellery2",
+      "retired": false
+    },
+    {
+      "id": "x02ks",
+      "sourceKey": "release.ordinary:1.0:rings:CastSpeedJewellery3",
+      "retired": false
+    },
+    {
+      "id": "x02kt",
+      "sourceKey": "release.ordinary:1.0:rings:CastSpeedJewellery4",
+      "retired": false
+    },
+    {
+      "id": "x02ku",
+      "sourceKey": "release.ordinary:1.0:rings:CastSpeedJewellery5",
+      "retired": false
+    },
+    {
+      "id": "x02kv",
+      "sourceKey": "release.ordinary:1.0:rings:ChaosDamagePercent1",
+      "retired": false
+    },
+    {
+      "id": "x02kw",
+      "sourceKey": "release.ordinary:1.0:rings:ChaosDamagePercent2",
+      "retired": false
+    },
+    {
+      "id": "x02kx",
+      "sourceKey": "release.ordinary:1.0:rings:ChaosDamagePercent3",
+      "retired": false
+    },
+    {
+      "id": "x02ky",
+      "sourceKey": "release.ordinary:1.0:rings:ChaosDamagePercent4",
+      "retired": false
+    },
+    {
+      "id": "x02kz",
+      "sourceKey": "release.ordinary:1.0:rings:ChaosDamagePercent5",
+      "retired": false
+    },
+    {
+      "id": "x02l0",
+      "sourceKey": "release.ordinary:1.0:rings:ColdDamagePercent1",
+      "retired": false
+    },
+    {
+      "id": "x02l1",
+      "sourceKey": "release.ordinary:1.0:rings:ColdDamagePercent2",
+      "retired": false
+    },
+    {
+      "id": "x02l2",
+      "sourceKey": "release.ordinary:1.0:rings:ColdDamagePercent3",
+      "retired": false
+    },
+    {
+      "id": "x02l3",
+      "sourceKey": "release.ordinary:1.0:rings:ColdDamagePercent4",
+      "retired": false
+    },
+    {
+      "id": "x02l4",
+      "sourceKey": "release.ordinary:1.0:rings:ColdDamagePercent5",
+      "retired": false
+    },
+    {
+      "id": "x02l5",
+      "sourceKey": "release.ordinary:1.0:rings:FireDamagePercent1",
+      "retired": false
+    },
+    {
+      "id": "x02l6",
+      "sourceKey": "release.ordinary:1.0:rings:FireDamagePercent2",
+      "retired": false
+    },
+    {
+      "id": "x02l7",
+      "sourceKey": "release.ordinary:1.0:rings:FireDamagePercent3",
+      "retired": false
+    },
+    {
+      "id": "x02l8",
+      "sourceKey": "release.ordinary:1.0:rings:FireDamagePercent4",
+      "retired": false
+    },
+    {
+      "id": "x02l9",
+      "sourceKey": "release.ordinary:1.0:rings:FireDamagePercent5",
+      "retired": false
+    },
+    {
+      "id": "x02la",
+      "sourceKey": "release.ordinary:1.0:rings:IncreasedLife5",
+      "retired": false
+    },
+    {
+      "id": "x02lb",
+      "sourceKey": "release.ordinary:1.0:rings:IncreasedLife6",
+      "retired": false
+    },
+    {
+      "id": "x02lc",
+      "sourceKey": "release.ordinary:1.0:rings:IncreasedLife7",
+      "retired": false
+    },
+    {
+      "id": "x02ld",
+      "sourceKey": "release.ordinary:1.0:rings:IncreasedLife8",
+      "retired": false
+    },
+    {
+      "id": "x02le",
+      "sourceKey": "release.ordinary:1.0:rings:LightningDamagePercent1",
+      "retired": false
+    },
+    {
+      "id": "x02lf",
+      "sourceKey": "release.ordinary:1.0:rings:LightningDamagePercent2",
+      "retired": false
+    },
+    {
+      "id": "x02lg",
+      "sourceKey": "release.ordinary:1.0:rings:LightningDamagePercent3",
+      "retired": false
+    },
+    {
+      "id": "x02lh",
+      "sourceKey": "release.ordinary:1.0:rings:LightningDamagePercent4",
+      "retired": false
+    },
+    {
+      "id": "x02li",
+      "sourceKey": "release.ordinary:1.0:rings:LightningDamagePercent5",
+      "retired": false
     }
   ]
 }

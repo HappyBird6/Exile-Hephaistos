@@ -20,11 +20,19 @@ const lowerLife = {
 }
 
 describe('starting modifier groups', () => {
-  it('shows pending 1.0 tiers in search and never selects them', () => {
+  it('selects the verified 1.0 spell damage tier for a wand', () => {
     const add = vi.fn()
+    const id = 'ordinary:1.0:wands:MoreSpellDamageOnWeapon2'
+    const binding = templates.definitions[id]
+    const definition: Definition = {
+      ...life,
+      id,
+      text: binding.englishText,
+      stats: binding.stats,
+    }
     render(
       <StartModifierPicker
-        definitions={[]}
+        definitions={[definition]}
         baseId="Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand2"
         onAdd={add}
       />,
@@ -32,11 +40,9 @@ describe('starting modifier groups', () => {
     const input = screen.getByRole('combobox', { name: 'Add modifier' })
     fireEvent.change(input, { target: { value: 'spell damage' } })
     const tier = screen.getAllByRole('option')[0]!
-    expect(tier).toHaveAttribute('aria-disabled', 'true')
-    expect(tier).toHaveTextContent(/T\d+ \(-\d+\).*1\.0 values unconfirmed/)
-    fireEvent.click(tier)
+    expect(tier).toHaveTextContent('more Spell Damage')
     fireEvent.keyDown(input, { key: 'Enter' })
-    expect(add).not.toHaveBeenCalled()
+    expect(add).toHaveBeenCalledExactlyOnceWith(id)
   })
 
   it('groups tiers by identity and keeps different effects, affixes and families separate', () => {

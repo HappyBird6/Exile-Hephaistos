@@ -75440,6 +75440,2514 @@
       ],
       "englishText": "(25—27)% increased Cast Speed"
     },
+    "ordinary:1.0:belts:IncreasedLife5": {
+      "values": [
+        "+(60—79)"
+      ],
+      "valueStats": [
+        {
+          "id": "base_maximum_life",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "IncreasedLife5",
+      "template": "release.ordinary:1.0:belts:IncreasedLife5",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 60,
+          "max": 79
+        }
+      ],
+      "englishText": "+(60—79) to maximum Life"
+    },
+    "ordinary:1.0:belts:IncreasedLife6": {
+      "values": [
+        "+(80—99)"
+      ],
+      "valueStats": [
+        {
+          "id": "base_maximum_life",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "IncreasedLife6",
+      "template": "release.ordinary:1.0:belts:IncreasedLife6",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 80,
+          "max": 99
+        }
+      ],
+      "englishText": "+(80—99) to maximum Life"
+    },
+    "ordinary:1.0:belts:IncreasedLife7": {
+      "values": [
+        "+(100—119)"
+      ],
+      "valueStats": [
+        {
+          "id": "base_maximum_life",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "IncreasedLife7",
+      "template": "release.ordinary:1.0:belts:IncreasedLife7",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 100,
+          "max": 119
+        }
+      ],
+      "englishText": "+(100—119) to maximum Life"
+    },
+    "ordinary:1.0:belts:IncreasedLife8": {
+      "values": [
+        "+(120—139)"
+      ],
+      "valueStats": [
+        {
+          "id": "base_maximum_life",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "IncreasedLife8",
+      "template": "release.ordinary:1.0:belts:IncreasedLife8",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 120,
+          "max": 139
+        }
+      ],
+      "englishText": "+(120—139) to maximum Life"
+    },
+    "ordinary:1.0:belts:IncreasedLife9": {
+      "values": [
+        "+(140—159)"
+      ],
+      "valueStats": [
+        {
+          "id": "base_maximum_life",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "IncreasedLife9",
+      "template": "release.ordinary:1.0:belts:IncreasedLife9",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 140,
+          "max": 159
+        }
+      ],
+      "englishText": "+(140—159) to maximum Life"
+    },
+    "ordinary:1.0:belts:IncreasedLife10": {
+      "values": [
+        "+(160—179)"
+      ],
+      "valueStats": [
+        {
+          "id": "base_maximum_life",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "IncreasedLife10",
+      "template": "release.ordinary:1.0:belts:IncreasedLife10",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 160,
+          "max": 179
+        }
+      ],
+      "englishText": "+(160—179) to maximum Life"
+    },
+    "ordinary:1.0:belts:BeltFlaskLifeRecoveryRate1": {
+      "values": [
+        "(5—10)"
+      ],
+      "valueStats": [
+        {
+          "id": "flask_life_recovery_rate_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "BeltFlaskLifeRecoveryRate1",
+      "template": "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate1",
+      "stats": [
+        {
+          "id": "flask_life_recovery_rate_+%",
+          "min": 5,
+          "max": 10
+        }
+      ],
+      "englishText": "(5—10)% increased Flask Life Recovery rate"
+    },
+    "ordinary:1.0:belts:BeltFlaskLifeRecoveryRate2": {
+      "values": [
+        "(11—16)"
+      ],
+      "valueStats": [
+        {
+          "id": "flask_life_recovery_rate_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "BeltFlaskLifeRecoveryRate2",
+      "template": "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate2",
+      "stats": [
+        {
+          "id": "flask_life_recovery_rate_+%",
+          "min": 11,
+          "max": 16
+        }
+      ],
+      "englishText": "(11—16)% increased Flask Life Recovery rate"
+    },
+    "ordinary:1.0:belts:BeltFlaskLifeRecoveryRate3_": {
+      "values": [
+        "(17—22)"
+      ],
+      "valueStats": [
+        {
+          "id": "flask_life_recovery_rate_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "BeltFlaskLifeRecoveryRate3_",
+      "template": "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate3_",
+      "stats": [
+        {
+          "id": "flask_life_recovery_rate_+%",
+          "min": 17,
+          "max": 22
+        }
+      ],
+      "englishText": "(17—22)% increased Flask Life Recovery rate"
+    },
+    "ordinary:1.0:belts:BeltFlaskLifeRecoveryRate4": {
+      "values": [
+        "(23—28)"
+      ],
+      "valueStats": [
+        {
+          "id": "flask_life_recovery_rate_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "BeltFlaskLifeRecoveryRate4",
+      "template": "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate4",
+      "stats": [
+        {
+          "id": "flask_life_recovery_rate_+%",
+          "min": 23,
+          "max": 28
+        }
+      ],
+      "englishText": "(23—28)% increased Flask Life Recovery rate"
+    },
+    "ordinary:1.0:belts:BeltFlaskLifeRecoveryRate5": {
+      "values": [
+        "(29—34)"
+      ],
+      "valueStats": [
+        {
+          "id": "flask_life_recovery_rate_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "BeltFlaskLifeRecoveryRate5",
+      "template": "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate5",
+      "stats": [
+        {
+          "id": "flask_life_recovery_rate_+%",
+          "min": 29,
+          "max": 34
+        }
+      ],
+      "englishText": "(29—34)% increased Flask Life Recovery rate"
+    },
+    "ordinary:1.0:belts:BeltFlaskManaRecoveryRate1_": {
+      "values": [
+        "(5—10)"
+      ],
+      "valueStats": [
+        {
+          "id": "flask_mana_recovery_rate_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "BeltFlaskManaRecoveryRate1_",
+      "template": "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate1_",
+      "stats": [
+        {
+          "id": "flask_mana_recovery_rate_+%",
+          "min": 5,
+          "max": 10
+        }
+      ],
+      "englishText": "(5—10)% increased Flask Mana Recovery rate"
+    },
+    "ordinary:1.0:belts:BeltFlaskManaRecoveryRate2": {
+      "values": [
+        "(11—16)"
+      ],
+      "valueStats": [
+        {
+          "id": "flask_mana_recovery_rate_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "BeltFlaskManaRecoveryRate2",
+      "template": "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate2",
+      "stats": [
+        {
+          "id": "flask_mana_recovery_rate_+%",
+          "min": 11,
+          "max": 16
+        }
+      ],
+      "englishText": "(11—16)% increased Flask Mana Recovery rate"
+    },
+    "ordinary:1.0:belts:BeltFlaskManaRecoveryRate3_": {
+      "values": [
+        "(17—22)"
+      ],
+      "valueStats": [
+        {
+          "id": "flask_mana_recovery_rate_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "BeltFlaskManaRecoveryRate3_",
+      "template": "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate3_",
+      "stats": [
+        {
+          "id": "flask_mana_recovery_rate_+%",
+          "min": 17,
+          "max": 22
+        }
+      ],
+      "englishText": "(17—22)% increased Flask Mana Recovery rate"
+    },
+    "ordinary:1.0:belts:BeltFlaskManaRecoveryRate4__": {
+      "values": [
+        "(23—28)"
+      ],
+      "valueStats": [
+        {
+          "id": "flask_mana_recovery_rate_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "BeltFlaskManaRecoveryRate4__",
+      "template": "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate4__",
+      "stats": [
+        {
+          "id": "flask_mana_recovery_rate_+%",
+          "min": 23,
+          "max": 28
+        }
+      ],
+      "englishText": "(23—28)% increased Flask Mana Recovery rate"
+    },
+    "ordinary:1.0:belts:BeltFlaskManaRecoveryRate5": {
+      "values": [
+        "(29—34)"
+      ],
+      "valueStats": [
+        {
+          "id": "flask_mana_recovery_rate_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "BeltFlaskManaRecoveryRate5",
+      "template": "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate5",
+      "stats": [
+        {
+          "id": "flask_mana_recovery_rate_+%",
+          "min": 29,
+          "max": 34
+        }
+      ],
+      "englishText": "(29—34)% increased Flask Mana Recovery rate"
+    },
+    "ordinary:1.0:belts:BeltFlaskManaRecoveryRate6": {
+      "values": [
+        "(35—40)"
+      ],
+      "valueStats": [
+        {
+          "id": "flask_mana_recovery_rate_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "BeltFlaskManaRecoveryRate6",
+      "template": "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate6",
+      "stats": [
+        {
+          "id": "flask_mana_recovery_rate_+%",
+          "min": 35,
+          "max": 40
+        }
+      ],
+      "englishText": "(35—40)% increased Flask Mana Recovery rate"
+    },
+    "ordinary:1.0:belts:BeltFlaskChargeGeneration1": {
+      "values": [
+        "(0.3—0.35)"
+      ],
+      "valueStats": [
+        {
+          "id": "generate_x_charges_for_any_flask_per_minute",
+          "divisor": 60
+        }
+      ],
+      "sourceCode": "BeltFlaskChargeGeneration1",
+      "template": "release.ordinary:1.0:belts:BeltFlaskChargeGeneration1",
+      "stats": [
+        {
+          "id": "generate_x_charges_for_any_flask_per_minute",
+          "min": 18,
+          "max": 21
+        }
+      ],
+      "englishText": "Flasks gain (0.3—0.35) charges per Second"
+    },
+    "ordinary:1.0:belts:BeltFlaskChargeGeneration2": {
+      "values": [
+        "(0.37—0.42)"
+      ],
+      "valueStats": [
+        {
+          "id": "generate_x_charges_for_any_flask_per_minute",
+          "divisor": 60
+        }
+      ],
+      "sourceCode": "BeltFlaskChargeGeneration2",
+      "template": "release.ordinary:1.0:belts:BeltFlaskChargeGeneration2",
+      "stats": [
+        {
+          "id": "generate_x_charges_for_any_flask_per_minute",
+          "min": 22,
+          "max": 25
+        }
+      ],
+      "englishText": "Flasks gain (0.37—0.42) charges per Second"
+    },
+    "ordinary:1.0:belts:BeltFlaskChargeGeneration3": {
+      "values": [
+        "(0.43—0.48)"
+      ],
+      "valueStats": [
+        {
+          "id": "generate_x_charges_for_any_flask_per_minute",
+          "divisor": 60
+        }
+      ],
+      "sourceCode": "BeltFlaskChargeGeneration3",
+      "template": "release.ordinary:1.0:belts:BeltFlaskChargeGeneration3",
+      "stats": [
+        {
+          "id": "generate_x_charges_for_any_flask_per_minute",
+          "min": 26,
+          "max": 29
+        }
+      ],
+      "englishText": "Flasks gain (0.43—0.48) charges per Second"
+    },
+    "ordinary:1.0:belts:BeltFlaskChargeGeneration4": {
+      "values": [
+        "(0.5—0.55)"
+      ],
+      "valueStats": [
+        {
+          "id": "generate_x_charges_for_any_flask_per_minute",
+          "divisor": 60
+        }
+      ],
+      "sourceCode": "BeltFlaskChargeGeneration4",
+      "template": "release.ordinary:1.0:belts:BeltFlaskChargeGeneration4",
+      "stats": [
+        {
+          "id": "generate_x_charges_for_any_flask_per_minute",
+          "min": 30,
+          "max": 33
+        }
+      ],
+      "englishText": "Flasks gain (0.5—0.55) charges per Second"
+    },
+    "ordinary:1.0:belts:BeltFlaskChargeGeneration5": {
+      "values": [
+        "(0.57—0.62)"
+      ],
+      "valueStats": [
+        {
+          "id": "generate_x_charges_for_any_flask_per_minute",
+          "divisor": 60
+        }
+      ],
+      "sourceCode": "BeltFlaskChargeGeneration5",
+      "template": "release.ordinary:1.0:belts:BeltFlaskChargeGeneration5",
+      "stats": [
+        {
+          "id": "generate_x_charges_for_any_flask_per_minute",
+          "min": 34,
+          "max": 37
+        }
+      ],
+      "englishText": "Flasks gain (0.57—0.62) charges per Second"
+    },
+    "ordinary:1.0:amulets:IncreasedLife5": {
+      "values": [
+        "+(60—79)"
+      ],
+      "valueStats": [
+        {
+          "id": "base_maximum_life",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "IncreasedLife5",
+      "template": "release.ordinary:1.0:amulets:IncreasedLife5",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 60,
+          "max": 79
+        }
+      ],
+      "englishText": "+(60—79) to maximum Life"
+    },
+    "ordinary:1.0:amulets:IncreasedLife6": {
+      "values": [
+        "+(80—99)"
+      ],
+      "valueStats": [
+        {
+          "id": "base_maximum_life",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "IncreasedLife6",
+      "template": "release.ordinary:1.0:amulets:IncreasedLife6",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 80,
+          "max": 99
+        }
+      ],
+      "englishText": "+(80—99) to maximum Life"
+    },
+    "ordinary:1.0:amulets:IncreasedLife7": {
+      "values": [
+        "+(100—119)"
+      ],
+      "valueStats": [
+        {
+          "id": "base_maximum_life",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "IncreasedLife7",
+      "template": "release.ordinary:1.0:amulets:IncreasedLife7",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 100,
+          "max": 119
+        }
+      ],
+      "englishText": "+(100—119) to maximum Life"
+    },
+    "ordinary:1.0:amulets:IncreasedLife8": {
+      "values": [
+        "+(120—139)"
+      ],
+      "valueStats": [
+        {
+          "id": "base_maximum_life",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "IncreasedLife8",
+      "template": "release.ordinary:1.0:amulets:IncreasedLife8",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 120,
+          "max": 139
+        }
+      ],
+      "englishText": "+(120—139) to maximum Life"
+    },
+    "ordinary:1.0:amulets:IncreasedLife9": {
+      "values": [
+        "+(140—159)"
+      ],
+      "valueStats": [
+        {
+          "id": "base_maximum_life",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "IncreasedLife9",
+      "template": "release.ordinary:1.0:amulets:IncreasedLife9",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 140,
+          "max": 159
+        }
+      ],
+      "englishText": "+(140—159) to maximum Life"
+    },
+    "ordinary:1.0:amulets:GlobalMinionSpellSkillGemLevel1": {
+      "values": [
+        "+1"
+      ],
+      "valueStats": [
+        {
+          "id": "minion_skill_gem_level_+",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "GlobalMinionSpellSkillGemLevel1",
+      "template": "release.ordinary:1.0:amulets:GlobalMinionSpellSkillGemLevel1",
+      "stats": [
+        {
+          "id": "minion_skill_gem_level_+",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "englishText": "+1 to Level of all Minion Skills"
+    },
+    "ordinary:1.0:amulets:GlobalTrapSkillGemLevel1": {
+      "values": [
+        "+1"
+      ],
+      "valueStats": [
+        {
+          "id": "trap_skill_gem_level_+",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "GlobalTrapSkillGemLevel1",
+      "template": "release.ordinary:1.0:amulets:GlobalTrapSkillGemLevel1",
+      "stats": [
+        {
+          "id": "trap_skill_gem_level_+",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "englishText": "+1 to Level of all Trap Skills"
+    },
+    "ordinary:1.0:amulets:GlobalTrapSkillGemLevel2": {
+      "values": [
+        "+2"
+      ],
+      "valueStats": [
+        {
+          "id": "trap_skill_gem_level_+",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "GlobalTrapSkillGemLevel2",
+      "template": "release.ordinary:1.0:amulets:GlobalTrapSkillGemLevel2",
+      "stats": [
+        {
+          "id": "trap_skill_gem_level_+",
+          "min": 2,
+          "max": 2
+        }
+      ],
+      "englishText": "+2 to Level of all Trap Skills"
+    },
+    "ordinary:1.0:amulets:GlobalTrapSkillGemLevel3": {
+      "values": [
+        "+3"
+      ],
+      "valueStats": [
+        {
+          "id": "trap_skill_gem_level_+",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "GlobalTrapSkillGemLevel3",
+      "template": "release.ordinary:1.0:amulets:GlobalTrapSkillGemLevel3",
+      "stats": [
+        {
+          "id": "trap_skill_gem_level_+",
+          "min": 3,
+          "max": 3
+        }
+      ],
+      "englishText": "+3 to Level of all Trap Skills"
+    },
+    "ordinary:1.0:amulets:GlobalMeleeSkillGemLevel1": {
+      "values": [
+        "+1"
+      ],
+      "valueStats": [
+        {
+          "id": "melee_skill_gem_level_+",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "GlobalMeleeSkillGemLevel1",
+      "template": "release.ordinary:1.0:amulets:GlobalMeleeSkillGemLevel1",
+      "stats": [
+        {
+          "id": "melee_skill_gem_level_+",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "englishText": "+1 to Level of all Melee Skills"
+    },
+    "ordinary:1.0:amulets:GlobalProjectileSkillGemLevel1": {
+      "values": [
+        "+1"
+      ],
+      "valueStats": [
+        {
+          "id": "projectile_skill_gem_level_+",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "GlobalProjectileSkillGemLevel1",
+      "template": "release.ordinary:1.0:amulets:GlobalProjectileSkillGemLevel1",
+      "stats": [
+        {
+          "id": "projectile_skill_gem_level_+",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "englishText": "+1 to Level of all Projectile Skills"
+    },
+    "ordinary:1.0:amulets:CriticalStrikeChance6": {
+      "values": [
+        "(35—40)"
+      ],
+      "valueStats": [
+        {
+          "id": "critical_strike_chance_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "CriticalStrikeChance6",
+      "template": "release.ordinary:1.0:amulets:CriticalStrikeChance6",
+      "stats": [
+        {
+          "id": "critical_strike_chance_+%",
+          "min": 35,
+          "max": 40
+        }
+      ],
+      "englishText": "(35—40)% increased Critical Hit Chance"
+    },
+    "ordinary:1.0:amulets:SpellDamage1": {
+      "values": [
+        "(9—14)"
+      ],
+      "valueStats": [
+        {
+          "id": "spell_damage_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "SpellDamage1",
+      "template": "release.ordinary:1.0:amulets:SpellDamage1",
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "min": 9,
+          "max": 14
+        }
+      ],
+      "englishText": "(9—14)% increased Spell Damage"
+    },
+    "ordinary:1.0:amulets:SpellDamage2": {
+      "values": [
+        "(15—20)"
+      ],
+      "valueStats": [
+        {
+          "id": "spell_damage_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "SpellDamage2",
+      "template": "release.ordinary:1.0:amulets:SpellDamage2",
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "min": 15,
+          "max": 20
+        }
+      ],
+      "englishText": "(15—20)% increased Spell Damage"
+    },
+    "ordinary:1.0:amulets:SpellDamage3": {
+      "values": [
+        "(21—26)"
+      ],
+      "valueStats": [
+        {
+          "id": "spell_damage_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "SpellDamage3",
+      "template": "release.ordinary:1.0:amulets:SpellDamage3",
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "min": 21,
+          "max": 26
+        }
+      ],
+      "englishText": "(21—26)% increased Spell Damage"
+    },
+    "ordinary:1.0:amulets:SpellDamage4": {
+      "values": [
+        "(27—32)"
+      ],
+      "valueStats": [
+        {
+          "id": "spell_damage_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "SpellDamage4",
+      "template": "release.ordinary:1.0:amulets:SpellDamage4",
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "min": 27,
+          "max": 32
+        }
+      ],
+      "englishText": "(27—32)% increased Spell Damage"
+    },
+    "ordinary:1.0:amulets:SpellDamage5": {
+      "values": [
+        "(33—38)"
+      ],
+      "valueStats": [
+        {
+          "id": "spell_damage_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "SpellDamage5",
+      "template": "release.ordinary:1.0:amulets:SpellDamage5",
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "min": 33,
+          "max": 38
+        }
+      ],
+      "englishText": "(33—38)% increased Spell Damage"
+    },
+    "ordinary:1.0:amulets:CastSpeedJewellery1": {
+      "values": [
+        "(9—12)"
+      ],
+      "valueStats": [
+        {
+          "id": "base_cast_speed_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "CastSpeedJewellery1",
+      "template": "release.ordinary:1.0:amulets:CastSpeedJewellery1",
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 9,
+          "max": 12
+        }
+      ],
+      "englishText": "(9—12)% increased Cast Speed"
+    },
+    "ordinary:1.0:amulets:CastSpeedJewellery2": {
+      "values": [
+        "(13—14)"
+      ],
+      "valueStats": [
+        {
+          "id": "base_cast_speed_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "CastSpeedJewellery2",
+      "template": "release.ordinary:1.0:amulets:CastSpeedJewellery2",
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 13,
+          "max": 14
+        }
+      ],
+      "englishText": "(13—14)% increased Cast Speed"
+    },
+    "ordinary:1.0:amulets:CastSpeedJewellery3": {
+      "values": [
+        "(15—16)"
+      ],
+      "valueStats": [
+        {
+          "id": "base_cast_speed_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "CastSpeedJewellery3",
+      "template": "release.ordinary:1.0:amulets:CastSpeedJewellery3",
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 15,
+          "max": 16
+        }
+      ],
+      "englishText": "(15—16)% increased Cast Speed"
+    },
+    "ordinary:1.0:amulets:CastSpeedJewellery4": {
+      "values": [
+        "(17—18)"
+      ],
+      "valueStats": [
+        {
+          "id": "base_cast_speed_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "CastSpeedJewellery4",
+      "template": "release.ordinary:1.0:amulets:CastSpeedJewellery4",
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 17,
+          "max": 18
+        }
+      ],
+      "englishText": "(17—18)% increased Cast Speed"
+    },
+    "ordinary:1.0:amulets:CastSpeedJewellery5": {
+      "values": [
+        "(19—20)"
+      ],
+      "valueStats": [
+        {
+          "id": "base_cast_speed_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "CastSpeedJewellery5",
+      "template": "release.ordinary:1.0:amulets:CastSpeedJewellery5",
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 19,
+          "max": 20
+        }
+      ],
+      "englishText": "(19—20)% increased Cast Speed"
+    },
+    "ordinary:1.0:rings:IncreasedLife5": {
+      "values": [
+        "+(60—79)"
+      ],
+      "valueStats": [
+        {
+          "id": "base_maximum_life",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "IncreasedLife5",
+      "template": "release.ordinary:1.0:rings:IncreasedLife5",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 60,
+          "max": 79
+        }
+      ],
+      "englishText": "+(60—79) to maximum Life"
+    },
+    "ordinary:1.0:rings:IncreasedLife6": {
+      "values": [
+        "+(80—99)"
+      ],
+      "valueStats": [
+        {
+          "id": "base_maximum_life",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "IncreasedLife6",
+      "template": "release.ordinary:1.0:rings:IncreasedLife6",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 80,
+          "max": 99
+        }
+      ],
+      "englishText": "+(80—99) to maximum Life"
+    },
+    "ordinary:1.0:rings:IncreasedLife7": {
+      "values": [
+        "+(100—119)"
+      ],
+      "valueStats": [
+        {
+          "id": "base_maximum_life",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "IncreasedLife7",
+      "template": "release.ordinary:1.0:rings:IncreasedLife7",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 100,
+          "max": 119
+        }
+      ],
+      "englishText": "+(100—119) to maximum Life"
+    },
+    "ordinary:1.0:rings:IncreasedLife8": {
+      "values": [
+        "+(120—139)"
+      ],
+      "valueStats": [
+        {
+          "id": "base_maximum_life",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "IncreasedLife8",
+      "template": "release.ordinary:1.0:rings:IncreasedLife8",
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 120,
+          "max": 139
+        }
+      ],
+      "englishText": "+(120—139) to maximum Life"
+    },
+    "ordinary:1.0:rings:FireDamagePercent1": {
+      "values": [
+        "(8—12)"
+      ],
+      "valueStats": [
+        {
+          "id": "fire_damage_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "FireDamagePercent1",
+      "template": "release.ordinary:1.0:rings:FireDamagePercent1",
+      "stats": [
+        {
+          "id": "fire_damage_+%",
+          "min": 8,
+          "max": 12
+        }
+      ],
+      "englishText": "(8—12)% increased Fire Damage"
+    },
+    "ordinary:1.0:rings:FireDamagePercent2": {
+      "values": [
+        "(13—17)"
+      ],
+      "valueStats": [
+        {
+          "id": "fire_damage_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "FireDamagePercent2",
+      "template": "release.ordinary:1.0:rings:FireDamagePercent2",
+      "stats": [
+        {
+          "id": "fire_damage_+%",
+          "min": 13,
+          "max": 17
+        }
+      ],
+      "englishText": "(13—17)% increased Fire Damage"
+    },
+    "ordinary:1.0:rings:FireDamagePercent3": {
+      "values": [
+        "(18—22)"
+      ],
+      "valueStats": [
+        {
+          "id": "fire_damage_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "FireDamagePercent3",
+      "template": "release.ordinary:1.0:rings:FireDamagePercent3",
+      "stats": [
+        {
+          "id": "fire_damage_+%",
+          "min": 18,
+          "max": 22
+        }
+      ],
+      "englishText": "(18—22)% increased Fire Damage"
+    },
+    "ordinary:1.0:rings:FireDamagePercent4": {
+      "values": [
+        "(23—28)"
+      ],
+      "valueStats": [
+        {
+          "id": "fire_damage_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "FireDamagePercent4",
+      "template": "release.ordinary:1.0:rings:FireDamagePercent4",
+      "stats": [
+        {
+          "id": "fire_damage_+%",
+          "min": 23,
+          "max": 28
+        }
+      ],
+      "englishText": "(23—28)% increased Fire Damage"
+    },
+    "ordinary:1.0:rings:FireDamagePercent5": {
+      "values": [
+        "(29—34)"
+      ],
+      "valueStats": [
+        {
+          "id": "fire_damage_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "FireDamagePercent5",
+      "template": "release.ordinary:1.0:rings:FireDamagePercent5",
+      "stats": [
+        {
+          "id": "fire_damage_+%",
+          "min": 29,
+          "max": 34
+        }
+      ],
+      "englishText": "(29—34)% increased Fire Damage"
+    },
+    "ordinary:1.0:rings:ColdDamagePercent1": {
+      "values": [
+        "(8—12)"
+      ],
+      "valueStats": [
+        {
+          "id": "cold_damage_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "ColdDamagePercent1",
+      "template": "release.ordinary:1.0:rings:ColdDamagePercent1",
+      "stats": [
+        {
+          "id": "cold_damage_+%",
+          "min": 8,
+          "max": 12
+        }
+      ],
+      "englishText": "(8—12)% increased Cold Damage"
+    },
+    "ordinary:1.0:rings:ColdDamagePercent2": {
+      "values": [
+        "(13—17)"
+      ],
+      "valueStats": [
+        {
+          "id": "cold_damage_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "ColdDamagePercent2",
+      "template": "release.ordinary:1.0:rings:ColdDamagePercent2",
+      "stats": [
+        {
+          "id": "cold_damage_+%",
+          "min": 13,
+          "max": 17
+        }
+      ],
+      "englishText": "(13—17)% increased Cold Damage"
+    },
+    "ordinary:1.0:rings:ColdDamagePercent3": {
+      "values": [
+        "(18—22)"
+      ],
+      "valueStats": [
+        {
+          "id": "cold_damage_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "ColdDamagePercent3",
+      "template": "release.ordinary:1.0:rings:ColdDamagePercent3",
+      "stats": [
+        {
+          "id": "cold_damage_+%",
+          "min": 18,
+          "max": 22
+        }
+      ],
+      "englishText": "(18—22)% increased Cold Damage"
+    },
+    "ordinary:1.0:rings:ColdDamagePercent4": {
+      "values": [
+        "(23—28)"
+      ],
+      "valueStats": [
+        {
+          "id": "cold_damage_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "ColdDamagePercent4",
+      "template": "release.ordinary:1.0:rings:ColdDamagePercent4",
+      "stats": [
+        {
+          "id": "cold_damage_+%",
+          "min": 23,
+          "max": 28
+        }
+      ],
+      "englishText": "(23—28)% increased Cold Damage"
+    },
+    "ordinary:1.0:rings:ColdDamagePercent5": {
+      "values": [
+        "(29—34)"
+      ],
+      "valueStats": [
+        {
+          "id": "cold_damage_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "ColdDamagePercent5",
+      "template": "release.ordinary:1.0:rings:ColdDamagePercent5",
+      "stats": [
+        {
+          "id": "cold_damage_+%",
+          "min": 29,
+          "max": 34
+        }
+      ],
+      "englishText": "(29—34)% increased Cold Damage"
+    },
+    "ordinary:1.0:rings:LightningDamagePercent1": {
+      "values": [
+        "(8—12)"
+      ],
+      "valueStats": [
+        {
+          "id": "lightning_damage_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LightningDamagePercent1",
+      "template": "release.ordinary:1.0:rings:LightningDamagePercent1",
+      "stats": [
+        {
+          "id": "lightning_damage_+%",
+          "min": 8,
+          "max": 12
+        }
+      ],
+      "englishText": "(8—12)% increased Lightning Damage"
+    },
+    "ordinary:1.0:rings:LightningDamagePercent2": {
+      "values": [
+        "(13—17)"
+      ],
+      "valueStats": [
+        {
+          "id": "lightning_damage_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LightningDamagePercent2",
+      "template": "release.ordinary:1.0:rings:LightningDamagePercent2",
+      "stats": [
+        {
+          "id": "lightning_damage_+%",
+          "min": 13,
+          "max": 17
+        }
+      ],
+      "englishText": "(13—17)% increased Lightning Damage"
+    },
+    "ordinary:1.0:rings:LightningDamagePercent3": {
+      "values": [
+        "(18—22)"
+      ],
+      "valueStats": [
+        {
+          "id": "lightning_damage_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LightningDamagePercent3",
+      "template": "release.ordinary:1.0:rings:LightningDamagePercent3",
+      "stats": [
+        {
+          "id": "lightning_damage_+%",
+          "min": 18,
+          "max": 22
+        }
+      ],
+      "englishText": "(18—22)% increased Lightning Damage"
+    },
+    "ordinary:1.0:rings:LightningDamagePercent4": {
+      "values": [
+        "(23—28)"
+      ],
+      "valueStats": [
+        {
+          "id": "lightning_damage_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LightningDamagePercent4",
+      "template": "release.ordinary:1.0:rings:LightningDamagePercent4",
+      "stats": [
+        {
+          "id": "lightning_damage_+%",
+          "min": 23,
+          "max": 28
+        }
+      ],
+      "englishText": "(23—28)% increased Lightning Damage"
+    },
+    "ordinary:1.0:rings:LightningDamagePercent5": {
+      "values": [
+        "(29—34)"
+      ],
+      "valueStats": [
+        {
+          "id": "lightning_damage_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "LightningDamagePercent5",
+      "template": "release.ordinary:1.0:rings:LightningDamagePercent5",
+      "stats": [
+        {
+          "id": "lightning_damage_+%",
+          "min": 29,
+          "max": 34
+        }
+      ],
+      "englishText": "(29—34)% increased Lightning Damage"
+    },
+    "ordinary:1.0:rings:ChaosDamagePercent1": {
+      "values": [
+        "(8—12)"
+      ],
+      "valueStats": [
+        {
+          "id": "chaos_damage_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "ChaosDamagePercent1",
+      "template": "release.ordinary:1.0:rings:ChaosDamagePercent1",
+      "stats": [
+        {
+          "id": "chaos_damage_+%",
+          "min": 8,
+          "max": 12
+        }
+      ],
+      "englishText": "(8—12)% increased Chaos Damage"
+    },
+    "ordinary:1.0:rings:ChaosDamagePercent2": {
+      "values": [
+        "(13—17)"
+      ],
+      "valueStats": [
+        {
+          "id": "chaos_damage_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "ChaosDamagePercent2",
+      "template": "release.ordinary:1.0:rings:ChaosDamagePercent2",
+      "stats": [
+        {
+          "id": "chaos_damage_+%",
+          "min": 13,
+          "max": 17
+        }
+      ],
+      "englishText": "(13—17)% increased Chaos Damage"
+    },
+    "ordinary:1.0:rings:ChaosDamagePercent3": {
+      "values": [
+        "(18—22)"
+      ],
+      "valueStats": [
+        {
+          "id": "chaos_damage_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "ChaosDamagePercent3",
+      "template": "release.ordinary:1.0:rings:ChaosDamagePercent3",
+      "stats": [
+        {
+          "id": "chaos_damage_+%",
+          "min": 18,
+          "max": 22
+        }
+      ],
+      "englishText": "(18—22)% increased Chaos Damage"
+    },
+    "ordinary:1.0:rings:ChaosDamagePercent4": {
+      "values": [
+        "(23—28)"
+      ],
+      "valueStats": [
+        {
+          "id": "chaos_damage_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "ChaosDamagePercent4",
+      "template": "release.ordinary:1.0:rings:ChaosDamagePercent4",
+      "stats": [
+        {
+          "id": "chaos_damage_+%",
+          "min": 23,
+          "max": 28
+        }
+      ],
+      "englishText": "(23—28)% increased Chaos Damage"
+    },
+    "ordinary:1.0:rings:ChaosDamagePercent5": {
+      "values": [
+        "(29—34)"
+      ],
+      "valueStats": [
+        {
+          "id": "chaos_damage_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "ChaosDamagePercent5",
+      "template": "release.ordinary:1.0:rings:ChaosDamagePercent5",
+      "stats": [
+        {
+          "id": "chaos_damage_+%",
+          "min": 29,
+          "max": 34
+        }
+      ],
+      "englishText": "(29—34)% increased Chaos Damage"
+    },
+    "ordinary:1.0:rings:CastSpeedJewellery1": {
+      "values": [
+        "(9—12)"
+      ],
+      "valueStats": [
+        {
+          "id": "base_cast_speed_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "CastSpeedJewellery1",
+      "template": "release.ordinary:1.0:rings:CastSpeedJewellery1",
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 9,
+          "max": 12
+        }
+      ],
+      "englishText": "(9—12)% increased Cast Speed"
+    },
+    "ordinary:1.0:rings:CastSpeedJewellery2": {
+      "values": [
+        "(13—14)"
+      ],
+      "valueStats": [
+        {
+          "id": "base_cast_speed_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "CastSpeedJewellery2",
+      "template": "release.ordinary:1.0:rings:CastSpeedJewellery2",
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 13,
+          "max": 14
+        }
+      ],
+      "englishText": "(13—14)% increased Cast Speed"
+    },
+    "ordinary:1.0:rings:CastSpeedJewellery3": {
+      "values": [
+        "(15—16)"
+      ],
+      "valueStats": [
+        {
+          "id": "base_cast_speed_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "CastSpeedJewellery3",
+      "template": "release.ordinary:1.0:rings:CastSpeedJewellery3",
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 15,
+          "max": 16
+        }
+      ],
+      "englishText": "(15—16)% increased Cast Speed"
+    },
+    "ordinary:1.0:rings:CastSpeedJewellery4": {
+      "values": [
+        "(17—18)"
+      ],
+      "valueStats": [
+        {
+          "id": "base_cast_speed_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "CastSpeedJewellery4",
+      "template": "release.ordinary:1.0:rings:CastSpeedJewellery4",
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 17,
+          "max": 18
+        }
+      ],
+      "englishText": "(17—18)% increased Cast Speed"
+    },
+    "ordinary:1.0:rings:CastSpeedJewellery5": {
+      "values": [
+        "(19—20)"
+      ],
+      "valueStats": [
+        {
+          "id": "base_cast_speed_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "CastSpeedJewellery5",
+      "template": "release.ordinary:1.0:rings:CastSpeedJewellery5",
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 19,
+          "max": 20
+        }
+      ],
+      "englishText": "(19—20)% increased Cast Speed"
+    },
+    "ordinary:1.0:quivers:AddedFireDamage1": {
+      "values": [
+        "(1—2)",
+        "3"
+      ],
+      "valueStats": [
+        {
+          "id": "attack_minimum_added_fire_damage",
+          "divisor": 1
+        },
+        {
+          "id": "attack_maximum_added_fire_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AddedFireDamage1",
+      "template": "release.ordinary:1.0:quivers:AddedFireDamage1",
+      "stats": [
+        {
+          "id": "attack_maximum_added_fire_damage",
+          "min": 3,
+          "max": 3
+        },
+        {
+          "id": "attack_minimum_added_fire_damage",
+          "min": 1,
+          "max": 2
+        }
+      ],
+      "englishText": "Adds (1—2) to 3 Fire damage to Attacks"
+    },
+    "ordinary:1.0:quivers:AddedFireDamage2": {
+      "values": [
+        "(3—5)",
+        "(6—9)"
+      ],
+      "valueStats": [
+        {
+          "id": "attack_minimum_added_fire_damage",
+          "divisor": 1
+        },
+        {
+          "id": "attack_maximum_added_fire_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AddedFireDamage2",
+      "template": "release.ordinary:1.0:quivers:AddedFireDamage2",
+      "stats": [
+        {
+          "id": "attack_maximum_added_fire_damage",
+          "min": 6,
+          "max": 9
+        },
+        {
+          "id": "attack_minimum_added_fire_damage",
+          "min": 3,
+          "max": 5
+        }
+      ],
+      "englishText": "Adds (3—5) to (6—9) Fire damage to Attacks"
+    },
+    "ordinary:1.0:quivers:AddedFireDamage3": {
+      "values": [
+        "(6—8)",
+        "(10—13)"
+      ],
+      "valueStats": [
+        {
+          "id": "attack_minimum_added_fire_damage",
+          "divisor": 1
+        },
+        {
+          "id": "attack_maximum_added_fire_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AddedFireDamage3",
+      "template": "release.ordinary:1.0:quivers:AddedFireDamage3",
+      "stats": [
+        {
+          "id": "attack_maximum_added_fire_damage",
+          "min": 10,
+          "max": 13
+        },
+        {
+          "id": "attack_minimum_added_fire_damage",
+          "min": 6,
+          "max": 8
+        }
+      ],
+      "englishText": "Adds (6—8) to (10—13) Fire damage to Attacks"
+    },
+    "ordinary:1.0:quivers:AddedFireDamage4": {
+      "values": [
+        "(9—11)",
+        "(14—17)"
+      ],
+      "valueStats": [
+        {
+          "id": "attack_minimum_added_fire_damage",
+          "divisor": 1
+        },
+        {
+          "id": "attack_maximum_added_fire_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AddedFireDamage4",
+      "template": "release.ordinary:1.0:quivers:AddedFireDamage4",
+      "stats": [
+        {
+          "id": "attack_maximum_added_fire_damage",
+          "min": 14,
+          "max": 17
+        },
+        {
+          "id": "attack_minimum_added_fire_damage",
+          "min": 9,
+          "max": 11
+        }
+      ],
+      "englishText": "Adds (9—11) to (14—17) Fire damage to Attacks"
+    },
+    "ordinary:1.0:quivers:AddedFireDamage5": {
+      "values": [
+        "(12—13)",
+        "(18—20)"
+      ],
+      "valueStats": [
+        {
+          "id": "attack_minimum_added_fire_damage",
+          "divisor": 1
+        },
+        {
+          "id": "attack_maximum_added_fire_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AddedFireDamage5",
+      "template": "release.ordinary:1.0:quivers:AddedFireDamage5",
+      "stats": [
+        {
+          "id": "attack_maximum_added_fire_damage",
+          "min": 18,
+          "max": 20
+        },
+        {
+          "id": "attack_minimum_added_fire_damage",
+          "min": 12,
+          "max": 13
+        }
+      ],
+      "englishText": "Adds (12—13) to (18—20) Fire damage to Attacks"
+    },
+    "ordinary:1.0:quivers:AddedFireDamage6": {
+      "values": [
+        "(11—16)",
+        "(21—26)"
+      ],
+      "valueStats": [
+        {
+          "id": "attack_minimum_added_fire_damage",
+          "divisor": 1
+        },
+        {
+          "id": "attack_maximum_added_fire_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AddedFireDamage6",
+      "template": "release.ordinary:1.0:quivers:AddedFireDamage6",
+      "stats": [
+        {
+          "id": "attack_maximum_added_fire_damage",
+          "min": 21,
+          "max": 26
+        },
+        {
+          "id": "attack_minimum_added_fire_damage",
+          "min": 11,
+          "max": 16
+        }
+      ],
+      "englishText": "Adds (11—16) to (21—26) Fire damage to Attacks"
+    },
+    "ordinary:1.0:quivers:AddedFireDamage7": {
+      "values": [
+        "(13—19)",
+        "(27—32)"
+      ],
+      "valueStats": [
+        {
+          "id": "attack_minimum_added_fire_damage",
+          "divisor": 1
+        },
+        {
+          "id": "attack_maximum_added_fire_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AddedFireDamage7",
+      "template": "release.ordinary:1.0:quivers:AddedFireDamage7",
+      "stats": [
+        {
+          "id": "attack_maximum_added_fire_damage",
+          "min": 27,
+          "max": 32
+        },
+        {
+          "id": "attack_minimum_added_fire_damage",
+          "min": 13,
+          "max": 19
+        }
+      ],
+      "englishText": "Adds (13—19) to (27—32) Fire damage to Attacks"
+    },
+    "ordinary:1.0:quivers:AddedFireDamage8": {
+      "values": [
+        "(20—24)",
+        "(33—36)"
+      ],
+      "valueStats": [
+        {
+          "id": "attack_minimum_added_fire_damage",
+          "divisor": 1
+        },
+        {
+          "id": "attack_maximum_added_fire_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AddedFireDamage8",
+      "template": "release.ordinary:1.0:quivers:AddedFireDamage8",
+      "stats": [
+        {
+          "id": "attack_maximum_added_fire_damage",
+          "min": 33,
+          "max": 36
+        },
+        {
+          "id": "attack_minimum_added_fire_damage",
+          "min": 20,
+          "max": 24
+        }
+      ],
+      "englishText": "Adds (20—24) to (33—36) Fire damage to Attacks"
+    },
+    "ordinary:1.0:quivers:AddedColdDamage1": {
+      "values": [
+        "1",
+        "(2—3)"
+      ],
+      "valueStats": [
+        {
+          "id": "attack_minimum_added_cold_damage",
+          "divisor": 1
+        },
+        {
+          "id": "attack_maximum_added_cold_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AddedColdDamage1",
+      "template": "release.ordinary:1.0:quivers:AddedColdDamage1",
+      "stats": [
+        {
+          "id": "attack_maximum_added_cold_damage",
+          "min": 2,
+          "max": 3
+        },
+        {
+          "id": "attack_minimum_added_cold_damage",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "englishText": "Adds 1 to (2—3) Cold damage to Attacks"
+    },
+    "ordinary:1.0:quivers:AddedColdDamage2": {
+      "values": [
+        "(3—4)",
+        "(5—8)"
+      ],
+      "valueStats": [
+        {
+          "id": "attack_minimum_added_cold_damage",
+          "divisor": 1
+        },
+        {
+          "id": "attack_maximum_added_cold_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AddedColdDamage2",
+      "template": "release.ordinary:1.0:quivers:AddedColdDamage2",
+      "stats": [
+        {
+          "id": "attack_maximum_added_cold_damage",
+          "min": 5,
+          "max": 8
+        },
+        {
+          "id": "attack_minimum_added_cold_damage",
+          "min": 3,
+          "max": 4
+        }
+      ],
+      "englishText": "Adds (3—4) to (5—8) Cold damage to Attacks"
+    },
+    "ordinary:1.0:quivers:AddedColdDamage3": {
+      "values": [
+        "(5—6)",
+        "(9—11)"
+      ],
+      "valueStats": [
+        {
+          "id": "attack_minimum_added_cold_damage",
+          "divisor": 1
+        },
+        {
+          "id": "attack_maximum_added_cold_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AddedColdDamage3",
+      "template": "release.ordinary:1.0:quivers:AddedColdDamage3",
+      "stats": [
+        {
+          "id": "attack_maximum_added_cold_damage",
+          "min": 9,
+          "max": 11
+        },
+        {
+          "id": "attack_minimum_added_cold_damage",
+          "min": 5,
+          "max": 6
+        }
+      ],
+      "englishText": "Adds (5—6) to (9—11) Cold damage to Attacks"
+    },
+    "ordinary:1.0:quivers:AddedColdDamage4": {
+      "values": [
+        "(7—8)",
+        "(12—14)"
+      ],
+      "valueStats": [
+        {
+          "id": "attack_minimum_added_cold_damage",
+          "divisor": 1
+        },
+        {
+          "id": "attack_maximum_added_cold_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AddedColdDamage4",
+      "template": "release.ordinary:1.0:quivers:AddedColdDamage4",
+      "stats": [
+        {
+          "id": "attack_maximum_added_cold_damage",
+          "min": 12,
+          "max": 14
+        },
+        {
+          "id": "attack_minimum_added_cold_damage",
+          "min": 7,
+          "max": 8
+        }
+      ],
+      "englishText": "Adds (7—8) to (12—14) Cold damage to Attacks"
+    },
+    "ordinary:1.0:quivers:AddedColdDamage5": {
+      "values": [
+        "(9—10)",
+        "(15—17)"
+      ],
+      "valueStats": [
+        {
+          "id": "attack_minimum_added_cold_damage",
+          "divisor": 1
+        },
+        {
+          "id": "attack_maximum_added_cold_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AddedColdDamage5",
+      "template": "release.ordinary:1.0:quivers:AddedColdDamage5",
+      "stats": [
+        {
+          "id": "attack_maximum_added_cold_damage",
+          "min": 15,
+          "max": 17
+        },
+        {
+          "id": "attack_minimum_added_cold_damage",
+          "min": 9,
+          "max": 10
+        }
+      ],
+      "englishText": "Adds (9—10) to (15—17) Cold damage to Attacks"
+    },
+    "ordinary:1.0:quivers:AddedColdDamage6": {
+      "values": [
+        "(11—13)",
+        "(18—21)"
+      ],
+      "valueStats": [
+        {
+          "id": "attack_minimum_added_cold_damage",
+          "divisor": 1
+        },
+        {
+          "id": "attack_maximum_added_cold_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AddedColdDamage6",
+      "template": "release.ordinary:1.0:quivers:AddedColdDamage6",
+      "stats": [
+        {
+          "id": "attack_maximum_added_cold_damage",
+          "min": 18,
+          "max": 21
+        },
+        {
+          "id": "attack_minimum_added_cold_damage",
+          "min": 11,
+          "max": 13
+        }
+      ],
+      "englishText": "Adds (11—13) to (18—21) Cold damage to Attacks"
+    },
+    "ordinary:1.0:quivers:AddedColdDamage7": {
+      "values": [
+        "(14—15)",
+        "(22—24)"
+      ],
+      "valueStats": [
+        {
+          "id": "attack_minimum_added_cold_damage",
+          "divisor": 1
+        },
+        {
+          "id": "attack_maximum_added_cold_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AddedColdDamage7",
+      "template": "release.ordinary:1.0:quivers:AddedColdDamage7",
+      "stats": [
+        {
+          "id": "attack_maximum_added_cold_damage",
+          "min": 22,
+          "max": 24
+        },
+        {
+          "id": "attack_minimum_added_cold_damage",
+          "min": 14,
+          "max": 15
+        }
+      ],
+      "englishText": "Adds (14—15) to (22—24) Cold damage to Attacks"
+    },
+    "ordinary:1.0:quivers:AddedColdDamage8": {
+      "values": [
+        "(16—20)",
+        "(25—31)"
+      ],
+      "valueStats": [
+        {
+          "id": "attack_minimum_added_cold_damage",
+          "divisor": 1
+        },
+        {
+          "id": "attack_maximum_added_cold_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AddedColdDamage8",
+      "template": "release.ordinary:1.0:quivers:AddedColdDamage8",
+      "stats": [
+        {
+          "id": "attack_maximum_added_cold_damage",
+          "min": 25,
+          "max": 31
+        },
+        {
+          "id": "attack_minimum_added_cold_damage",
+          "min": 16,
+          "max": 20
+        }
+      ],
+      "englishText": "Adds (16—20) to (25—31) Cold damage to Attacks"
+    },
+    "ordinary:1.0:quivers:AddedLightningDamage1": {
+      "values": [
+        "1",
+        "(4—6)"
+      ],
+      "valueStats": [
+        {
+          "id": "attack_minimum_added_lightning_damage",
+          "divisor": 1
+        },
+        {
+          "id": "attack_maximum_added_lightning_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AddedLightningDamage1",
+      "template": "release.ordinary:1.0:quivers:AddedLightningDamage1",
+      "stats": [
+        {
+          "id": "attack_maximum_added_lightning_damage",
+          "min": 4,
+          "max": 6
+        },
+        {
+          "id": "attack_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "englishText": "Adds 1 to (4—6) Lightning damage to Attacks"
+    },
+    "ordinary:1.0:quivers:AddedLightningDamage2": {
+      "values": [
+        "1",
+        "(10—15)"
+      ],
+      "valueStats": [
+        {
+          "id": "attack_minimum_added_lightning_damage",
+          "divisor": 1
+        },
+        {
+          "id": "attack_maximum_added_lightning_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AddedLightningDamage2",
+      "template": "release.ordinary:1.0:quivers:AddedLightningDamage2",
+      "stats": [
+        {
+          "id": "attack_maximum_added_lightning_damage",
+          "min": 10,
+          "max": 15
+        },
+        {
+          "id": "attack_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "englishText": "Adds 1 to (10—15) Lightning damage to Attacks"
+    },
+    "ordinary:1.0:quivers:AddedLightningDamage3": {
+      "values": [
+        "1",
+        "(16—22)"
+      ],
+      "valueStats": [
+        {
+          "id": "attack_minimum_added_lightning_damage",
+          "divisor": 1
+        },
+        {
+          "id": "attack_maximum_added_lightning_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AddedLightningDamage3",
+      "template": "release.ordinary:1.0:quivers:AddedLightningDamage3",
+      "stats": [
+        {
+          "id": "attack_maximum_added_lightning_damage",
+          "min": 16,
+          "max": 22
+        },
+        {
+          "id": "attack_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "englishText": "Adds 1 to (16—22) Lightning damage to Attacks"
+    },
+    "ordinary:1.0:quivers:AddedLightningDamage4": {
+      "values": [
+        "1",
+        "(23—27)"
+      ],
+      "valueStats": [
+        {
+          "id": "attack_minimum_added_lightning_damage",
+          "divisor": 1
+        },
+        {
+          "id": "attack_maximum_added_lightning_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AddedLightningDamage4",
+      "template": "release.ordinary:1.0:quivers:AddedLightningDamage4",
+      "stats": [
+        {
+          "id": "attack_maximum_added_lightning_damage",
+          "min": 23,
+          "max": 27
+        },
+        {
+          "id": "attack_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "englishText": "Adds 1 to (23—27) Lightning damage to Attacks"
+    },
+    "ordinary:1.0:quivers:AddedLightningDamage5": {
+      "values": [
+        "1",
+        "(28—32)"
+      ],
+      "valueStats": [
+        {
+          "id": "attack_minimum_added_lightning_damage",
+          "divisor": 1
+        },
+        {
+          "id": "attack_maximum_added_lightning_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AddedLightningDamage5",
+      "template": "release.ordinary:1.0:quivers:AddedLightningDamage5",
+      "stats": [
+        {
+          "id": "attack_maximum_added_lightning_damage",
+          "min": 28,
+          "max": 32
+        },
+        {
+          "id": "attack_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "englishText": "Adds 1 to (28—32) Lightning damage to Attacks"
+    },
+    "ordinary:1.0:quivers:AddedLightningDamage6": {
+      "values": [
+        "(1—2)",
+        "(33—40)"
+      ],
+      "valueStats": [
+        {
+          "id": "attack_minimum_added_lightning_damage",
+          "divisor": 1
+        },
+        {
+          "id": "attack_maximum_added_lightning_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AddedLightningDamage6",
+      "template": "release.ordinary:1.0:quivers:AddedLightningDamage6",
+      "stats": [
+        {
+          "id": "attack_maximum_added_lightning_damage",
+          "min": 33,
+          "max": 40
+        },
+        {
+          "id": "attack_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 2
+        }
+      ],
+      "englishText": "Adds (1—2) to (33—40) Lightning damage to Attacks"
+    },
+    "ordinary:1.0:quivers:AddedLightningDamage7": {
+      "values": [
+        "(1—2)",
+        "(41—47)"
+      ],
+      "valueStats": [
+        {
+          "id": "attack_minimum_added_lightning_damage",
+          "divisor": 1
+        },
+        {
+          "id": "attack_maximum_added_lightning_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AddedLightningDamage7",
+      "template": "release.ordinary:1.0:quivers:AddedLightningDamage7",
+      "stats": [
+        {
+          "id": "attack_maximum_added_lightning_damage",
+          "min": 41,
+          "max": 47
+        },
+        {
+          "id": "attack_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 2
+        }
+      ],
+      "englishText": "Adds (1—2) to (41—47) Lightning damage to Attacks"
+    },
+    "ordinary:1.0:quivers:AddedLightningDamage8": {
+      "values": [
+        "(1—3)",
+        "(48—59)"
+      ],
+      "valueStats": [
+        {
+          "id": "attack_minimum_added_lightning_damage",
+          "divisor": 1
+        },
+        {
+          "id": "attack_maximum_added_lightning_damage",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AddedLightningDamage8",
+      "template": "release.ordinary:1.0:quivers:AddedLightningDamage8",
+      "stats": [
+        {
+          "id": "attack_maximum_added_lightning_damage",
+          "min": 48,
+          "max": 59
+        },
+        {
+          "id": "attack_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 3
+        }
+      ],
+      "englishText": "Adds (1—3) to (48—59) Lightning damage to Attacks"
+    },
+    "ordinary:1.0:quivers:AttackCriticalStrikeChance6": {
+      "values": [
+        "(35—38)"
+      ],
+      "valueStats": [
+        {
+          "id": "attack_critical_strike_chance_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AttackCriticalStrikeChance6",
+      "template": "release.ordinary:1.0:quivers:AttackCriticalStrikeChance6",
+      "stats": [
+        {
+          "id": "attack_critical_strike_chance_+%",
+          "min": 35,
+          "max": 38
+        }
+      ],
+      "englishText": "(35—38)% increased Critical Hit Chance for Attacks"
+    },
+    "ordinary:1.0:quivers:ProjectileSpeed1": {
+      "values": [
+        "(10—17)"
+      ],
+      "valueStats": [
+        {
+          "id": "base_projectile_speed_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "ProjectileSpeed1",
+      "template": "release.ordinary:1.0:quivers:ProjectileSpeed1",
+      "stats": [
+        {
+          "id": "base_projectile_speed_+%",
+          "min": 10,
+          "max": 17
+        }
+      ],
+      "englishText": "(10—17)% increased Projectile Speed"
+    },
+    "ordinary:1.0:quivers:ProjectileSpeed2": {
+      "values": [
+        "(18—25)"
+      ],
+      "valueStats": [
+        {
+          "id": "base_projectile_speed_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "ProjectileSpeed2",
+      "template": "release.ordinary:1.0:quivers:ProjectileSpeed2",
+      "stats": [
+        {
+          "id": "base_projectile_speed_+%",
+          "min": 18,
+          "max": 25
+        }
+      ],
+      "englishText": "(18—25)% increased Projectile Speed"
+    },
+    "ordinary:1.0:quivers:ProjectileSpeed3": {
+      "values": [
+        "(26—30)"
+      ],
+      "valueStats": [
+        {
+          "id": "base_projectile_speed_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "ProjectileSpeed3",
+      "template": "release.ordinary:1.0:quivers:ProjectileSpeed3",
+      "stats": [
+        {
+          "id": "base_projectile_speed_+%",
+          "min": 26,
+          "max": 30
+        }
+      ],
+      "englishText": "(26—30)% increased Projectile Speed"
+    },
+    "ordinary:1.0:quivers:ProjectileSpeed4": {
+      "values": [
+        "(31—35)"
+      ],
+      "valueStats": [
+        {
+          "id": "base_projectile_speed_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "ProjectileSpeed4",
+      "template": "release.ordinary:1.0:quivers:ProjectileSpeed4",
+      "stats": [
+        {
+          "id": "base_projectile_speed_+%",
+          "min": 31,
+          "max": 35
+        }
+      ],
+      "englishText": "(31—35)% increased Projectile Speed"
+    },
+    "ordinary:1.0:quivers:DamageWithBows1": {
+      "values": [
+        "(11—20)"
+      ],
+      "valueStats": [
+        {
+          "id": "damage_+%_with_bow_skills",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "DamageWithBows1",
+      "template": "release.ordinary:1.0:quivers:DamageWithBows1",
+      "stats": [
+        {
+          "id": "damage_+%_with_bow_skills",
+          "min": 11,
+          "max": 20
+        }
+      ],
+      "englishText": "(11—20)% increased Damage with Bow Skills"
+    },
+    "ordinary:1.0:quivers:DamageWithBows2": {
+      "values": [
+        "(21—25)"
+      ],
+      "valueStats": [
+        {
+          "id": "damage_+%_with_bow_skills",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "DamageWithBows2",
+      "template": "release.ordinary:1.0:quivers:DamageWithBows2",
+      "stats": [
+        {
+          "id": "damage_+%_with_bow_skills",
+          "min": 21,
+          "max": 25
+        }
+      ],
+      "englishText": "(21—25)% increased Damage with Bow Skills"
+    },
+    "ordinary:1.0:quivers:DamageWithBows3": {
+      "values": [
+        "(26—30)"
+      ],
+      "valueStats": [
+        {
+          "id": "damage_+%_with_bow_skills",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "DamageWithBows3",
+      "template": "release.ordinary:1.0:quivers:DamageWithBows3",
+      "stats": [
+        {
+          "id": "damage_+%_with_bow_skills",
+          "min": 26,
+          "max": 30
+        }
+      ],
+      "englishText": "(26—30)% increased Damage with Bow Skills"
+    },
+    "ordinary:1.0:quivers:DamageWithBows4": {
+      "values": [
+        "(31—35)"
+      ],
+      "valueStats": [
+        {
+          "id": "damage_+%_with_bow_skills",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "DamageWithBows4",
+      "template": "release.ordinary:1.0:quivers:DamageWithBows4",
+      "stats": [
+        {
+          "id": "damage_+%_with_bow_skills",
+          "min": 31,
+          "max": 35
+        }
+      ],
+      "englishText": "(31—35)% increased Damage with Bow Skills"
+    },
+    "ordinary:1.0:quivers:DamageWithBows5": {
+      "values": [
+        "(36—40)"
+      ],
+      "valueStats": [
+        {
+          "id": "damage_+%_with_bow_skills",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "DamageWithBows5",
+      "template": "release.ordinary:1.0:quivers:DamageWithBows5",
+      "stats": [
+        {
+          "id": "damage_+%_with_bow_skills",
+          "min": 36,
+          "max": 40
+        }
+      ],
+      "englishText": "(36—40)% increased Damage with Bow Skills"
+    },
+    "ordinary:1.0:quivers:DamageWithBows6": {
+      "values": [
+        "(41—45)"
+      ],
+      "valueStats": [
+        {
+          "id": "damage_+%_with_bow_skills",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "DamageWithBows6",
+      "template": "release.ordinary:1.0:quivers:DamageWithBows6",
+      "stats": [
+        {
+          "id": "damage_+%_with_bow_skills",
+          "min": 41,
+          "max": 45
+        }
+      ],
+      "englishText": "(41—45)% increased Damage with Bow Skills"
+    },
     "blackfire-crossbow:implicit:ignite-magnitude": {
       "stats": [
         {
@@ -88613,6 +91121,438 @@
         "name": "of Prestidigitation",
         "template": "{v0}% increased Cast Speed"
       },
+      "release.ordinary:1.0:belts:IncreasedLife5": {
+        "name": "Stout",
+        "template": "{v0} to maximum Life"
+      },
+      "release.ordinary:1.0:belts:IncreasedLife6": {
+        "name": "Robust",
+        "template": "{v0} to maximum Life"
+      },
+      "release.ordinary:1.0:belts:IncreasedLife7": {
+        "name": "Rotund",
+        "template": "{v0} to maximum Life"
+      },
+      "release.ordinary:1.0:belts:IncreasedLife8": {
+        "name": "Virile",
+        "template": "{v0} to maximum Life"
+      },
+      "release.ordinary:1.0:belts:IncreasedLife9": {
+        "name": "Athlete's",
+        "template": "{v0} to maximum Life"
+      },
+      "release.ordinary:1.0:belts:IncreasedLife10": {
+        "name": "Fecund",
+        "template": "{v0} to maximum Life"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate1": {
+        "name": "Restoring",
+        "template": "{v0}% increased Flask Life Recovery rate"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate2": {
+        "name": "Recovering",
+        "template": "{v0}% increased Flask Life Recovery rate"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate3_": {
+        "name": "Renewing",
+        "template": "{v0}% increased Flask Life Recovery rate"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate4": {
+        "name": "Refreshing",
+        "template": "{v0}% increased Flask Life Recovery rate"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate5": {
+        "name": "Rejuvenating",
+        "template": "{v0}% increased Flask Life Recovery rate"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate1_": {
+        "name": "Affecting",
+        "template": "{v0}% increased Flask Mana Recovery rate"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate2": {
+        "name": "Stirring",
+        "template": "{v0}% increased Flask Mana Recovery rate"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate3_": {
+        "name": "Heartening",
+        "template": "{v0}% increased Flask Mana Recovery rate"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate4__": {
+        "name": "Exciting",
+        "template": "{v0}% increased Flask Mana Recovery rate"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate5": {
+        "name": "Galvanising",
+        "template": "{v0}% increased Flask Mana Recovery rate"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate6": {
+        "name": "Inspiring",
+        "template": "{v0}% increased Flask Mana Recovery rate"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskChargeGeneration1": {
+        "name": "Lush",
+        "template": "Flasks gain {v0} charges per Second"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskChargeGeneration2": {
+        "name": "Flourishing",
+        "template": "Flasks gain {v0} charges per Second"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskChargeGeneration3": {
+        "name": "Fecund",
+        "template": "Flasks gain {v0} charges per Second"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskChargeGeneration4": {
+        "name": "Verdant",
+        "template": "Flasks gain {v0} charges per Second"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskChargeGeneration5": {
+        "name": "Sylvan",
+        "template": "Flasks gain {v0} charges per Second"
+      },
+      "release.ordinary:1.0:amulets:IncreasedLife5": {
+        "name": "Stout",
+        "template": "{v0} to maximum Life"
+      },
+      "release.ordinary:1.0:amulets:IncreasedLife6": {
+        "name": "Robust",
+        "template": "{v0} to maximum Life"
+      },
+      "release.ordinary:1.0:amulets:IncreasedLife7": {
+        "name": "Rotund",
+        "template": "{v0} to maximum Life"
+      },
+      "release.ordinary:1.0:amulets:IncreasedLife8": {
+        "name": "Virile",
+        "template": "{v0} to maximum Life"
+      },
+      "release.ordinary:1.0:amulets:IncreasedLife9": {
+        "name": "Athlete's",
+        "template": "{v0} to maximum Life"
+      },
+      "release.ordinary:1.0:amulets:GlobalMinionSpellSkillGemLevel1": {
+        "name": "of the Taskmaster",
+        "template": "{v0} to Level of all Minion Skills"
+      },
+      "release.ordinary:1.0:amulets:GlobalTrapSkillGemLevel1": {
+        "name": "of Explosives",
+        "template": "{v0} to Level of all Trap Skills"
+      },
+      "release.ordinary:1.0:amulets:GlobalTrapSkillGemLevel2": {
+        "name": "of Shrapnel",
+        "template": "{v0} to Level of all Trap Skills"
+      },
+      "release.ordinary:1.0:amulets:GlobalTrapSkillGemLevel3": {
+        "name": "of Sabotage",
+        "template": "{v0} to Level of all Trap Skills"
+      },
+      "release.ordinary:1.0:amulets:GlobalMeleeSkillGemLevel1": {
+        "name": "of Combat",
+        "template": "{v0} to Level of all Melee Skills"
+      },
+      "release.ordinary:1.0:amulets:GlobalProjectileSkillGemLevel1": {
+        "name": "of the Archer",
+        "template": "{v0} to Level of all Projectile Skills"
+      },
+      "release.ordinary:1.0:amulets:CriticalStrikeChance6": {
+        "name": "of Unmaking",
+        "template": "{v0}% increased Critical Hit Chance"
+      },
+      "release.ordinary:1.0:amulets:SpellDamage1": {
+        "name": "Apprentice's",
+        "template": "{v0}% increased Spell Damage"
+      },
+      "release.ordinary:1.0:amulets:SpellDamage2": {
+        "name": "Adept's",
+        "template": "{v0}% increased Spell Damage"
+      },
+      "release.ordinary:1.0:amulets:SpellDamage3": {
+        "name": "Scholar's",
+        "template": "{v0}% increased Spell Damage"
+      },
+      "release.ordinary:1.0:amulets:SpellDamage4": {
+        "name": "Professor's",
+        "template": "{v0}% increased Spell Damage"
+      },
+      "release.ordinary:1.0:amulets:SpellDamage5": {
+        "name": "Occultist's",
+        "template": "{v0}% increased Spell Damage"
+      },
+      "release.ordinary:1.0:amulets:CastSpeedJewellery1": {
+        "name": "of Talent",
+        "template": "{v0}% increased Cast Speed"
+      },
+      "release.ordinary:1.0:amulets:CastSpeedJewellery2": {
+        "name": "of Nimbleness",
+        "template": "{v0}% increased Cast Speed"
+      },
+      "release.ordinary:1.0:amulets:CastSpeedJewellery3": {
+        "name": "of Expertise",
+        "template": "{v0}% increased Cast Speed"
+      },
+      "release.ordinary:1.0:amulets:CastSpeedJewellery4": {
+        "name": "of Sortilege",
+        "template": "{v0}% increased Cast Speed"
+      },
+      "release.ordinary:1.0:amulets:CastSpeedJewellery5": {
+        "name": "of Legerdemain",
+        "template": "{v0}% increased Cast Speed"
+      },
+      "release.ordinary:1.0:rings:IncreasedLife5": {
+        "name": "Stout",
+        "template": "{v0} to maximum Life"
+      },
+      "release.ordinary:1.0:rings:IncreasedLife6": {
+        "name": "Robust",
+        "template": "{v0} to maximum Life"
+      },
+      "release.ordinary:1.0:rings:IncreasedLife7": {
+        "name": "Rotund",
+        "template": "{v0} to maximum Life"
+      },
+      "release.ordinary:1.0:rings:IncreasedLife8": {
+        "name": "Virile",
+        "template": "{v0} to maximum Life"
+      },
+      "release.ordinary:1.0:rings:FireDamagePercent1": {
+        "name": "Searing",
+        "template": "{v0}% increased Fire Damage"
+      },
+      "release.ordinary:1.0:rings:FireDamagePercent2": {
+        "name": "Sizzling",
+        "template": "{v0}% increased Fire Damage"
+      },
+      "release.ordinary:1.0:rings:FireDamagePercent3": {
+        "name": "Blistering",
+        "template": "{v0}% increased Fire Damage"
+      },
+      "release.ordinary:1.0:rings:FireDamagePercent4": {
+        "name": "Cauterising",
+        "template": "{v0}% increased Fire Damage"
+      },
+      "release.ordinary:1.0:rings:FireDamagePercent5": {
+        "name": "Volcanic",
+        "template": "{v0}% increased Fire Damage"
+      },
+      "release.ordinary:1.0:rings:ColdDamagePercent1": {
+        "name": "Bitter",
+        "template": "{v0}% increased Cold Damage"
+      },
+      "release.ordinary:1.0:rings:ColdDamagePercent2": {
+        "name": "Biting",
+        "template": "{v0}% increased Cold Damage"
+      },
+      "release.ordinary:1.0:rings:ColdDamagePercent3": {
+        "name": "Alpine",
+        "template": "{v0}% increased Cold Damage"
+      },
+      "release.ordinary:1.0:rings:ColdDamagePercent4": {
+        "name": "Snowy",
+        "template": "{v0}% increased Cold Damage"
+      },
+      "release.ordinary:1.0:rings:ColdDamagePercent5": {
+        "name": "Hailing",
+        "template": "{v0}% increased Cold Damage"
+      },
+      "release.ordinary:1.0:rings:LightningDamagePercent1": {
+        "name": "Charged",
+        "template": "{v0}% increased Lightning Damage"
+      },
+      "release.ordinary:1.0:rings:LightningDamagePercent2": {
+        "name": "Hissing",
+        "template": "{v0}% increased Lightning Damage"
+      },
+      "release.ordinary:1.0:rings:LightningDamagePercent3": {
+        "name": "Bolting",
+        "template": "{v0}% increased Lightning Damage"
+      },
+      "release.ordinary:1.0:rings:LightningDamagePercent4": {
+        "name": "Coursing",
+        "template": "{v0}% increased Lightning Damage"
+      },
+      "release.ordinary:1.0:rings:LightningDamagePercent5": {
+        "name": "Striking",
+        "template": "{v0}% increased Lightning Damage"
+      },
+      "release.ordinary:1.0:rings:ChaosDamagePercent1": {
+        "name": "Impure",
+        "template": "{v0}% increased Chaos Damage"
+      },
+      "release.ordinary:1.0:rings:ChaosDamagePercent2": {
+        "name": "Tainted",
+        "template": "{v0}% increased Chaos Damage"
+      },
+      "release.ordinary:1.0:rings:ChaosDamagePercent3": {
+        "name": "Clouded",
+        "template": "{v0}% increased Chaos Damage"
+      },
+      "release.ordinary:1.0:rings:ChaosDamagePercent4": {
+        "name": "Darkened",
+        "template": "{v0}% increased Chaos Damage"
+      },
+      "release.ordinary:1.0:rings:ChaosDamagePercent5": {
+        "name": "Malignant",
+        "template": "{v0}% increased Chaos Damage"
+      },
+      "release.ordinary:1.0:rings:CastSpeedJewellery1": {
+        "name": "of Talent",
+        "template": "{v0}% increased Cast Speed"
+      },
+      "release.ordinary:1.0:rings:CastSpeedJewellery2": {
+        "name": "of Nimbleness",
+        "template": "{v0}% increased Cast Speed"
+      },
+      "release.ordinary:1.0:rings:CastSpeedJewellery3": {
+        "name": "of Expertise",
+        "template": "{v0}% increased Cast Speed"
+      },
+      "release.ordinary:1.0:rings:CastSpeedJewellery4": {
+        "name": "of Sortilege",
+        "template": "{v0}% increased Cast Speed"
+      },
+      "release.ordinary:1.0:rings:CastSpeedJewellery5": {
+        "name": "of Legerdemain",
+        "template": "{v0}% increased Cast Speed"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage1": {
+        "name": "Heated",
+        "template": "Adds {v0} to {v1} Fire damage to Attacks"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage2": {
+        "name": "Smouldering",
+        "template": "Adds {v0} to {v1} Fire damage to Attacks"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage3": {
+        "name": "Smoking",
+        "template": "Adds {v0} to {v1} Fire damage to Attacks"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage4": {
+        "name": "Burning",
+        "template": "Adds {v0} to {v1} Fire damage to Attacks"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage5": {
+        "name": "Flaming",
+        "template": "Adds {v0} to {v1} Fire damage to Attacks"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage6": {
+        "name": "Scorching",
+        "template": "Adds {v0} to {v1} Fire damage to Attacks"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage7": {
+        "name": "Incinerating",
+        "template": "Adds {v0} to {v1} Fire damage to Attacks"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage8": {
+        "name": "Blasting",
+        "template": "Adds {v0} to {v1} Fire damage to Attacks"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage1": {
+        "name": "Frosted",
+        "template": "Adds {v0} to {v1} Cold damage to Attacks"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage2": {
+        "name": "Chilled",
+        "template": "Adds {v0} to {v1} Cold damage to Attacks"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage3": {
+        "name": "Icy",
+        "template": "Adds {v0} to {v1} Cold damage to Attacks"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage4": {
+        "name": "Frigid",
+        "template": "Adds {v0} to {v1} Cold damage to Attacks"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage5": {
+        "name": "Freezing",
+        "template": "Adds {v0} to {v1} Cold damage to Attacks"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage6": {
+        "name": "Frozen",
+        "template": "Adds {v0} to {v1} Cold damage to Attacks"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage7": {
+        "name": "Glaciated",
+        "template": "Adds {v0} to {v1} Cold damage to Attacks"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage8": {
+        "name": "Polar",
+        "template": "Adds {v0} to {v1} Cold damage to Attacks"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage1": {
+        "name": "Humming",
+        "template": "Adds {v0} to {v1} Lightning damage to Attacks"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage2": {
+        "name": "Buzzing",
+        "template": "Adds {v0} to {v1} Lightning damage to Attacks"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage3": {
+        "name": "Snapping",
+        "template": "Adds {v0} to {v1} Lightning damage to Attacks"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage4": {
+        "name": "Crackling",
+        "template": "Adds {v0} to {v1} Lightning damage to Attacks"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage5": {
+        "name": "Sparking",
+        "template": "Adds {v0} to {v1} Lightning damage to Attacks"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage6": {
+        "name": "Arcing",
+        "template": "Adds {v0} to {v1} Lightning damage to Attacks"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage7": {
+        "name": "Shocking",
+        "template": "Adds {v0} to {v1} Lightning damage to Attacks"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage8": {
+        "name": "Discharging",
+        "template": "Adds {v0} to {v1} Lightning damage to Attacks"
+      },
+      "release.ordinary:1.0:quivers:AttackCriticalStrikeChance6": {
+        "name": "of Unmaking",
+        "template": "{v0}% increased Critical Hit Chance for Attacks"
+      },
+      "release.ordinary:1.0:quivers:ProjectileSpeed1": {
+        "name": "Darting",
+        "template": "{v0}% increased Projectile Speed"
+      },
+      "release.ordinary:1.0:quivers:ProjectileSpeed2": {
+        "name": "Brisk",
+        "template": "{v0}% increased Projectile Speed"
+      },
+      "release.ordinary:1.0:quivers:ProjectileSpeed3": {
+        "name": "Quick",
+        "template": "{v0}% increased Projectile Speed"
+      },
+      "release.ordinary:1.0:quivers:ProjectileSpeed4": {
+        "name": "Rapid",
+        "template": "{v0}% increased Projectile Speed"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows1": {
+        "name": "Acute",
+        "template": "{v0}% increased Damage with Bow Skills"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows2": {
+        "name": "Trenchant",
+        "template": "{v0}% increased Damage with Bow Skills"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows3": {
+        "name": "Perforating",
+        "template": "{v0}% increased Damage with Bow Skills"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows4": {
+        "name": "Incisive",
+        "template": "{v0}% increased Damage with Bow Skills"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows5": {
+        "name": "Lacerating",
+        "template": "{v0}% increased Damage with Bow Skills"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows6": {
+        "name": "Impaling",
+        "template": "{v0}% increased Damage with Bow Skills"
+      },
       "release.blackfire-crossbow:implicit:ignite-magnitude": {
         "name": "Ignite Magnitude",
         "template": "{v0}% increased Ignite Magnitude"
@@ -101578,6 +104518,438 @@
       "release.ordinary:1.0:foci:IncreasedCastSpeed6": {
         "name": "- 요술",
         "template": "시전 속도 {v0}% 증가"
+      },
+      "release.ordinary:1.0:belts:IncreasedLife5": {
+        "name": "완강한",
+        "template": "생명력 최대치 {v0}"
+      },
+      "release.ordinary:1.0:belts:IncreasedLife6": {
+        "name": "왕성함",
+        "template": "생명력 최대치 {v0}"
+      },
+      "release.ordinary:1.0:belts:IncreasedLife7": {
+        "name": "퉁퉁한",
+        "template": "생명력 최대치 {v0}"
+      },
+      "release.ordinary:1.0:belts:IncreasedLife8": {
+        "name": "강건한",
+        "template": "생명력 최대치 {v0}"
+      },
+      "release.ordinary:1.0:belts:IncreasedLife9": {
+        "name": "늠름한",
+        "template": "생명력 최대치 {v0}"
+      },
+      "release.ordinary:1.0:belts:IncreasedLife10": {
+        "name": "다산의",
+        "template": "생명력 최대치 {v0}"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate1": {
+        "name": "회생하는",
+        "template": "플라스크로 얻는 생명력 회복 속도 {v0}% 증가"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate2": {
+        "name": "회복하는",
+        "template": "플라스크로 얻는 생명력 회복 속도 {v0}% 증가"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate3_": {
+        "name": "소생하는",
+        "template": "플라스크로 얻는 생명력 회복 속도 {v0}% 증가"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate4": {
+        "name": "상쾌한",
+        "template": "플라스크로 얻는 생명력 회복 속도 {v0}% 증가"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate5": {
+        "name": "회춘하는",
+        "template": "플라스크로 얻는 생명력 회복 속도 {v0}% 증가"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate1_": {
+        "name": "영향 있는",
+        "template": "플라스크로 얻는 마나 회복 속도 {v0}% 증가"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate2": {
+        "name": "휘젓는",
+        "template": "플라스크로 얻는 마나 회복 속도 {v0}% 증가"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate3_": {
+        "name": "기운을 불어넣는",
+        "template": "플라스크로 얻는 마나 회복 속도 {v0}% 증가"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate4__": {
+        "name": "신나는",
+        "template": "플라스크로 얻는 마나 회복 속도 {v0}% 증가"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate5": {
+        "name": "자극하는",
+        "template": "플라스크로 얻는 마나 회복 속도 {v0}% 증가"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate6": {
+        "name": "기운 나는",
+        "template": "플라스크로 얻는 마나 회복 속도 {v0}% 증가"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskChargeGeneration1": {
+        "name": "우거진",
+        "template": "플라스크가 1초마다 충전 {v0} 획득"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskChargeGeneration2": {
+        "name": "무성한",
+        "template": "플라스크가 1초마다 충전 {v0} 획득"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskChargeGeneration3": {
+        "name": "다산의",
+        "template": "플라스크가 1초마다 충전 {v0} 획득"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskChargeGeneration4": {
+        "name": "신록의",
+        "template": "플라스크가 1초마다 충전 {v0} 획득"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskChargeGeneration5": {
+        "name": "시골숲의",
+        "template": "플라스크가 1초마다 충전 {v0} 획득"
+      },
+      "release.ordinary:1.0:amulets:IncreasedLife5": {
+        "name": "완강한",
+        "template": "생명력 최대치 {v0}"
+      },
+      "release.ordinary:1.0:amulets:IncreasedLife6": {
+        "name": "왕성함",
+        "template": "생명력 최대치 {v0}"
+      },
+      "release.ordinary:1.0:amulets:IncreasedLife7": {
+        "name": "퉁퉁한",
+        "template": "생명력 최대치 {v0}"
+      },
+      "release.ordinary:1.0:amulets:IncreasedLife8": {
+        "name": "강건한",
+        "template": "생명력 최대치 {v0}"
+      },
+      "release.ordinary:1.0:amulets:IncreasedLife9": {
+        "name": "늠름한",
+        "template": "생명력 최대치 {v0}"
+      },
+      "release.ordinary:1.0:amulets:GlobalMinionSpellSkillGemLevel1": {
+        "name": "- 업무 관리자",
+        "template": "모든 소환수 스킬 레벨 {v0}"
+      },
+      "release.ordinary:1.0:amulets:GlobalTrapSkillGemLevel1": {
+        "name": "- 폭발물",
+        "template": "모든 덫 스킬 레벨 {v0}"
+      },
+      "release.ordinary:1.0:amulets:GlobalTrapSkillGemLevel2": {
+        "name": "- 파편",
+        "template": "모든 덫 스킬 레벨 {v0}"
+      },
+      "release.ordinary:1.0:amulets:GlobalTrapSkillGemLevel3": {
+        "name": "- 방해 공작",
+        "template": "모든 덫 스킬 레벨 {v0}"
+      },
+      "release.ordinary:1.0:amulets:GlobalMeleeSkillGemLevel1": {
+        "name": "- 전투",
+        "template": "모든 근접 스킬 레벨 {v0}"
+      },
+      "release.ordinary:1.0:amulets:GlobalProjectileSkillGemLevel1": {
+        "name": "- 궁수",
+        "template": "모든 투사체 스킬 레벨 {v0}"
+      },
+      "release.ordinary:1.0:amulets:CriticalStrikeChance6": {
+        "name": "- 멸망",
+        "template": "치명타 확률 {v0}% 증가"
+      },
+      "release.ordinary:1.0:amulets:SpellDamage1": {
+        "name": "수습생의",
+        "template": "주문 피해 {v0}% 증가"
+      },
+      "release.ordinary:1.0:amulets:SpellDamage2": {
+        "name": "숙련자의",
+        "template": "주문 피해 {v0}% 증가"
+      },
+      "release.ordinary:1.0:amulets:SpellDamage3": {
+        "name": "학자의",
+        "template": "주문 피해 {v0}% 증가"
+      },
+      "release.ordinary:1.0:amulets:SpellDamage4": {
+        "name": "교수의",
+        "template": "주문 피해 {v0}% 증가"
+      },
+      "release.ordinary:1.0:amulets:SpellDamage5": {
+        "name": "오컬티스트의",
+        "template": "주문 피해 {v0}% 증가"
+      },
+      "release.ordinary:1.0:amulets:CastSpeedJewellery1": {
+        "name": "- 재능",
+        "template": "시전 속도 {v0}% 증가"
+      },
+      "release.ordinary:1.0:amulets:CastSpeedJewellery2": {
+        "name": "- 기민함",
+        "template": "시전 속도 {v0}% 증가"
+      },
+      "release.ordinary:1.0:amulets:CastSpeedJewellery3": {
+        "name": "- 전문 지식",
+        "template": "시전 속도 {v0}% 증가"
+      },
+      "release.ordinary:1.0:amulets:CastSpeedJewellery4": {
+        "name": "- 마술",
+        "template": "시전 속도 {v0}% 증가"
+      },
+      "release.ordinary:1.0:amulets:CastSpeedJewellery5": {
+        "name": "- 빠른 손재주",
+        "template": "시전 속도 {v0}% 증가"
+      },
+      "release.ordinary:1.0:rings:IncreasedLife5": {
+        "name": "완강한",
+        "template": "생명력 최대치 {v0}"
+      },
+      "release.ordinary:1.0:rings:IncreasedLife6": {
+        "name": "왕성함",
+        "template": "생명력 최대치 {v0}"
+      },
+      "release.ordinary:1.0:rings:IncreasedLife7": {
+        "name": "퉁퉁한",
+        "template": "생명력 최대치 {v0}"
+      },
+      "release.ordinary:1.0:rings:IncreasedLife8": {
+        "name": "강건한",
+        "template": "생명력 최대치 {v0}"
+      },
+      "release.ordinary:1.0:rings:FireDamagePercent1": {
+        "name": "이글거리는",
+        "template": "화염 피해 {v0}% 증가"
+      },
+      "release.ordinary:1.0:rings:FireDamagePercent2": {
+        "name": "지글거리는",
+        "template": "화염 피해 {v0}% 증가"
+      },
+      "release.ordinary:1.0:rings:FireDamagePercent3": {
+        "name": "물집이 생기는",
+        "template": "화염 피해 {v0}% 증가"
+      },
+      "release.ordinary:1.0:rings:FireDamagePercent4": {
+        "name": "지지는",
+        "template": "화염 피해 {v0}% 증가"
+      },
+      "release.ordinary:1.0:rings:FireDamagePercent5": {
+        "name": "화산의",
+        "template": "화염 피해 {v0}% 증가"
+      },
+      "release.ordinary:1.0:rings:ColdDamagePercent1": {
+        "name": "쓰라린",
+        "template": "냉기 피해 {v0}% 증가"
+      },
+      "release.ordinary:1.0:rings:ColdDamagePercent2": {
+        "name": "통렬한",
+        "template": "냉기 피해 {v0}% 증가"
+      },
+      "release.ordinary:1.0:rings:ColdDamagePercent3": {
+        "name": "높은 산의",
+        "template": "냉기 피해 {v0}% 증가"
+      },
+      "release.ordinary:1.0:rings:ColdDamagePercent4": {
+        "name": "눈 덮인",
+        "template": "냉기 피해 {v0}% 증가"
+      },
+      "release.ordinary:1.0:rings:ColdDamagePercent5": {
+        "name": "우박의",
+        "template": "냉기 피해 {v0}% 증가"
+      },
+      "release.ordinary:1.0:rings:LightningDamagePercent1": {
+        "name": "충전된",
+        "template": "번개 피해 {v0}% 증가"
+      },
+      "release.ordinary:1.0:rings:LightningDamagePercent2": {
+        "name": "쉬쉿대는",
+        "template": "번개 피해 {v0}% 증가"
+      },
+      "release.ordinary:1.0:rings:LightningDamagePercent3": {
+        "name": "번갯불의",
+        "template": "번개 피해 {v0}% 증가"
+      },
+      "release.ordinary:1.0:rings:LightningDamagePercent4": {
+        "name": "세차게 흐르는",
+        "template": "번개 피해 {v0}% 증가"
+      },
+      "release.ordinary:1.0:rings:LightningDamagePercent5": {
+        "name": "타격하는",
+        "template": "번개 피해 {v0}% 증가"
+      },
+      "release.ordinary:1.0:rings:ChaosDamagePercent1": {
+        "name": "불순한",
+        "template": "카오스 피해 {v0}% 증가"
+      },
+      "release.ordinary:1.0:rings:ChaosDamagePercent2": {
+        "name": "더럽혀진",
+        "template": "카오스 피해 {v0}% 증가"
+      },
+      "release.ordinary:1.0:rings:ChaosDamagePercent3": {
+        "name": "흐릿한",
+        "template": "카오스 피해 {v0}% 증가"
+      },
+      "release.ordinary:1.0:rings:ChaosDamagePercent4": {
+        "name": "음침한",
+        "template": "카오스 피해 {v0}% 증가"
+      },
+      "release.ordinary:1.0:rings:ChaosDamagePercent5": {
+        "name": "불길한",
+        "template": "카오스 피해 {v0}% 증가"
+      },
+      "release.ordinary:1.0:rings:CastSpeedJewellery1": {
+        "name": "- 재능",
+        "template": "시전 속도 {v0}% 증가"
+      },
+      "release.ordinary:1.0:rings:CastSpeedJewellery2": {
+        "name": "- 기민함",
+        "template": "시전 속도 {v0}% 증가"
+      },
+      "release.ordinary:1.0:rings:CastSpeedJewellery3": {
+        "name": "- 전문 지식",
+        "template": "시전 속도 {v0}% 증가"
+      },
+      "release.ordinary:1.0:rings:CastSpeedJewellery4": {
+        "name": "- 마술",
+        "template": "시전 속도 {v0}% 증가"
+      },
+      "release.ordinary:1.0:rings:CastSpeedJewellery5": {
+        "name": "- 빠른 손재주",
+        "template": "시전 속도 {v0}% 증가"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage1": {
+        "name": "달궈진",
+        "template": "공격 시 화염 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage2": {
+        "name": "그을린",
+        "template": "공격 시 화염 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage3": {
+        "name": "연기 나는",
+        "template": "공격 시 화염 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage4": {
+        "name": "불타는",
+        "template": "공격 시 화염 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage5": {
+        "name": "불을 뿜는",
+        "template": "공격 시 화염 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage6": {
+        "name": "작열하는",
+        "template": "공격 시 화염 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage7": {
+        "name": "소각하는",
+        "template": "공격 시 화염 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage8": {
+        "name": "폭발하는",
+        "template": "공격 시 화염 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage1": {
+        "name": "서리 내린",
+        "template": "공격 시 냉기 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage2": {
+        "name": "냉각된",
+        "template": "공격 시 냉기 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage3": {
+        "name": "얼음 같은",
+        "template": "공격 시 냉기 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage4": {
+        "name": "차디찬",
+        "template": "공격 시 냉기 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage5": {
+        "name": "동결의",
+        "template": "공격 시 냉기 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage6": {
+        "name": "얼어붙은",
+        "template": "공격 시 냉기 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage7": {
+        "name": "빙하의",
+        "template": "공격 시 냉기 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage8": {
+        "name": "극지의",
+        "template": "공격 시 냉기 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage1": {
+        "name": "윙윙대는",
+        "template": "공격 시 번개 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage2": {
+        "name": "웅웅대는",
+        "template": "공격 시 번개 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage3": {
+        "name": "타닥대는",
+        "template": "공격 시 번개 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage4": {
+        "name": "치직대는",
+        "template": "공격 시 번개 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage5": {
+        "name": "전기불꽃의",
+        "template": "공격 시 번개 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage6": {
+        "name": "전호의",
+        "template": "공격 시 번개 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage7": {
+        "name": "감전의",
+        "template": "공격 시 번개 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage8": {
+        "name": "방전의",
+        "template": "공격 시 번개 피해 {v0}~{v1} 추가"
+      },
+      "release.ordinary:1.0:quivers:AttackCriticalStrikeChance6": {
+        "name": "- 멸망",
+        "template": "공격 치명타 명중 확률 {v0}% 증가"
+      },
+      "release.ordinary:1.0:quivers:ProjectileSpeed1": {
+        "name": "쏜살같은",
+        "template": "투사체 속도 {v0}% 증가"
+      },
+      "release.ordinary:1.0:quivers:ProjectileSpeed2": {
+        "name": "빠른",
+        "template": "투사체 속도 {v0}% 증가"
+      },
+      "release.ordinary:1.0:quivers:ProjectileSpeed3": {
+        "name": "신속한",
+        "template": "투사체 속도 {v0}% 증가"
+      },
+      "release.ordinary:1.0:quivers:ProjectileSpeed4": {
+        "name": "날쌘",
+        "template": "투사체 속도 {v0}% 증가"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows1": {
+        "name": "격심한",
+        "template": "활 스킬로 주는 피해 {v0}% 증가"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows2": {
+        "name": "신랄한",
+        "template": "활 스킬로 주는 피해 {v0}% 증가"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows3": {
+        "name": "천공하는",
+        "template": "활 스킬로 주는 피해 {v0}% 증가"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows4": {
+        "name": "날선",
+        "template": "활 스킬로 주는 피해 {v0}% 증가"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows5": {
+        "name": "짓찢는",
+        "template": "활 스킬로 주는 피해 {v0}% 증가"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows6": {
+        "name": "꿰뚫는",
+        "template": "활 스킬로 주는 피해 {v0}% 증가"
       },
       "release.blackfire-crossbow:implicit:ignite-magnitude": {
         "name": "Ignite Magnitude",
@@ -114545,6 +117917,438 @@
         "name": "伎俩之",
         "template": "施法速度提高 {v0}%"
       },
+      "release.ordinary:1.0:belts:IncreasedLife5": {
+        "name": "粗壮的",
+        "template": "{v0} 生命上限"
+      },
+      "release.ordinary:1.0:belts:IncreasedLife6": {
+        "name": "健硕的",
+        "template": "{v0} 生命上限"
+      },
+      "release.ordinary:1.0:belts:IncreasedLife7": {
+        "name": "丰腴的",
+        "template": "{v0} 生命上限"
+      },
+      "release.ordinary:1.0:belts:IncreasedLife8": {
+        "name": "阳刚的",
+        "template": "{v0} 生命上限"
+      },
+      "release.ordinary:1.0:belts:IncreasedLife9": {
+        "name": "健将的",
+        "template": "{v0} 生命上限"
+      },
+      "release.ordinary:1.0:belts:IncreasedLife10": {
+        "name": "丰饶的",
+        "template": "{v0} 生命上限"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate1": {
+        "name": "复原的",
+        "template": "药剂生命回复速度提高 {v0}%"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate2": {
+        "name": "恢复的",
+        "template": "药剂生命回复速度提高 {v0}%"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate3_": {
+        "name": "焕新的",
+        "template": "药剂生命回复速度提高 {v0}%"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate4": {
+        "name": "刷新的",
+        "template": "药剂生命回复速度提高 {v0}%"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate5": {
+        "name": "回春的",
+        "template": "药剂生命回复速度提高 {v0}%"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate1_": {
+        "name": "影响的",
+        "template": "药剂魔力回复速度提高 {v0}%"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate2": {
+        "name": "激动的",
+        "template": "药剂魔力回复速度提高 {v0}%"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate3_": {
+        "name": "心跳的",
+        "template": "药剂魔力回复速度提高 {v0}%"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate4__": {
+        "name": "振奋的",
+        "template": "药剂魔力回复速度提高 {v0}%"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate5": {
+        "name": "通电的",
+        "template": "药剂魔力回复速度提高 {v0}%"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate6": {
+        "name": "鼓舞的",
+        "template": "药剂魔力回复速度提高 {v0}%"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskChargeGeneration1": {
+        "name": "豪华的",
+        "template": "药剂每秒获得 {v0} 次充能"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskChargeGeneration2": {
+        "name": "昌盛的",
+        "template": "药剂每秒获得 {v0} 次充能"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskChargeGeneration3": {
+        "name": "丰饶的",
+        "template": "药剂每秒获得 {v0} 次充能"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskChargeGeneration4": {
+        "name": "翠绿的",
+        "template": "药剂每秒获得 {v0} 次充能"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskChargeGeneration5": {
+        "name": "林荫的",
+        "template": "药剂每秒获得 {v0} 次充能"
+      },
+      "release.ordinary:1.0:amulets:IncreasedLife5": {
+        "name": "粗壮的",
+        "template": "{v0} 生命上限"
+      },
+      "release.ordinary:1.0:amulets:IncreasedLife6": {
+        "name": "健硕的",
+        "template": "{v0} 生命上限"
+      },
+      "release.ordinary:1.0:amulets:IncreasedLife7": {
+        "name": "丰腴的",
+        "template": "{v0} 生命上限"
+      },
+      "release.ordinary:1.0:amulets:IncreasedLife8": {
+        "name": "阳刚的",
+        "template": "{v0} 生命上限"
+      },
+      "release.ordinary:1.0:amulets:IncreasedLife9": {
+        "name": "健将的",
+        "template": "{v0} 生命上限"
+      },
+      "release.ordinary:1.0:amulets:GlobalMinionSpellSkillGemLevel1": {
+        "name": "监工之",
+        "template": "所有召唤生物技能等级 {v0}"
+      },
+      "release.ordinary:1.0:amulets:GlobalTrapSkillGemLevel1": {
+        "name": "炸药之",
+        "template": "{v0} 所有陷阱技能等级"
+      },
+      "release.ordinary:1.0:amulets:GlobalTrapSkillGemLevel2": {
+        "name": "破片之",
+        "template": "{v0} 所有陷阱技能等级"
+      },
+      "release.ordinary:1.0:amulets:GlobalTrapSkillGemLevel3": {
+        "name": "残害之",
+        "template": "{v0} 所有陷阱技能等级"
+      },
+      "release.ordinary:1.0:amulets:GlobalMeleeSkillGemLevel1": {
+        "name": "战意之",
+        "template": "所有近战技能等级 {v0}"
+      },
+      "release.ordinary:1.0:amulets:GlobalProjectileSkillGemLevel1": {
+        "name": "射手之",
+        "template": "所有投射物技能等级 {v0}"
+      },
+      "release.ordinary:1.0:amulets:CriticalStrikeChance6": {
+        "name": "解构之",
+        "template": "暴击率提高 {v0}%"
+      },
+      "release.ordinary:1.0:amulets:SpellDamage1": {
+        "name": "学徒的",
+        "template": "法术伤害提高 {v0}%"
+      },
+      "release.ordinary:1.0:amulets:SpellDamage2": {
+        "name": "娴熟的",
+        "template": "法术伤害提高 {v0}%"
+      },
+      "release.ordinary:1.0:amulets:SpellDamage3": {
+        "name": "学者的",
+        "template": "法术伤害提高 {v0}%"
+      },
+      "release.ordinary:1.0:amulets:SpellDamage4": {
+        "name": "教授的",
+        "template": "法术伤害提高 {v0}%"
+      },
+      "release.ordinary:1.0:amulets:SpellDamage5": {
+        "name": "神秘学者的",
+        "template": "法术伤害提高 {v0}%"
+      },
+      "release.ordinary:1.0:amulets:CastSpeedJewellery1": {
+        "name": "人才之",
+        "template": "施法速度提高 {v0}%"
+      },
+      "release.ordinary:1.0:amulets:CastSpeedJewellery2": {
+        "name": "灵活应变之",
+        "template": "施法速度提高 {v0}%"
+      },
+      "release.ordinary:1.0:amulets:CastSpeedJewellery3": {
+        "name": "有经验之",
+        "template": "施法速度提高 {v0}%"
+      },
+      "release.ordinary:1.0:amulets:CastSpeedJewellery4": {
+        "name": "魔法之",
+        "template": "施法速度提高 {v0}%"
+      },
+      "release.ordinary:1.0:amulets:CastSpeedJewellery5": {
+        "name": "障眼法之",
+        "template": "施法速度提高 {v0}%"
+      },
+      "release.ordinary:1.0:rings:IncreasedLife5": {
+        "name": "粗壮的",
+        "template": "{v0} 生命上限"
+      },
+      "release.ordinary:1.0:rings:IncreasedLife6": {
+        "name": "健硕的",
+        "template": "{v0} 生命上限"
+      },
+      "release.ordinary:1.0:rings:IncreasedLife7": {
+        "name": "丰腴的",
+        "template": "{v0} 生命上限"
+      },
+      "release.ordinary:1.0:rings:IncreasedLife8": {
+        "name": "阳刚的",
+        "template": "{v0} 生命上限"
+      },
+      "release.ordinary:1.0:rings:FireDamagePercent1": {
+        "name": "焚灭的",
+        "template": "火焰伤害提高 {v0}%"
+      },
+      "release.ordinary:1.0:rings:FireDamagePercent2": {
+        "name": "灼热的",
+        "template": "火焰伤害提高 {v0}%"
+      },
+      "release.ordinary:1.0:rings:FireDamagePercent3": {
+        "name": "酷暑的",
+        "template": "火焰伤害提高 {v0}%"
+      },
+      "release.ordinary:1.0:rings:FireDamagePercent4": {
+        "name": "炙烤的",
+        "template": "火焰伤害提高 {v0}%"
+      },
+      "release.ordinary:1.0:rings:FireDamagePercent5": {
+        "name": "火山的",
+        "template": "火焰伤害提高 {v0}%"
+      },
+      "release.ordinary:1.0:rings:ColdDamagePercent1": {
+        "name": "苦涩的",
+        "template": "冰霜伤害提高 {v0}%"
+      },
+      "release.ordinary:1.0:rings:ColdDamagePercent2": {
+        "name": "刻薄的",
+        "template": "冰霜伤害提高 {v0}%"
+      },
+      "release.ordinary:1.0:rings:ColdDamagePercent3": {
+        "name": "高山的",
+        "template": "冰霜伤害提高 {v0}%"
+      },
+      "release.ordinary:1.0:rings:ColdDamagePercent4": {
+        "name": "如雪的",
+        "template": "冰霜伤害提高 {v0}%"
+      },
+      "release.ordinary:1.0:rings:ColdDamagePercent5": {
+        "name": "颂扬的",
+        "template": "冰霜伤害提高 {v0}%"
+      },
+      "release.ordinary:1.0:rings:LightningDamagePercent1": {
+        "name": "充能的",
+        "template": "闪电伤害提高 {v0}%"
+      },
+      "release.ordinary:1.0:rings:LightningDamagePercent2": {
+        "name": "嘶鸣的",
+        "template": "闪电伤害提高 {v0}%"
+      },
+      "release.ordinary:1.0:rings:LightningDamagePercent3": {
+        "name": "离弦的",
+        "template": "闪电伤害提高 {v0}%"
+      },
+      "release.ordinary:1.0:rings:LightningDamagePercent4": {
+        "name": "追逐的",
+        "template": "闪电伤害提高 {v0}%"
+      },
+      "release.ordinary:1.0:rings:LightningDamagePercent5": {
+        "name": "显著的",
+        "template": "闪电伤害提高 {v0}%"
+      },
+      "release.ordinary:1.0:rings:ChaosDamagePercent1": {
+        "name": "不洁的",
+        "template": "混沌伤害提高 {v0}%"
+      },
+      "release.ordinary:1.0:rings:ChaosDamagePercent2": {
+        "name": "污秽的",
+        "template": "混沌伤害提高 {v0}%"
+      },
+      "release.ordinary:1.0:rings:ChaosDamagePercent3": {
+        "name": "雾化的",
+        "template": "混沌伤害提高 {v0}%"
+      },
+      "release.ordinary:1.0:rings:ChaosDamagePercent4": {
+        "name": "黑化的",
+        "template": "混沌伤害提高 {v0}%"
+      },
+      "release.ordinary:1.0:rings:ChaosDamagePercent5": {
+        "name": "恶性的",
+        "template": "混沌伤害提高 {v0}%"
+      },
+      "release.ordinary:1.0:rings:CastSpeedJewellery1": {
+        "name": "人才之",
+        "template": "施法速度提高 {v0}%"
+      },
+      "release.ordinary:1.0:rings:CastSpeedJewellery2": {
+        "name": "灵活应变之",
+        "template": "施法速度提高 {v0}%"
+      },
+      "release.ordinary:1.0:rings:CastSpeedJewellery3": {
+        "name": "有经验之",
+        "template": "施法速度提高 {v0}%"
+      },
+      "release.ordinary:1.0:rings:CastSpeedJewellery4": {
+        "name": "魔法之",
+        "template": "施法速度提高 {v0}%"
+      },
+      "release.ordinary:1.0:rings:CastSpeedJewellery5": {
+        "name": "障眼法之",
+        "template": "施法速度提高 {v0}%"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage1": {
+        "name": "加热的",
+        "template": "攻击附加 {v0} - {v1} 基础火焰伤害"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage2": {
+        "name": "闷烧的",
+        "template": "攻击附加 {v0} - {v1} 基础火焰伤害"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage3": {
+        "name": "冒烟的",
+        "template": "攻击附加 {v0} - {v1} 基础火焰伤害"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage4": {
+        "name": "燃烧的",
+        "template": "攻击附加 {v0} - {v1} 基础火焰伤害"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage5": {
+        "name": "烈火的",
+        "template": "攻击附加 {v0} - {v1} 基础火焰伤害"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage6": {
+        "name": "酷热的",
+        "template": "攻击附加 {v0} - {v1} 基础火焰伤害"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage7": {
+        "name": "焚烧的",
+        "template": "攻击附加 {v0} - {v1} 基础火焰伤害"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage8": {
+        "name": "爆破的",
+        "template": "攻击附加 {v0} - {v1} 基础火焰伤害"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage1": {
+        "name": "结霜的",
+        "template": "攻击附加 {v0} - {v1} 基础冰霜伤害"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage2": {
+        "name": "冰缓的",
+        "template": "攻击附加 {v0} - {v1} 基础冰霜伤害"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage3": {
+        "name": "结冰的",
+        "template": "攻击附加 {v0} - {v1} 基础冰霜伤害"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage4": {
+        "name": "寒风的",
+        "template": "攻击附加 {v0} - {v1} 基础冰霜伤害"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage5": {
+        "name": "冰冻的",
+        "template": "攻击附加 {v0} - {v1} 基础冰霜伤害"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage6": {
+        "name": "冻结的",
+        "template": "攻击附加 {v0} - {v1} 基础冰霜伤害"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage7": {
+        "name": "冰河的",
+        "template": "攻击附加 {v0} - {v1} 基础冰霜伤害"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage8": {
+        "name": "极地的",
+        "template": "攻击附加 {v0} - {v1} 基础冰霜伤害"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage1": {
+        "name": "低鸣的",
+        "template": "攻击附加 {v0} - {v1} 基础闪电伤害"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage2": {
+        "name": "嗡嗡的",
+        "template": "攻击附加 {v0} - {v1} 基础闪电伤害"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage3": {
+        "name": "捕捉的",
+        "template": "攻击附加 {v0} - {v1} 基础闪电伤害"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage4": {
+        "name": "劈哩啪啦的",
+        "template": "攻击附加 {v0} - {v1} 基础闪电伤害"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage5": {
+        "name": "火花的",
+        "template": "攻击附加 {v0} - {v1} 基础闪电伤害"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage6": {
+        "name": "电弧的",
+        "template": "攻击附加 {v0} - {v1} 基础闪电伤害"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage7": {
+        "name": "感电的",
+        "template": "攻击附加 {v0} - {v1} 基础闪电伤害"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage8": {
+        "name": "放电的",
+        "template": "攻击附加 {v0} - {v1} 基础闪电伤害"
+      },
+      "release.ordinary:1.0:quivers:AttackCriticalStrikeChance6": {
+        "name": "解构之",
+        "template": "攻击暴击率提高 {v0}%"
+      },
+      "release.ordinary:1.0:quivers:ProjectileSpeed1": {
+        "name": "疾速的",
+        "template": "投射物速度提高 {v0}%"
+      },
+      "release.ordinary:1.0:quivers:ProjectileSpeed2": {
+        "name": "轻快的",
+        "template": "投射物速度提高 {v0}%"
+      },
+      "release.ordinary:1.0:quivers:ProjectileSpeed3": {
+        "name": "快速的",
+        "template": "投射物速度提高 {v0}%"
+      },
+      "release.ordinary:1.0:quivers:ProjectileSpeed4": {
+        "name": "急速的",
+        "template": "投射物速度提高 {v0}%"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows1": {
+        "name": "敏锐的",
+        "template": "弓类技能伤害提高 {v0}%"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows2": {
+        "name": "尖刻的",
+        "template": "弓类技能伤害提高 {v0}%"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows3": {
+        "name": "凿击的",
+        "template": "弓类技能伤害提高 {v0}%"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows4": {
+        "name": "锋尖的",
+        "template": "弓类技能伤害提高 {v0}%"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows5": {
+        "name": "破空的",
+        "template": "弓类技能伤害提高 {v0}%"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows6": {
+        "name": "穿刺的",
+        "template": "弓类技能伤害提高 {v0}%"
+      },
       "release.blackfire-crossbow:implicit:ignite-magnitude": {
         "name": "Ignite Magnitude",
         "template": "点燃幅度提高 {v0}%"
@@ -127510,6 +131314,438 @@
       "release.ordinary:1.0:foci:IncreasedCastSpeed6": {
         "name": "騙術之",
         "template": "增加{v0}%施法速度"
+      },
+      "release.ordinary:1.0:belts:IncreasedLife5": {
+        "name": "堅毅者",
+        "template": "{v0}最大生命"
+      },
+      "release.ordinary:1.0:belts:IncreasedLife6": {
+        "name": "健壯的",
+        "template": "{v0}最大生命"
+      },
+      "release.ordinary:1.0:belts:IncreasedLife7": {
+        "name": "豐腴的",
+        "template": "{v0}最大生命"
+      },
+      "release.ordinary:1.0:belts:IncreasedLife8": {
+        "name": "陽剛的",
+        "template": "{v0}最大生命"
+      },
+      "release.ordinary:1.0:belts:IncreasedLife9": {
+        "name": "運動員的",
+        "template": "{v0}最大生命"
+      },
+      "release.ordinary:1.0:belts:IncreasedLife10": {
+        "name": "豐饒的",
+        "template": "{v0}最大生命"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate1": {
+        "name": "恢復之",
+        "template": "增加{v0}%藥劑生命恢復率"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate2": {
+        "name": "回復之",
+        "template": "增加{v0}%藥劑生命恢復率"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate3_": {
+        "name": "刷新之",
+        "template": "增加{v0}%藥劑生命恢復率"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate4": {
+        "name": "提神醒腦之",
+        "template": "增加{v0}%藥劑生命恢復率"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate5": {
+        "name": "振興之",
+        "template": "增加{v0}%藥劑生命恢復率"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate1_": {
+        "name": "影響的",
+        "template": "增加{v0}%藥劑魔力恢復率"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate2": {
+        "name": "攪拌的",
+        "template": "增加{v0}%藥劑魔力恢復率"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate3_": {
+        "name": "振奮人心的",
+        "template": "增加{v0}%藥劑魔力恢復率"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate4__": {
+        "name": "令人興奮的",
+        "template": "增加{v0}%藥劑魔力恢復率"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate5": {
+        "name": "刺激的",
+        "template": "增加{v0}%藥劑魔力恢復率"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate6": {
+        "name": "鼓舞人心的",
+        "template": "增加{v0}%藥劑魔力恢復率"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskChargeGeneration1": {
+        "name": "蒼鬱的",
+        "template": "藥劑每秒獲得{v0}充能"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskChargeGeneration2": {
+        "name": "繁茂的",
+        "template": "藥劑每秒獲得{v0}充能"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskChargeGeneration3": {
+        "name": "豐饒的",
+        "template": "藥劑每秒獲得{v0}充能"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskChargeGeneration4": {
+        "name": "翠綠的",
+        "template": "藥劑每秒獲得{v0}充能"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskChargeGeneration5": {
+        "name": "林木的",
+        "template": "藥劑每秒獲得{v0}充能"
+      },
+      "release.ordinary:1.0:amulets:IncreasedLife5": {
+        "name": "堅毅者",
+        "template": "{v0}最大生命"
+      },
+      "release.ordinary:1.0:amulets:IncreasedLife6": {
+        "name": "健壯的",
+        "template": "{v0}最大生命"
+      },
+      "release.ordinary:1.0:amulets:IncreasedLife7": {
+        "name": "豐腴的",
+        "template": "{v0}最大生命"
+      },
+      "release.ordinary:1.0:amulets:IncreasedLife8": {
+        "name": "陽剛的",
+        "template": "{v0}最大生命"
+      },
+      "release.ordinary:1.0:amulets:IncreasedLife9": {
+        "name": "運動員的",
+        "template": "{v0}最大生命"
+      },
+      "release.ordinary:1.0:amulets:GlobalMinionSpellSkillGemLevel1": {
+        "name": "監督者之",
+        "template": "{v0}全部召喚物技能等級"
+      },
+      "release.ordinary:1.0:amulets:GlobalTrapSkillGemLevel1": {
+        "name": "爆裂之",
+        "template": "全部陷阱技能寶石的等級{v0}"
+      },
+      "release.ordinary:1.0:amulets:GlobalTrapSkillGemLevel2": {
+        "name": "彈片之",
+        "template": "全部陷阱技能寶石的等級{v0}"
+      },
+      "release.ordinary:1.0:amulets:GlobalTrapSkillGemLevel3": {
+        "name": "破壞之",
+        "template": "全部陷阱技能寶石的等級{v0}"
+      },
+      "release.ordinary:1.0:amulets:GlobalMeleeSkillGemLevel1": {
+        "name": "戰意之",
+        "template": "全部近戰技能的等級{v0}"
+      },
+      "release.ordinary:1.0:amulets:GlobalProjectileSkillGemLevel1": {
+        "name": "弓箭手之",
+        "template": "{v0}全部投射物技能等級"
+      },
+      "release.ordinary:1.0:amulets:CriticalStrikeChance6": {
+        "name": "奪位之",
+        "template": "增加{v0}%暴擊率"
+      },
+      "release.ordinary:1.0:amulets:SpellDamage1": {
+        "name": "學徒的",
+        "template": "增加{v0}%法術傷害"
+      },
+      "release.ordinary:1.0:amulets:SpellDamage2": {
+        "name": "嫻熟的",
+        "template": "增加{v0}%法術傷害"
+      },
+      "release.ordinary:1.0:amulets:SpellDamage3": {
+        "name": "學者的",
+        "template": "增加{v0}%法術傷害"
+      },
+      "release.ordinary:1.0:amulets:SpellDamage4": {
+        "name": "教授的",
+        "template": "增加{v0}%法術傷害"
+      },
+      "release.ordinary:1.0:amulets:SpellDamage5": {
+        "name": "神秘學者的",
+        "template": "增加{v0}%法術傷害"
+      },
+      "release.ordinary:1.0:amulets:CastSpeedJewellery1": {
+        "name": "天賦之",
+        "template": "增加{v0}%施法速度"
+      },
+      "release.ordinary:1.0:amulets:CastSpeedJewellery2": {
+        "name": "敏捷之",
+        "template": "增加{v0}%施法速度"
+      },
+      "release.ordinary:1.0:amulets:CastSpeedJewellery3": {
+        "name": "專精之",
+        "template": "增加{v0}%施法速度"
+      },
+      "release.ordinary:1.0:amulets:CastSpeedJewellery4": {
+        "name": "巫術之",
+        "template": "增加{v0}%施法速度"
+      },
+      "release.ordinary:1.0:amulets:CastSpeedJewellery5": {
+        "name": "手法之",
+        "template": "增加{v0}%施法速度"
+      },
+      "release.ordinary:1.0:rings:IncreasedLife5": {
+        "name": "堅毅者",
+        "template": "{v0}最大生命"
+      },
+      "release.ordinary:1.0:rings:IncreasedLife6": {
+        "name": "健壯的",
+        "template": "{v0}最大生命"
+      },
+      "release.ordinary:1.0:rings:IncreasedLife7": {
+        "name": "豐腴的",
+        "template": "{v0}最大生命"
+      },
+      "release.ordinary:1.0:rings:IncreasedLife8": {
+        "name": "陽剛的",
+        "template": "{v0}最大生命"
+      },
+      "release.ordinary:1.0:rings:FireDamagePercent1": {
+        "name": "灼燒的",
+        "template": "增加{v0}%火焰傷害"
+      },
+      "release.ordinary:1.0:rings:FireDamagePercent2": {
+        "name": "嘶嘶作響的",
+        "template": "增加{v0}%火焰傷害"
+      },
+      "release.ordinary:1.0:rings:FireDamagePercent3": {
+        "name": "起泡的",
+        "template": "增加{v0}%火焰傷害"
+      },
+      "release.ordinary:1.0:rings:FireDamagePercent4": {
+        "name": "灼燒的",
+        "template": "增加{v0}%火焰傷害"
+      },
+      "release.ordinary:1.0:rings:FireDamagePercent5": {
+        "name": "火山的",
+        "template": "增加{v0}%火焰傷害"
+      },
+      "release.ordinary:1.0:rings:ColdDamagePercent1": {
+        "name": "苦味的",
+        "template": "增加{v0}%冰冷傷害"
+      },
+      "release.ordinary:1.0:rings:ColdDamagePercent2": {
+        "name": "刺人的",
+        "template": "增加{v0}%冰冷傷害"
+      },
+      "release.ordinary:1.0:rings:ColdDamagePercent3": {
+        "name": "高山的",
+        "template": "增加{v0}%冰冷傷害"
+      },
+      "release.ordinary:1.0:rings:ColdDamagePercent4": {
+        "name": "雪白的",
+        "template": "增加{v0}%冰冷傷害"
+      },
+      "release.ordinary:1.0:rings:ColdDamagePercent5": {
+        "name": "冰雹的",
+        "template": "增加{v0}%冰冷傷害"
+      },
+      "release.ordinary:1.0:rings:LightningDamagePercent1": {
+        "name": "充能的",
+        "template": "增加{v0}%閃電傷害"
+      },
+      "release.ordinary:1.0:rings:LightningDamagePercent2": {
+        "name": "嘶聲的",
+        "template": "增加{v0}%閃電傷害"
+      },
+      "release.ordinary:1.0:rings:LightningDamagePercent3": {
+        "name": "電光的",
+        "template": "增加{v0}%閃電傷害"
+      },
+      "release.ordinary:1.0:rings:LightningDamagePercent4": {
+        "name": "奔馳的",
+        "template": "增加{v0}%閃電傷害"
+      },
+      "release.ordinary:1.0:rings:LightningDamagePercent5": {
+        "name": "敲擊的",
+        "template": "增加{v0}%閃電傷害"
+      },
+      "release.ordinary:1.0:rings:ChaosDamagePercent1": {
+        "name": "不潔的",
+        "template": "增加{v0}%混沌傷害"
+      },
+      "release.ordinary:1.0:rings:ChaosDamagePercent2": {
+        "name": "被污染的",
+        "template": "增加{v0}%混沌傷害"
+      },
+      "release.ordinary:1.0:rings:ChaosDamagePercent3": {
+        "name": "多雲的",
+        "template": "增加{v0}%混沌傷害"
+      },
+      "release.ordinary:1.0:rings:ChaosDamagePercent4": {
+        "name": "黑暗的",
+        "template": "增加{v0}%混沌傷害"
+      },
+      "release.ordinary:1.0:rings:ChaosDamagePercent5": {
+        "name": "惡性的",
+        "template": "增加{v0}%混沌傷害"
+      },
+      "release.ordinary:1.0:rings:CastSpeedJewellery1": {
+        "name": "天賦之",
+        "template": "增加{v0}%施法速度"
+      },
+      "release.ordinary:1.0:rings:CastSpeedJewellery2": {
+        "name": "敏捷之",
+        "template": "增加{v0}%施法速度"
+      },
+      "release.ordinary:1.0:rings:CastSpeedJewellery3": {
+        "name": "專精之",
+        "template": "增加{v0}%施法速度"
+      },
+      "release.ordinary:1.0:rings:CastSpeedJewellery4": {
+        "name": "巫術之",
+        "template": "增加{v0}%施法速度"
+      },
+      "release.ordinary:1.0:rings:CastSpeedJewellery5": {
+        "name": "手法之",
+        "template": "增加{v0}%施法速度"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage1": {
+        "name": "加熱的",
+        "template": "攻擊附加{v0}至{v1}火焰傷害"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage2": {
+        "name": "悶燒的",
+        "template": "攻擊附加{v0}至{v1}火焰傷害"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage3": {
+        "name": "冒煙的",
+        "template": "攻擊附加{v0}至{v1}火焰傷害"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage4": {
+        "name": "燃燒的",
+        "template": "攻擊附加{v0}至{v1}火焰傷害"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage5": {
+        "name": "火焰的",
+        "template": "攻擊附加{v0}至{v1}火焰傷害"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage6": {
+        "name": "酷熱的",
+        "template": "攻擊附加{v0}至{v1}火焰傷害"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage7": {
+        "name": "焚燒的",
+        "template": "攻擊附加{v0}至{v1}火焰傷害"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage8": {
+        "name": "爆破的",
+        "template": "攻擊附加{v0}至{v1}火焰傷害"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage1": {
+        "name": "結霜的",
+        "template": "攻擊附加{v0}至{v1}冰冷傷害"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage2": {
+        "name": "冷凍的",
+        "template": "攻擊附加{v0}至{v1}冰冷傷害"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage3": {
+        "name": "結冰的",
+        "template": "攻擊附加{v0}至{v1}冰冷傷害"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage4": {
+        "name": "寒風的",
+        "template": "攻擊附加{v0}至{v1}冰冷傷害"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage5": {
+        "name": "急凍的",
+        "template": "攻擊附加{v0}至{v1}冰冷傷害"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage6": {
+        "name": "冰凍",
+        "template": "攻擊附加{v0}至{v1}冰冷傷害"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage7": {
+        "name": "冰河的",
+        "template": "攻擊附加{v0}至{v1}冰冷傷害"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage8": {
+        "name": "極地的",
+        "template": "攻擊附加{v0}至{v1}冰冷傷害"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage1": {
+        "name": "低鳴的",
+        "template": "攻擊附加{v0}至{v1}閃電傷害"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage2": {
+        "name": "嗡嗡的",
+        "template": "攻擊附加{v0}至{v1}閃電傷害"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage3": {
+        "name": "捕捉的",
+        "template": "攻擊附加{v0}至{v1}閃電傷害"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage4": {
+        "name": "劈哩啪啦的",
+        "template": "攻擊附加{v0}至{v1}閃電傷害"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage5": {
+        "name": "火花的",
+        "template": "攻擊附加{v0}至{v1}閃電傷害"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage6": {
+        "name": "電弧的",
+        "template": "攻擊附加{v0}至{v1}閃電傷害"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage7": {
+        "name": "電震的",
+        "template": "攻擊附加{v0}至{v1}閃電傷害"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage8": {
+        "name": "放電的",
+        "template": "攻擊附加{v0}至{v1}閃電傷害"
+      },
+      "release.ordinary:1.0:quivers:AttackCriticalStrikeChance6": {
+        "name": "奪位之",
+        "template": "增加{v0}%攻擊暴擊率"
+      },
+      "release.ordinary:1.0:quivers:ProjectileSpeed1": {
+        "name": "疾速的",
+        "template": "增加{v0}%投射物速度"
+      },
+      "release.ordinary:1.0:quivers:ProjectileSpeed2": {
+        "name": "輕快的",
+        "template": "增加{v0}%投射物速度"
+      },
+      "release.ordinary:1.0:quivers:ProjectileSpeed3": {
+        "name": "快速的",
+        "template": "增加{v0}%投射物速度"
+      },
+      "release.ordinary:1.0:quivers:ProjectileSpeed4": {
+        "name": "疾速的",
+        "template": "增加{v0}%投射物速度"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows1": {
+        "name": "急性的",
+        "template": "增加{v0}%弓技能的傷害"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows2": {
+        "name": "迷幻的",
+        "template": "增加{v0}%弓技能的傷害"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows3": {
+        "name": "穿孔的",
+        "template": "增加{v0}%弓技能的傷害"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows4": {
+        "name": "尖銳的",
+        "template": "增加{v0}%弓技能的傷害"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows5": {
+        "name": "撕裂的",
+        "template": "增加{v0}%弓技能的傷害"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows6": {
+        "name": "穿刺的",
+        "template": "增加{v0}%弓技能的傷害"
       },
       "release.blackfire-crossbow:implicit:ignite-magnitude": {
         "name": "Ignite Magnitude",
@@ -140477,6 +144713,438 @@
         "name": "手品の",
         "template": "キャストスピードが{v0}%増加する"
       },
+      "release.ordinary:1.0:belts:IncreasedLife5": {
+        "name": "頑強な",
+        "template": "最大ライフ {v0}"
+      },
+      "release.ordinary:1.0:belts:IncreasedLife6": {
+        "name": "頑健な",
+        "template": "最大ライフ {v0}"
+      },
+      "release.ordinary:1.0:belts:IncreasedLife7": {
+        "name": "丸々とした",
+        "template": "最大ライフ {v0}"
+      },
+      "release.ordinary:1.0:belts:IncreasedLife8": {
+        "name": "雄健な",
+        "template": "最大ライフ {v0}"
+      },
+      "release.ordinary:1.0:belts:IncreasedLife9": {
+        "name": "競技者の",
+        "template": "最大ライフ {v0}"
+      },
+      "release.ordinary:1.0:belts:IncreasedLife10": {
+        "name": "豊かな",
+        "template": "最大ライフ {v0}"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate1": {
+        "name": "復元する",
+        "template": "フラスコライフ回復レートが{v0}%増加する"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate2": {
+        "name": "回復する",
+        "template": "フラスコライフ回復レートが{v0}%増加する"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate3_": {
+        "name": "再起する",
+        "template": "フラスコライフ回復レートが{v0}%増加する"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate4": {
+        "name": "回天する",
+        "template": "フラスコライフ回復レートが{v0}%増加する"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate5": {
+        "name": "活性化する",
+        "template": "フラスコライフ回復レートが{v0}%増加する"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate1_": {
+        "name": "感動させる",
+        "template": "フラスコマナ回復レートが{v0}%増加する"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate2": {
+        "name": "元気づける",
+        "template": "フラスコマナ回復レートが{v0}%増加する"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate3_": {
+        "name": "励ます",
+        "template": "フラスコマナ回復レートが{v0}%増加する"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate4__": {
+        "name": "沸かせる",
+        "template": "フラスコマナ回復レートが{v0}%増加する"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate5": {
+        "name": "激励する",
+        "template": "フラスコマナ回復レートが{v0}%増加する"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate6": {
+        "name": "鼓舞する",
+        "template": "フラスコマナ回復レートが{v0}%増加する"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskChargeGeneration1": {
+        "name": "豊かな",
+        "template": "フラスコは毎秒{v0}のチャージを獲得する"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskChargeGeneration2": {
+        "name": "繁茂する",
+        "template": "フラスコは毎秒{v0}のチャージを獲得する"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskChargeGeneration3": {
+        "name": "実りある",
+        "template": "フラスコは毎秒{v0}のチャージを獲得する"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskChargeGeneration4": {
+        "name": "新緑の",
+        "template": "フラスコは毎秒{v0}のチャージを獲得する"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskChargeGeneration5": {
+        "name": "森の",
+        "template": "フラスコは毎秒{v0}のチャージを獲得する"
+      },
+      "release.ordinary:1.0:amulets:IncreasedLife5": {
+        "name": "頑強な",
+        "template": "最大ライフ {v0}"
+      },
+      "release.ordinary:1.0:amulets:IncreasedLife6": {
+        "name": "頑健な",
+        "template": "最大ライフ {v0}"
+      },
+      "release.ordinary:1.0:amulets:IncreasedLife7": {
+        "name": "丸々とした",
+        "template": "最大ライフ {v0}"
+      },
+      "release.ordinary:1.0:amulets:IncreasedLife8": {
+        "name": "雄健な",
+        "template": "最大ライフ {v0}"
+      },
+      "release.ordinary:1.0:amulets:IncreasedLife9": {
+        "name": "競技者の",
+        "template": "最大ライフ {v0}"
+      },
+      "release.ordinary:1.0:amulets:GlobalMinionSpellSkillGemLevel1": {
+        "name": "監理者の",
+        "template": "全てのミニオンスキルのレベル {v0}"
+      },
+      "release.ordinary:1.0:amulets:GlobalTrapSkillGemLevel1": {
+        "name": "爆薬の",
+        "template": "全てのトラップスキルのレベル {v0}"
+      },
+      "release.ordinary:1.0:amulets:GlobalTrapSkillGemLevel2": {
+        "name": "炸裂弾の",
+        "template": "全てのトラップスキルのレベル {v0}"
+      },
+      "release.ordinary:1.0:amulets:GlobalTrapSkillGemLevel3": {
+        "name": "サボタージュの",
+        "template": "全てのトラップスキルのレベル {v0}"
+      },
+      "release.ordinary:1.0:amulets:GlobalMeleeSkillGemLevel1": {
+        "name": "戦闘の",
+        "template": "全ての近接スキルのレベル {v0}"
+      },
+      "release.ordinary:1.0:amulets:GlobalProjectileSkillGemLevel1": {
+        "name": "弓使いの",
+        "template": "全ての投射物スキルのレベル {v0}"
+      },
+      "release.ordinary:1.0:amulets:CriticalStrikeChance6": {
+        "name": "帰無の",
+        "template": "クリティカルヒット率が{v0}%増加する"
+      },
+      "release.ordinary:1.0:amulets:SpellDamage1": {
+        "name": "弟子の",
+        "template": "スペルダメージが{v0}%増加する"
+      },
+      "release.ordinary:1.0:amulets:SpellDamage2": {
+        "name": "達人の",
+        "template": "スペルダメージが{v0}%増加する"
+      },
+      "release.ordinary:1.0:amulets:SpellDamage3": {
+        "name": "学者の",
+        "template": "スペルダメージが{v0}%増加する"
+      },
+      "release.ordinary:1.0:amulets:SpellDamage4": {
+        "name": "教授の",
+        "template": "スペルダメージが{v0}%増加する"
+      },
+      "release.ordinary:1.0:amulets:SpellDamage5": {
+        "name": "オカルティストの",
+        "template": "スペルダメージが{v0}%増加する"
+      },
+      "release.ordinary:1.0:amulets:CastSpeedJewellery1": {
+        "name": "才能の",
+        "template": "キャストスピードが{v0}%増加する"
+      },
+      "release.ordinary:1.0:amulets:CastSpeedJewellery2": {
+        "name": "素早さの",
+        "template": "キャストスピードが{v0}%増加する"
+      },
+      "release.ordinary:1.0:amulets:CastSpeedJewellery3": {
+        "name": "技量の",
+        "template": "キャストスピードが{v0}%増加する"
+      },
+      "release.ordinary:1.0:amulets:CastSpeedJewellery4": {
+        "name": "魔法の",
+        "template": "キャストスピードが{v0}%増加する"
+      },
+      "release.ordinary:1.0:amulets:CastSpeedJewellery5": {
+        "name": "手品の",
+        "template": "キャストスピードが{v0}%増加する"
+      },
+      "release.ordinary:1.0:rings:IncreasedLife5": {
+        "name": "頑強な",
+        "template": "最大ライフ {v0}"
+      },
+      "release.ordinary:1.0:rings:IncreasedLife6": {
+        "name": "頑健な",
+        "template": "最大ライフ {v0}"
+      },
+      "release.ordinary:1.0:rings:IncreasedLife7": {
+        "name": "丸々とした",
+        "template": "最大ライフ {v0}"
+      },
+      "release.ordinary:1.0:rings:IncreasedLife8": {
+        "name": "雄健な",
+        "template": "最大ライフ {v0}"
+      },
+      "release.ordinary:1.0:rings:FireDamagePercent1": {
+        "name": "焦がす",
+        "template": "火ダメージが{v0}%増加する"
+      },
+      "release.ordinary:1.0:rings:FireDamagePercent2": {
+        "name": "焼ける",
+        "template": "火ダメージが{v0}%増加する"
+      },
+      "release.ordinary:1.0:rings:FireDamagePercent3": {
+        "name": "焼けただれる",
+        "template": "火ダメージが{v0}%増加する"
+      },
+      "release.ordinary:1.0:rings:FireDamagePercent4": {
+        "name": "焼灼する",
+        "template": "火ダメージが{v0}%増加する"
+      },
+      "release.ordinary:1.0:rings:FireDamagePercent5": {
+        "name": "噴火する",
+        "template": "火ダメージが{v0}%増加する"
+      },
+      "release.ordinary:1.0:rings:ColdDamagePercent1": {
+        "name": "酷寒の",
+        "template": "冷気ダメージが{v0}%増加する"
+      },
+      "release.ordinary:1.0:rings:ColdDamagePercent2": {
+        "name": "肌を刺す",
+        "template": "冷気ダメージが{v0}%増加する"
+      },
+      "release.ordinary:1.0:rings:ColdDamagePercent3": {
+        "name": "高山の",
+        "template": "冷気ダメージが{v0}%増加する"
+      },
+      "release.ordinary:1.0:rings:ColdDamagePercent4": {
+        "name": "降雪する",
+        "template": "冷気ダメージが{v0}%増加する"
+      },
+      "release.ordinary:1.0:rings:ColdDamagePercent5": {
+        "name": "降雹する",
+        "template": "冷気ダメージが{v0}%増加する"
+      },
+      "release.ordinary:1.0:rings:LightningDamagePercent1": {
+        "name": "帯電した",
+        "template": "雷ダメージが{v0}%増加する"
+      },
+      "release.ordinary:1.0:rings:LightningDamagePercent2": {
+        "name": "風切り音の",
+        "template": "雷ダメージが{v0}%増加する"
+      },
+      "release.ordinary:1.0:rings:LightningDamagePercent3": {
+        "name": "稲妻の",
+        "template": "雷ダメージが{v0}%増加する"
+      },
+      "release.ordinary:1.0:rings:LightningDamagePercent4": {
+        "name": "駆け巡る",
+        "template": "雷ダメージが{v0}%増加する"
+      },
+      "release.ordinary:1.0:rings:LightningDamagePercent5": {
+        "name": "落雷の",
+        "template": "雷ダメージが{v0}%増加する"
+      },
+      "release.ordinary:1.0:rings:ChaosDamagePercent1": {
+        "name": "不純な",
+        "template": "混沌ダメージが{v0}%増加する"
+      },
+      "release.ordinary:1.0:rings:ChaosDamagePercent2": {
+        "name": "汚れた",
+        "template": "混沌ダメージが{v0}%増加する"
+      },
+      "release.ordinary:1.0:rings:ChaosDamagePercent3": {
+        "name": "曇った",
+        "template": "混沌ダメージが{v0}%増加する"
+      },
+      "release.ordinary:1.0:rings:ChaosDamagePercent4": {
+        "name": "堕ちた",
+        "template": "混沌ダメージが{v0}%増加する"
+      },
+      "release.ordinary:1.0:rings:ChaosDamagePercent5": {
+        "name": "悪意ある",
+        "template": "混沌ダメージが{v0}%増加する"
+      },
+      "release.ordinary:1.0:rings:CastSpeedJewellery1": {
+        "name": "才能の",
+        "template": "キャストスピードが{v0}%増加する"
+      },
+      "release.ordinary:1.0:rings:CastSpeedJewellery2": {
+        "name": "素早さの",
+        "template": "キャストスピードが{v0}%増加する"
+      },
+      "release.ordinary:1.0:rings:CastSpeedJewellery3": {
+        "name": "技量の",
+        "template": "キャストスピードが{v0}%増加する"
+      },
+      "release.ordinary:1.0:rings:CastSpeedJewellery4": {
+        "name": "魔法の",
+        "template": "キャストスピードが{v0}%増加する"
+      },
+      "release.ordinary:1.0:rings:CastSpeedJewellery5": {
+        "name": "手品の",
+        "template": "キャストスピードが{v0}%増加する"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage1": {
+        "name": "熱した",
+        "template": "{v0}から{v1}の火ダメージをアタックに追加する"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage2": {
+        "name": "燻る",
+        "template": "{v0}から{v1}の火ダメージをアタックに追加する"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage3": {
+        "name": "発煙する",
+        "template": "{v0}から{v1}の火ダメージをアタックに追加する"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage4": {
+        "name": "燃える",
+        "template": "{v0}から{v1}の火ダメージをアタックに追加する"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage5": {
+        "name": "燃え立つ",
+        "template": "{v0}から{v1}の火ダメージをアタックに追加する"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage6": {
+        "name": "焼き焦がす",
+        "template": "{v0}から{v1}の火ダメージをアタックに追加する"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage7": {
+        "name": "焼却する",
+        "template": "{v0}から{v1}の火ダメージをアタックに追加する"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage8": {
+        "name": "爆破する",
+        "template": "{v0}から{v1}の火ダメージをアタックに追加する"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage1": {
+        "name": "凍てついた",
+        "template": "{v0}から{v1}の冷気ダメージをアタックに追加する"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage2": {
+        "name": "冷えた",
+        "template": "{v0}から{v1}の冷気ダメージをアタックに追加する"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage3": {
+        "name": "凍った",
+        "template": "{v0}から{v1}の冷気ダメージをアタックに追加する"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage4": {
+        "name": "凍える",
+        "template": "{v0}から{v1}の冷気ダメージをアタックに追加する"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage5": {
+        "name": "凍りつく",
+        "template": "{v0}から{v1}の冷気ダメージをアタックに追加する"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage6": {
+        "name": "凍結した",
+        "template": "{v0}から{v1}の冷気ダメージをアタックに追加する"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage7": {
+        "name": "氷結した",
+        "template": "{v0}から{v1}の冷気ダメージをアタックに追加する"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage8": {
+        "name": "極地の",
+        "template": "{v0}から{v1}の冷気ダメージをアタックに追加する"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage1": {
+        "name": "電音の",
+        "template": "{v0}から{v1}の雷ダメージをアタックに追加する"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage2": {
+        "name": "電鳴の",
+        "template": "{v0}から{v1}の雷ダメージをアタックに追加する"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage3": {
+        "name": "雷音の",
+        "template": "{v0}から{v1}の雷ダメージをアタックに追加する"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage4": {
+        "name": "雷鳴の",
+        "template": "{v0}から{v1}の雷ダメージをアタックに追加する"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage5": {
+        "name": "電光走る",
+        "template": "{v0}から{v1}の雷ダメージをアタックに追加する"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage6": {
+        "name": "電弧する",
+        "template": "{v0}から{v1}の雷ダメージをアタックに追加する"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage7": {
+        "name": "電撃の",
+        "template": "{v0}から{v1}の雷ダメージをアタックに追加する"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage8": {
+        "name": "放電する",
+        "template": "{v0}から{v1}の雷ダメージをアタックに追加する"
+      },
+      "release.ordinary:1.0:quivers:AttackCriticalStrikeChance6": {
+        "name": "帰無の",
+        "template": "アタックのクリティカルヒット率が{v0}%増加する"
+      },
+      "release.ordinary:1.0:quivers:ProjectileSpeed1": {
+        "name": "軽捷な",
+        "template": "投射物スピードが{v0}%増加する"
+      },
+      "release.ordinary:1.0:quivers:ProjectileSpeed2": {
+        "name": "キビキビした",
+        "template": "投射物スピードが{v0}%増加する"
+      },
+      "release.ordinary:1.0:quivers:ProjectileSpeed3": {
+        "name": "軽快な",
+        "template": "投射物スピードが{v0}%増加する"
+      },
+      "release.ordinary:1.0:quivers:ProjectileSpeed4": {
+        "name": "急速な",
+        "template": "投射物スピードが{v0}%増加する"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows1": {
+        "name": "尖鋭な",
+        "template": "弓スキルのダメージが{v0}%増加する"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows2": {
+        "name": "鋭い",
+        "template": "弓スキルのダメージが{v0}%増加する"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows3": {
+        "name": "穿つ",
+        "template": "弓スキルのダメージが{v0}%増加する"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows4": {
+        "name": "切り込む",
+        "template": "弓スキルのダメージが{v0}%増加する"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows5": {
+        "name": "切り裂く",
+        "template": "弓スキルのダメージが{v0}%増加する"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows6": {
+        "name": "串刺す",
+        "template": "弓スキルのダメージが{v0}%増加する"
+      },
       "release.blackfire-crossbow:implicit:ignite-magnitude": {
         "name": "Ignite Magnitude",
         "template": "発火の強度が{v0}%増加する"
@@ -153442,6 +158110,438 @@
       "release.ordinary:1.0:foci:IncreasedCastSpeed6": {
         "name": "de prestidigitación",
         "template": "Velocidad de lanzamiento de hechizos aumentada un {v0}%"
+      },
+      "release.ordinary:1.0:belts:IncreasedLife5": {
+        "name": "corpulento",
+        "template": "{v0} a la vida máxima"
+      },
+      "release.ordinary:1.0:belts:IncreasedLife6": {
+        "name": "robusto",
+        "template": "{v0} a la vida máxima"
+      },
+      "release.ordinary:1.0:belts:IncreasedLife7": {
+        "name": "rotundo ",
+        "template": "{v0} a la vida máxima"
+      },
+      "release.ordinary:1.0:belts:IncreasedLife8": {
+        "name": "viril ",
+        "template": "{v0} a la vida máxima"
+      },
+      "release.ordinary:1.0:belts:IncreasedLife9": {
+        "name": "del atleta",
+        "template": "{v0} a la vida máxima"
+      },
+      "release.ordinary:1.0:belts:IncreasedLife10": {
+        "name": "fecundo",
+        "template": "{v0} a la vida máxima"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate1": {
+        "name": "restaurador",
+        "template": "Velocidad de recuperación de vida de los frascos aumentada un {v0}%"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate2": {
+        "name": "recuperador",
+        "template": "Velocidad de recuperación de vida de los frascos aumentada un {v0}%"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate3_": {
+        "name": "renovador",
+        "template": "Velocidad de recuperación de vida de los frascos aumentada un {v0}%"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate4": {
+        "name": "refrescante",
+        "template": "Velocidad de recuperación de vida de los frascos aumentada un {v0}%"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate5": {
+        "name": "rejuvenecedor",
+        "template": "Velocidad de recuperación de vida de los frascos aumentada un {v0}%"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate1_": {
+        "name": "emotivo",
+        "template": "Velocidad de recuperación de maná de los frascos aumentada un {v0}%"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate2": {
+        "name": "emocionante",
+        "template": "Velocidad de recuperación de maná de los frascos aumentada un {v0}%"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate3_": {
+        "name": "alentador",
+        "template": "Velocidad de recuperación de maná de los frascos aumentada un {v0}%"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate4__": {
+        "name": "entusiasmante",
+        "template": "Velocidad de recuperación de maná de los frascos aumentada un {v0}%"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate5": {
+        "name": "galvanizante",
+        "template": "Velocidad de recuperación de maná de los frascos aumentada un {v0}%"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate6": {
+        "name": "inspirador",
+        "template": "Velocidad de recuperación de maná de los frascos aumentada un {v0}%"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskChargeGeneration1": {
+        "name": "exuberante",
+        "template": "Los frascos ganan {v0} cargas por segundo"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskChargeGeneration2": {
+        "name": "floreciente",
+        "template": "Los frascos ganan {v0} cargas por segundo"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskChargeGeneration3": {
+        "name": "fecundo",
+        "template": "Los frascos ganan {v0} cargas por segundo"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskChargeGeneration4": {
+        "name": "frondoso",
+        "template": "Los frascos ganan {v0} cargas por segundo"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskChargeGeneration5": {
+        "name": "selvático",
+        "template": "Los frascos ganan {v0} cargas por segundo"
+      },
+      "release.ordinary:1.0:amulets:IncreasedLife5": {
+        "name": "corpulento",
+        "template": "{v0} a la vida máxima"
+      },
+      "release.ordinary:1.0:amulets:IncreasedLife6": {
+        "name": "robusto",
+        "template": "{v0} a la vida máxima"
+      },
+      "release.ordinary:1.0:amulets:IncreasedLife7": {
+        "name": "rotundo ",
+        "template": "{v0} a la vida máxima"
+      },
+      "release.ordinary:1.0:amulets:IncreasedLife8": {
+        "name": "viril ",
+        "template": "{v0} a la vida máxima"
+      },
+      "release.ordinary:1.0:amulets:IncreasedLife9": {
+        "name": "del atleta",
+        "template": "{v0} a la vida máxima"
+      },
+      "release.ordinary:1.0:amulets:GlobalMinionSpellSkillGemLevel1": {
+        "name": "del capataz",
+        "template": "{v0} al nivel de todas las habilidades de esbirros"
+      },
+      "release.ordinary:1.0:amulets:GlobalTrapSkillGemLevel1": {
+        "name": "de explosivos",
+        "template": "{v0} al nivel de todas las habilidades de trampas"
+      },
+      "release.ordinary:1.0:amulets:GlobalTrapSkillGemLevel2": {
+        "name": "de metralla",
+        "template": "{v0} al nivel de todas las habilidades de trampas"
+      },
+      "release.ordinary:1.0:amulets:GlobalTrapSkillGemLevel3": {
+        "name": "de sabotaje",
+        "template": "{v0} al nivel de todas las habilidades de trampas"
+      },
+      "release.ordinary:1.0:amulets:GlobalMeleeSkillGemLevel1": {
+        "name": "de combate",
+        "template": "{v0} al nivel de todas las habilidades cuerpo a cuerpo"
+      },
+      "release.ordinary:1.0:amulets:GlobalProjectileSkillGemLevel1": {
+        "name": "del arquero",
+        "template": "{v0} al nivel de todas las habilidades de proyectiles"
+      },
+      "release.ordinary:1.0:amulets:CriticalStrikeChance6": {
+        "name": "de desintegración",
+        "template": "Probabilidad de impacto crítico aumentada un {v0}%"
+      },
+      "release.ordinary:1.0:amulets:SpellDamage1": {
+        "name": "del aprendiz",
+        "template": "Daño de hechizos aumentado un {v0}%"
+      },
+      "release.ordinary:1.0:amulets:SpellDamage2": {
+        "name": "del adepto",
+        "template": "Daño de hechizos aumentado un {v0}%"
+      },
+      "release.ordinary:1.0:amulets:SpellDamage3": {
+        "name": "del erudito",
+        "template": "Daño de hechizos aumentado un {v0}%"
+      },
+      "release.ordinary:1.0:amulets:SpellDamage4": {
+        "name": "del profesor",
+        "template": "Daño de hechizos aumentado un {v0}%"
+      },
+      "release.ordinary:1.0:amulets:SpellDamage5": {
+        "name": "del ocultista",
+        "template": "Daño de hechizos aumentado un {v0}%"
+      },
+      "release.ordinary:1.0:amulets:CastSpeedJewellery1": {
+        "name": "de talento",
+        "template": "Velocidad de lanzamiento de hechizos aumentada un {v0}%"
+      },
+      "release.ordinary:1.0:amulets:CastSpeedJewellery2": {
+        "name": "de agilidad",
+        "template": "Velocidad de lanzamiento de hechizos aumentada un {v0}%"
+      },
+      "release.ordinary:1.0:amulets:CastSpeedJewellery3": {
+        "name": "de experiencia",
+        "template": "Velocidad de lanzamiento de hechizos aumentada un {v0}%"
+      },
+      "release.ordinary:1.0:amulets:CastSpeedJewellery4": {
+        "name": "de sortilegio",
+        "template": "Velocidad de lanzamiento de hechizos aumentada un {v0}%"
+      },
+      "release.ordinary:1.0:amulets:CastSpeedJewellery5": {
+        "name": "de prestidigitación",
+        "template": "Velocidad de lanzamiento de hechizos aumentada un {v0}%"
+      },
+      "release.ordinary:1.0:rings:IncreasedLife5": {
+        "name": "corpulento",
+        "template": "{v0} a la vida máxima"
+      },
+      "release.ordinary:1.0:rings:IncreasedLife6": {
+        "name": "robusto",
+        "template": "{v0} a la vida máxima"
+      },
+      "release.ordinary:1.0:rings:IncreasedLife7": {
+        "name": "rotundo ",
+        "template": "{v0} a la vida máxima"
+      },
+      "release.ordinary:1.0:rings:IncreasedLife8": {
+        "name": "viril ",
+        "template": "{v0} a la vida máxima"
+      },
+      "release.ordinary:1.0:rings:FireDamagePercent1": {
+        "name": "ígneo",
+        "template": "Daño de fuego aumentado un {v0}%"
+      },
+      "release.ordinary:1.0:rings:FireDamagePercent2": {
+        "name": "crepitante",
+        "template": "Daño de fuego aumentado un {v0}%"
+      },
+      "release.ordinary:1.0:rings:FireDamagePercent3": {
+        "name": "achicharrante",
+        "template": "Daño de fuego aumentado un {v0}%"
+      },
+      "release.ordinary:1.0:rings:FireDamagePercent4": {
+        "name": "cauterizador",
+        "template": "Daño de fuego aumentado un {v0}%"
+      },
+      "release.ordinary:1.0:rings:FireDamagePercent5": {
+        "name": "volcánico",
+        "template": "Daño de fuego aumentado un {v0}%"
+      },
+      "release.ordinary:1.0:rings:ColdDamagePercent1": {
+        "name": "amargo",
+        "template": "Daño de hielo aumentado un {v0}%"
+      },
+      "release.ordinary:1.0:rings:ColdDamagePercent2": {
+        "name": "mordaz",
+        "template": "Daño de hielo aumentado un {v0}%"
+      },
+      "release.ordinary:1.0:rings:ColdDamagePercent3": {
+        "name": "alpino",
+        "template": "Daño de hielo aumentado un {v0}%"
+      },
+      "release.ordinary:1.0:rings:ColdDamagePercent4": {
+        "name": "nevado",
+        "template": "Daño de hielo aumentado un {v0}%"
+      },
+      "release.ordinary:1.0:rings:ColdDamagePercent5": {
+        "name": "granizado",
+        "template": "Daño de hielo aumentado un {v0}%"
+      },
+      "release.ordinary:1.0:rings:LightningDamagePercent1": {
+        "name": "cargado",
+        "template": "Daño de rayo aumentado un {v0}%"
+      },
+      "release.ordinary:1.0:rings:LightningDamagePercent2": {
+        "name": "siseante",
+        "template": "Daño de rayo aumentado un {v0}%"
+      },
+      "release.ordinary:1.0:rings:LightningDamagePercent3": {
+        "name": "electrizante",
+        "template": "Daño de rayo aumentado un {v0}%"
+      },
+      "release.ordinary:1.0:rings:LightningDamagePercent4": {
+        "name": "cursante",
+        "template": "Daño de rayo aumentado un {v0}%"
+      },
+      "release.ordinary:1.0:rings:LightningDamagePercent5": {
+        "name": "aporreador",
+        "template": "Daño de rayo aumentado un {v0}%"
+      },
+      "release.ordinary:1.0:rings:ChaosDamagePercent1": {
+        "name": "impuro",
+        "template": "Daño de caos aumentado un {v0}%"
+      },
+      "release.ordinary:1.0:rings:ChaosDamagePercent2": {
+        "name": "contaminado",
+        "template": "Daño de caos aumentado un {v0}%"
+      },
+      "release.ordinary:1.0:rings:ChaosDamagePercent3": {
+        "name": "nublado",
+        "template": "Daño de caos aumentado un {v0}%"
+      },
+      "release.ordinary:1.0:rings:ChaosDamagePercent4": {
+        "name": "oscurecido",
+        "template": "Daño de caos aumentado un {v0}%"
+      },
+      "release.ordinary:1.0:rings:ChaosDamagePercent5": {
+        "name": "maligno",
+        "template": "Daño de caos aumentado un {v0}%"
+      },
+      "release.ordinary:1.0:rings:CastSpeedJewellery1": {
+        "name": "de talento",
+        "template": "Velocidad de lanzamiento de hechizos aumentada un {v0}%"
+      },
+      "release.ordinary:1.0:rings:CastSpeedJewellery2": {
+        "name": "de agilidad",
+        "template": "Velocidad de lanzamiento de hechizos aumentada un {v0}%"
+      },
+      "release.ordinary:1.0:rings:CastSpeedJewellery3": {
+        "name": "de experiencia",
+        "template": "Velocidad de lanzamiento de hechizos aumentada un {v0}%"
+      },
+      "release.ordinary:1.0:rings:CastSpeedJewellery4": {
+        "name": "de sortilegio",
+        "template": "Velocidad de lanzamiento de hechizos aumentada un {v0}%"
+      },
+      "release.ordinary:1.0:rings:CastSpeedJewellery5": {
+        "name": "de prestidigitación",
+        "template": "Velocidad de lanzamiento de hechizos aumentada un {v0}%"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage1": {
+        "name": "intenso",
+        "template": "Agrega de {v0} a {v1} de daño de fuego a los ataques"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage2": {
+        "name": "ardiente",
+        "template": "Agrega de {v0} a {v1} de daño de fuego a los ataques"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage3": {
+        "name": "humeante",
+        "template": "Agrega de {v0} a {v1} de daño de fuego a los ataques"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage4": {
+        "name": "candente",
+        "template": "Agrega de {v0} a {v1} de daño de fuego a los ataques"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage5": {
+        "name": "llameante",
+        "template": "Agrega de {v0} a {v1} de daño de fuego a los ataques"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage6": {
+        "name": "abrasador",
+        "template": "Agrega de {v0} a {v1} de daño de fuego a los ataques"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage7": {
+        "name": "incinerador",
+        "template": "Agrega de {v0} a {v1} de daño de fuego a los ataques"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage8": {
+        "name": "explosivo",
+        "template": "Agrega de {v0} a {v1} de daño de fuego a los ataques"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage1": {
+        "name": "escarchado",
+        "template": "Agrega de {v0} a {v1} de daño de hielo a los ataques"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage2": {
+        "name": "frío",
+        "template": "Agrega de {v0} a {v1} de daño de hielo a los ataques"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage3": {
+        "name": "helado",
+        "template": "Agrega de {v0} a {v1} de daño de hielo a los ataques"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage4": {
+        "name": "frígido",
+        "template": "Agrega de {v0} a {v1} de daño de hielo a los ataques"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage5": {
+        "name": "congelante",
+        "template": "Agrega de {v0} a {v1} de daño de hielo a los ataques"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage6": {
+        "name": "congelado",
+        "template": "Agrega de {v0} a {v1} de daño de hielo a los ataques"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage7": {
+        "name": "glacial",
+        "template": "Agrega de {v0} a {v1} de daño de hielo a los ataques"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage8": {
+        "name": "Polar",
+        "template": "Agrega de {v0} a {v1} de daño de hielo a los ataques"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage1": {
+        "name": "vibrante",
+        "template": "Agrega de {v0} a {v1} de daño de rayo a los ataques"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage2": {
+        "name": "zumbante",
+        "template": "Agrega de {v0} a {v1} de daño de rayo a los ataques"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage3": {
+        "name": "chasqueante",
+        "template": "Agrega de {v0} a {v1} de daño de rayo a los ataques"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage4": {
+        "name": "chisporroteante",
+        "template": "Agrega de {v0} a {v1} de daño de rayo a los ataques"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage5": {
+        "name": "chispeante",
+        "template": "Agrega de {v0} a {v1} de daño de rayo a los ataques"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage6": {
+        "name": "relampagueante",
+        "template": "Agrega de {v0} a {v1} de daño de rayo a los ataques"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage7": {
+        "name": "impactante",
+        "template": "Agrega de {v0} a {v1} de daño de rayo a los ataques"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage8": {
+        "name": "descargador",
+        "template": "Agrega de {v0} a {v1} de daño de rayo a los ataques"
+      },
+      "release.ordinary:1.0:quivers:AttackCriticalStrikeChance6": {
+        "name": "de desintegración",
+        "template": "Probabilidad de impacto crítico de los ataques aumentada un {v0}%"
+      },
+      "release.ordinary:1.0:quivers:ProjectileSpeed1": {
+        "name": "ligero",
+        "template": "Velocidad de proyectiles aumentada un {v0}%"
+      },
+      "release.ordinary:1.0:quivers:ProjectileSpeed2": {
+        "name": "raudo",
+        "template": "Velocidad de proyectiles aumentada un {v0}%"
+      },
+      "release.ordinary:1.0:quivers:ProjectileSpeed3": {
+        "name": "veloz",
+        "template": "Velocidad de proyectiles aumentada un {v0}%"
+      },
+      "release.ordinary:1.0:quivers:ProjectileSpeed4": {
+        "name": "rápido",
+        "template": "Velocidad de proyectiles aumentada un {v0}%"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows1": {
+        "name": "Agudo",
+        "template": "Daño aumentado un {v0}% con habilidades de arco"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows2": {
+        "name": "Penetrante",
+        "template": "Daño aumentado un {v0}% con habilidades de arco"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows3": {
+        "name": "Perforante",
+        "template": "Daño aumentado un {v0}% con habilidades de arco"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows4": {
+        "name": "Incisivo",
+        "template": "Daño aumentado un {v0}% con habilidades de arco"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows5": {
+        "name": "Lacerante",
+        "template": "Daño aumentado un {v0}% con habilidades de arco"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows6": {
+        "name": "Empalador",
+        "template": "Daño aumentado un {v0}% con habilidades de arco"
       },
       "release.blackfire-crossbow:implicit:ignite-magnitude": {
         "name": "Ignite Magnitude",
@@ -166409,6 +171509,438 @@
         "name": "боевого архимага",
         "template": "{v0}% повышение скорости сотворения чар"
       },
+      "release.ordinary:1.0:belts:IncreasedLife5": {
+        "name": "Сильный",
+        "template": "{v0} к максимуму здоровья"
+      },
+      "release.ordinary:1.0:belts:IncreasedLife6": {
+        "name": "Мощный",
+        "template": "{v0} к максимуму здоровья"
+      },
+      "release.ordinary:1.0:belts:IncreasedLife7": {
+        "name": "Массивный",
+        "template": "{v0} к максимуму здоровья"
+      },
+      "release.ordinary:1.0:belts:IncreasedLife8": {
+        "name": "Могучий",
+        "template": "{v0} к максимуму здоровья"
+      },
+      "release.ordinary:1.0:belts:IncreasedLife9": {
+        "name": "Выносливый",
+        "template": "{v0} к максимуму здоровья"
+      },
+      "release.ordinary:1.0:belts:IncreasedLife10": {
+        "name": "Живучий",
+        "template": "{v0} к максимуму здоровья"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate1": {
+        "name": "Восполняющий",
+        "template": "{v0}% повышение скорости восстановления здоровья от флакона"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate2": {
+        "name": "Восстанавливающий",
+        "template": "{v0}% повышение скорости восстановления здоровья от флакона"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate3_": {
+        "name": "Обновляющий",
+        "template": "{v0}% повышение скорости восстановления здоровья от флакона"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate4": {
+        "name": "Освежающий",
+        "template": "{v0}% повышение скорости восстановления здоровья от флакона"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate5": {
+        "name": "Омолаживающий",
+        "template": "{v0}% повышение скорости восстановления здоровья от флакона"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate1_": {
+        "name": "Влияющий",
+        "template": "{v0}% повышение скорости восстановления маны от флакона"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate2": {
+        "name": "Потрясающий",
+        "template": "{v0}% повышение скорости восстановления маны от флакона"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate3_": {
+        "name": "Ободряющий",
+        "template": "{v0}% повышение скорости восстановления маны от флакона"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate4__": {
+        "name": "Волнующий",
+        "template": "{v0}% повышение скорости восстановления маны от флакона"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate5": {
+        "name": "Возбуждающий",
+        "template": "{v0}% повышение скорости восстановления маны от флакона"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate6": {
+        "name": "Воодушевляющий",
+        "template": "{v0}% повышение скорости восстановления маны от флакона"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskChargeGeneration1": {
+        "name": "Пышный",
+        "template": "Флаконы получают зарядов в секунду: {v0}"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskChargeGeneration2": {
+        "name": "Цветущий",
+        "template": "Флаконы получают зарядов в секунду: {v0}"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskChargeGeneration3": {
+        "name": "Плодородный",
+        "template": "Флаконы получают зарядов в секунду: {v0}"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskChargeGeneration4": {
+        "name": "Зелёный",
+        "template": "Флаконы получают зарядов в секунду: {v0}"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskChargeGeneration5": {
+        "name": "Дубравный",
+        "template": "Флаконы получают зарядов в секунду: {v0}"
+      },
+      "release.ordinary:1.0:amulets:IncreasedLife5": {
+        "name": "Сильный",
+        "template": "{v0} к максимуму здоровья"
+      },
+      "release.ordinary:1.0:amulets:IncreasedLife6": {
+        "name": "Мощный",
+        "template": "{v0} к максимуму здоровья"
+      },
+      "release.ordinary:1.0:amulets:IncreasedLife7": {
+        "name": "Массивный",
+        "template": "{v0} к максимуму здоровья"
+      },
+      "release.ordinary:1.0:amulets:IncreasedLife8": {
+        "name": "Могучий",
+        "template": "{v0} к максимуму здоровья"
+      },
+      "release.ordinary:1.0:amulets:IncreasedLife9": {
+        "name": "Выносливый",
+        "template": "{v0} к максимуму здоровья"
+      },
+      "release.ordinary:1.0:amulets:GlobalMinionSpellSkillGemLevel1": {
+        "name": "надзирателя",
+        "template": "{v0} к уровню всех камней умений приспешников"
+      },
+      "release.ordinary:1.0:amulets:GlobalTrapSkillGemLevel1": {
+        "name": "взрывчатки",
+        "template": "{v0} к уровню всех умений ловушек"
+      },
+      "release.ordinary:1.0:amulets:GlobalTrapSkillGemLevel2": {
+        "name": "шрапнели",
+        "template": "{v0} к уровню всех умений ловушек"
+      },
+      "release.ordinary:1.0:amulets:GlobalTrapSkillGemLevel3": {
+        "name": "диверсии",
+        "template": "{v0} к уровню всех умений ловушек"
+      },
+      "release.ordinary:1.0:amulets:GlobalMeleeSkillGemLevel1": {
+        "name": "сражения",
+        "template": "{v0} к уровню всех камней умений ближнего боя"
+      },
+      "release.ordinary:1.0:amulets:GlobalProjectileSkillGemLevel1": {
+        "name": "лучника",
+        "template": "{v0} к уровню всех камней умений снарядов"
+      },
+      "release.ordinary:1.0:amulets:CriticalStrikeChance6": {
+        "name": "небытия",
+        "template": "{v0}% повышение шанса критического удара"
+      },
+      "release.ordinary:1.0:amulets:SpellDamage1": {
+        "name": "Послушнический",
+        "template": "{v0}% увеличение урона от чар"
+      },
+      "release.ordinary:1.0:amulets:SpellDamage2": {
+        "name": "Заколдованный",
+        "template": "{v0}% увеличение урона от чар"
+      },
+      "release.ordinary:1.0:amulets:SpellDamage3": {
+        "name": "Зачарованный",
+        "template": "{v0}% увеличение урона от чар"
+      },
+      "release.ordinary:1.0:amulets:SpellDamage4": {
+        "name": "Профессорский",
+        "template": "{v0}% увеличение урона от чар"
+      },
+      "release.ordinary:1.0:amulets:SpellDamage5": {
+        "name": "Оккультный",
+        "template": "{v0}% увеличение урона от чар"
+      },
+      "release.ordinary:1.0:amulets:CastSpeedJewellery1": {
+        "name": "моторики",
+        "template": "{v0}% повышение скорости сотворения чар"
+      },
+      "release.ordinary:1.0:amulets:CastSpeedJewellery2": {
+        "name": "сноровки",
+        "template": "{v0}% повышение скорости сотворения чар"
+      },
+      "release.ordinary:1.0:amulets:CastSpeedJewellery3": {
+        "name": "умения",
+        "template": "{v0}% повышение скорости сотворения чар"
+      },
+      "release.ordinary:1.0:amulets:CastSpeedJewellery4": {
+        "name": "таланта",
+        "template": "{v0}% повышение скорости сотворения чар"
+      },
+      "release.ordinary:1.0:amulets:CastSpeedJewellery5": {
+        "name": "боевого мага",
+        "template": "{v0}% повышение скорости сотворения чар"
+      },
+      "release.ordinary:1.0:rings:IncreasedLife5": {
+        "name": "Сильный",
+        "template": "{v0} к максимуму здоровья"
+      },
+      "release.ordinary:1.0:rings:IncreasedLife6": {
+        "name": "Мощный",
+        "template": "{v0} к максимуму здоровья"
+      },
+      "release.ordinary:1.0:rings:IncreasedLife7": {
+        "name": "Массивный",
+        "template": "{v0} к максимуму здоровья"
+      },
+      "release.ordinary:1.0:rings:IncreasedLife8": {
+        "name": "Могучий",
+        "template": "{v0} к максимуму здоровья"
+      },
+      "release.ordinary:1.0:rings:FireDamagePercent1": {
+        "name": "Обжигающий",
+        "template": "{v0}% увеличение урона от огня"
+      },
+      "release.ordinary:1.0:rings:FireDamagePercent2": {
+        "name": "Палящий",
+        "template": "{v0}% увеличение урона от огня"
+      },
+      "release.ordinary:1.0:rings:FireDamagePercent3": {
+        "name": "Испепеляющий",
+        "template": "{v0}% увеличение урона от огня"
+      },
+      "release.ordinary:1.0:rings:FireDamagePercent4": {
+        "name": "Прижигающий",
+        "template": "{v0}% увеличение урона от огня"
+      },
+      "release.ordinary:1.0:rings:FireDamagePercent5": {
+        "name": "Вулканический",
+        "template": "{v0}% увеличение урона от огня"
+      },
+      "release.ordinary:1.0:rings:ColdDamagePercent1": {
+        "name": "Пощипывающий",
+        "template": "{v0}% увеличение урона от холода"
+      },
+      "release.ordinary:1.0:rings:ColdDamagePercent2": {
+        "name": "Кусачий",
+        "template": "{v0}% увеличение урона от холода"
+      },
+      "release.ordinary:1.0:rings:ColdDamagePercent3": {
+        "name": "Заиндевевший",
+        "template": "{v0}% увеличение урона от холода"
+      },
+      "release.ordinary:1.0:rings:ColdDamagePercent4": {
+        "name": "Снежный",
+        "template": "{v0}% увеличение урона от холода"
+      },
+      "release.ordinary:1.0:rings:ColdDamagePercent5": {
+        "name": "Трескучий",
+        "template": "{v0}% увеличение урона от холода"
+      },
+      "release.ordinary:1.0:rings:LightningDamagePercent1": {
+        "name": "Заряженный",
+        "template": "{v0}% увеличение урона от молнии"
+      },
+      "release.ordinary:1.0:rings:LightningDamagePercent2": {
+        "name": "Шипящий",
+        "template": "{v0}% увеличение урона от молнии"
+      },
+      "release.ordinary:1.0:rings:LightningDamagePercent3": {
+        "name": "Дёргающий",
+        "template": "{v0}% увеличение урона от молнии"
+      },
+      "release.ordinary:1.0:rings:LightningDamagePercent4": {
+        "name": "Ударяющий",
+        "template": "{v0}% увеличение урона от молнии"
+      },
+      "release.ordinary:1.0:rings:LightningDamagePercent5": {
+        "name": "Разящий",
+        "template": "{v0}% увеличение урона от молнии"
+      },
+      "release.ordinary:1.0:rings:ChaosDamagePercent1": {
+        "name": "Нечестивый",
+        "template": "{v0}% увеличение урона хаосом"
+      },
+      "release.ordinary:1.0:rings:ChaosDamagePercent2": {
+        "name": "Запятнанный",
+        "template": "{v0}% увеличение урона хаосом"
+      },
+      "release.ordinary:1.0:rings:ChaosDamagePercent3": {
+        "name": "Нечистый",
+        "template": "{v0}% увеличение урона хаосом"
+      },
+      "release.ordinary:1.0:rings:ChaosDamagePercent4": {
+        "name": "Заражённый",
+        "template": "{v0}% увеличение урона хаосом"
+      },
+      "release.ordinary:1.0:rings:ChaosDamagePercent5": {
+        "name": "Пагубный",
+        "template": "{v0}% увеличение урона хаосом"
+      },
+      "release.ordinary:1.0:rings:CastSpeedJewellery1": {
+        "name": "моторики",
+        "template": "{v0}% повышение скорости сотворения чар"
+      },
+      "release.ordinary:1.0:rings:CastSpeedJewellery2": {
+        "name": "сноровки",
+        "template": "{v0}% повышение скорости сотворения чар"
+      },
+      "release.ordinary:1.0:rings:CastSpeedJewellery3": {
+        "name": "умения",
+        "template": "{v0}% повышение скорости сотворения чар"
+      },
+      "release.ordinary:1.0:rings:CastSpeedJewellery4": {
+        "name": "таланта",
+        "template": "{v0}% повышение скорости сотворения чар"
+      },
+      "release.ordinary:1.0:rings:CastSpeedJewellery5": {
+        "name": "боевого мага",
+        "template": "{v0}% повышение скорости сотворения чар"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage1": {
+        "name": "Тёплый",
+        "template": "Добавляет от {v0} до {v1} урона от огня к атакам"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage2": {
+        "name": "Тлеющий",
+        "template": "Добавляет от {v0} до {v1} урона от огня к атакам"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage3": {
+        "name": "Дымящийся",
+        "template": "Добавляет от {v0} до {v1} урона от огня к атакам"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage4": {
+        "name": "Горящий",
+        "template": "Добавляет от {v0} до {v1} урона от огня к атакам"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage5": {
+        "name": "Пылающий",
+        "template": "Добавляет от {v0} до {v1} урона от огня к атакам"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage6": {
+        "name": "Опаляющий",
+        "template": "Добавляет от {v0} до {v1} урона от огня к атакам"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage7": {
+        "name": "Сжигающий",
+        "template": "Добавляет от {v0} до {v1} урона от огня к атакам"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage8": {
+        "name": "Пламенный",
+        "template": "Добавляет от {v0} до {v1} урона от огня к атакам"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage1": {
+        "name": "Прохладный",
+        "template": "Добавляет от {v0} до {v1} урона от холода к атакам"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage2": {
+        "name": "Охлаждающий",
+        "template": "Добавляет от {v0} до {v1} урона от холода к атакам"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage3": {
+        "name": "Остужающий",
+        "template": "Добавляет от {v0} до {v1} урона от холода к атакам"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage4": {
+        "name": "Холодный",
+        "template": "Добавляет от {v0} до {v1} урона от холода к атакам"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage5": {
+        "name": "Замораживающий",
+        "template": "Добавляет от {v0} до {v1} урона от холода к атакам"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage6": {
+        "name": "Морозный",
+        "template": "Добавляет от {v0} до {v1} урона от холода к атакам"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage7": {
+        "name": "Ледяной",
+        "template": "Добавляет от {v0} до {v1} урона от холода к атакам"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage8": {
+        "name": "Обмораживающий",
+        "template": "Добавляет от {v0} до {v1} урона от холода к атакам"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage1": {
+        "name": "Покалывающий",
+        "template": "Добавляет от {v0} до {v1} урона от молнии к атакам"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage2": {
+        "name": "Потрескивающий",
+        "template": "Добавляет от {v0} до {v1} урона от молнии к атакам"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage3": {
+        "name": "Искристый",
+        "template": "Добавляет от {v0} до {v1} урона от молнии к атакам"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage4": {
+        "name": "Пульсирующий",
+        "template": "Добавляет от {v0} до {v1} урона от молнии к атакам"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage5": {
+        "name": "Искрящийся",
+        "template": "Добавляет от {v0} до {v1} урона от молнии к атакам"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage6": {
+        "name": "Громовой",
+        "template": "Добавляет от {v0} до {v1} урона от молнии к атакам"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage7": {
+        "name": "Шоковый",
+        "template": "Добавляет от {v0} до {v1} урона от молнии к атакам"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage8": {
+        "name": "Грозовой",
+        "template": "Добавляет от {v0} до {v1} урона от молнии к атакам"
+      },
+      "release.ordinary:1.0:quivers:AttackCriticalStrikeChance6": {
+        "name": "небытия",
+        "template": "{v0}% повышение шанса критического удара атаками"
+      },
+      "release.ordinary:1.0:quivers:ProjectileSpeed1": {
+        "name": "Резкий",
+        "template": "{v0}% повышение скорости снарядов"
+      },
+      "release.ordinary:1.0:quivers:ProjectileSpeed2": {
+        "name": "Проворный",
+        "template": "{v0}% повышение скорости снарядов"
+      },
+      "release.ordinary:1.0:quivers:ProjectileSpeed3": {
+        "name": "Быстрый",
+        "template": "{v0}% повышение скорости снарядов"
+      },
+      "release.ordinary:1.0:quivers:ProjectileSpeed4": {
+        "name": "Стремительный",
+        "template": "{v0}% повышение скорости снарядов"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows1": {
+        "name": "Острый",
+        "template": "{v0}% увеличение урона умениями лука"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows2": {
+        "name": "Колкий",
+        "template": "{v0}% увеличение урона умениями лука"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows3": {
+        "name": "Пробивающий",
+        "template": "{v0}% увеличение урона умениями лука"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows4": {
+        "name": "Пронзающий",
+        "template": "{v0}% увеличение урона умениями лука"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows5": {
+        "name": "Раздирающий",
+        "template": "{v0}% увеличение урона умениями лука"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows6": {
+        "name": "Пригвождающий",
+        "template": "{v0}% увеличение урона умениями лука"
+      },
       "release.blackfire-crossbow:implicit:ignite-magnitude": {
         "name": "Ignite Magnitude",
         "template": "Увеличение силы поджога на {v0}%"
@@ -179374,6 +184906,438 @@
       "release.ordinary:1.0:foci:IncreasedCastSpeed6": {
         "name": "of Sortilege",
         "template": "เพิ่มความเร็วในการร่าย {v0}%"
+      },
+      "release.ordinary:1.0:belts:IncreasedLife5": {
+        "name": "Robust",
+        "template": "พลังชีวิตสูงสุด {v0}"
+      },
+      "release.ordinary:1.0:belts:IncreasedLife6": {
+        "name": "Rotund",
+        "template": "พลังชีวิตสูงสุด {v0}"
+      },
+      "release.ordinary:1.0:belts:IncreasedLife7": {
+        "name": "Virile",
+        "template": "พลังชีวิตสูงสุด {v0}"
+      },
+      "release.ordinary:1.0:belts:IncreasedLife8": {
+        "name": "Athlete's",
+        "template": "พลังชีวิตสูงสุด {v0}"
+      },
+      "release.ordinary:1.0:belts:IncreasedLife9": {
+        "name": "Fecund",
+        "template": "พลังชีวิตสูงสุด {v0}"
+      },
+      "release.ordinary:1.0:belts:IncreasedLife10": {
+        "name": "Vigorous",
+        "template": "พลังชีวิตสูงสุด {v0}"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate1": {
+        "name": "Restoring",
+        "template": "เพิ่มความเร็วในการ เติมพลังชีวิต จากขวดยา {v0}%"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate2": {
+        "name": "Recovering",
+        "template": "เพิ่มความเร็วในการ เติมพลังชีวิต จากขวดยา {v0}%"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate3_": {
+        "name": "Renewing",
+        "template": "เพิ่มความเร็วในการ เติมพลังชีวิต จากขวดยา {v0}%"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate4": {
+        "name": "Refreshing",
+        "template": "เพิ่มความเร็วในการ เติมพลังชีวิต จากขวดยา {v0}%"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskLifeRecoveryRate5": {
+        "name": "Rejuvenating",
+        "template": "เพิ่มความเร็วในการ เติมพลังชีวิต จากขวดยา {v0}%"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate1_": {
+        "name": "Affecting",
+        "template": "เพิ่มความเร็วในการ เติมมานา จากขวดยา {v0}%"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate2": {
+        "name": "Stirring",
+        "template": "เพิ่มความเร็วในการ เติมมานา จากขวดยา {v0}%"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate3_": {
+        "name": "Heartening",
+        "template": "เพิ่มความเร็วในการ เติมมานา จากขวดยา {v0}%"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate4__": {
+        "name": "Exciting",
+        "template": "เพิ่มความเร็วในการ เติมมานา จากขวดยา {v0}%"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate5": {
+        "name": "Galvanising",
+        "template": "เพิ่มความเร็วในการ เติมมานา จากขวดยา {v0}%"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskManaRecoveryRate6": {
+        "name": "Inspiring",
+        "template": "เพิ่มความเร็วในการ เติมมานา จากขวดยา {v0}%"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskChargeGeneration1": {
+        "name": "Lush",
+        "template": "ขวดยา ได้รับ {v0} ชาร์จต่อวินาที"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskChargeGeneration2": {
+        "name": "Flourishing",
+        "template": "ขวดยา ได้รับ {v0} ชาร์จต่อวินาที"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskChargeGeneration3": {
+        "name": "Fecund",
+        "template": "ขวดยา ได้รับ {v0} ชาร์จต่อวินาที"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskChargeGeneration4": {
+        "name": "Verdant",
+        "template": "ขวดยา ได้รับ {v0} ชาร์จต่อวินาที"
+      },
+      "release.ordinary:1.0:belts:BeltFlaskChargeGeneration5": {
+        "name": "Sylvan",
+        "template": "ขวดยา ได้รับ {v0} ชาร์จต่อวินาที"
+      },
+      "release.ordinary:1.0:amulets:IncreasedLife5": {
+        "name": "Robust",
+        "template": "พลังชีวิตสูงสุด {v0}"
+      },
+      "release.ordinary:1.0:amulets:IncreasedLife6": {
+        "name": "Rotund",
+        "template": "พลังชีวิตสูงสุด {v0}"
+      },
+      "release.ordinary:1.0:amulets:IncreasedLife7": {
+        "name": "Virile",
+        "template": "พลังชีวิตสูงสุด {v0}"
+      },
+      "release.ordinary:1.0:amulets:IncreasedLife8": {
+        "name": "Athlete's",
+        "template": "พลังชีวิตสูงสุด {v0}"
+      },
+      "release.ordinary:1.0:amulets:IncreasedLife9": {
+        "name": "Fecund",
+        "template": "พลังชีวิตสูงสุด {v0}"
+      },
+      "release.ordinary:1.0:amulets:GlobalMinionSpellSkillGemLevel1": {
+        "name": "of the Taskmaster",
+        "template": "เลเวลของ สกิลมิเนียน ทุกสกิล {v0}"
+      },
+      "release.ordinary:1.0:amulets:GlobalTrapSkillGemLevel1": {
+        "name": "of Explosives",
+        "template": "เลเวลของ สกิลกับดัก ทุกสกิล {v0}"
+      },
+      "release.ordinary:1.0:amulets:GlobalTrapSkillGemLevel2": {
+        "name": "of Shrapnel",
+        "template": "เลเวลของ สกิลกับดัก ทุกสกิล {v0}"
+      },
+      "release.ordinary:1.0:amulets:GlobalTrapSkillGemLevel3": {
+        "name": "of Sabotage",
+        "template": "เลเวลของ สกิลกับดัก ทุกสกิล {v0}"
+      },
+      "release.ordinary:1.0:amulets:GlobalMeleeSkillGemLevel1": {
+        "name": "of Combat",
+        "template": "เลเวลของ สกิลประชิด ทุกสกิล {v0}"
+      },
+      "release.ordinary:1.0:amulets:GlobalProjectileSkillGemLevel1": {
+        "name": "of the Archer",
+        "template": "เลเวลของ สกิลโพรเจกไทล์ ทุกสกิล {v0}"
+      },
+      "release.ordinary:1.0:amulets:CriticalStrikeChance6": {
+        "name": "of Incision",
+        "template": "เพิ่มโอกาสปะทะคริติคอล {v0}%"
+      },
+      "release.ordinary:1.0:amulets:SpellDamage1": {
+        "name": "Chanter's",
+        "template": "เพิ่มความเสียหาย เวท {v0}%"
+      },
+      "release.ordinary:1.0:amulets:SpellDamage2": {
+        "name": "Mage's",
+        "template": "เพิ่มความเสียหาย เวท {v0}%"
+      },
+      "release.ordinary:1.0:amulets:SpellDamage3": {
+        "name": "Sorcerer's",
+        "template": "เพิ่มความเสียหาย เวท {v0}%"
+      },
+      "release.ordinary:1.0:amulets:SpellDamage4": {
+        "name": "Thaumaturgist's",
+        "template": "เพิ่มความเสียหาย เวท {v0}%"
+      },
+      "release.ordinary:1.0:amulets:SpellDamage5": {
+        "name": "Wizard's",
+        "template": "เพิ่มความเสียหาย เวท {v0}%"
+      },
+      "release.ordinary:1.0:amulets:CastSpeedJewellery1": {
+        "name": "of Talent",
+        "template": "เพิ่มความเร็วในการร่าย {v0}%"
+      },
+      "release.ordinary:1.0:amulets:CastSpeedJewellery2": {
+        "name": "of Nimbleness",
+        "template": "เพิ่มความเร็วในการร่าย {v0}%"
+      },
+      "release.ordinary:1.0:amulets:CastSpeedJewellery3": {
+        "name": "of Expertise",
+        "template": "เพิ่มความเร็วในการร่าย {v0}%"
+      },
+      "release.ordinary:1.0:amulets:CastSpeedJewellery4": {
+        "name": "of Sortilege",
+        "template": "เพิ่มความเร็วในการร่าย {v0}%"
+      },
+      "release.ordinary:1.0:amulets:CastSpeedJewellery5": {
+        "name": "of Legerdemain",
+        "template": "เพิ่มความเร็วในการร่าย {v0}%"
+      },
+      "release.ordinary:1.0:rings:IncreasedLife5": {
+        "name": "Robust",
+        "template": "พลังชีวิตสูงสุด {v0}"
+      },
+      "release.ordinary:1.0:rings:IncreasedLife6": {
+        "name": "Rotund",
+        "template": "พลังชีวิตสูงสุด {v0}"
+      },
+      "release.ordinary:1.0:rings:IncreasedLife7": {
+        "name": "Virile",
+        "template": "พลังชีวิตสูงสุด {v0}"
+      },
+      "release.ordinary:1.0:rings:IncreasedLife8": {
+        "name": "Athlete's",
+        "template": "พลังชีวิตสูงสุด {v0}"
+      },
+      "release.ordinary:1.0:rings:FireDamagePercent1": {
+        "name": "of Embers",
+        "template": "เพิ่มความเสียหาย ไฟ {v0}%"
+      },
+      "release.ordinary:1.0:rings:FireDamagePercent2": {
+        "name": "of Coals",
+        "template": "เพิ่มความเสียหาย ไฟ {v0}%"
+      },
+      "release.ordinary:1.0:rings:FireDamagePercent3": {
+        "name": "of Cinders",
+        "template": "เพิ่มความเสียหาย ไฟ {v0}%"
+      },
+      "release.ordinary:1.0:rings:FireDamagePercent4": {
+        "name": "of Flames",
+        "template": "เพิ่มความเสียหาย ไฟ {v0}%"
+      },
+      "release.ordinary:1.0:rings:FireDamagePercent5": {
+        "name": "of Immolation",
+        "template": "เพิ่มความเสียหาย ไฟ {v0}%"
+      },
+      "release.ordinary:1.0:rings:ColdDamagePercent1": {
+        "name": "of Snow",
+        "template": "เพิ่มความเสียหาย น้ำแข็ง {v0}%"
+      },
+      "release.ordinary:1.0:rings:ColdDamagePercent2": {
+        "name": "of Sleet",
+        "template": "เพิ่มความเสียหาย น้ำแข็ง {v0}%"
+      },
+      "release.ordinary:1.0:rings:ColdDamagePercent3": {
+        "name": "of Ice",
+        "template": "เพิ่มความเสียหาย น้ำแข็ง {v0}%"
+      },
+      "release.ordinary:1.0:rings:ColdDamagePercent4": {
+        "name": "of Rime",
+        "template": "เพิ่มความเสียหาย น้ำแข็ง {v0}%"
+      },
+      "release.ordinary:1.0:rings:ColdDamagePercent5": {
+        "name": "of Floe",
+        "template": "เพิ่มความเสียหาย น้ำแข็ง {v0}%"
+      },
+      "release.ordinary:1.0:rings:LightningDamagePercent1": {
+        "name": "of Sparks",
+        "template": "เพิ่มความเสียหาย สายฟ้า {v0}%"
+      },
+      "release.ordinary:1.0:rings:LightningDamagePercent2": {
+        "name": "of Static",
+        "template": "เพิ่มความเสียหาย สายฟ้า {v0}%"
+      },
+      "release.ordinary:1.0:rings:LightningDamagePercent3": {
+        "name": "of Electricity",
+        "template": "เพิ่มความเสียหาย สายฟ้า {v0}%"
+      },
+      "release.ordinary:1.0:rings:LightningDamagePercent4": {
+        "name": "of Voltage",
+        "template": "เพิ่มความเสียหาย สายฟ้า {v0}%"
+      },
+      "release.ordinary:1.0:rings:LightningDamagePercent5": {
+        "name": "of Discharge",
+        "template": "เพิ่มความเสียหาย สายฟ้า {v0}%"
+      },
+      "release.ordinary:1.0:rings:ChaosDamagePercent1": {
+        "name": "Impure",
+        "template": "เพิ่มความเสียหาย เคออส {v0}%"
+      },
+      "release.ordinary:1.0:rings:ChaosDamagePercent2": {
+        "name": "Tainted",
+        "template": "เพิ่มความเสียหาย เคออส {v0}%"
+      },
+      "release.ordinary:1.0:rings:ChaosDamagePercent3": {
+        "name": "Clouded",
+        "template": "เพิ่มความเสียหาย เคออส {v0}%"
+      },
+      "release.ordinary:1.0:rings:ChaosDamagePercent4": {
+        "name": "Darkened",
+        "template": "เพิ่มความเสียหาย เคออส {v0}%"
+      },
+      "release.ordinary:1.0:rings:ChaosDamagePercent5": {
+        "name": "Malignant",
+        "template": "เพิ่มความเสียหาย เคออส {v0}%"
+      },
+      "release.ordinary:1.0:rings:CastSpeedJewellery1": {
+        "name": "of Talent",
+        "template": "เพิ่มความเร็วในการร่าย {v0}%"
+      },
+      "release.ordinary:1.0:rings:CastSpeedJewellery2": {
+        "name": "of Nimbleness",
+        "template": "เพิ่มความเร็วในการร่าย {v0}%"
+      },
+      "release.ordinary:1.0:rings:CastSpeedJewellery3": {
+        "name": "of Expertise",
+        "template": "เพิ่มความเร็วในการร่าย {v0}%"
+      },
+      "release.ordinary:1.0:rings:CastSpeedJewellery4": {
+        "name": "of Sortilege",
+        "template": "เพิ่มความเร็วในการร่าย {v0}%"
+      },
+      "release.ordinary:1.0:rings:CastSpeedJewellery5": {
+        "name": "of Legerdemain",
+        "template": "เพิ่มความเร็วในการร่าย {v0}%"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage1": {
+        "name": "Heated",
+        "template": "เสริมความเสียหาย ไฟ {v0} ถึง {v1} ให้กับการโจมตี"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage2": {
+        "name": "Smouldering",
+        "template": "เสริมความเสียหาย ไฟ {v0} ถึง {v1} ให้กับการโจมตี"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage3": {
+        "name": "Smoking",
+        "template": "เสริมความเสียหาย ไฟ {v0} ถึง {v1} ให้กับการโจมตี"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage4": {
+        "name": "Burning",
+        "template": "เสริมความเสียหาย ไฟ {v0} ถึง {v1} ให้กับการโจมตี"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage5": {
+        "name": "Flaming",
+        "template": "เสริมความเสียหาย ไฟ {v0} ถึง {v1} ให้กับการโจมตี"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage6": {
+        "name": "Scorching",
+        "template": "เสริมความเสียหาย ไฟ {v0} ถึง {v1} ให้กับการโจมตี"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage7": {
+        "name": "Incinerating",
+        "template": "เสริมความเสียหาย ไฟ {v0} ถึง {v1} ให้กับการโจมตี"
+      },
+      "release.ordinary:1.0:quivers:AddedFireDamage8": {
+        "name": "Blasting",
+        "template": "เสริมความเสียหาย ไฟ {v0} ถึง {v1} ให้กับการโจมตี"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage1": {
+        "name": "Frosted",
+        "template": "เสริมความเสียหาย น้ำแข็ง {v0} ถึง {v1} ให้กับการโจมตี"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage2": {
+        "name": "Chilled",
+        "template": "เสริมความเสียหาย น้ำแข็ง {v0} ถึง {v1} ให้กับการโจมตี"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage3": {
+        "name": "Icy",
+        "template": "เสริมความเสียหาย น้ำแข็ง {v0} ถึง {v1} ให้กับการโจมตี"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage4": {
+        "name": "Frigid",
+        "template": "เสริมความเสียหาย น้ำแข็ง {v0} ถึง {v1} ให้กับการโจมตี"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage5": {
+        "name": "Freezing",
+        "template": "เสริมความเสียหาย น้ำแข็ง {v0} ถึง {v1} ให้กับการโจมตี"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage6": {
+        "name": "Frozen",
+        "template": "เสริมความเสียหาย น้ำแข็ง {v0} ถึง {v1} ให้กับการโจมตี"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage7": {
+        "name": "Glaciated",
+        "template": "เสริมความเสียหาย น้ำแข็ง {v0} ถึง {v1} ให้กับการโจมตี"
+      },
+      "release.ordinary:1.0:quivers:AddedColdDamage8": {
+        "name": "Polar",
+        "template": "เสริมความเสียหาย น้ำแข็ง {v0} ถึง {v1} ให้กับการโจมตี"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage1": {
+        "name": "Humming",
+        "template": "เสริมความเสียหาย สายฟ้า {v0} ถึง {v1} ให้กับการโจมตี"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage2": {
+        "name": "Buzzing",
+        "template": "เสริมความเสียหาย สายฟ้า {v0} ถึง {v1} ให้กับการโจมตี"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage3": {
+        "name": "Snapping",
+        "template": "เสริมความเสียหาย สายฟ้า {v0} ถึง {v1} ให้กับการโจมตี"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage4": {
+        "name": "Crackling",
+        "template": "เสริมความเสียหาย สายฟ้า {v0} ถึง {v1} ให้กับการโจมตี"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage5": {
+        "name": "Sparking",
+        "template": "เสริมความเสียหาย สายฟ้า {v0} ถึง {v1} ให้กับการโจมตี"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage6": {
+        "name": "Arcing",
+        "template": "เสริมความเสียหาย สายฟ้า {v0} ถึง {v1} ให้กับการโจมตี"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage7": {
+        "name": "Shocking",
+        "template": "เสริมความเสียหาย สายฟ้า {v0} ถึง {v1} ให้กับการโจมตี"
+      },
+      "release.ordinary:1.0:quivers:AddedLightningDamage8": {
+        "name": "Discharging",
+        "template": "เสริมความเสียหาย สายฟ้า {v0} ถึง {v1} ให้กับการโจมตี"
+      },
+      "release.ordinary:1.0:quivers:AttackCriticalStrikeChance6": {
+        "name": "of Unmaking",
+        "template": "เพิ่มโอกาสปะทะคริติคอล โจมตี {v0}%"
+      },
+      "release.ordinary:1.0:quivers:ProjectileSpeed1": {
+        "name": "Darting",
+        "template": "เพิ่มความเร็วโพรเจกไทล์ {v0}%"
+      },
+      "release.ordinary:1.0:quivers:ProjectileSpeed2": {
+        "name": "Brisk",
+        "template": "เพิ่มความเร็วโพรเจกไทล์ {v0}%"
+      },
+      "release.ordinary:1.0:quivers:ProjectileSpeed3": {
+        "name": "Quick",
+        "template": "เพิ่มความเร็วโพรเจกไทล์ {v0}%"
+      },
+      "release.ordinary:1.0:quivers:ProjectileSpeed4": {
+        "name": "Rapid",
+        "template": "เพิ่มความเร็วโพรเจกไทล์ {v0}%"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows1": {
+        "name": "Acute",
+        "template": "เพิ่มความเสียหายด้วย สกิลธนู {v0}%"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows2": {
+        "name": "Trenchant",
+        "template": "เพิ่มความเสียหายด้วย สกิลธนู {v0}%"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows3": {
+        "name": "Perforating",
+        "template": "เพิ่มความเสียหายด้วย สกิลธนู {v0}%"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows4": {
+        "name": "Incisive",
+        "template": "เพิ่มความเสียหายด้วย สกิลธนู {v0}%"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows5": {
+        "name": "Lacerating",
+        "template": "เพิ่มความเสียหายด้วย สกิลธนู {v0}%"
+      },
+      "release.ordinary:1.0:quivers:DamageWithBows6": {
+        "name": "Impaling",
+        "template": "เพิ่มความเสียหายด้วย สกิลธนู {v0}%"
       },
       "release.blackfire-crossbow:implicit:ignite-magnitude": {
         "name": "Ignite Magnitude",
