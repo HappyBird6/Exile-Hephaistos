@@ -8185,8 +8185,8 @@
         "criticalHitChance": 5.0,
         "reloadSeconds": 0.75,
         "baseDamage": {
-          "min": 20.0,
-          "max": 94.0
+          "min": 12.0,
+          "max": 55.0
         },
         "requiredLevel": 33
       }
@@ -8422,11 +8422,11 @@
       "sha256": "f067519947f26b18924c3118cab14214029fd50444b643410433e2434e9b379b",
       "properties": {
         "attacksPerSecond": 1.55,
-        "criticalHitChance": 7.0,
+        "criticalHitChance": 5.0,
         "reloadSeconds": 0.8,
         "baseDamage": {
-          "min": 27.0,
-          "max": 109.0
+          "min": 10.0,
+          "max": 39.0
         },
         "requiredLevel": 20
       }
@@ -8521,10 +8521,9 @@
         "attacksPerSecond": 1.2,
         "criticalHitChance": 5.0,
         "baseDamage": {
-          "min": 118.0,
-          "max": 160.0
-        },
-        "requiredLevel": 38
+          "min": 11.0,
+          "max": 15.0
+        }
       }
     },
     "Flanged Mace": {
@@ -8583,10 +8582,10 @@
       "sha256": "3efed80baa92913684343b64974fef1fd7d625c94130a8e6af35f43ba2705abb",
       "properties": {
         "attacksPerSecond": 1.1,
-        "criticalHitChance": 10.0,
+        "criticalHitChance": 5.0,
         "baseDamage": {
-          "min": 126.0,
-          "max": 171.0
+          "min": 22.0,
+          "max": 30.0
         },
         "requiredLevel": 11
       }
@@ -8647,15 +8646,11 @@
       "retrievedAt": "2026-12-14T00:19:07+00:00",
       "sha256": "8bd1d4ad34aac08a0769a53da9d9a71a381689aaf31c39843218003bea747602",
       "properties": {
-        "attacksPerSecond": 1.4,
+        "attacksPerSecond": 1.3,
         "criticalHitChance": 13.0,
         "baseDamage": {
           "min": 16.0,
           "max": 26.0
-        },
-        "fireDamage": {
-          "min": 72.0,
-          "max": 120.0
         },
         "requiredLevel": 11
       }
@@ -8782,9 +8777,7 @@
       "url": "https://poe2db.tw/us/Linen_Belt",
       "retrievedAt": "2026-12-14T00:19:08+00:00",
       "sha256": "2a66e263108c6252f957be71adcca59d8c970cb34008d722454e51ba76e889b5",
-      "properties": {
-        "requiredLevel": 1
-      }
+      "properties": {}
     },
     "Long Quarterstaff": {
       "name": "Long Quarterstaff",
@@ -8796,8 +8789,8 @@
         "attacksPerSecond": 1.35,
         "criticalHitChance": 10.0,
         "baseDamage": {
-          "min": 20.0,
-          "max": 42.0
+          "min": 8.0,
+          "max": 17.0
         },
         "requiredLevel": 4
       }
@@ -8852,10 +8845,10 @@
       "sha256": "e3a6ef0770cc2328903463991eb9e4158fb6d60ed8c2d262855fa49cfd5f12a6",
       "properties": {
         "attacksPerSecond": 1.35,
-        "criticalHitChance": 7.5,
+        "criticalHitChance": 5.0,
         "baseDamage": {
-          "min": 49.0,
-          "max": 101.0
+          "min": 35.0,
+          "max": 73.0
         },
         "requiredLevel": 54
       }
@@ -8893,10 +8886,6 @@
           "min": 34.0,
           "max": 51.0
         },
-        "fireDamage": {
-          "min": 98.0,
-          "max": 147.0
-        },
         "requiredLevel": 45
       }
     },
@@ -8910,8 +8899,8 @@
         "attacksPerSecond": 1.05,
         "criticalHitChance": 5.0,
         "baseDamage": {
-          "min": 62.0,
-          "max": 116.0
+          "min": 14.0,
+          "max": 25.0
         },
         "requiredLevel": 4
       }
@@ -8992,9 +8981,7 @@
       "url": "https://poe2db.tw/us/Rawhide_Belt",
       "retrievedAt": "2026-12-14T00:19:09+00:00",
       "sha256": "824a12d89b6d1542efbf29c7acd4a53a9def9994bc325da8fddfa15ad605adae",
-      "properties": {
-        "requiredLevel": 40
-      }
+      "properties": {}
     },
     "Razor Quarterstaff": {
       "name": "Razor Quarterstaff",
@@ -9076,11 +9063,11 @@
       "sha256": "e5e7c27f870e34c49f8b346a2b4ed752564ad152de41351ddd2ad1002ffe0c9a",
       "properties": {
         "attacksPerSecond": 1.55,
-        "criticalHitChance": 10.0,
-        "reloadSeconds": 0.5,
+        "criticalHitChance": 7.0,
+        "reloadSeconds": 0.8,
         "baseDamage": {
-          "min": 35.0,
-          "max": 142.0
+          "min": 27.0,
+          "max": 109.0
         },
         "requiredLevel": 40
       }
@@ -9093,10 +9080,10 @@
       "sha256": "7ca96f8bb5d328ad9689527cffedb53762a54f87876ced7c299136d3cca798ed",
       "properties": {
         "attacksPerSecond": 1.2,
-        "criticalHitChance": 10.0,
+        "criticalHitChance": 5.0,
         "baseDamage": {
-          "min": 176.0,
-          "max": 238.0
+          "min": 118.0,
+          "max": 160.0
         },
         "requiredLevel": 38
       }
@@ -9124,11 +9111,11 @@
       "retrievedAt": "2026-12-14T00:19:10+00:00",
       "sha256": "1a4f61fab11cbd5df31470e1e1295f0795db55fecfe9e7bf50fe417aa001817e",
       "properties": {
-        "attacksPerSecond": 1.5,
+        "attacksPerSecond": 1.4,
         "criticalHitChance": 13.0,
         "fireDamage": {
-          "min": 98.0,
-          "max": 163.0
+          "min": 72.0,
+          "max": 120.0
         },
         "requiredLevel": 38
       }
@@ -9140,7 +9127,7 @@
       "retrievedAt": "2026-12-14T00:19:10+00:00",
       "sha256": "e99e486d0cb86eba6c81bf1e1637f84685f35308af93535e778c5d2b21ee2286",
       "properties": {
-        "attacksPerSecond": 1.5,
+        "attacksPerSecond": 1.35,
         "criticalHitChance": 10.0,
         "baseDamage": {
           "min": 20.0,
@@ -9191,8 +9178,8 @@
         "attacksPerSecond": 1.05,
         "criticalHitChance": 5.0,
         "baseDamage": {
-          "min": 96.0,
-          "max": 177.0
+          "min": 62.0,
+          "max": 116.0
         },
         "requiredLevel": 38
       }
@@ -9239,8 +9226,8 @@
         "attacksPerSecond": 1.15,
         "criticalHitChance": 5.0,
         "baseDamage": {
-          "min": 13.5,
-          "max": 120.75
+          "min": 20.25,
+          "max": 53.5
         },
         "requiredLevel": 38
       }
@@ -9488,8 +9475,8 @@
         "attacksPerSecond": 1.45,
         "criticalHitChance": 5.0,
         "baseDamage": {
-          "min": 51.5,
-          "max": 77.5
+          "min": 12.0,
+          "max": 18.0
         },
         "requiredLevel": 10
       }
@@ -9556,8 +9543,8 @@
         "attacksPerSecond": 1.4,
         "criticalHitChance": 5.0,
         "baseDamage": {
-          "min": 60.0,
-          "max": 99.0
+          "min": 15.0,
+          "max": 25.0
         },
         "requiredLevel": 16
       }
@@ -9572,8 +9559,8 @@
         "attacksPerSecond": 1.35,
         "criticalHitChance": 10.0,
         "baseDamage": {
-          "min": 87.0,
-          "max": 161.0
+          "min": 27.0,
+          "max": 49.0
         },
         "requiredLevel": 28
       }
@@ -9661,8 +9648,8 @@
         "attacksPerSecond": 1.15,
         "criticalHitChance": 5.0,
         "baseDamage": {
-          "min": 20.25,
-          "max": 53.5
+          "min": 28.0,
+          "max": 42.0
         },
         "requiredLevel": 16
       }
@@ -9674,12 +9661,12 @@
       "retrievedAt": "2026-12-14T00:19:13+00:00",
       "sha256": "4058d29a2d17d5fbf8ae5224676dc3354242f793dfea5e2a779da6dd48fe91b1",
       "properties": {
-        "attacksPerSecond": 1.5,
+        "attacksPerSecond": 1.45,
         "criticalHitChance": 5.0,
         "reloadSeconds": 0.75,
         "baseDamage": {
-          "min": 4.5,
-          "max": 40.65
+          "min": 11.0,
+          "max": 25.0
         },
         "requiredLevel": 10
       }
@@ -9727,8 +9714,8 @@
         "criticalHitChance": 5.0,
         "reloadSeconds": 0.85,
         "baseDamage": {
-          "min": 41.0,
-          "max": 75.0
+          "min": 9.0,
+          "max": 16.0
         },
         "requiredLevel": 5
       }
@@ -9743,8 +9730,8 @@
         "attacksPerSecond": 1.45,
         "criticalHitChance": 5.0,
         "baseDamage": {
-          "min": 54.0,
-          "max": 91.0
+          "min": 41.0,
+          "max": 69.0
         },
         "requiredLevel": 61
       }
@@ -9829,8 +9816,8 @@
         "attacksPerSecond": 1.55,
         "criticalHitChance": 5.0,
         "baseDamage": {
-          "min": 61.0,
-          "max": 101.0
+          "min": 16.0,
+          "max": 27.0
         },
         "requiredLevel": 21
       }
@@ -9845,8 +9832,8 @@
         "attacksPerSecond": 1.4,
         "criticalHitChance": 7.0,
         "baseDamage": {
-          "min": 78.0,
-          "max": 106.0
+          "min": 19.0,
+          "max": 25.0
         },
         "requiredLevel": 22
       }

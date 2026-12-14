@@ -43,6 +43,39 @@ afterEach(() => {
   localStorage.clear()
 })
 describe('final equipment properties', () => {
+  it.each([
+    ['slim-mace', 12, 18],
+    ['steelpoint-quarterstaff', 27, 49],
+    ['spiked-club', 15, 25],
+    ['marching-mace', 35, 73],
+    ['felled-greatclub', 11, 15],
+    ['studded-greatclub', 28, 42],
+  ] as const)(
+    'uses the %s base damage before applying quality and local rolls',
+    (key, min, max) => {
+      const root = state(bases[key].id)
+      expect(derivedWeapons(root)?.damage.physical).toEqual([min, max])
+      const item = {
+        ...root,
+        equipmentQuality: 20,
+        explicits: [
+          {
+            modifierId: 'physical',
+            values: {
+              local_minimum_added_physical_damage: 2,
+              local_maximum_added_physical_damage: 4,
+              'local_physical_damage_+%': 50,
+            },
+          },
+        ],
+      }
+      const range = derivedWeapons(item, false, definitions(item))?.damage
+        .physical
+      expect(range?.[0]).toBeCloseTo((min + 2) * 1.5 * 1.2)
+      expect(range?.[1]).toBeCloseTo((max + 4) * 1.5 * 1.2)
+    },
+  )
+
   it('recalculates weapon endpoints after rolls and quality while applying only confirmed Rune effects', () => {
     const item = {
       ...state(),

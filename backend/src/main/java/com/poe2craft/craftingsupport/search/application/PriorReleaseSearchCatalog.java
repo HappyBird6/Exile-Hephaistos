@@ -20,6 +20,19 @@ import java.util.zip.GZIPInputStream;
 
 /** 이전 배포 시점의 카탈로그와 모델을 저장 결과 읽기에만 사용한다. */
 public final class PriorReleaseSearchCatalog {
+  // Hotfix 8 베이스 데이터 반영 직전의 배포 규칙 식별자.
+  private static final String V10_DC610C26 =
+      "reviewed-equipment-1.0-v3-b4aea88d34f66bea1428294c160df1f5e908f3637b84fe0e06fb646ab93118cd";
+
+  /** dc610c26 서버에서 추출한 카탈로그와 제작 모델을 첫 조회 시 검증한다. */
+  private static final class ReleaseDc610c26Archive {
+    static final Archive VALUE =
+        load(
+            V10_DC610C26,
+            "dc610c26",
+            "fbf3bdedf882fb73b096ae08b2d5b78bf4881dea2904e6ebc5de489d97b1768c");
+  }
+
   // bd7f5fad와 3b59b9a5는 생명의 가지의 유산 변경 이전의 공통 규칙을 사용한다.
   private static final String V10_BD7F =
       "reviewed-equipment-1.0-v3-339dee8a08ef3a793ea43a80757229221f8db642e3cb476893260df351bb4e0a";
@@ -81,7 +94,8 @@ public final class PriorReleaseSearchCatalog {
         || V10_9A9C.equals(identity)
         || V10_23DE.equals(identity)
         || V10_2412.equals(identity)
-        || V10_BD7F.equals(identity);
+        || V10_BD7F.equals(identity)
+        || V10_DC610C26.equals(identity);
   }
 
   /** 원본 출처, 베이스·스냅샷, 목표 판본을 확인한 뒤 당시의 표시 자료를 반환한다. */
@@ -95,6 +109,7 @@ public final class PriorReleaseSearchCatalog {
           case V10_23DE -> Release23deArchive.VALUE;
           case V10_2412 -> Release2412Archive.VALUE;
           case V10_BD7F -> ReleaseBd7fArchive.VALUE;
+          case V10_DC610C26 -> ReleaseDc610c26Archive.VALUE;
           default -> throw new IllegalArgumentException("Unarchived ruleset");
         };
     var item = request.start().item();

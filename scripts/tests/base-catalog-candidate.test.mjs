@@ -2,6 +2,7 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { test } from 'node:test'
 import { buildCandidate, compareRoster } from '../base-catalog-candidate.mjs'
+import { readBaseCard } from '../base-audit/poe2db-base-card.mjs'
 
 const read = (relative) => JSON.parse(readFileSync(new URL(relative, import.meta.url), 'utf8'))
 const baseline = read('../../docs/v0.5.5/i18n/catalog/bases.json')
@@ -42,6 +43,7 @@ test('separates exact ID matches, page matches and unresolved variants', () => {
       ['Bladed Spear', 'Bladed_Spear', 1],
       ['Current Spear', 'Current_Spear', 1],
       ['Variant Spear', 'Variant_Spear', 2],
+      ['Unknown Variant', 'Unknown_Variant', 2],
       ['New Spear', 'New_Spear', 1],
       ['Duplicate Name', 'Duplicate_Name', 1],
     ],
@@ -51,6 +53,7 @@ test('separates exact ID matches, page matches and unresolved variants', () => {
     old: base('old', 'same-id', 'Sword Spear', 'Sword_Spear'),
     current: base('current', 'known-id', 'Current Spear', 'Current_Spear'),
     variant: base('variant', 'variant-id', 'Variant Spear', 'Variant_Spear'),
+    unknown: base('unknown', 'unverified-id', 'Unknown Variant', 'Unknown_Variant'),
     duplicate: base('duplicate', 'unrelated-id', 'Duplicate Name', 'Other_Duplicate_Name'),
   }
   const comparison = compareRoster(external, registrations, {
@@ -59,10 +62,40 @@ test('separates exact ID matches, page matches and unresolved variants', () => {
     Variant_Spear: { variants: [{ metadataId: 'variant-id' }, { metadataId: 'new-variant-id' }] },
   } })
   assert.deepEqual(comparison.classes[0].entries.map(({ status }) => status), [
-    'matched-id', 'matched-page', 'ambiguous', 'not-matched', 'not-matched',
+    'matched-id', 'matched-page', 'ambiguous', 'ambiguous', 'not-matched', 'not-matched',
   ])
-  assert.deepEqual(comparison.registeredNotMatched.map(({ key }) => key), ['duplicate'])
+  assert.deepEqual(comparison.registeredNotMatched.map(({ key }) => key), ['unknown', 'duplicate'])
   assert.deepEqual(comparison.classes[0].entries[2].metadataIds, ['variant-id', 'new-variant-id'])
+  assert.deepEqual(comparison.classes[0].entries[3].registeredIds, ['unverified-id'])
+})
+
+test('reads the popup that owns the requested Type and ignores Runeforging previews', () => {
+  const ordinary = 'Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace3'
+  const runeforged = 'Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMaceVerisium3'
+  const property = (range) => `<div class="property"><span>Physical</span> Damage: <span>${range}</span></div>`
+  const tab = (id, range, preview) => `<div class="tab-pane fade">
+    <div class="py-2"><div class="newItemPopup NormalPopup item-popup--poe2">
+      <div class="Stats">${property(range)}</div>
+    </div></div>
+    <div class="row"><div class="card name-value p-1">
+      <div class="name">Type</div><div class="value">${id}</div>
+    </div></div>
+    <div class="card">${property(preview)}</div>
+  </div>`
+  const source = `<div class="page-content">
+    ${tab(ordinary, '12-18', '51.5-77.5')}
+    ${tab(runeforged, '51.5-77.5', '98-147')}
+    <div class="tab-pane">${property('98-147')}</div>
+  </div>`
+  assert.deepEqual(readBaseCard(source, ordinary).baseDamage, { min: 12, max: 18 })
+  assert.deepEqual(readBaseCard(source, runeforged).baseDamage, { min: 51.5, max: 77.5 })
+  assert.throws(() => readBaseCard(source, 'Metadata/Items/Other'), /Expected one Type record/)
+  const ambiguous = tab(ordinary, '12-18', '51.5-77.5').replace(
+    '<div class="row">', `<div class="row"><div class="card name-value p-1">
+      <div class="name">Type</div><div class="value">${runeforged}</div>
+    </div>`,
+  )
+  assert.throws(() => readBaseCard(ambiguous, ordinary), /Ambiguous item section/)
 })
 
 test('records the official hotfix series and ties published range additions to an exact item page', () => {

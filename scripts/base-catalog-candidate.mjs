@@ -81,10 +81,11 @@ export function compareRoster(external, registrations, individualEvidence, class
       const matched = metadataIds.length
         ? metadataIds.map((id) => byId.get(id)).filter(Boolean)
         : options.filter((base) => base.sourceUrl === url)
-      for (const base of matched) observed.add(base.id)
       const status = occurrences > 1 || metadataIds.length > 1 || matched.length > 1 ? 'ambiguous'
         : matched.length === 0 ? 'not-matched'
           : metadataIds.length ? 'matched-id' : 'matched-page'
+      if (metadataIds.length || status === 'matched-page')
+        for (const base of matched) observed.add(base.id)
       return { name, slug, occurrences, status, metadataIds, registeredIds: matched.map((base) => base.id) }
     })
     return { itemClass, source: page.url, entries }

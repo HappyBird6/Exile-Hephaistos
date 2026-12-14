@@ -255,8 +255,8 @@
       "previousName": "Bombard Crossbow",
       "attacksPerSecond": 1.55,
       "baseDamage": {
-        "min": 20,
-        "max": 94
+        "min": 12,
+        "max": 55
       },
       "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow7"
     },
@@ -449,8 +449,8 @@
       "reloadSeconds": 0.8,
       "implicitText": "Rain Skills fire an additional Projectile",
       "baseDamage": {
-        "min": 27,
-        "max": 109
+        "min": 10,
+        "max": 39
       },
       "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow5"
     },
@@ -512,8 +512,8 @@
       "previousName": "Felled Greatclub",
       "attacksPerSecond": 1.2,
       "baseDamage": {
-        "min": 118,
-        "max": 160
+        "min": 11,
+        "max": 15
       },
       "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace1"
     },
@@ -548,8 +548,8 @@
       "previousName": "Forge Maul",
       "attacksPerSecond": 1.1,
       "baseDamage": {
-        "min": 126,
-        "max": 171
+        "min": 22,
+        "max": 30
       },
       "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace3"
     },
@@ -620,7 +620,10 @@
       "previousName": "Gothic Quarterstaff",
       "attacksPerSecond": 1.3,
       "criticalHitChance": 13.0,
-      "baseDamage": null,
+      "baseDamage": {
+        "min": 16,
+        "max": 26
+      },
       "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3"
     },
     {
@@ -700,8 +703,8 @@
       "previousName": "Long Quarterstaff",
       "attacksPerSecond": 1.35,
       "baseDamage": {
-        "min": 20,
-        "max": 42
+        "min": 8,
+        "max": 17
       },
       "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff2"
     },
@@ -754,8 +757,8 @@
       "attacksPerSecond": 1.35,
       "implicitText": "20-25% chance for Empowered Slams to cause an Aftershock",
       "baseDamage": {
-        "min": 49,
-        "max": 101
+        "min": 35,
+        "max": 73
       },
       "implicitDefinition": {
         "id": "marching-mace:implicit:empowered-aftershock",
@@ -822,8 +825,8 @@
       "previousName": "Oak Greathammer",
       "attacksPerSecond": 1.05,
       "baseDamage": {
-        "min": 62,
-        "max": 116
+        "min": 14,
+        "max": 25
       },
       "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace2"
     },
@@ -939,15 +942,18 @@
       "previousName": "Runeforged Dyad Crossbow",
       "attacksPerSecond": 1.55,
       "reloadSeconds": 0.8,
-      "baseDamage": null,
+      "baseDamage": {
+        "min": 27,
+        "max": 109
+      },
       "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium5a"
     },
     {
       "previousName": "Runeforged Felled Greatclub",
       "attacksPerSecond": 1.2,
       "baseDamage": {
-        "min": 176,
-        "max": 238
+        "min": 118,
+        "max": 160
       },
       "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium1a"
     },
@@ -968,7 +974,10 @@
     {
       "previousName": "Runeforged Long Quarterstaff",
       "attacksPerSecond": 1.35,
-      "baseDamage": null,
+      "baseDamage": {
+        "min": 20,
+        "max": 42
+      },
       "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium2a"
     },
     {
@@ -991,8 +1000,8 @@
       "previousName": "Runeforged Oak Greathammer",
       "attacksPerSecond": 1.05,
       "baseDamage": {
-        "min": 96,
-        "max": 177
+        "min": 62,
+        "max": 116
       },
       "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium2a"
     },
@@ -1019,8 +1028,8 @@
       "previousName": "Runeforged Studded Greatclub",
       "attacksPerSecond": 1.15,
       "baseDamage": {
-        "min": 13.5,
-        "max": 120.75
+        "min": 20.25,
+        "max": 53.5
       },
       "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium4a"
     },
@@ -1154,8 +1163,8 @@
       "previousName": "Slim Mace",
       "attacksPerSecond": 1.45,
       "baseDamage": {
-        "min": 51.5,
-        "max": 77.5
+        "min": 12,
+        "max": 18
       },
       "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace3"
     },
@@ -1191,8 +1200,8 @@
       "attacksPerSecond": 1.4,
       "implicitText": "25% increased Melee Strike Range with this weapon",
       "baseDamage": {
-        "min": 60,
-        "max": 99
+        "min": 15,
+        "max": 25
       },
       "implicitDefinition": {
         "id": "spiked-club:implicit:strike-range",
@@ -1217,8 +1226,8 @@
       "previousName": "Steelpoint Quarterstaff",
       "attacksPerSecond": 1.35,
       "baseDamage": {
-        "min": 87,
-        "max": 161
+        "min": 27,
+        "max": 49
       },
       "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff6"
     },
@@ -1263,15 +1272,18 @@
       "previousName": "Studded Greatclub",
       "attacksPerSecond": 1.15,
       "baseDamage": {
-        "min": 20.25,
-        "max": 53.5
+        "min": 28,
+        "max": 42
       },
       "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace4"
     },
     {
       "previousName": "Sturdy Crossbow",
       "attacksPerSecond": 1.45,
-      "baseDamage": null,
+      "baseDamage": {
+        "min": 11,
+        "max": 25
+      },
       "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3"
     },
     {
@@ -1364,8 +1376,8 @@
       "previousName": "War Spear",
       "attacksPerSecond": 1.55,
       "baseDamage": {
-        "min": 61,
-        "max": 101
+        "min": 16,
+        "max": 27
       },
       "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear5"
     },
@@ -1373,8 +1385,8 @@
       "previousName": "Warpick",
       "attacksPerSecond": 1.4,
       "baseDamage": {
-        "min": 78,
-        "max": 106
+        "min": 19,
+        "max": 25
       },
       "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace5"
     },

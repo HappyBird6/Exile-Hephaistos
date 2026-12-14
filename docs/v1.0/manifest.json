@@ -6378,7 +6378,7 @@
     },
     {
       "path": "base-catalog.json",
-      "sha256": "ff7dfbd7406b2a52513c288d37e94e43f329b418af1da79d7f1a329476c15cba"
+      "sha256": "fcb937a4df8157fd98263fa8ad2cb0aa671725413f0e5a358e43f7eebada7a8a"
     },
     {
       "path": "crafting-changes.json",
@@ -6386,7 +6386,7 @@
     },
     {
       "path": "external-roster.json",
-      "sha256": "8e4f67cecf75b5c21a297b7faae17c2ae2ba3e9e9ce754176cb32e432637563a"
+      "sha256": "c971da8591e4c161299469c719d19df33a044187fd0cdcc34c0317c788b1122f"
     },
     {
       "path": "ordinary-pool-evidence.json",
@@ -6398,7 +6398,7 @@
     },
     {
       "path": "ruleset-v1.json",
-      "sha256": "98200762940842ce0ba0d52764f2ca8ff8898c4232731649625428907005978b"
+      "sha256": "c7009deae1c551976a8f8739fa6e4a86d369db96d76f0e28946a643e14823b5b"
     }
   ],
   "generated": [
@@ -8400,7 +8400,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/release-availability.json",
-      "sha256": "4db4ce8693b6957f749484e08d0068145f9e34f604aa05d5717f45bb4a656f65"
+      "sha256": "031aa439e1c7b1b818b9616c715f8ec0bc1e071dd829445df84c8dcd8cee06de"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/rhoahide-coat/catalog.json",
@@ -9092,7 +9092,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/top-bases.json",
-      "sha256": "59ce1b4fdf5d61045492e4e38e3bc6798e6685b02df630c6f274e5a3e15cac21"
+      "sha256": "e1cc15a8f85775ecba3c37e33d241b9b91b18b029d9f0fd029a00ed648144fe9"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/topaz-ring/catalog.json",
@@ -9488,11 +9488,11 @@
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/registry-v2.json",
-      "sha256": "c96786f3dbbde7847392505977a60aa1292f78e18f9df6700be0c50ba28bcb0d"
+      "sha256": "1801f2bcff2e757f19ef0b6c1d848da1611f714a9a172ac075f6813841185d14"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/ruleset-v1.json",
-      "sha256": "98200762940842ce0ba0d52764f2ca8ff8898c4232731649625428907005978b"
+      "sha256": "c7009deae1c551976a8f8739fa6e4a86d369db96d76f0e28946a643e14823b5b"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/supported-base-sets-v1.json",
@@ -9532,7 +9532,7 @@
     },
     {
       "runtimePath": "frontend/src/features/crafting/releaseAvailability.json",
-      "sha256": "4db4ce8693b6957f749484e08d0068145f9e34f604aa05d5717f45bb4a656f65"
+      "sha256": "031aa439e1c7b1b818b9616c715f8ec0bc1e071dd829445df84c8dcd8cee06de"
     },
     {
       "runtimePath": "frontend/src/features/crafting/routeMaterialKinds.json",
