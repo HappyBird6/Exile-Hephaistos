@@ -190,6 +190,17 @@ class AutomaticRefinementsTest {
             item.explicits().stream().anyMatch(m -> m.modifierId().equals("c"))
                 ? Optional.of(Exit.GOAL)
                 : Optional.empty();
+    var catalog = tiny.catalog(definitions);
+    var current = kernel(catalog).expand(root, chaos, 100);
+    assertThat(current.status()).isEqualTo(AutomaticCraftingKernel.Status.POLICY_REJECTED);
+    assertThat(current.outcomes()).isEmpty();
+    // 첫 옵션에만 카오스를 허용하기 전의 다중 옵션 재시도 분포를 별도로 검증한다.
+    var historical =
+        new AutomaticCraftingKernel(
+            HistoricalAutomaticPolicy.beforeFirstAffixRestriction(),
+            catalog,
+            new WorkbenchSimulator(catalog, new CraftingEngine(catalog)),
+            "amulets");
     // Independent four-modifier urn: remove either affix uniformly, then draw by weight
     // excluding the retained modifier. Failed pairs have different subsequent laws.
     var weights = Map.of("a", 1, "b", 2, "c", 1, "d", 10);
@@ -216,7 +227,7 @@ class AutomaticRefinementsTest {
         new AutomaticMethodExecution(
             root,
             new AutomaticMethodExecution.Template("changing-chaos", List.of(), List.of(chaos)),
-            kernel(tiny.catalog(definitions)),
+            historical,
             classify,
             CertifiedInterval.Precision.standard(),
             100,
