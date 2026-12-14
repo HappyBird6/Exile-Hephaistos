@@ -97,6 +97,25 @@ class PriorReleaseAutomaticResultTest {
   }
 
   @Test
+  void readsDc610c26SolarAmuletResultUsingThePreviousCatalog() throws Exception {
+    var bytes = fixture("automatic-dc610c26");
+    var saved = json.readTree(bytes);
+    var start = saved.required("request").required("start");
+    assertThat(start.required("item").required("baseItemId").asText())
+        .isEqualTo("Metadata/Items/Amulets/FourAmulet9");
+    var historicalIdentity = start.required("provenance").required("rulesetIdentity").asText();
+    assertThat(historicalIdentity)
+        .endsWith("b4aea88d34f66bea1428294c160df1f5e908f3637b84fe0e06fb646ab93118cd")
+        .isNotEqualTo(RulesetManifestLoader.load().identity());
+
+    var view = readOnlyJob(bytes);
+    var expected = json.readTree(fixture("view-dc610c26"));
+    var actual = json.readTree(json.writeValueAsBytes(view));
+    for (var field : java.util.List.of("complete", "operations", "nodes", "methods", "candidates"))
+      assertThat(actual.required(field)).as(field).isEqualTo(expected.required(field));
+  }
+
+  @Test
   void countsExpectedChaosInUnpublishedObservationsAndPolicy() throws Exception {
     var saved = (ObjectNode) json.readTree(fixture("automatic-23de"));
     saved.put("status", "PAUSED");

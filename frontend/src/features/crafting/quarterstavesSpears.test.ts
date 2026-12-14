@@ -6,15 +6,15 @@ import { supportsConcreteStateShape } from './workbenchStateShape'
 
 describe('ordinary Quarterstaff and Spear representatives', () => {
   it.each([
-    ['aegis-quarterstaff', 'Quarterstaves', 79, 0, 127, 50],
-    ['bolting-quarterstaff', 'Quarterstaves', 78, 0, 127, 50],
-    ['dreaming-quarterstaff', 'Quarterstaves', 78, 0, 127, 50],
-    ['grand-spear', 'Spears', 79, 68, 109, 0],
-    ['flying-spear', 'Spears', 78, 50, 127, 0],
-    ['akoyan-spear', 'Spears', 78, 50, 127, 90],
+    ['aegis-quarterstaff', 'Quarterstaves', 79, 0, 127, 50, '63-104'],
+    ['bolting-quarterstaff', 'Quarterstaves', 78, 0, 127, 50, '23-93'],
+    ['dreaming-quarterstaff', 'Quarterstaves', 78, 0, 127, 50, '97-131'],
+    ['grand-spear', 'Spears', 79, 68, 109, 0, '56-84'],
+    ['flying-spear', 'Spears', 78, 50, 127, 0, '47-79'],
+    ['akoyan-spear', 'Spears', 78, 50, 127, 90, '37-69'],
   ] as const)(
     '%s retains class and actual popup requirements',
-    (key, itemClass, level, str, dex, int) => {
+    (key, itemClass, level, str, dex, int, damage) => {
       const base = topBase(key)!
       expect(topBaseKey(base.id)).toBe(key)
       expect(base.id).toContain(
@@ -32,19 +32,8 @@ describe('ordinary Quarterstaff and Spear representatives', () => {
       )
       const source = base.sourceProperties!
       expect(source.en?.[0]).toBe(itemClass)
-      const physical = source.en?.some((line) =>
-        line.startsWith('Physical Damage:'),
-      )
-      expect(physical).toBe(
-        [
-          'ruination-maul',
-          'fanatic-greathammer',
-          'tawhoan-greatclub',
-          'grand-spear',
-        ].some((documented) => documented === key),
-      )
-      for (const lines of Object.values(source))
-        expect(lines).toHaveLength(physical ? 5 : 4)
+      expect(source.en).toContain(`Physical Damage: ${damage}`)
+      for (const lines of Object.values(source)) expect(lines).toHaveLength(5)
       if (itemClass === 'Spears')
         for (const lines of Object.values(base.skillLines!))
           expect(lines).toHaveLength(1)

@@ -6378,15 +6378,27 @@
     },
     {
       "path": "base-catalog.json",
-      "sha256": "7b3b28387d4df1621219d874dc2846c7abf40e16cedfa2ea199ed8a75dd9ddde"
+      "sha256": "fcb937a4df8157fd98263fa8ad2cb0aa671725413f0e5a358e43f7eebada7a8a"
     },
     {
       "path": "crafting-changes.json",
       "sha256": "2a26838a69decc368ab98e90838395bc532a13460a81abb5d3b2c2b7063b5419"
     },
     {
+      "path": "external-roster.json",
+      "sha256": "c971da8591e4c161299469c719d19df33a044187fd0cdcc34c0317c788b1122f"
+    },
+    {
+      "path": "ordinary-pool-evidence.json",
+      "sha256": "db344dac42bde5a15d5fb88a9db2f1a940e9fa2cea20f7c8b363d8fb61eaeb40"
+    },
+    {
+      "path": "patch-evidence.json",
+      "sha256": "46639bf299be890d917eaa96cfa8fae929cfd5df4503ec55626fe446b2386196"
+    },
+    {
       "path": "ruleset-v1.json",
-      "sha256": "632654f75d4150f41cf794f525a95d949011c850a05fe88fae1294e2caafe8fb"
+      "sha256": "c7009deae1c551976a8f8739fa6e4a86d369db96d76f0e28946a643e14823b5b"
     }
   ],
   "generated": [
@@ -6612,7 +6624,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/base-policies.json",
-      "sha256": "1569b887f3d7b2be4e46a5fba66134359ae374c73c00ac5ba98c5e063a8d7e05"
+      "sha256": "8c1f80fd3524955de1449f4ae3108db39f2d4125e4ef7dfdc30aaaa4fc1c0bb8"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/bastion-sabatons/catalog.json",
@@ -8388,7 +8400,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/release-availability.json",
-      "sha256": "991789e34925377ff1862091ba978ba96d3a5a77da65a74bd876b8f5ed4dff6b"
+      "sha256": "031aa439e1c7b1b818b9616c715f8ec0bc1e071dd829445df84c8dcd8cee06de"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/rhoahide-coat/catalog.json",
@@ -9080,7 +9092,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/top-bases.json",
-      "sha256": "67666cf1ec5a6af1b14997118c0fcbcacecd94de94ae4e9478f53c74265905a3"
+      "sha256": "e1cc15a8f85775ecba3c37e33d241b9b91b18b029d9f0fd029a00ed648144fe9"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/topaz-ring/catalog.json",
@@ -9476,11 +9488,11 @@
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/registry-v2.json",
-      "sha256": "9ac460f023cca2936bf3436e496f382e4b9986decfaeca5df0f930f0f56c0c6e"
+      "sha256": "1801f2bcff2e757f19ef0b6c1d848da1611f714a9a172ac075f6813841185d14"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/ruleset-v1.json",
-      "sha256": "632654f75d4150f41cf794f525a95d949011c850a05fe88fae1294e2caafe8fb"
+      "sha256": "c7009deae1c551976a8f8739fa6e4a86d369db96d76f0e28946a643e14823b5b"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/supported-base-sets-v1.json",
@@ -9520,7 +9532,7 @@
     },
     {
       "runtimePath": "frontend/src/features/crafting/releaseAvailability.json",
-      "sha256": "991789e34925377ff1862091ba978ba96d3a5a77da65a74bd876b8f5ed4dff6b"
+      "sha256": "031aa439e1c7b1b818b9616c715f8ec0bc1e071dd829445df84c8dcd8cee06de"
     },
     {
       "runtimePath": "frontend/src/features/crafting/routeMaterialKinds.json",
@@ -9532,7 +9544,7 @@
     },
     {
       "runtimePath": "frontend/src/shared/i18n/baseDisplay.json",
-      "sha256": "bf18c7e7017cf14bf638d89f63f92c06f794d349a394bfed66643df20bf1e893"
+      "sha256": "c2d85e3b151c010fa0bbc04e35c3c7f651cc83ea2c13130bcceb50c5f0047b06"
     },
     {
       "runtimePath": "frontend/src/shared/i18n/gameTerms.json",

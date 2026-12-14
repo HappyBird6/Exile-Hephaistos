@@ -6,15 +6,15 @@ import { supportsConcreteStateShape } from './workbenchStateShape'
 
 describe('independent ordinary Mace representatives', () => {
   it.each([
-    ['fortified-hammer', 'One Hand Maces', 79],
-    ['strife-pick', 'One Hand Maces', 78],
-    ['akoyan-club', 'One Hand Maces', 78],
-    ['ruination-maul', 'Two Hand Maces', 79],
-    ['fanatic-greathammer', 'Two Hand Maces', 78],
-    ['tawhoan-greatclub', 'Two Hand Maces', 78],
+    ['fortified-hammer', 'One Hand Maces', 79, '70-86'],
+    ['strife-pick', 'One Hand Maces', 78, '51-69'],
+    ['akoyan-club', 'One Hand Maces', 78, '50-83'],
+    ['ruination-maul', 'Two Hand Maces', 79, '104-127'],
+    ['fanatic-greathammer', 'Two Hand Maces', 78, '101-137'],
+    ['tawhoan-greatclub', 'Two Hand Maces', 78, '113-153'],
   ] as const)(
     '%s retains class, source requirements and restricted state',
-    (key, itemClass, level) => {
+    (key, itemClass, level, damage) => {
       const base = topBase(key)!
       expect(topBaseKey(base.id)).toBe(key)
       expect(base.id).toContain(
@@ -26,19 +26,8 @@ describe('independent ordinary Mace representatives', () => {
       expect(base.implicitStats).not.toHaveLength(0)
       const source = base.sourceProperties!
       expect(source.en?.[0]).toBe(itemClass)
-      const physical = source.en?.some((line) =>
-        line.startsWith('Physical Damage:'),
-      )
-      expect(physical).toBe(
-        [
-          'ruination-maul',
-          'fanatic-greathammer',
-          'tawhoan-greatclub',
-          'grand-spear',
-        ].some((documented) => documented === key),
-      )
-      for (const lines of Object.values(source))
-        expect(lines).toHaveLength(physical ? 5 : 4)
+      expect(source.en).toContain(`Physical Damage: ${damage}`)
+      for (const lines of Object.values(source)) expect(lines).toHaveLength(5)
       const state = {
         snapshotId: 'test',
         baseItemId: base.id,

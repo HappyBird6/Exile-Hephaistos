@@ -255,6 +255,9 @@ export function gameDataOutputs(versionDirectory) {
   const oldBases = Object.fromEntries(
     legacy.sort((a, b) => a.order - b.order).map((row) => [row.key, row.value]),
   )
+  const unavailableNewBases = new Set(Object.entries(top)
+    .filter(([, base]) => changeById.get(base.id)?.acquisition === 'no-longer-obtainable')
+    .map(([key]) => key))
   const baseKeys = Object.fromEntries(
     [...Object.entries(top), ...Object.entries(oldBases)].map(([key, base]) => [
       base.id,
@@ -281,10 +284,15 @@ export function gameDataOutputs(versionDirectory) {
         ...new Set([
           ...Object.keys(support.baseOverrides),
           ...Object.keys(compatibility.baseOverrides),
+          ...unavailableNewBases,
         ]),
       ].map((key) => [
         key,
-        { ...support.baseOverrides[key], ...compatibility.baseOverrides[key] },
+        {
+          ...support.baseOverrides[key],
+          ...compatibility.baseOverrides[key],
+          ...(unavailableNewBases.has(key) ? { newSelection: false } : {}),
+        },
       ]),
     ),
     legacy: oldBases,
@@ -307,8 +315,11 @@ export function gameDataOutputs(versionDirectory) {
       pendingJewelModifiers: release.pendingJewelModifiers,
       pendingModifierTiers: { byBase: {}, rows: [] },
       pendingMaterials: release.pendingMaterials ?? [],
-      baseChanges,
-      pendingBases: candidates.pending,
+      baseChanges: baseChanges.filter((row) => own(baseKeys, row.metadataId)),
+      pendingBases: [
+        ...candidates.pending,
+        ...baseChanges.filter((row) => !own(baseKeys, row.metadataId)),
+      ],
       pendingMaterialByBase: {},
       pendingPoolBaseIds: [...bases].filter(([, { file }]) =>
         release.pendingOrdinaryPools.includes(catalogFamily(file)),

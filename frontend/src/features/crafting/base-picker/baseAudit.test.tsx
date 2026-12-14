@@ -50,14 +50,16 @@ function initial(key: string): Initial {
       rarity: baseStartingRarity(key),
       conditions: [],
       modifierIds: [],
-      implicits: [
-        {
-          modifierId: base.implicitModifierId!,
-          values: Object.fromEntries(
-            base.implicitStats!.map((stat) => [stat.id, stat.max]),
-          ),
-        },
-      ],
+      implicits: base.implicitModifierId
+        ? [
+            {
+              modifierId: base.implicitModifierId!,
+              values: Object.fromEntries(
+                base.implicitStats!.map((stat) => [stat.id, stat.max]),
+              ),
+            },
+          ]
+        : [],
     },
     modifiers: Object.fromEntries(
       catalog.modifiers.map((definition: Definition) => [
@@ -102,6 +104,26 @@ it('offers all requested missing accessories and preserves excluded identities o
       ),
     ).toBe(key)
   }
+})
+
+it('keeps the unobtainable Stout Crossbow available to existing and imported items', () => {
+  expect(newBaseSelectionAllowed('stout-crossbow')).toBe(false)
+  expect(workbenchBaseChoices('en').map(({ key }) => key)).not.toContain(
+    'stout-crossbow',
+  )
+  expect(startBases.map(([key]) => key)).not.toContain('stout-crossbow')
+  expect(clipboardBase('Stout Crossbow', 'Crossbows')).toBe('stout-crossbow')
+  const selected = initial('stout-crossbow')
+  const root = concreteInitial(selected)
+  expect(root.baseItemId).toBe(
+    'Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Endgame',
+  )
+  const repository = new LocalFilmRepository(localStorage)
+  repository.save(
+    startFilm(emptyFilms(), root, 'old', selected.rulesetIdentity),
+  )
+  expect(currentFrame(repository.load())?.state).toEqual(root)
+  expect(verifiedHistoryState(root, selected)).toBe(true)
 })
 
 it.each([

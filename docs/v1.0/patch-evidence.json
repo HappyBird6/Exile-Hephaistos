@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "1.0",
+  "latestHotfix": 8,
+  "officialIndex": {
+    "url": "https://pathofexile2.com/internal-api/community/posts?tags%5B%5D=patch-notes&limit=25",
+    "retrievedAt": "2026-12-14T00:13:29+00:00",
+    "sha256": "f170ad174fd6bc63a848658e1a6a63de3e4f245a6d01972001b17cac697f7ee0"
+  },
+  "posts": [
+    {
+      "hotfix": 0,
+      "title": "Content Update 1.0.0 — Path of Exile 2: Full Release",
+      "url": "https://pathofexile2.com/community/post/683",
+      "publishedAt": "2026-12-08T01:14:23+00:00",
+      "retrievedAt": "2026-12-14T00:13:41+00:00",
+      "sha256": "3ebf7dbe5de5ce281d47e689e3dc9daddf1d0a0d8400b09c984830d880132fa8",
+      "equipmentAndCraftingNotes": [
+        "Introduced more than 120 base item types, including one-hand swords, two-hand swords, daggers, and traps.",
+        "Split shields into Tower Shields, Crest Shields, and Targes, with Bucklers continuing to count as Shields.",
+        "Introduced Rending Staff with Soul Rend and renamed Sword Spear to Bladed Spear.",
+        "Stopped new acquisition of Stout Crossbow and Vision Runes. Legacy of Kingsguard was disabled with existing items unaffected.",
+        "Announced changes to martial weapon properties, caster and jewel modifiers, runes, alloys, liquids, fluxes, Fracturing Orbs, Essence of the Breach, and the quality cap."
+      ]
+    },
+    {
+      "hotfix": 1,
+      "title": "1.0.0 Hotfix",
+      "url": "https://pathofexile2.com/community/post/1956",
+      "publishedAt": "2026-12-11T21:08:58+00:00",
+      "retrievedAt": "2026-12-14T00:13:41+00:00",
+      "sha256": "e8ed19d756a7d15deabfcdd05e764ecbc0efcdb2f3c39670e959c02d083ea427",
+      "equipmentAndCraftingNotes": []
+    },
+    {
+      "hotfix": 2,
+      "title": "1.0.0 Hotfix 2",
+      "url": "https://pathofexile2.com/community/post/2301",
+      "publishedAt": "2026-12-12T00:33:27+00:00",
+      "retrievedAt": "2026-12-14T00:13:41+00:00",
+      "sha256": "8a8a473eb1d1d9a12cee47f431481a418a00e0848ade41f2f2731489ccab0e8e",
+      "equipmentAndCraftingNotes": []
+    },
+    {
+      "hotfix": 3,
+      "title": "1.0.0 Hotfix 3",
+      "url": "https://pathofexile2.com/community/post/2591",
+      "publishedAt": "2026-12-12T04:37:07+00:00",
+      "retrievedAt": "2026-12-14T00:13:41+00:00",
+      "sha256": "39f8d1dc60e4075e0fa4f1430764591a363d9bcad64e1b24d56b766b606315f0",
+      "equipmentAndCraftingNotes": []
+    },
+    {
+      "hotfix": 4,
+      "title": "1.0.0 Hotfix 4",
+      "url": "https://pathofexile2.com/community/post/2895",
+      "publishedAt": "2026-12-12T08:01:19+00:00",
+      "retrievedAt": "2026-12-14T00:13:41+00:00",
+      "sha256": "c84d1206855ac9c71fd1432bb9dec16862a14ae684743d89e8ae4e11b9692ebf",
+      "equipmentAndCraftingNotes": [
+        "Prevented Spectral Fire from Fairgraves’ Curse Artillery Bow from igniting."
+      ]
+    },
+    {
+      "hotfix": 5,
+      "title": "1.0.0 Hotfix 5",
+      "url": "https://pathofexile2.com/community/post/2941",
+      "publishedAt": "2026-12-12T08:31:08+00:00",
+      "retrievedAt": "2026-12-14T00:13:41+00:00",
+      "sha256": "82108b8c9735b091d5ea5bb50e9b30c2fe34c20e12373e9d426220a7b7590462",
+      "equipmentAndCraftingNotes": [
+        "Temporarily restored Igniferis to recovering 1 Life for every 0.2 Life Recovery per second from Regeneration every 4 seconds."
+      ]
+    },
+    {
+      "hotfix": 6,
+      "title": "1.0.0 Hotfix 6",
+      "url": "https://pathofexile2.com/community/post/4349",
+      "publishedAt": "2026-12-13T01:06:54+00:00",
+      "retrievedAt": "2026-12-14T00:13:41+00:00",
+      "sha256": "e6e578ce6fb9cccd2657468d9d092b5eee11c914da6bc812d024c4f77d1c014f",
+      "equipmentAndCraftingNotes": []
+    },
+    {
+      "hotfix": 7,
+      "title": "1.0.0 Hotfix 7",
+      "url": "https://pathofexile2.com/community/post/4505",
+      "publishedAt": "2026-12-13T03:16:09+00:00",
+      "retrievedAt": "2026-12-14T00:13:41+00:00",
+      "sha256": "5072cd04c3a9703142f18f10f177b0c52edb56ea2056bdb5c2de0512db3e218c",
+      "equipmentAndCraftingNotes": [
+        "Fixed higher-tier modifiers that were unable to generate on Prospero’s Coins. The post does not identify individual tiers, weights, or eligible targets."
+      ]
+    },
+    {
+      "hotfix": 8,
+      "title": "1.0.0 Hotfix 8",
+      "url": "https://pathofexile2.com/community/post/6360",
+      "publishedAt": "2026-12-13T23:36:28+00:00",
+      "retrievedAt": "2026-12-14T00:13:41+00:00",
+      "sha256": "3ae4c77d2fc9df95b544be966102aff037752132e4f707db6ae0b60720c1bb41",
+      "equipmentAndCraftingNotes": [
+        "Fixed an instance crash when equipping Pale Sovereign’s Demand Unique Diamond. The post declares no change to item modifiers."
+      ]
+    }
+  ],
+  "externalChecks": {
+    "soulCoreOfVizoma": {
+      "url": "https://poe2db.tw/us/Soul_Core_of_Vizoma",
+      "retrievedAt": "2026-12-14T00:24:18+00:00",
+      "sha256": "f92227f939e734b8456d184d308b3cdef80db56f4fea0c29c7ed9e1da12ea1ba",
+      "observed": {
+        "metadataId": "Metadata/Items/SoulCores/SoulCoreVision",
+        "limit": 1,
+        "martialWeaponAccuracy": 150,
+        "wandOrStaffSpellCriticalStrikeChancePercent": 20
+      },
+      "executionGaps": [
+        "The inherited catalog displays 30% for Wands and Staves. Confirm how the release treats already-socketed copies before migrating stored effects.",
+        "Verify price identity and target coverage for the newly released weapons."
+      ]
+    },
+    "prosperosCoin": {
+      "url": "https://poe2db.tw/us/Prosperos_Coin",
+      "retrievedAt": "2026-12-14T00:24:15+00:00",
+      "sha256": "9b20ffb06bf042c9d7bc9282077b388329a1a4eae3176ef8701d9eacb0fece00",
+      "observed": {
+        "metadataIds": [
+          "Metadata/Items/AssassinCoins/AssassinCoin1",
+          "Metadata/Items/AssassinCoins/AssassinCoin2"
+        ],
+        "rarity": "magic",
+        "corrupted": true,
+        "requiresAscendancyNotable": "Prospero’s Blade"
+      },
+      "executionGaps": [
+        "Confirm which tiers Hotfix 7 enabled and the legal pool and weights for each coin."
+      ]
+    },
+    "igniferis": {
+      "url": "https://poe2db.tw/us/Igniferis",
+      "retrievedAt": "2026-12-14T00:24:17+00:00",
+      "sha256": "c54723626ff87a042684575955d25dca23464c83add5afaa4b520de6fcb9b065",
+      "observed": {
+        "intervalSeconds": 4,
+        "regenStep": 0.2,
+        "lifeRecoveredPerRegenStep": 4
+      },
+      "executionGaps": [
+        "Official Hotfix 5 specifies 1 Life instead of 4. Use the official hotfix when resolving this discrepancy."
+      ]
+    },
+    "paleSovereignsDemand": {
+      "url": "https://poe2db.tw/us/Pale_Sovereigns_Demand",
+      "retrievedAt": "2026-12-14T00:24:17+00:00",
+      "sha256": "958d9c84827ea376b505215753679179c0495a6594f09d21e0e947d983b837ae",
+      "observed": {
+        "base": "Diamond",
+        "rarity": "unique",
+        "limit": 1
+      },
+      "executionGaps": [
+        "Hotfix 8 addresses equip stability. Resolve the affinity outcome data separately."
+      ]
+    },
+    "pathOfBuildingOrdinaryModifier": {
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/868135ae474ee4014a32e3bd6a4a1d7a6e1ad4e9/src/Data/ModItem.lua",
+      "retrievedAt": "2026-12-14T00:31:56+00:00",
+      "sha256": "c21c529e34511027bf31c2adee1752eee8ab4b3eb0a1608ee575084031bce72c",
+      "observed": {
+        "modifierId": "Dexterity1",
+        "weightByTag": {
+          "dagger": 1,
+          "sword": 1,
+          "trap": 1
+        }
+      },
+      "executionGaps": [
+        "This revision predates Hotfix 8. Ordinary rows matching a weight of 1 in both exports do not establish the game’s live draw probabilities."
+      ]
+    },
+    "craftOfExileOrdinaryModifiers": {
+      "url": "https://beta.craftofexile.com/json/poe2/1.0.0.1/data.json?v=1797119469",
+      "retrievedAt": "2026-12-14T00:40:34+00:00",
+      "sha256": "645e5eddd46d1f8037bbf25691ec26df94aef1b65dae508b2a5997becdab14be",
+      "sourcePatch": "1.0.0.1",
+      "observed": {
+        "classPoolRowsCrossChecked": 628,
+        "rendingStaffOrdinaryRows": 118,
+        "rendingStaffRequiredLevel": 33,
+        "rendingStaffIntelligence": 60,
+        "rendingStaffSockets": 2,
+        "vizomaMartialStat": "local_accuracy_rating",
+        "vizomaCasterStat": "spell_critical_strike_chance_+%",
+        "vizomaMartialValue": 150,
+        "vizomaCasterValue": 20
+      },
+      "executionGaps": [
+        "Complete base registration and 8-language presentation for the new weapon classes.",
+        "The ordinary pools do not supply verified special influence weights or material costs."
+      ]
+    }
+  }
+}

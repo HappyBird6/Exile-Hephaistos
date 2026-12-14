@@ -629,6 +629,9 @@
     },
     "refined-breach-ring": {
       "maximumQualityBreach": true
+    },
+    "stout-crossbow": {
+      "newSelection": false
     }
   },
   "legacy": {

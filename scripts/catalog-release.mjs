@@ -204,7 +204,7 @@ export function releaseBaseDisplay(display, change, canonical) {
   const patches = new Map()
   for (const [label, key, value] of fields) {
     if (value === null) delete next[key]
-    else next[key] = value
+    else next[key] = key === 'physicalDamage' ? `${value.min}-${value.max}` : value
     const index = canonical?.findIndex((line) => line.startsWith(label)) ?? -1
     if (index >= 0) patches.set(index, value)
   }
