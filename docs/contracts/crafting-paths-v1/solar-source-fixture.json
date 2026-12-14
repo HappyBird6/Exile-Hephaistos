@@ -2,24 +2,24 @@
   "version": 1,
   "synthetic": false,
   "verification": "SOURCE_CONTRACT_ORACLE_ONLY_NOT_PATH_SEARCH_RUNTIME_VERIFIED",
-  "baselineCommit": "278b3789426eda71b03ce20c095e12a27c106240",
+  "baselineCommit": "12839c8775f6f6fcc476eacdcacaf594f3a84841",
   "sources": [
     {
       "path": "catalog/solar-amulet/catalog.json",
-      "sha256": "5562c61495b012e67566417aaa60e0e2cb569ca28515a74e970ca0fd9a16dfe8"
+      "sha256": "cf655cf482df07fbd590001b4ec046e8306376de25a13ccc817bd527ebbaf6b6"
     },
     {
       "path": "crafting/ruleset-v1.json",
-      "sha256": "dd5c8f50d8e6aa35893d86ce38eea6450985d350d97c012c2176a82c76b1fe3c"
+      "sha256": "d71ae2d7abfe78c7292c545958917a47d1c71a29f2db2fb16b40373deb69b5c3"
     },
     {
       "path": "crafting/goalfilter/definitions-v1.json",
-      "sha256": "2f82aede35201999e31b84304b008f54c113b9f1909d148c483795f0a7ee4189"
+      "sha256": "8ece4211a98f032be58759b34b2dd6278a59c2ee4f0dda78b6b3e59054fbe510"
     }
   ],
-  "rulesetIdentity": "reviewed-equipment-0.5.5-v20-85d7a83b39aff226fed47b4e8e3aedbee30c1f5d10244f125784790cd658bbbf",
+  "rulesetIdentity": "reviewed-equipment-1.0-v3-81751b33ec062ef8951ca7b8538bdafffe89ff44e43c0a430f950365697b9a3b",
   "gameSeason": "UNVERIFIED",
-  "gamePatch": "UNVERIFIED",
+  "gamePatch": "1.0",
   "startItem": {
     "snapshotId": "poe2db-amulets-base-2026-09-29-a4f439852790",
     "baseItemId": "Metadata/Items/Amulets/FourAmulet9",
@@ -92,15 +92,15 @@
   "modelOracle": {
     "action": "CHAOS",
     "mode": "REPEAT_CYCLE",
-    "eligibleModifierCount": 209,
-    "eligibleTotalWeight": "168856",
+    "eligibleModifierCount": 212,
+    "eligibleTotalWeight": "174500",
     "oneStepSuccess": {
-      "numerator": "650",
-      "denominator": "21107"
+      "numerator": "52",
+      "denominator": "1745"
     },
     "target": "Explicit Cold Resistance >= 20 (not pseudo total)",
     "assumptions": [
-      "POE2DB_AS_PUBLISHED modifier selection weights",
+      "VERIFIED_1_0_ORDINARY_WEIGHTS modifier selection weights",
       "uniform-integer-roll-v1 single-stat source integer rolls",
       "Rare one nonfractured explicit; removal returns identical empty-explicit state"
     ],
@@ -119,5 +119,5 @@
     "Prove renewal for every eligible outcome and preserve all unrelated candidates",
     "Compare actual new path-search output to this independent oracle before claiming runtime verification"
   ],
-  "bindingNote": "Current ruleset digest bindings updated for additive reviewed goal units; the item and numeric oracle retain their historical baseline and are not a fresh runtime capture."
+  "bindingNote": "Cold resistance has five guaranteed tiers of weight 1000 plus one roll in five from 16–20. The source item keeps its ordinary snapshot for the rejection check."
 }

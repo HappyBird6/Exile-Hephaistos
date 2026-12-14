@@ -224,13 +224,13 @@ class PathSearchServiceTest {
       assertThat(resumed.rankings()).isEqualTo(result.rankings());
       assertThat(frozen.status()).isEqualTo("PAUSED");
       var chaos = result.recommendations().getFirst();
-      var p = Fraction.of(650, 21107);
+      var p = Fraction.of(52, 1745);
       for (var point : chaos.points()) {
         int n = Integer.parseInt(point.attempts());
         var survival =
             new Fraction(
-                java.math.BigInteger.valueOf(20457).pow(n),
-                java.math.BigInteger.valueOf(21107).pow(n));
+                java.math.BigInteger.valueOf(1693).pow(n),
+                java.math.BigInteger.valueOf(1745).pow(n));
         assertThat(point.active().fraction()).isEqualTo(survival);
         assertThat(point.lower().fraction()).isEqualTo(RenewalFirstHit.complement(survival));
       }
