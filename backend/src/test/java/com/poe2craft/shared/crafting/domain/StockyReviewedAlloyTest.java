@@ -137,7 +137,7 @@ class StockyReviewedAlloyTest {
       assertThat(proof.path("parsed").path("stats").get(0).path("locality").asText())
           .isEqualTo(s.action() == WorkbenchCurrency.SOVEREIGN_ALLOY ? "Local" : "Global");
     }
-    assertThat(f.catalog.modifiers()).hasSize(194);
+    assertThat(f.catalog.modifiers()).hasSize(204);
     assertThat(f.catalog.modifiers().values().stream().filter(m -> m.weight() > 0)).hasSize(182);
     assertThat(f.catalog.metadata().prefixWeight()).isEqualTo(63700);
     assertThat(f.catalog.metadata().suffixWeight()).isEqualTo(84500);

@@ -34,10 +34,14 @@ class ReviewedCrossbowsTest {
     var c = ItemCatalogLoader.loadTopBase(key);
     assertThat(c.base().id()).isEqualTo(ReviewedCrossbows.BASES.get(key));
     assertThat(c.base().id()).contains("/Crossbows/").endsWith("Endgame");
-    assertThat(c.modifiers().values().stream().filter(d -> d.weight() > 0)).hasSize(146);
+    assertThat(c.modifiers().values().stream().filter(d -> d.weight() > 0)).hasSize(151);
     assertThat(
             c.modifiers().values().stream()
-                .filter(d -> d.weight() == 0 && d.layer() == ModifierDefinition.Layer.EXPLICIT))
+                .filter(
+                    d ->
+                        d.weight() == 0
+                            && !d.tags().contains("retired_1_0")
+                            && d.layer() == ModifierDefinition.Layer.EXPLICIT))
         .hasSize(8);
     assertThat(c.modifiers().values())
         .anyMatch(
@@ -88,8 +92,10 @@ class ReviewedCrossbowsTest {
             1);
     assertThat(AugmentSocketRules.supportedState(socketed)).isTrue();
     assertThat(c.base().hasImplicit())
-        .isEqualTo(!Set.of("desolate-crossbow", "engraved-crossbow").contains(key));
+        .isEqualTo(!key.equals("engraved-crossbow"));
     if (key.equals("gemini-crossbow"))
+      assertThat(implicits.getFirst().values()).containsEntry("rain_skill_number_of_additional_projectiles", 1L);
+    if (key.equals("desolate-crossbow"))
       assertThat(implicits.getFirst().values()).containsEntry("base_number_of_crossbow_bolts", 1L);
     if (key.equals("siege-crossbow"))
       assertThat(implicits.getFirst().values())

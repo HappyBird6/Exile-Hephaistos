@@ -46,7 +46,7 @@ class ReviewedBowsTest {
     assertThat(
             c.modifiers().values().stream()
                 .filter(d -> d.layer() == ModifierDefinition.Layer.EXPLICIT && d.weight() > 0))
-        .hasSize(140);
+        .hasSize(144);
     var implicit =
         c.base().hasImplicit()
             ? List.of(
@@ -94,7 +94,9 @@ class ReviewedBowsTest {
       assertThat(implicit).isEmpty();
       var simulator =
           new com.poe2craft.shared.crafting.domain.WorkbenchSimulator(
-              c, new com.poe2craft.shared.crafting.domain.CraftingEngine(c));
+              c, new com.poe2craft.shared.crafting.domain.CraftingEngine(c),
+              c.modifiers().values().stream().filter(d -> d.stats().size() > 1)
+                  .map(ModifierDefinition::id).collect(java.util.stream.Collectors.toSet()));
       var promoted =
           simulator.apply(
               root,

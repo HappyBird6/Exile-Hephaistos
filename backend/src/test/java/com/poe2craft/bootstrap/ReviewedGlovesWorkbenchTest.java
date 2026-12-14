@@ -36,7 +36,9 @@ import org.junit.jupiter.params.provider.ValueSource;
  * </ul>
  */
 class ReviewedGlovesWorkbenchTest {
-  private CatalogCraftingService service() {
+  private static final CatalogCraftingService WORKBENCH = service();
+
+  private static CatalogCraftingService service() {
     var solar = ItemCatalogLoader.loadDefault();
     return new CatalogConfiguration()
         .workbenchService(solar, new WorkbenchSimulator(solar, new CraftingEngine(solar)));
@@ -64,7 +66,7 @@ class ReviewedGlovesWorkbenchTest {
       strings = {"massive", "sirenscale", "adherent", "polished", "blacksteel-gloves", "war-wraps"})
   void fullPoolPublishedWeightCraftingAndLegacyIsolation(String key) {
     var source = ItemCatalogLoader.loadTopBase(key);
-    var service = service();
+    var service = WORKBENCH;
     var initial = service.initial(key, 82);
     int ordinary =
         switch (key) {
@@ -80,7 +82,13 @@ class ReviewedGlovesWorkbenchTest {
             source.modifiers().values().stream()
                 .filter(d -> d.weight() == 0)
                 .filter(d -> !d.tags().contains("retired_1_0")))
-        .hasSize(4);
+        .extracting(d -> d.id())
+        .containsExactlyInAnyOrder(
+            "stocky-mitts:prefix:essence-abyssal-mark",
+            "stocky-mitts:suffix:essence-abyssal-mark",
+            "stocky-mitts:suffix:essence-lightning-recoup",
+            "stocky-mitts:suffix:essence-gold-quantity",
+            "stocky-mitts:suffix:of-fury");
     assertThat(source.modifiers().values().stream().filter(d -> d.weight() > 0)).hasSize(ordinary);
     assertThat(
             source.modifiers().values().stream()
@@ -148,7 +156,7 @@ class ReviewedGlovesWorkbenchTest {
   @ValueSource(
       strings = {"massive", "sirenscale", "adherent", "polished", "blacksteel-gloves", "war-wraps"})
   void sourceEssencesClassRefusalFracturesAndLowLevel(String key) {
-    var service = service();
+    var service = WORKBENCH;
     var c = EquipmentCurrencyCatalog.enrich(ItemCatalogLoader.loadTopBase(key));
     var suffix =
         c.modifiers().values().stream()

@@ -33,7 +33,7 @@ class ReviewedMacesTest {
   void independentClassCompletePoolAndRestrictions(String key) {
     var catalog = ItemCatalogLoader.loadTopBase(key);
     assertThat(catalog.base().id()).isEqualTo(ReviewedMaces.BASES.get(key));
-    assertThat(catalog.modifiers().values().stream().filter(d -> d.weight() > 0)).hasSize(150);
+    assertThat(catalog.modifiers().values().stream().filter(d -> d.weight() > 0)).hasSize(155);
     assertThat(catalog.modifiers().values())
         .anyMatch(d -> d.stats().stream().anyMatch(s -> s.id().equals("local_attack_speed_+%")));
     assertThat(catalog.modifiers().values())
@@ -58,7 +58,7 @@ class ReviewedMacesTest {
     assertThat(implicit.stats()).isNotEmpty();
     if (key.equals("strife-pick"))
       assertThat(values).containsEntry("local_critical_strike_multiplier_+", 10L);
-    if (key.equals("akoyan-club")) assertThat(values).containsEntry("local_always_hit", 1L);
+    if (key.equals("akoyan-club")) assertThat(values).containsEntry("glory_generated_on_kill", 1L);
     if (key.equals("fanatic-greathammer")) assertThat(values).containsEntry("melee_splash", 1L);
   }
 }

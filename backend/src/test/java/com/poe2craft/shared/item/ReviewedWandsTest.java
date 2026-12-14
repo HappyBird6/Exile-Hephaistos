@@ -31,9 +31,10 @@ class ReviewedWandsTest {
       assertThat(c.base().hasImplicit()).isFalse();
       int expected =
           switch (key) {
-            case "bone", "offering", "primordial" -> 118;
-            case "volatile", "galvanic" -> 123;
-            default -> 185;
+            case "bone", "offering" -> 113;
+            case "primordial" -> 116;
+            case "volatile", "galvanic" -> 121;
+            default -> 152;
           };
       assertThat(c.modifiers().values().stream().filter(d -> d.weight() > 0)).hasSize(expected);
       for (var d : c.modifiers().values()) assertThat(d).isEqualTo(old.modifiers().get(d.id()));

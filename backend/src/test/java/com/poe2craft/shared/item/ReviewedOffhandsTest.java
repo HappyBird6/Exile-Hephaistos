@@ -31,7 +31,7 @@ class ReviewedOffhandsTest {
     "golden-targe,134,26,145,132,0,25,63,63,0,Raise_Shield",
     "blacksteel-crest-shield,132,26,145,0,40,25,63,0,63,Raise_Shield",
     "desert-buckler,118,94,0,192,0,20,0,115,0,Parry",
-    "tasalian-focus,140,81,0,0,91,0,0,0,115,NONE"
+    "tasalian-focus,108,81,0,0,91,0,0,0,115,NONE"
   })
   void sourceClassDefencesAndStateRestrictions(
       String key,

@@ -38,7 +38,7 @@ class ReviewedQuiversTest {
   void independentClassCompletePoolAndRestrictions(String key) {
     var catalog = ItemCatalogLoader.loadTopBase(key);
     assertThat(catalog.base().id()).isEqualTo(ReviewedQuivers.BASES.get(key)).contains("/Quivers/");
-    assertThat(catalog.modifiers().values().stream().filter(d -> d.weight() > 0)).hasSize(100);
+    assertThat(catalog.modifiers().values().stream().filter(d -> d.weight() > 0)).hasSize(97);
     assertThat(
             catalog.modifiers().values().stream()
                 .filter(d -> d.layer() == ModifierDefinition.Layer.IMPLICIT))

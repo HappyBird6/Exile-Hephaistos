@@ -34,7 +34,7 @@ class ReviewedQuarterstavesSpearsTest {
     var catalog = ItemCatalogLoader.loadTopBase(key);
     assertThat(catalog.base().id()).isEqualTo(ReviewedQuarterstavesSpears.BASES.get(key));
     assertThat(catalog.modifiers().values().stream().filter(d -> d.weight() > 0))
-        .hasSize(key.endsWith("quarterstaff") ? 158 : 162);
+        .hasSize(key.endsWith("quarterstaff") ? 153 : 160);
     assertThat(catalog.modifiers().values())
         .noneMatch(
             d -> d.stats().stream().anyMatch(s -> s.id().equals("base_number_of_crossbow_bolts")));

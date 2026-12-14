@@ -27,6 +27,11 @@ import org.junit.jupiter.params.provider.ValueSource;
  * </ul>
  */
 class ReviewedBodyHelmetBundleTest {
+  private static final com.poe2craft.shared.item.ItemCatalog SOLAR = ItemCatalogLoader.loadDefault();
+  private static final com.poe2craft.shared.crafting.application.CatalogCraftingService WORKBENCH =
+      new CatalogConfiguration()
+          .workbenchService(SOLAR, new WorkbenchSimulator(SOLAR, new CraftingEngine(SOLAR)));
+
   @ParameterizedTest
   @ValueSource(
       strings = {"slipstrike", "death-mail", "sleek", "vile", "wolfskin", "ancestral", "cryptic"})
@@ -43,7 +48,19 @@ class ReviewedBodyHelmetBundleTest {
           case "cryptic" -> 135;
           default -> throw new IllegalArgumentException(key);
         };
-    assertThat(source.modifiers()).hasSize(ordinary + (body ? 5 : 3));
+    int retired =
+        switch (key) {
+          case "slipstrike" -> 55;
+          case "death-mail" -> 57;
+          case "sleek" -> 53;
+          case "wolfskin" -> 44;
+          case "vile" -> 42;
+          default -> 0;
+        };
+    assertThat(source.modifiers()).hasSize(ordinary + (body ? 5 : 3) + retired);
+    assertThat(source.modifiers().values().stream().filter(d -> d.tags().contains("retired_1_0")))
+        .hasSize(retired)
+        .allMatch(d -> d.weight() == 0);
     assertThat(source.modifiers().values().stream().filter(d -> d.weight() > 0)).hasSize(ordinary);
     assertThat(
             source.modifiers().values().stream()
@@ -52,10 +69,8 @@ class ReviewedBodyHelmetBundleTest {
                 .distinct()
                 .count())
         .isGreaterThan(1);
-    var solar = ItemCatalogLoader.loadDefault();
-    var service =
-        new CatalogConfiguration()
-            .workbenchService(solar, new WorkbenchSimulator(solar, new CraftingEngine(solar)));
+    var solar = SOLAR;
+    var service = WORKBENCH;
     var initial = service.initial(key, 82);
     var c = EquipmentCurrencyCatalog.enrich(source);
     assertThat(initial.state().baseItemId()).isEqualTo(c.base().id());
@@ -91,11 +106,11 @@ class ReviewedBodyHelmetBundleTest {
                       a ->
                           a.id()
                                   .equals(
-                                      c.metadata()
-                                              .weightPolicy()
-                                              .equals("POE2DB_WITH_MODELED_PLACEHOLDERS")
-                                          ? "ordinary-weight-fallback-v1"
-                                          : "poe2db-published-candidates-v1")
+                                      switch (c.metadata().weightPolicy()) {
+                                        case "VERIFIED_1_0_ORDINARY_WEIGHTS" -> "verified-1.0-ordinary-weights";
+                                        case "POE2DB_WITH_MODELED_PLACEHOLDERS" -> "ordinary-weight-fallback-v1";
+                                        default -> "poe2db-published-candidates-v1";
+                                      })
                               && a.candidates().contains(event.modifierId()))
                   .findFirst()
                   .orElseThrow();

@@ -32,7 +32,11 @@ class ReviewedAmuletsTest {
         assertThat(c.find(d.id())).contains(d);
     assertThat(
             c.modifiers().values().stream()
-                .filter(d -> d.layer() == ModifierDefinition.Layer.EXPLICIT && d.weight() == 0)
+                .filter(
+                    d ->
+                        d.layer() == ModifierDefinition.Layer.EXPLICIT
+                            && d.weight() == 0
+                            && !d.tags().contains("retired_1_0"))
                 .map(ModifierDefinition::id))
         .containsExactlyInAnyOrder(
             "amulet:suffix:essence-percent-strength",
@@ -44,7 +48,7 @@ class ReviewedAmuletsTest {
             "amulet:suffix:essence-abyssal-mark",
             "amulet:suffix:essence-hysteria-life-recoup");
     assertThat(c.find("amulet:prefix:alloy-maximum-runic-ward")).isEmpty();
-    assertThat(c.modifiers().values().stream().filter(d -> d.weight() > 0)).hasSize(209);
+    assertThat(c.modifiers().values().stream().filter(d -> d.weight() > 0)).hasSize(212);
     assertThat(c.find("solar-amulet:implicit:spirit")).isEmpty();
     var d = c.find(c.base().implicitModifierId()).orElseThrow();
     var values =
