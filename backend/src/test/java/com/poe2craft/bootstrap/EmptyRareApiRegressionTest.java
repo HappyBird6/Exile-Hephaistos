@@ -10,6 +10,7 @@ import com.poe2craft.shared.crafting.domain.BasicCurrencyState;
 import com.poe2craft.shared.crafting.domain.BasicCurrencyTransitions;
 import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
 import com.poe2craft.shared.item.ItemState;
+import java.math.BigInteger;
 import java.nio.file.*;
 import java.time.Clock;
 import java.util.*;
@@ -96,12 +97,22 @@ class EmptyRareApiRegressionTest {
                 var point =
                     m.points().stream().filter(p -> p.cycles() == 100).findFirst().orElseThrow();
                 assertThat(point.complete()).isTrue();
+                // Once one affix is prepared every miss returns to the same single-affix
+                // pool. No retry mass remains on a first-hit session outcome.
                 assertThat(point.outcomes())
-                    .anyMatch(o -> o.kind().equals("GOAL") && o.target() != null);
-                assertThat(point.outcomes())
-                    .anyMatch(o -> o.kind().equals("RETRY") && o.target() == null);
+                    .isNotEmpty()
+                    .allMatch(o -> o.kind().equals("GOAL") && o.target() != null);
                 assertThat(point.initialUses()).containsKey("EXALTED");
-                assertThat(point.cycleUses()).containsKey("CHAOS");
+                var uses = point.cycleUses().get("CHAOS");
+                var expected = BigInteger.valueOf(174500 / 100);
+                var lower = uses.lower().fraction();
+                var upper = uses.upper().fraction();
+                assertThat(lower.numerator())
+                    .isLessThanOrEqualTo(expected.multiply(lower.denominator()))
+                    .isGreaterThan(expected.subtract(BigInteger.ONE).multiply(lower.denominator()));
+                assertThat(upper.numerator())
+                    .isGreaterThanOrEqualTo(expected.multiply(upper.denominator()))
+                    .isLessThan(expected.add(BigInteger.ONE).multiply(upper.denominator()));
               });
       var output = Path.of("build/empty-fixtures");
       Files.createDirectories(output);

@@ -849,8 +849,11 @@ class GoalDirectedPlannerScenariosTest {
       assertThat(probability.contains(expected)).isTrue();
       assertThat(execution.observation().mass().contains(Fraction.ONE)).isTrue();
     }
-    // The production graph supplies its own progress classifier. Verify that its
-    // terminal no-progress classification also reaches the proven retry law.
+    // Session graphs repeat a lossless single-affix Chaos until the first hit.
+    // Keep the 100-trial finite law above and verify the distinct stopping rule here.
+    assertThat(p.add(retry)).isEqualTo(Fraction.ONE);
+    assertThat(p).isEqualTo(Fraction.of(100, 174500));
+    var expectedUses = Fraction.ONE.divide(p);
     try (var graph = graph(root, goal)) {
       exhaust(graph);
       var method =
@@ -864,9 +867,14 @@ class GoalDirectedPlannerScenariosTest {
               .orElseThrow();
       assertThat(method.completeObservations()).contains(100);
       var probability = CertifiedInterval.zero(64);
-      for (var mass : method.points().get(100).exits().get(ExactMethodRunner.Exit.GOAL).values())
-        probability = probability.add(mass);
-      assertThat(probability.contains(expected)).isTrue();
+      var goals = method.points().get(100).exits().get(ExactMethodRunner.Exit.GOAL);
+      assertThat(goals).isNotEmpty();
+      for (var result : goals.entrySet()) {
+        assertThat(result.getKey().expectedChaos()).isEqualTo(expectedUses);
+        probability = probability.add(result.getValue());
+      }
+      assertThat(probability.contains(Fraction.ONE)).isTrue();
+      assertThat(probability.contains(expected)).isFalse();
     }
   }
 }
