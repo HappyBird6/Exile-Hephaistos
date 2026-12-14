@@ -169,6 +169,34 @@ public final class PriorReleaseSearchCatalog {
         archive.goals());
   }
 
+  /** 과거 목표 인덱스만 다르고 실행 정보가 완전히 같은 0.5.5 베이스를 읽는다. */
+  public static Display shared055Execution(BasicCurrencyState start, GoalFilterService goals) {
+    var source = V055Archive.VALUE.source();
+    var item = start.item();
+    var entry = source.execution().get(item.baseItemId());
+    var p = start.provenance();
+    var expected =
+        new BasicCurrencyState.Provenance(
+            V055,
+            p.catalogDigest(),
+            p.modelVersion(),
+            p.ruleVersion(),
+            p.ledgerVersion(),
+            p.weightPolicy(),
+            p.sourceUrl(),
+            p.retrievedAt(),
+            p.rawSha256(),
+            p.detailsSha256());
+    if (entry == null
+        || !entry.provenance().equals(expected)
+        || !entry.catalog().metadata().snapshotId().equals(item.snapshotId()))
+      throw new IllegalArgumentException("Archived execution identity differs");
+    return new Display(
+        entry.catalog().expand(source.modifiers()),
+        source.models().get(entry.model()).expand(source.workbenchDefinitions()),
+        goals.forHistoricalDisplay());
+  }
+
   /** 배포본의 봉인과 목표 카탈로그 서명을 확인한다. */
   private static Archive load(String ruleset, String revision, String digest) {
     try (var input =

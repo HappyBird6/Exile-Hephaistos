@@ -15,6 +15,23 @@ import java.util.zip.GZIPInputStream;
 
 /** 저장 결과 전용 목표 카탈로그다. 각 보관본을 최초 조회 시 검증하고 읽는다. */
 final class PreMergeGoalCatalog {
+  private static final String PRE_MERGE_RULESET =
+      "reviewed-equipment-0.5.5-v21-c45485c057bb6529e34a19630d6b2749b735b994f5b9e18d7a663940a224c148";
+  private static final String PRE_EXPANSION_RULESET =
+      "reviewed-equipment-0.5.5-v21-0aff3f0137e01b12e12f13ef02ad8d14510790ebd28e3e93f674db293e614b71";
+  private static final String PRE_ACCESSORY_RULES_RULESET =
+      "reviewed-equipment-0.5.5-v21-c464a8d1f021e70f42aa8b7eab15368488633a5e7d93fd7595b1ac66a6fac813";
+
+  /** 저장한 목표 판본과 해당 배포의 규칙 식별자는 한 쌍으로 검증한다. */
+  static String goalVersion(String identity) {
+    if (PRE_MERGE_RULESET.equals(identity)) return AutomaticSearchService.PRE_MERGE_GOAL_CATALOG;
+    if (PRE_EXPANSION_RULESET.equals(identity))
+      return AutomaticSearchService.PRE_EXPANSION_GOAL_CATALOG;
+    if (PRE_ACCESSORY_RULES_RULESET.equals(identity))
+      return AutomaticSearchService.PRE_ACCESSORY_RULES_GOAL_CATALOG;
+    return null;
+  }
+
   private PreMergeGoalCatalog() {}
 
   /** 저장 작업이 생성될 때 사용한 정확한 목표 판본을 조회한다. */
@@ -32,7 +49,7 @@ final class PreMergeGoalCatalog {
         load(
             "386b07b5",
             "98fecb957b9d6f729c96665a317e27c130fc13027a1588892c9c934b938ead67",
-            "reviewed-equipment-0.5.5-v21-c45485c057bb6529e34a19630d6b2749b735b994f5b9e18d7a663940a224c148",
+            PRE_MERGE_RULESET,
             AutomaticSearchService.PRE_MERGE_GOAL_CATALOG);
   }
 
@@ -41,7 +58,7 @@ final class PreMergeGoalCatalog {
         load(
             "68478951",
             "fba6103cee67577bf51b9944f83b03b7cbf44e5acbfabd3f9ae791618152930b",
-            "reviewed-equipment-0.5.5-v21-0aff3f0137e01b12e12f13ef02ad8d14510790ebd28e3e93f674db293e614b71",
+            PRE_EXPANSION_RULESET,
             AutomaticSearchService.PRE_EXPANSION_GOAL_CATALOG);
   }
 
@@ -50,7 +67,7 @@ final class PreMergeGoalCatalog {
         load(
             "28cc7345",
             "8a115a0f7c9add02a2955eee5c92f7b56c6210c41a0945e4fee5bbf89f277eef",
-            "reviewed-equipment-0.5.5-v21-c464a8d1f021e70f42aa8b7eab15368488633a5e7d93fd7595b1ac66a6fac813",
+            PRE_ACCESSORY_RULES_RULESET,
             AutomaticSearchService.PRE_ACCESSORY_RULES_GOAL_CATALOG);
   }
 

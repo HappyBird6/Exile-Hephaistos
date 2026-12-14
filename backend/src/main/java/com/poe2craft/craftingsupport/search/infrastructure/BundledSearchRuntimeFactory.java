@@ -140,10 +140,17 @@ public final class BundledSearchRuntimeFactory implements AutomaticRuntimeFactor
     var context = new GoalFilter.Context(item.snapshotId(), item.baseItemId(), item.itemLevel());
     var goal = request.goal();
     var goalService = PreMergeGoalCatalog.service(goal.catalogVersion());
-    if (goalService == null
-        && goals.catalog(context).catalogVersion().equals(goal.catalogVersion())) {
+    var historicalVersion =
+        PreMergeGoalCatalog.goalVersion(request.start().provenance().rulesetIdentity());
+    if (goalService != null || historicalVersion != null) {
+      if (goalService == null || !goal.catalogVersion().equals(historicalVersion))
+        throw new IllegalArgumentException("Historical goal catalog identity differs");
+      return priorReleaseRuntime(
+          request, PriorReleaseSearchCatalog.shared055Execution(request.start(), goalService));
+    }
+    if (goals.catalog(context).catalogVersion().equals(goal.catalogVersion())) {
       goalService = goals;
-    } else if (goalService == null) {
+    } else {
       goalService = historicalGoals.get(goal.catalogVersion());
       if (goalService == null) {
         // Frozen definitions reproduce the exact historical catalog, never relabel its AST.
@@ -212,7 +219,11 @@ public final class BundledSearchRuntimeFactory implements AutomaticRuntimeFactor
 
   /** 배포 당시 목표와 옵션으로 읽기 전용 구간과 진행 상태를 만든다. */
   private AutomaticSearchService.Runtime priorReleaseRuntime(MethodSearchProtocol.Create request) {
-    var display = PriorReleaseSearchCatalog.open(request);
+    return priorReleaseRuntime(request, PriorReleaseSearchCatalog.open(request));
+  }
+
+  private AutomaticSearchService.Runtime priorReleaseRuntime(
+      MethodSearchProtocol.Create request, PriorReleaseSearchCatalog.Display display) {
     var item = request.start().item();
     var goal = request.goal();
     var service = display.goals();
