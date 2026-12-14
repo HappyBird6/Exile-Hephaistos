@@ -10,6 +10,9 @@ import com.poe2craft.craftingsupport.goal.application.GoalFilterService;
 import com.poe2craft.craftingsupport.goal.domain.GoalFilter;
 import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
 import com.poe2craft.shared.crafting.infrastructure.CraftingRegistryLoader;
+import com.poe2craft.craftingsupport.testroutes.application.RecipeRoutePlanner.Step;
+import com.poe2craft.shared.crafting.domain.WorkbenchOmen;
+import java.util.Set;
 import java.util.List;
 
 /** 목표 필터 API의 JSON을 검사한다. json은 엄격한 역직렬화 설정을 보관한다. decode는 요청 타입에 맞춰 변환하고 잘못된 아이템과 잘못된 본문을 구별한다. */
@@ -52,5 +55,32 @@ final class GoalRequestReader {
                             "INVALID_QUALITY_CATALYST",
                             "/qualityCatalyst",
                             "Choose an ordinary jewellery catalyst."))));
+  }
+
+  /** 엑잘 마무리에는 엑잘 배열과 선택적으로 마지막 수치 보정 한 단계가 있다. */
+  static boolean validExaltFinish(List<Step> steps, int from) {
+    if (from < 0 || from >= steps.size()) return false;
+    int end = steps.size();
+    var last = steps.getLast();
+    if (last.action().equals("DIVINE")) {
+      if (!last.omens().isEmpty() || !last.acquired().isEmpty() || !last.lost().isEmpty())
+        return false;
+      end--;
+    }
+    return from < end
+        && steps.subList(from, end).stream().allMatch(GoalRequestReader::validExaltDraw);
+  }
+
+  private static boolean validExaltDraw(Step step) {
+    var omens =
+        Set.of(
+            WorkbenchOmen.GREATER_EXALTATION.id(),
+            WorkbenchOmen.SINISTRAL_EXALTATION.id(),
+            WorkbenchOmen.DEXTRAL_EXALTATION.id());
+    return Set.of("EXALTED", "GREATER_EXALTED", "PERFECT_EXALTED").contains(step.action())
+        && step.lost().isEmpty()
+        && !step.acquired().isEmpty()
+        && step.omens().size() <= 1
+        && omens.containsAll(step.omens());
   }
 }
