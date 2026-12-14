@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { readdirSync, readFileSync } from 'node:fs'
 import { test } from 'node:test'
-import { buildCandidate, compareRoster } from '../base-catalog-candidate.mjs'
+import { buildCandidate, compareRoster, includeLegacyRegistrations } from '../base-catalog-candidate.mjs'
 import { readBaseCard } from '../base-audit/poe2db-base-card.mjs'
 
 const read = (relative) => JSON.parse(readFileSync(new URL(relative, import.meta.url), 'utf8'))
@@ -70,6 +70,18 @@ test('separates exact ID matches, page matches and unresolved variants', () => {
   assert.deepEqual(comparison.registeredNotMatched.map(({ key }) => key), ['unknown', 'duplicate'])
   assert.deepEqual(comparison.classes[0].entries[2].metadataIds, ['variant-id', 'new-variant-id'])
   assert.deepEqual(comparison.classes[0].entries[3].registeredIds, ['unverified-id'])
+})
+
+test('also compares registered bases served through legacy keys', () => {
+  const { legacy } = read('../../backend/src/main/resources/catalog/base-policies.json')
+  const registrations = includeLegacyRegistrations({}, legacy, baseline)
+  const { equipment } = read('../../docs/v1.0/external-roster.json')
+  const results = compareRoster(equipment, registrations, {})
+  assert.equal(registrations['time-lost-ruby'].id, legacy['time-lost-ruby'].id)
+  assert.equal(registrations['time-lost-ruby'].sourceUrl, 'https://poe2db.tw/us/Time-Lost_Ruby')
+  assert.equal(results.classes.find(({ itemClass }) => itemClass === 'Jewels').entries
+    .filter(({ registeredIds }) => registeredIds.length).length, 8)
+  assert.deepEqual(results.registeredNotMatched, [])
 })
 
 test('reads the popup that owns the requested Type and ignores Runeforging previews', () => {

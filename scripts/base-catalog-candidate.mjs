@@ -97,17 +97,31 @@ export function compareRoster(external, registrations, individualEvidence, class
   }
 }
 
+export function includeLegacyRegistrations(topBases, legacyPolicies, baseNames) {
+  const registrations = { ...topBases }
+  const ids = new Set(Object.values(topBases).map(({ id }) => id))
+  for (const [key, { id, slug }] of Object.entries(legacyPolicies)) {
+    assert(!Object.hasOwn(registrations, key) && !ids.has(id), `Duplicate registered base: ${id}`)
+    const name = baseNames[id]?.name
+    assert(name, `Missing name for registered base: ${id}`)
+    const sourceUrl = new URL(slug.replaceAll(' ', '_'), 'https://poe2db.tw/us/').href
+    registrations[key] = { key, id, name, sourceUrl }
+    ids.add(id)
+  }
+  return registrations
+}
+
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const [mode, output] = process.argv.slice(2)
   assert((mode === '--check' && !output) || (mode === '--write' && output),
     'Use --check or --write <output.json>')
-  const candidate = buildCandidate(
-    read(new URL('../docs/v0.5.5/i18n/catalog/bases.json', import.meta.url)),
-    read(new URL('../docs/v1.0/base-catalog.json', import.meta.url)),
-  )
+  const baseNames = read(new URL('../docs/v0.5.5/i18n/catalog/bases.json', import.meta.url))
+  const candidate = buildCandidate(baseNames, read(new URL('../docs/v1.0/base-catalog.json', import.meta.url)))
   const evidence = read(new URL('../docs/v1.0/external-roster.json', import.meta.url))
   const ordinaryPoolEvidence = read(new URL('../docs/v1.0/ordinary-pool-evidence.json', import.meta.url))
-  const registrations = read(new URL('../backend/src/main/resources/catalog/top-bases.json', import.meta.url))
+  const topBases = read(new URL('../backend/src/main/resources/catalog/top-bases.json', import.meta.url))
+  const policies = read(new URL('../backend/src/main/resources/catalog/base-policies.json', import.meta.url))
+  const registrations = includeLegacyRegistrations(topBases, policies.legacy, baseNames)
   const rosterComparison = compareRoster(
     evidence.equipment, registrations, evidence.individualBaseEvidence, evidence.newClassBaseEvidence.classes,
   )
@@ -145,6 +159,10 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
       }
     }),
   }))
+  const published = publishedIdComparison.flatMap(({ entries }) => entries)
+  const externalIds = new Set(published.map(({ metadataId }) => metadataId))
+  const registeredWithoutPublishedId = Object.values(registrations)
+    .filter(({ id }) => !externalIds.has(id)).map(({ key, id, name }) => ({ key, id, name }))
   for (const { itemClass, minimumCount } of candidate.announcedClasses) {
     const page = rosterComparison.classes.find((entry) => entry.itemClass === itemClass)
     assert(page, `Missing external class: ${itemClass}`)
@@ -152,7 +170,8 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
       `External listing has fewer entries than the patch announced for ${itemClass}`)
   }
   if (mode === '--write') writeFileSync(output, JSON.stringify({
-    ...candidate, rosterComparison, materialComparison, publishedIdComparison, ordinaryPoolEvidence,
+    ...candidate, rosterComparison, materialComparison, publishedIdComparison,
+    registeredWithoutPublishedId, ordinaryPoolEvidence,
   }, null, 2) + '\n', { flag: 'wx' })
   const matched = candidate.bases.filter((base) => base.status === 'changed').length
   const unmatched = candidate.pending.filter((base) => base.status === 'unmatched').length
@@ -169,8 +188,8 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
     for (const { status, occurrences } of entries)
       materials[status] = (materials[status] ?? 0) + occurrences
   console.log('External material listing rows by match:', JSON.stringify(materials))
-  const published = publishedIdComparison.flatMap(({ entries }) => entries)
   console.log(`Published source IDs: ${published.length}; ${published.filter(({ registeredKey }) => registeredKey).length} in the current registry`)
+  console.log(`Registered bases without an ID in the published source index: ${registeredWithoutPublishedId.length}`)
   for (const [name, { ordinaryEntries, matchingNamesLevelsAndSides }] of Object.entries(ordinaryPoolEvidence.classes))
     console.log(`${name}: ${ordinaryEntries.length} ordinary weight rows; cross-source matches: ${matchingNamesLevelsAndSides ?? 'not compared'}`)
 }
