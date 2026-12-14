@@ -22,7 +22,7 @@ import org.junit.jupiter.api.Test;
  * <p>생성자·메서드:
  *
  * <ul>
- *   <li>{@code uniformBaseUsesItsOwnCatalogProvenanceAndAcceptsMethodSearch()}: 이름에 명시한 시나리오의 실제
+ *   <li>{@code pendingJewelRetainsItsOwnUnconfirmedProvenanceAtSubmission()}: 이름에 명시한 시나리오의 실제
  *       결과·보존 상태를 기대값과 비교한다. 사용하는 예외: {@code Exception}.
  *   <li>{@code cancellationGenerationIdempotencyAndResumePreservePartialWork()}: 이름에 명시한 시나리오의 실제
  *       결과·보존 상태를 기대값과 비교한다. 사용하는 예외: {@code Exception}.
@@ -30,7 +30,7 @@ import org.junit.jupiter.api.Test;
  */
 class MethodSearchServiceTest {
   @Test
-  void uniformBaseUsesItsOwnCatalogProvenanceAndAcceptsMethodSearch() throws Exception {
+  void pendingJewelRetainsItsOwnUnconfirmedProvenanceAtSubmission() throws Exception {
     var catalog = ItemCatalogLoader.loadSapphire();
     var identity = RulesetManifestLoader.load().identity();
     var index =
@@ -128,7 +128,7 @@ class MethodSearchServiceTest {
       queued.remove().run();
       assertThat(service.get("owner", created.jobId()).status()).isNotEqualTo("FAILED");
       assertThat(service.provenance(catalog.base().id()).weightPolicy())
-          .isEqualTo("USER_APPROVED_UNIFORM_CANDIDATES_NOT_GAME_WEIGHTS");
+          .isEqualTo("PENDING_1_0_POOL");
       assertThatThrownBy(() -> service.provenance("missing-base"))
           .isInstanceOf(PathSearchProtocol.Rejected.class);
     }

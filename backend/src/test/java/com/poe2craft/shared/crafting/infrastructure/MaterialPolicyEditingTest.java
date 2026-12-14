@@ -63,7 +63,7 @@ class MaterialPolicyEditingTest {
                     + catalog.base().id().replace("~", "~0").replace("/", "~1")
                     + "/fixed")
             .putArray("LESSER_ESSENCE_BODY");
-    ids.add("stocky-mitts:prefix:sanguine").add("stocky-mitts:prefix:robust");
+    ids.add("stocky-mitts:prefix:sanguine").add("ordinary:1.0:gloves-str:IncreasedLife6");
     var edited = read(source);
     edited.validateTargets(WorkbenchDefinitionsLoader.readTargets());
     var targets = edited.targets(catalog.base().id());
@@ -92,7 +92,8 @@ class MaterialPolicyEditingTest {
       assertEquals(1, result.state().explicits().size());
       observed.add(result.state().explicits().getFirst().modifierId());
     }
-    assertEquals(Set.of("stocky-mitts:prefix:sanguine", "stocky-mitts:prefix:robust"), observed);
+    assertEquals(
+        Set.of("stocky-mitts:prefix:sanguine", "ordinary:1.0:gloves-str:IncreasedLife6"), observed);
   }
 
   @Test

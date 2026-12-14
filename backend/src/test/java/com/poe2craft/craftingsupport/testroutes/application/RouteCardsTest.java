@@ -278,7 +278,9 @@ class RouteCardsTest {
   private static Stream<Arguments> ordinaryRevealTargets() {
     return Stream.of(
         Arguments.of(
-            ItemCatalogLoader.loadDefault(), "amulet:prefix:athlete-s", "Preserved_Collarbone"),
+            ItemCatalogLoader.loadDefault(),
+            "ordinary:1.0:amulets:IncreasedLife9",
+            "Preserved_Collarbone"),
         Arguments.of(
             ItemCatalogLoader.loadStocky(), "stocky-mitts:suffix:of-the-gorilla", "Preserved_Rib"),
         Arguments.of(
