@@ -4788,15 +4788,15 @@
           },
           "ko": {
             "name": "Amanamu's",
-            "template": "{v0}% more Spell Damage with Spells that cost Life"
+            "template": "생명력을 소모하는 주문의 주문 피해 {v0}% 증폭"
           },
           "es": {
             "name": "Amanamu's",
-            "template": "{v0}% more Spell Damage with Spells that cost Life"
+            "template": "Los hechizos que cuestan vida infligen un {v0}% más de daño de hechizos"
           },
           "ru": {
             "name": "Amanamu's",
-            "template": "{v0}% more Spell Damage with Spells that cost Life"
+            "template": "На {v0}% больше урона от чар, расходующих здоровье"
           },
           "th": {
             "name": "Amanamu's",
@@ -4804,7 +4804,7 @@
           },
           "ja": {
             "name": "Amanamu's",
-            "template": "{v0}% more Spell Damage with Spells that cost Life"
+            "template": "ライフをコストとするスペルのスペルダメージが{v0}%上昇する"
           },
           "zh-CN": {
             "name": "阿曼娜姆的",
@@ -4816,6 +4816,15 @@
           }
         },
         "sourceCode": "AbyssModStaffAmanamuPrefixMoreSpellDamageWithSpellsThatCostLife"
+      },
+      "translationNote": {
+        "locales": [
+          "ko",
+          "ja",
+          "es",
+          "ru"
+        ],
+        "origin": "Project translation of the English stat. The localized class pages repeat the English template."
       }
     },
     "reveal:1.0:AbyssModStaffAmanamuPrefixFlatSpirit": {

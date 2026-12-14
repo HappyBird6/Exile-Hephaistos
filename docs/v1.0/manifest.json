@@ -7006,7 +7006,7 @@
     },
     {
       "path": "verified-reveal-pools.json",
-      "sha256": "632fa247ea441c3b3ec01d593f7ffbe650d73dabd45015cb27187c7e40a6b43b"
+      "sha256": "743557cf8f8edea17450a14a2bd44998ac55bafb56a4f396b1057c07798291aa"
     }
   ],
   "generated": [
@@ -10336,7 +10336,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/chaosrepeat/modifierTemplates.sha256",
-      "sha256": "c5fa9307353e7ab92967ef1136ea1d3178659b3e662e809dd0a27d7def180675"
+      "sha256": "ae1f78c4daaeb1309adcb490c63306551e6f1f547222b0f9064ef82e7707ce57"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/automatic-currency-policy-v1.json",
@@ -10464,7 +10464,7 @@
     },
     {
       "runtimePath": "frontend/src/shared/i18n/modifierTemplates.json",
-      "sha256": "d499352b8f591186a4e0cd6276182bede2f7b510145c44f02bb6d519a8a61edb"
+      "sha256": "8c3c96c83262f6824f80e32a87e483e590b70dd6ed71b6ebed61bf29ecfe00bf"
     }
   ]
 }

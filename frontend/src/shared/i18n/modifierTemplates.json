@@ -137351,7 +137351,7 @@
       },
       "release.reveal:1.0:AbyssModStaffAmanamuPrefixMoreSpellDamageWithSpellsThatCostLife": {
         "name": "Amanamu's",
-        "template": "{v0}% more Spell Damage with Spells that cost Life"
+        "template": "생명력을 소모하는 주문의 주문 피해 {v0}% 증폭"
       },
       "release.reveal:1.0:AbyssModStaffAmanamuPrefixFlatSpirit": {
         "name": "아마나무의",
@@ -190289,7 +190289,7 @@
       },
       "release.reveal:1.0:AbyssModStaffAmanamuPrefixMoreSpellDamageWithSpellsThatCostLife": {
         "name": "Amanamu's",
-        "template": "{v0}% more Spell Damage with Spells that cost Life"
+        "template": "ライフをコストとするスペルのスペルダメージが{v0}%上昇する"
       },
       "release.reveal:1.0:AbyssModStaffAmanamuPrefixFlatSpirit": {
         "name": "アマナムによる",
@@ -207935,7 +207935,7 @@
       },
       "release.reveal:1.0:AbyssModStaffAmanamuPrefixMoreSpellDamageWithSpellsThatCostLife": {
         "name": "Amanamu's",
-        "template": "{v0}% more Spell Damage with Spells that cost Life"
+        "template": "Los hechizos que cuestan vida infligen un {v0}% más de daño de hechizos"
       },
       "release.reveal:1.0:AbyssModStaffAmanamuPrefixFlatSpirit": {
         "name": "de Amanamu",
@@ -225581,7 +225581,7 @@
       },
       "release.reveal:1.0:AbyssModStaffAmanamuPrefixMoreSpellDamageWithSpellsThatCostLife": {
         "name": "Amanamu's",
-        "template": "{v0}% more Spell Damage with Spells that cost Life"
+        "template": "На {v0}% больше урона от чар, расходующих здоровье"
       },
       "release.reveal:1.0:AbyssModStaffAmanamuPrefixFlatSpirit": {
         "name": "Усиленный Аманаму",
