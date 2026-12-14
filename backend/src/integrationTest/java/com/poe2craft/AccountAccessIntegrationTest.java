@@ -56,7 +56,8 @@ import org.testcontainers.junit.jupiter.*;
  * </ul>
  */
 @Testcontainers
-@SpringBootTest(properties = {"backend.public-features.account=true"})
+@SpringBootTest(
+    properties = {"backend.public-features.account=true", "backend.public-features.community=true"})
 @AutoConfigureMockMvc
 class AccountAccessIntegrationTest {
   @Container
