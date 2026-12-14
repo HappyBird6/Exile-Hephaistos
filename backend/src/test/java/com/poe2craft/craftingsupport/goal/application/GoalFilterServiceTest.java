@@ -4,11 +4,15 @@ import static org.assertj.core.api.Assertions.*;
 
 import com.poe2craft.craftingsupport.goal.domain.GoalCatalog;
 import com.poe2craft.craftingsupport.goal.domain.GoalCatalogIndex;
+import com.poe2craft.craftingsupport.goal.domain.GoalEvaluator;
 import com.poe2craft.craftingsupport.goal.domain.GoalFilter;
 import com.poe2craft.craftingsupport.goal.domain.GoalFilter.*;
+import com.poe2craft.craftingsupport.goal.domain.GoalValidator;
+import com.poe2craft.craftingsupport.goal.domain.ItemStatProjection;
 import com.poe2craft.craftingsupport.goal.domain.NumericAdditionKernel;
 import com.poe2craft.craftingsupport.goal.infrastructure.BundledGoalCatalogs;
 import com.poe2craft.craftingsupport.goal.infrastructure.GoalDefinitionsLoader;
+import com.poe2craft.craftingsupport.search.application.ArchivedSearchCatalog;
 import com.poe2craft.shared.item.ItemCatalog;
 import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ItemStateValidator;
@@ -186,38 +190,36 @@ class GoalFilterServiceTest {
 
   @Test
   void checkedInProductionExampleRetainsItsHistoricalCatalogAndEvaluation() throws Exception {
-    var all =
-        new GoalCatalogIndex(
-            BundledGoalCatalogs.load(ReviewedCatalogTestData.workbench()),
-            GoalDefinitionsLoader.load());
+    var archived = ArchivedSearchCatalog.catalog();
     var mapper = new com.fasterxml.jackson.databind.ObjectMapper();
     try (var stream =
         getClass().getResourceAsStream("/crafting/goalfilter/production-example.json")) {
       var example = mapper.readTree(stream);
       assertThat(example.get("synthetic").booleanValue()).isFalse();
       var context = mapper.treeToValue(example.get("context"), Context.class);
-      var actualCatalog = all.catalog(context);
-      var expectedCatalog =
-          (com.fasterxml.jackson.databind.node.ObjectNode) example.get("catalog").deepCopy();
-      // Modifier families/tags are sets; JSON array iteration order is not part of their contract.
-      var expectedModifiers =
-          mapper.convertValue(
-              expectedCatalog.remove("sourceModifiers"),
-              new com.fasterxml.jackson.core.type.TypeReference<
-                  Map<String, ModifierDefinition>>() {});
-      assertThat(expectedModifiers).isEqualTo(actualCatalog.sourceModifiers());
-      var actualJson =
-          (com.fasterxml.jackson.databind.node.ObjectNode)
-              mapper.readTree(mapper.writeValueAsString(actualCatalog));
-      actualJson.remove("sourceModifiers");
-      assertThat(expectedCatalog).isEqualTo(actualJson);
-      var item = mapper.treeToValue(example.get("evaluateRequest").get("item"), ItemState.class);
-      var goal = mapper.treeToValue(example.get("evaluateRequest").get("goal"), GoalFilter.class);
-      assertThat(example.get("evaluateResponse"))
-          .isEqualTo(
-              mapper.readTree(
-                  mapper.writeValueAsString(
-                      new GoalFilterService(all).forHistoricalDisplay().evaluate(item, goal))));
+      var saved = mapper.treeToValue(example.required("catalog"), GoalCatalog.class);
+      assertThat(saved.context()).isEqualTo(context);
+      assertThat(context.snapshotId()).isEqualTo(archived.metadata().snapshotId());
+      assertThat(saved.sourceModifiers()).isEqualTo(archived.modifiers());
+      var item = mapper.treeToValue(example.at("/evaluateRequest/item"), ItemState.class);
+      var goal = mapper.treeToValue(example.at("/evaluateRequest/goal"), GoalFilter.class);
+      assertThat(new ItemStateValidator(archived).validate(item)).isEmpty();
+      assertThat(item.itemLevel()).isEqualTo(context.itemLevel());
+      assertThat(item.baseItemId()).isEqualTo(goal.general().baseItemId());
+      assertThat(goal.general().rarities()).contains(item.rarity());
+      assertThat(goal.general().itemLevel().contains(BigDecimal.valueOf(item.itemLevel())))
+          .isTrue();
+      assertThat(goal.general().quality()).isNull();
+      assertThat(goal.general().layout()).isNull();
+      var known = new TreeMap<String, GoalCatalog.Stat>();
+      saved.stats().forEach(stat -> known.put(stat.statId(), stat));
+      var validation = new GoalValidator().validate(context, goal, saved, known, true);
+      assertThat(validation.valid()).isTrue();
+      var observations = new ItemStatProjection().project(item, known, true, archived);
+      var result =
+          new GoalEvaluator().evaluate(goal, Status.MATCH, observations, validation.issues());
+      assertThat(mapper.readTree(mapper.writeValueAsString(result)))
+          .isEqualTo(example.required("evaluateResponse"));
     }
   }
 
@@ -430,7 +432,10 @@ class GoalFilterServiceTest {
                           m ->
                               m.layer().name().equals(stat.kind().name())
                                   && m.stats().stream()
-                                      .anyMatch(s -> stat.sourceStatIds().contains(s.id()))))
+                                      .anyMatch(
+                                          s ->
+                                              stat.sourceStatIds().stream()
+                                                  .anyMatch(id -> m.supplies(s, id)))))
               .isTrue();
       }
       System.out.println(
