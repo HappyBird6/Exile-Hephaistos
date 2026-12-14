@@ -15,7 +15,6 @@ import com.poe2craft.shared.item.ItemCatalog;
 import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ModifierDefinition;
 import com.poe2craft.shared.item.ModifierInstance;
-import com.poe2craft.shared.item.SolarAmulet;
 import com.poe2craft.shared.item.infrastructure.ItemCatalogLoader;
 import com.poe2craft.shared.probability.Fraction;
 import java.util.Arrays;
@@ -226,15 +225,14 @@ class RecipeTerminalTierTest {
     assertThat(mass(grouped, outcome -> ids(outcome).contains("chaos3")))
         .isEqualTo(Fraction.of(8, 100));
 
-    var pending = ItemCatalogLoader.loadDefault();
-    var normal = SolarAmulet.initial(pending, 82, 15);
+    var pending = ItemCatalogLoader.loadSapphire();
     var rare =
         new ItemState(
-            normal.snapshotId(),
-            normal.baseItemId(),
-            normal.itemLevel(),
+            pending.metadata().snapshotId(),
+            pending.base().id(),
+            82,
             ItemState.Rarity.RARE,
-            normal.implicits(),
+            List.of(),
             List.of(),
             Set.of());
     var draws =

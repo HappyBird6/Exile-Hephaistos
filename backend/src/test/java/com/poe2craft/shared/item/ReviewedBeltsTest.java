@@ -45,7 +45,7 @@ class ReviewedBeltsTest {
     for (var d : legacy.modifiers().values())
       if (d.layer() == com.poe2craft.shared.item.ModifierDefinition.Layer.EXPLICIT)
         assertThat(c.find(d.id())).contains(d);
-    assertThat(c.modifiers().values().stream().filter(d -> d.weight() > 0)).hasSize(135);
+    assertThat(c.modifiers().values().stream().filter(d -> d.weight() > 0)).hasSize(140);
     var d = c.find(c.base().implicitModifierId()).orElseThrow();
     var values =
         d.stats().stream()

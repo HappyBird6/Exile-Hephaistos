@@ -19,8 +19,8 @@ import org.junit.jupiter.api.Test;
  * <p>생성자·메서드:
  *
  * <ul>
- *   <li>{@code allThirtyNineRestoredPoolsMatchPreservedSourceWeights()}: 이름에 명시한 시나리오의 실제 결과·보존 상태를
- *       기대값과 비교한다. 사용하는 예외: {@code Exception}.
+ *   <li>{@code historicalPoolsMatchPreservedSourceWeights()}: 이름에 명시한 시나리오의 실제 결과·보존 상태를 기대값과 비교한다.
+ *       사용하는 예외: {@code Exception}.
  * </ul>
  */
 class PublishedArmourWeightsTest {
@@ -67,13 +67,19 @@ class PublishedArmourWeightsTest {
           "wyrmscale-coat");
 
   @Test
-  void allThirtyNineRestoredPoolsMatchPreservedSourceWeights() throws Exception {
+  void historicalPoolsMatchPreservedSourceWeights() throws Exception {
     int checked = 0;
+    int updated = 0;
     var mapper = new ObjectMapper();
     for (var base : BaseRegistry.topBases().values()) {
       if (!RESTORED_POOLS.contains(base.pool())) continue;
       var catalog = ItemCatalogLoader.loadTopBase(base.key());
       assertThat(catalog.metadata().usesIndividualWeights()).isTrue();
+      if (catalog.metadata().weightPolicy().equals("VERIFIED_1_0_ORDINARY_WEIGHTS")) {
+        // The versioned data tests compare these active pools against the 1.0 evidence.
+        updated++;
+        continue;
+      }
       try (var input =
           getClass().getResourceAsStream("/catalog/" + base.pool() + "/base.raw.json")) {
         assertThat(input).as("보존된 원본 %s", base.pool()).isNotNull();
@@ -102,6 +108,7 @@ class PublishedArmourWeightsTest {
           .isGreaterThan(1);
       checked++;
     }
-    assertThat(checked).isEqualTo(39);
+    assertThat(checked).isEqualTo(11);
+    assertThat(updated).isEqualTo(28);
   }
 }

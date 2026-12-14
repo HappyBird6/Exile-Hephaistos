@@ -23,6 +23,7 @@ import com.poe2craft.shared.crafting.domain.AbyssCraftingState;
 import com.poe2craft.shared.crafting.domain.CraftingEngine;
 import com.poe2craft.shared.crafting.domain.QualityLimitRules;
 import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
+import com.poe2craft.shared.crafting.domain.WorkbenchDefinitions;
 import com.poe2craft.shared.crafting.domain.WorkbenchSimulator;
 import com.poe2craft.shared.ids.GameIdCodec;
 import com.poe2craft.shared.ids.GameIdMappings;
@@ -64,7 +65,10 @@ class TestRouteControllerTest {
 
   /** 주어진 탐색·예시 예산만 변경하여 운영과 동일한 컨트롤러를 사용한다. */
   private MockMvc mvc(BackendSettings.TestRoutes settings) {
-    var simulator = new WorkbenchSimulator(catalog, new CraftingEngine(catalog));
+    return mvc(settings, new WorkbenchSimulator(catalog, new CraftingEngine(catalog)));
+  }
+
+  private MockMvc mvc(BackendSettings.TestRoutes settings, WorkbenchSimulator simulator) {
     var workbench = mock(CraftingOperations.class);
     when(workbench.baseSimulator(any())).thenReturn(simulator);
     var service = new TestRouteService(workbench, new GoalFilterService(index), settings);
@@ -380,12 +384,13 @@ class TestRouteControllerTest {
         .andExpect(
             jsonPath(
                 "$.cards[0].options[0].modifierIds",
-                org.hamcrest.Matchers.hasItems("amulet:prefix:rotund", "amulet:prefix:virile")))
+                org.hamcrest.Matchers.hasItems(
+                    "ordinary:1.0:amulets:IncreasedLife6", "ordinary:1.0:amulets:IncreasedLife7")))
         .andExpect(
             jsonPath(
                 "$.cards[0].options[0].modifierIds",
                 org.hamcrest.Matchers.not(
-                    org.hamcrest.Matchers.hasItem("amulet:prefix:athlete-s"))));
+                    org.hamcrest.Matchers.hasItem("ordinary:1.0:amulets:IncreasedLife8"))));
   }
 
   /** 상한이 있는 목표는 획득 탐색의 범위가 제한돼도 요청 처리는 완료된다. */
@@ -672,7 +677,7 @@ class TestRouteControllerTest {
   /** 기존 슬롯에서는 적격한 생명력 티어를 한 번에 공개하고, 원래 다섯 옵션과 입력한 수치 기준을 보존한다. */
   @Test
   void revealsAtTheTierFloorAndUsesDivineForAnInteriorValue() throws Exception {
-    var input = hiddenLifeRequest(85, 99);
+    var input = hiddenLifeRequest(80, 99);
     var data =
         json.readTree(
             request(input)
@@ -682,7 +687,7 @@ class TestRouteControllerTest {
                 .getContentAsByteArray());
     assertThat(data.at("/cards/0/options/0/modifierIds"))
         .extracting(id -> id.asText())
-        .containsExactly("amulet:prefix:rotund");
+        .containsExactly("ordinary:1.0:amulets:IncreasedLife6");
     assertThat(data.required("routes"))
         .allSatisfy(
             route ->
@@ -700,18 +705,20 @@ class TestRouteControllerTest {
     assertThat(direct.at("/steps/0/chance/probability").doubleValue()).isEqualTo(1d);
     assertThat(direct.at("/steps/0").has("maxUses")).isFalse();
     var end = data.required("states").required(direct.at("/stateIndices/0").asInt());
-    assertThat(end.at("/desecrated/0/modifierId").asText()).isEqualTo("amulet:prefix:rotund");
+    assertThat(end.at("/desecrated/0/modifierId").asText())
+        .isEqualTo("ordinary:1.0:amulets:IncreasedLife6");
     assertThat(end.required("explicits"))
         .hasSize(6)
         .anySatisfy(
             mod -> {
-              assertThat(mod.get("modifierId").asText()).isEqualTo("amulet:prefix:rotund");
-              assertThat(mod.at("/values/base_maximum_life").intValue()).isEqualTo(85);
+              assertThat(mod.get("modifierId").asText())
+                  .isEqualTo("ordinary:1.0:amulets:IncreasedLife6");
+              assertThat(mod.at("/values/base_maximum_life").intValue()).isEqualTo(80);
             });
     var storedMods = json.treeToValue(end.required("explicits"), ModifierInstance[].class);
     var startMods = json.treeToValue(input.at("/item/explicits"), ModifierInstance[].class);
     assertThat(storedMods).contains(startMods);
-    // +90만 요구하면 공개 시 +85에서 시작한다. 이후 Divine 한 번의 적중률은 1/15이다.
+    // +90만 요구하면 공개 시 +80에서 시작한다. 이후 Divine 한 번의 적중률은 1/20이다.
     var exact = hiddenLifeRequest(90, 90);
     exact.put("cardIndex", 0);
     var reveal = exact.putArray("steps").addObject();
@@ -730,9 +737,9 @@ class TestRouteControllerTest {
             .andExpect(jsonPath("$.routes.length()").value(1))
             .andExpect(jsonPath("$.routes[0].steps[0].chance.probability").value(1d))
             .andExpect(jsonPath("$.routes[0].steps[0].reachChance.probability").value(1d))
-            .andExpect(jsonPath("$.routes[0].steps[1].chance.probability").value(1d / 15d))
+            .andExpect(jsonPath("$.routes[0].steps[1].chance.probability").value(1d / 20d))
             .andExpect(jsonPath("$.routes[0].steps[1].reachChance.probability").value(1d))
-            .andExpect(jsonPath("$.routes[0].steps[1].expectedUses").value(15d))
+            .andExpect(jsonPath("$.routes[0].steps[1].expectedUses").value(20d))
             .andReturn()
             .getResponse();
     var replay = json.readTree(graded.getContentAsByteArray());
@@ -741,7 +748,7 @@ class TestRouteControllerTest {
     assertThat(witness.required("explicits"))
         .anyMatch(
             mod ->
-                mod.path("modifierId").asText().equals("amulet:prefix:rotund")
+                mod.path("modifierId").asText().equals("ordinary:1.0:amulets:IncreasedLife6")
                     && mod.path("values").path(LIFE).intValue() == 90);
     // 과거 반복 공개 표기는 신규 고정 경로 입력으로 받아들이지 않는다.
     reveal.put("maxUses", 1000);
@@ -1451,6 +1458,7 @@ class TestRouteControllerTest {
   @Test
   void essenceObtainsTheTierAndDivineRollsItsFinalValue() throws Exception {
     var input = body.deepCopy();
+    ((ObjectNode) input.at("/goal/groups/0/entries/0/range")).put("min", 110).put("max", 119);
     var item = (ObjectNode) input.path("item");
     item.put("rarity", "MAGIC");
     item.withArray("explicits")
@@ -1459,7 +1467,19 @@ class TestRouteControllerTest {
             json.valueToTree(
                 new ModifierInstance(
                     "amulet:suffix:of-the-seal", Map.of("base_cold_damage_resistance_%", 6L))));
-    var response = request(input).andExpect(status().isOk()).andReturn().getResponse();
+    var targets = WorkbenchDefinitions.active().targets(catalog.base().id());
+    var simulator =
+        new WorkbenchSimulator(
+            catalog,
+            new CraftingEngine(catalog),
+            Set.of(),
+            targets.fixed(),
+            targets.replacements());
+    var response =
+        request(mvc(BackendSettings.defaults().testRoutes(), simulator), input)
+            .andExpect(status().isOk())
+            .andReturn()
+            .getResponse();
     var result = json.readTree(response.getContentAsByteArray());
     assertThat(result.path("routes"))
         .anySatisfy(
@@ -1474,10 +1494,12 @@ class TestRouteControllerTest {
               assertThat(acquired.required("explicits"))
                   .anyMatch(
                       mod ->
-                          mod.path("modifierId").asText().equals("amulet:prefix:rotund")
-                              && mod.path("values").path(LIFE).intValue() == 85);
+                          mod.path("modifierId")
+                                  .asText()
+                                  .equals("ordinary:1.0:amulets:IncreasedLife7")
+                              && mod.path("values").path(LIFE).intValue() == 100);
               assertThat(steps.get(1).path("chance").path("probability").doubleValue())
-                  .isCloseTo(10d / 15d, org.assertj.core.data.Offset.offset(1e-12));
+                  .isCloseTo(10d / 20d, org.assertj.core.data.Offset.offset(1e-12));
               var option =
                   result
                       .path("cards")
@@ -1486,7 +1508,7 @@ class TestRouteControllerTest {
                       .get(0);
               assertThat(option.path("number").intValue()).isEqualTo(1);
               assertThat(option.path("modifierIds"))
-                  .anyMatch(id -> id.asText().equals("amulet:prefix:rotund"));
+                  .anyMatch(id -> id.asText().equals("ordinary:1.0:amulets:IncreasedLife7"));
             });
   }
 

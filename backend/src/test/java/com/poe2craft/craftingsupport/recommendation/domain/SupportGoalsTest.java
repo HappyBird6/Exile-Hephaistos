@@ -70,12 +70,13 @@ class SupportGoalsTest {
             .filter(f -> f.id().equals("IncreaseSocketedGemLevel"))
             .findFirst()
             .orElseThrow();
-    assertThat(family.tiers()).hasSize(12);
-    assertThat(family.effectExamples()).hasSize(4);
+    assertThat(family.tiers()).hasSize(15);
+    assertThat(family.effectExamples()).hasSize(5);
     assertThat(family.effectExamples()).anyMatch(s -> s.contains("Melee"));
     assertThat(family.effectExamples()).anyMatch(s -> s.contains("Projectile"));
     assertThat(family.effectExamples()).anyMatch(s -> s.contains("Minion"));
     assertThat(family.effectExamples()).anyMatch(s -> s.contains("Spell"));
+    assertThat(family.effectExamples()).anyMatch(s -> s.contains("Trap"));
     var goal = new SupportGoals.Goal(List.of(c(family.id(), 2)), List.of(), 0);
     for (var d : catalog.modifiers().values()) {
       if (!d.familyIds().contains(family.id())) continue;
