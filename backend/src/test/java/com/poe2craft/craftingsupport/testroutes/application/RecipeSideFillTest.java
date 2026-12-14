@@ -197,14 +197,27 @@ class RecipeSideFillTest {
                             : mod)
                 .toList());
     var moves = new RecipeMoves(fixture.workbench);
+    // 1.0 균열의 에센스는 새 분열을 부여하므로 이미 분열된 생명력과 공존할 수 없다.
+    var held = Map.of(1, fixture.strength, 3, fixture.life, 4, cold);
+    assertThat(
+            new RecipeTransitions(fixture.workbench, true)
+                .successors(
+                    start, "ESSENCE_BREACH", Set.of(), Set.of(QualityLimitRules.BREACH_ID), 100)
+                .outcomes())
+        .isEmpty();
+    var material = "PERFECT_ESSENCE_ENHANCEMENT";
+    var enhancement =
+        new RouteCards.Option(
+            2, Map.of(fixture.defences, List.of(new RouteCards.Source("C", material, null))));
     var card =
         new RouteCards.Card(
             List.of(
-                ordinary(1, fixture.strength), cap, ordinary(3, fixture.life), ordinary(4, cold)),
+                ordinary(1, fixture.strength),
+                enhancement,
+                ordinary(3, fixture.life),
+                ordinary(4, cold)),
             0);
-    var fill =
-        moves.choices(
-            start, card, Map.of(1, fixture.strength, 3, fixture.life, 4, cold), false, false);
+    var fill = moves.choices(start, card, held, false, false);
     assertThat(fill)
         .anyMatch(
             c ->
@@ -225,8 +238,7 @@ class RecipeSideFillTest {
             List.of(),
             List.of(),
             null);
-    var replace =
-        new RecipeRoutePlanner.Step("ESSENCE_BREACH", List.of(), List.of(2), List.of(), null);
+    var replace = new RecipeRoutePlanner.Step(material, List.of(), List.of(2), List.of(), null);
     var replay =
         RecipeRoutePlanner.evaluateFixed(
             fixture.workbench, start, card, s -> true, 100000, true, null, List.of(draw, replace));
@@ -238,7 +250,7 @@ class RecipeSideFillTest {
               assertThat(replay.states().get(route.stateIndices().getLast()).explicits())
                   .hasSize(5)
                   .extracting(ModifierInstance::modifierId)
-                  .contains(fixture.strength, fixture.life, cold, QualityLimitRules.BREACH_ID);
+                  .contains(fixture.strength, fixture.life, cold, fixture.defences);
             });
     var found =
         RecipeRoutePlanner.calculate(
@@ -253,7 +265,7 @@ class RecipeSideFillTest {
                     && route.steps().getLast().omens().isEmpty()
                     && route.probability().equals(1.0));
     var withoutGoal =
-        moves.choices(start, new RouteCards.Card(List.of(cap), 0), Map.of(), false, false);
+        moves.choices(start, new RouteCards.Card(List.of(enhancement), 0), Map.of(), false, false);
     assertThat(withoutGoal)
         .noneMatch(c -> c.purpose() == RecipeMoves.Purpose.FILL_REPLACEMENT_SIDE);
   }
