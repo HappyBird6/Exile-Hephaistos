@@ -5352,7 +5352,8 @@
           }
         },
         "sourceCode": "LocalIncreasedCriticalStrikeChance2"
-      }
+      },
+      "previousId": "crude-bow:suffix:of-havoc"
     },
     "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance3": {
       "definition": {
@@ -5424,7 +5425,8 @@
           }
         },
         "sourceCode": "LocalIncreasedCriticalStrikeChance3"
-      }
+      },
+      "previousId": "crude-bow:suffix:of-disaster"
     },
     "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance4": {
       "definition": {
@@ -5496,7 +5498,8 @@
           }
         },
         "sourceCode": "LocalIncreasedCriticalStrikeChance4"
-      }
+      },
+      "previousId": "crude-bow:suffix:of-calamity"
     },
     "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance5": {
       "definition": {
@@ -9187,7 +9190,8 @@
           }
         },
         "sourceCode": "LocalIncreasedCriticalStrikeChance2"
-      }
+      },
+      "previousId": "crude-bow:suffix:of-havoc"
     },
     "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance3": {
       "definition": {
@@ -9259,7 +9263,8 @@
           }
         },
         "sourceCode": "LocalIncreasedCriticalStrikeChance3"
-      }
+      },
+      "previousId": "crude-bow:suffix:of-disaster"
     },
     "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance4": {
       "definition": {
@@ -9331,7 +9336,8 @@
           }
         },
         "sourceCode": "LocalIncreasedCriticalStrikeChance4"
-      }
+      },
+      "previousId": "crude-bow:suffix:of-calamity"
     },
     "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance5": {
       "definition": {
@@ -9619,7 +9625,8 @@
           }
         },
         "sourceCode": "LocalIncreasedCriticalStrikeChance2"
-      }
+      },
+      "previousId": "crude-bow:suffix:of-havoc"
     },
     "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance3": {
       "definition": {
@@ -9691,7 +9698,8 @@
           }
         },
         "sourceCode": "LocalIncreasedCriticalStrikeChance3"
-      }
+      },
+      "previousId": "crude-bow:suffix:of-disaster"
     },
     "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance4": {
       "definition": {
@@ -9763,7 +9771,8 @@
           }
         },
         "sourceCode": "LocalIncreasedCriticalStrikeChance4"
-      }
+      },
+      "previousId": "crude-bow:suffix:of-calamity"
     },
     "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance5": {
       "definition": {
@@ -13454,7 +13463,8 @@
           }
         },
         "sourceCode": "LocalIncreasedCriticalStrikeChance2"
-      }
+      },
+      "previousId": "crude-bow:suffix:of-havoc"
     },
     "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance3": {
       "definition": {
@@ -13526,7 +13536,8 @@
           }
         },
         "sourceCode": "LocalIncreasedCriticalStrikeChance3"
-      }
+      },
+      "previousId": "crude-bow:suffix:of-disaster"
     },
     "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance4": {
       "definition": {
@@ -13598,7 +13609,8 @@
           }
         },
         "sourceCode": "LocalIncreasedCriticalStrikeChance4"
-      }
+      },
+      "previousId": "crude-bow:suffix:of-calamity"
     },
     "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance5": {
       "definition": {
@@ -14649,7 +14661,8 @@
           }
         },
         "sourceCode": "LocalIncreasedCriticalStrikeChance2"
-      }
+      },
+      "previousId": "crude-bow:suffix:of-havoc"
     },
     "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance3": {
       "definition": {
@@ -14721,7 +14734,8 @@
           }
         },
         "sourceCode": "LocalIncreasedCriticalStrikeChance3"
-      }
+      },
+      "previousId": "crude-bow:suffix:of-disaster"
     },
     "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance4": {
       "definition": {
@@ -14793,7 +14807,8 @@
           }
         },
         "sourceCode": "LocalIncreasedCriticalStrikeChance4"
-      }
+      },
+      "previousId": "crude-bow:suffix:of-calamity"
     },
     "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance5": {
       "definition": {
@@ -18896,7 +18911,8 @@
           }
         },
         "sourceCode": "LocalIncreasedCriticalStrikeChance2"
-      }
+      },
+      "previousId": "crude-bow:suffix:of-havoc"
     },
     "ordinary:1.0:spears:LocalIncreasedCriticalStrikeChance3": {
       "definition": {
@@ -18968,7 +18984,8 @@
           }
         },
         "sourceCode": "LocalIncreasedCriticalStrikeChance3"
-      }
+      },
+      "previousId": "crude-bow:suffix:of-disaster"
     },
     "ordinary:1.0:spears:LocalIncreasedCriticalStrikeChance4": {
       "definition": {
@@ -19040,7 +19057,8 @@
           }
         },
         "sourceCode": "LocalIncreasedCriticalStrikeChance4"
-      }
+      },
+      "previousId": "crude-bow:suffix:of-calamity"
     },
     "ordinary:1.0:spears:LocalIncreasedCriticalStrikeChance5": {
       "definition": {
@@ -60674,6 +60692,47 @@
         "sourceCode": "IncreasedLife12"
       },
       "previousId": "rusted-cuirass:prefix:rapturous"
+    }
+  },
+  "fixedOutcomeEvidence": {
+    "LocalIncreasedCriticalStrikeChance2": {
+      "action": "LESSER_ESSENCE_SEEKING",
+      "source": {
+        "url": "https://poe2db.tw/us/Lesser_Essence_of_Seeking",
+        "retrievedAt": "2026-12-14T02:54:42+00:00",
+        "sha256": "f7f8a754d2c1ea178e90cd17aabb51ca5228dfab6a710ee141c34ce2fb9911af"
+      },
+      "stat": "local_critical_strike_chance_+%",
+      "range": [
+        17,
+        26
+      ]
+    },
+    "LocalIncreasedCriticalStrikeChance3": {
+      "action": "ESSENCE_SEEKING",
+      "source": {
+        "url": "https://poe2db.tw/us/Essence_of_Seeking",
+        "retrievedAt": "2026-12-14T02:54:43+00:00",
+        "sha256": "4cb3e85f0ab347a325ca79473c36d952e537834e614eff41eeb1723e522f70fa"
+      },
+      "stat": "local_critical_strike_chance_+%",
+      "range": [
+        27,
+        36
+      ]
+    },
+    "LocalIncreasedCriticalStrikeChance4": {
+      "action": "GREATER_ESSENCE_SEEKING",
+      "source": {
+        "url": "https://poe2db.tw/us/Greater_Essence_of_Seeking",
+        "retrievedAt": "2026-12-14T02:54:43+00:00",
+        "sha256": "f06a3960d0fb50d63bd863fb1951e9d22fda1110a201519a70bd4ebd65b666e0"
+      },
+      "stat": "local_critical_strike_chance_+%",
+      "range": [
+        37,
+        46
+      ]
     }
   }
 }

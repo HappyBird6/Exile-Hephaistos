@@ -76,7 +76,11 @@ class ReviewedGlovesWorkbenchTest {
           case "war-wraps" -> 180;
           default -> throw new IllegalArgumentException(key);
         };
-    assertThat(source.modifiers()).hasSize(ordinary + 4);
+    assertThat(
+            source.modifiers().values().stream()
+                .filter(d -> d.weight() == 0)
+                .filter(d -> !d.tags().contains("retired_1_0")))
+        .hasSize(4);
     assertThat(source.modifiers().values().stream().filter(d -> d.weight() > 0)).hasSize(ordinary);
     assertThat(
             source.modifiers().values().stream()
@@ -99,7 +103,7 @@ class ReviewedGlovesWorkbenchTest {
             .sum();
     assertThat(first.applied()).isTrue();
     assertThat(first.assumptions())
-        .anySatisfy(a -> assertThat(a.id()).isEqualTo("poe2db-published-candidates-v1"));
+        .anySatisfy(a -> assertThat(a.id()).isEqualTo("verified-1.0-ordinary-weights"));
     assertThat(first.events().getFirst().selectionProbability())
         .isCloseTo(
             (double) c.find(first.events().getFirst().modifierId()).orElseThrow().weight()

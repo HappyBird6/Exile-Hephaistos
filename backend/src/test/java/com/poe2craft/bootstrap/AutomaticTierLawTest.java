@@ -52,23 +52,19 @@ class AutomaticTierLawTest {
             root,
             Map.of(GoalDirectedPlannerScenariosTest.LIFE, 1L, "minion_skill_gem_level_+", 3L));
     var kernel = fixture.kernel(root, goal);
-    var life =
-        fixture.catalog.modifiers().values().stream()
-            .filter(
-                d ->
-                    d.stats().size() == 1
-                        && d.stats().getFirst().id().equals(GoalDirectedPlannerScenariosTest.LIFE)
-                        && d.stats().getFirst().min() > 10)
-            .findFirst()
-            .orElseThrow();
+    var original = root.explicits().getFirst();
+    var life = fixture.catalog.find(original.modifierId()).orElseThrow();
+    var range = life.stats().getFirst();
+    var differentRoll =
+        original.values().get(range.id()) == range.min() ? range.max() : range.min();
+    assertThat(differentRoll).isNotEqualTo(original.values().get(range.id()));
     var otherLife =
         fixture.item(
             ItemState.Rarity.RARE,
             82,
             List.of(
                 new ModifierInstance(
-                    life.id(),
-                    Map.of(GoalDirectedPlannerScenariosTest.LIFE, life.stats().getFirst().min())),
+                    life.id(), Map.of(GoalDirectedPlannerScenariosTest.LIFE, differentRoll)),
                 root.explicits().get(1)));
     assertThat(kernel.behaviorKey(root)).isEqualTo(kernel.behaviorKey(otherLife));
     var minion =

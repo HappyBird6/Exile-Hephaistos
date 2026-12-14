@@ -255,15 +255,19 @@ class IndependentPlannerReviewTest extends GoalDirectedPlannerScenariosTest {
                                 "05-whittling-preserve-life",
                                 "08-exalted-third")
                             .contains(s.id())) {
-                          // Preserve reachable work; strict Exalted no longer finishes these goals.
+                          // Verified ordinary pools make these goals reachable through legal
+                          // preparation.
                           assertThat(graph.nodes().size()).isGreaterThan(1);
-                          assertThat(goalCount).isZero();
+                          assertThat(goalCount).isPositive();
                           assertThat(graph.methods())
                               .noneMatch(
                                   m ->
-                                      m.template().initial().isEmpty()
+                                      m.source() == 0
+                                          && m.template().initial().isEmpty()
                                           && m.template().cycle().getFirst().currency()
-                                              == WorkbenchCurrency.EXALTED);
+                                              == WorkbenchCurrency.EXALTED
+                                          && m.template().cycle().getFirst().purpose()
+                                              == AutomaticCurrencyPolicy.Purpose.GOAL_ACQUISITION);
                           if (graph.resourceLimited()) assertThat(graph.complete()).isFalse();
                         } else {
                           assertThat(goalCount)

@@ -160,6 +160,8 @@ class CatalogReleaseCraftingTest {
     assertThat(new ItemStateValidator(simulator.catalog()).validate(saved)).isEmpty();
     assertThat(simulator.exaltChoices(saved, WorkbenchCurrency.EXALTED, omen))
         .noneMatch(row -> row.modifierId().equals(choice));
+    assertThat(simulator.sourceMaterialTargets(WorkbenchCurrency.LESSER_ESSENCE_SEEKING, 73))
+        .containsExactly("ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance2");
     var staffs =
         workbench.reviewedCatalogs().stream()
             .filter(catalog -> catalog.base().id().contains("/FourQuarterstaff"))

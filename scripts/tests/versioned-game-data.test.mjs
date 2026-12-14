@@ -248,10 +248,15 @@ test('one base essence patch drives the server and the browser verification row'
   const server = outputs.get('backend/src/main/resources/crafting/workbench-definitions-v1.json').value
   const browser = outputs.get('frontend/src/features/crafting/materialVerification.json').value
   const targets = browser.rows[browser.byBase.stocky].targets
-  assert.deepEqual(server.baseTargets[base].fixed.LESSER_ESSENCE_BODY, replacement)
-  assert.deepEqual(targets.LESSER_ESSENCE_BODY.ids, replacement)
+  const verified = load(`${versionRoot}/verified-ordinary-pools.json`)
+  const profile = Object.values(verified.profiles).find(row => row.baseIds.includes(base))
+  const updated = replacement.map(id => profile.entries.find(([, activeId]) =>
+    verified.definitions[activeId]?.previousId === id,
+  )?.[1] ?? id)
+  assert.deepEqual(server.baseTargets[base].fixed.LESSER_ESSENCE_BODY, updated)
+  assert.deepEqual(targets.LESSER_ESSENCE_BODY.ids, updated)
   assert.equal(targets.LESSER_ESSENCE_BODY.level, targets.ESSENCE_BODY.level)
-  assert.notDeepEqual(browser.rows[browser.byBase.solar].targets.LESSER_ESSENCE_BODY.ids, replacement)
+  assert.notDeepEqual(browser.rows[browser.byBase.solar].targets.LESSER_ESSENCE_BODY.ids, updated)
 })
 
 test('translated tooltip wording cannot change target eligibility; unknown probability stays explicit', t => {

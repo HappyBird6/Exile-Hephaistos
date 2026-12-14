@@ -32,9 +32,9 @@ class BaseMaterialEligibilityTest {
 
   BaseMaterialEligibilityTest() {
     var solar = ItemCatalogLoader.loadDefault();
+    var config = new CatalogConfiguration();
     service =
-        new CatalogConfiguration()
-            .workbenchService(solar, new WorkbenchSimulator(solar, new CraftingEngine(solar)));
+        config.workbenchService(solar, config.workbenchSimulator(solar, new CraftingEngine(solar)));
   }
 
   @Test

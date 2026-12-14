@@ -111,7 +111,7 @@ import org.junit.jupiter.api.*;
  *       상태를 기대값과 비교한다.
  *   <li>{@code impossibleNumericGoalExhaustsScopedPlansWithoutInventedHit()}: 이름에 명시한 시나리오의 실제
  *       결과·보존 상태를 기대값과 비교한다.
- *   <li>{@code fracturedWhittlingRemainsUnverifiedRatherThanRenormalized()}: 이름에 명시한 시나리오의 실제 결과·보존
+ *   <li>{@code fracturedWhittlingHasNoEligibleRemovalInTheVerifiedPool()}: 이름에 명시한 시나리오의 실제 결과·보존
  *       상태를 기대값과 비교한다.
  *   <li>{@code newGoalPurposeDoesNotEnableOtherExcludedCurrencies()}: 이름에 명시한 시나리오의 실제 결과·보존 상태를
  *       기대값과 비교한다.
@@ -759,7 +759,7 @@ class GoalDirectedPlannerScenariosTest {
   }
 
   @Test
-  void fracturedWhittlingRemainsUnverifiedRatherThanRenormalized() {
+  void fracturedWhittlingHasNoEligibleRemovalInTheVerifiedPool() {
     var root =
         item(
             ItemState.Rarity.RARE,
@@ -769,7 +769,8 @@ class GoalDirectedPlannerScenariosTest {
     var law =
         historicalKernel(root, goal)
             .expand(root, action(WorkbenchCurrency.CHAOS, WorkbenchOmen.WHITTLING), 5000);
-    assertThat(law.status()).isEqualTo(AutomaticCraftingKernel.Status.UNSUPPORTED);
+    assertThat(law.status()).isEqualTo(AutomaticCraftingKernel.Status.UNAVAILABLE);
+    assertThat(law.outcomes()).isEmpty();
     assertThat(law.unresolved()).isEqualTo(Fraction.ONE);
   }
 

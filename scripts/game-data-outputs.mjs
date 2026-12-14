@@ -485,12 +485,14 @@ export function gameDataOutputs(versionDirectory) {
     replacementTemplates.set(replacement.definition.id, replacement)
   }
   if (availability) {
+    const defaultFixed = read('game-data/crafting/workbench-definitions-v1.json').currencies
+      .filter(({ essenceModifierIds }) => essenceModifierIds.length)
     for (const [base, key] of Object.entries(baseKeys)) {
       const pool = top[key]?.pool ?? path.basename(path.dirname(bases.get(base).file))
       const removed = removedByPool.get(pool)
       if (!removed?.size) continue
       const verified = ordinary.byBase.get(base)
-      if (verified && essenceBindings[base]?.fixed) {
+      if (verified) {
         const replacements = new Map()
         for (const id of verified.weights.keys()) {
           const previous = ordinary.definitions[id]?.previousId
@@ -498,11 +500,19 @@ export function gameDataOutputs(versionDirectory) {
           assert(!replacements.has(previous), `${base}:${previous}: ambiguous ordinary replacement`)
           replacements.set(previous, id)
         }
-        essenceBindings[base] = {
-          ...essenceBindings[base],
-          fixed: Object.fromEntries(Object.entries(essenceBindings[base].fixed).map(
-            ([action, ids]) => [action, ids.map(id => replacements.get(id) ?? id)],
-          )),
+        if (replacements.size) {
+          const fixed = { ...essenceBindings[base]?.fixed }
+          for (const { id, essenceModifierIds } of defaultFixed) {
+            if (!own(fixed, id) && essenceModifierIds.some(target => replacements.has(target)) &&
+                essenceModifierIds.every(target => verified.weights.has(replacements.get(target) ?? target)))
+              fixed[id] = essenceModifierIds
+          }
+          essenceBindings[base] = {
+            ...essenceBindings[base],
+            fixed: Object.fromEntries(Object.entries(fixed).map(
+              ([action, ids]) => [action, ids.map(id => replacements.get(id) ?? id)],
+            )),
+          }
         }
       }
       const materials = [essenceBindings[base], alloyBindings[base]].flatMap(

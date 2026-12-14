@@ -59,11 +59,10 @@ export function applyVerifiedOrdinaryPool(document, profile, definitions) {
   assert.equal(actual.length, weights.size, document.base.id)
   assert(actual.some(({ affixType }) => affixType === 'PREFIX'), document.base.id)
   assert(actual.some(({ affixType }) => affixType === 'SUFFIX'), document.base.id)
+  // The snapshot hashes still identify the original base inputs. The overlay has its own seal.
   document.metadata = {
     ...document.metadata,
     sourceUrl: source.url,
-    retrievedAt: source.retrievedAt,
-    rawSha256: source.sha256,
     weightPolicy: 'VERIFIED_1_0_ORDINARY_WEIGHTS',
   }
 }

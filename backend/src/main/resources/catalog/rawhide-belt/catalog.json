@@ -1,10 +1,10 @@
 {
   "metadata": {
     "snapshotId": "poe2db-rawhide-belt-implicit-v1-d26333b87a17-1.0-implicit",
-    "retrievedAt": "2026-12-14T02:04:09+00:00",
+    "retrievedAt": "2026-10-03T16:47:38.798Z",
     "sourceUrl": "https://poe2db.tw/us/Belts#ModifiersCalc",
     "weightPolicy": "VERIFIED_1_0_ORDINARY_WEIGHTS",
-    "rawSha256": "a1ba3f42d2e5811e91cf5844e7f3d3ac829804cc1bdbfae6aca07eff50b27728",
+    "rawSha256": "2ee4229e650b26a3bf08c3c22ba33a847a5359b647c24c6694bf25679fa4f990",
     "detailsSha256": "f122833551ab451f269d991f6f9a0ea470da0813b25603afb930feff21f7d226",
     "prefixCount": 75,
     "suffixCount": 82,

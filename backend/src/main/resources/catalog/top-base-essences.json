@@ -2137,6 +2137,15 @@
       "GREATER_ESSENCE_HASTE": [
         "crude-bow:suffix:of-renown"
       ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance4"
+      ],
       "LESSER_ESSENCE_INFINITE": [
         "crude-bow:suffix:of-the-lynx"
       ],
@@ -2227,6 +2236,15 @@
       ],
       "GREATER_ESSENCE_HASTE": [
         "crude-bow:suffix:of-renown"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance4"
       ],
       "LESSER_ESSENCE_INFINITE": [
         "crude-bow:suffix:of-the-lynx"
@@ -2319,6 +2337,15 @@
       "GREATER_ESSENCE_HASTE": [
         "crude-bow:suffix:of-renown"
       ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance4"
+      ],
       "LESSER_ESSENCE_INFINITE": [
         "crude-bow:suffix:of-the-lynx"
       ],
@@ -2410,6 +2437,15 @@
       "GREATER_ESSENCE_HASTE": [
         "crude-bow:suffix:of-renown"
       ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance4"
+      ],
       "LESSER_ESSENCE_INFINITE": [
         "crude-bow:suffix:of-the-lynx"
       ],
@@ -2500,6 +2536,15 @@
       ],
       "GREATER_ESSENCE_HASTE": [
         "crude-bow:suffix:of-renown"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance4"
       ],
       "LESSER_ESSENCE_INFINITE": [
         "crude-bow:suffix:of-the-lynx"
@@ -5768,6 +5813,15 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath",
         "stocky-mitts:suffix:of-the-leopard"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -5862,6 +5916,15 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath",
         "stocky-mitts:suffix:of-the-leopard"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -5956,6 +6019,15 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath",
         "stocky-mitts:suffix:of-the-leopard"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -6050,6 +6122,15 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath",
         "stocky-mitts:suffix:of-the-leopard"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -6144,6 +6225,15 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath",
         "stocky-mitts:suffix:of-the-leopard"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -6238,6 +6328,15 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath",
         "stocky-mitts:suffix:of-the-leopard"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -6969,6 +7068,15 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -7060,6 +7168,15 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -7151,6 +7268,15 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -7242,6 +7368,15 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -7333,6 +7468,15 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -7424,6 +7568,15 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -7518,6 +7671,15 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-leopard",
         "attuned-wand:suffix:of-the-sage"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -7612,6 +7774,15 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-leopard",
         "attuned-wand:suffix:of-the-sage"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -7706,6 +7877,15 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-leopard",
         "attuned-wand:suffix:of-the-sage"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -7800,6 +7980,15 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath",
         "stocky-mitts:suffix:of-the-leopard"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:spears:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:spears:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:spears:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -7894,6 +8083,15 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath",
         "stocky-mitts:suffix:of-the-leopard"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:spears:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:spears:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:spears:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -7988,6 +8186,15 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath",
         "stocky-mitts:suffix:of-the-leopard"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:spears:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:spears:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:spears:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -12867,6 +13074,15 @@
       "GREATER_ESSENCE_HASTE": [
         "crude-bow:suffix:of-renown"
       ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance4"
+      ],
       "LESSER_ESSENCE_INFINITE": [
         "crude-bow:suffix:of-the-lynx"
       ],
@@ -12957,6 +13173,15 @@
       ],
       "GREATER_ESSENCE_HASTE": [
         "crude-bow:suffix:of-renown"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance4"
       ],
       "LESSER_ESSENCE_INFINITE": [
         "crude-bow:suffix:of-the-lynx"
@@ -13049,6 +13274,15 @@
       "GREATER_ESSENCE_HASTE": [
         "crude-bow:suffix:of-renown"
       ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance4"
+      ],
       "LESSER_ESSENCE_INFINITE": [
         "crude-bow:suffix:of-the-lynx"
       ],
@@ -13139,6 +13373,15 @@
       ],
       "GREATER_ESSENCE_HASTE": [
         "crude-bow:suffix:of-renown"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance4"
       ],
       "LESSER_ESSENCE_INFINITE": [
         "crude-bow:suffix:of-the-lynx"
@@ -13231,6 +13474,15 @@
       "GREATER_ESSENCE_HASTE": [
         "crude-bow:suffix:of-renown"
       ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance4"
+      ],
       "LESSER_ESSENCE_INFINITE": [
         "crude-bow:suffix:of-the-lynx"
       ],
@@ -13321,6 +13573,15 @@
       ],
       "GREATER_ESSENCE_HASTE": [
         "crude-bow:suffix:of-renown"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance4"
       ],
       "LESSER_ESSENCE_INFINITE": [
         "crude-bow:suffix:of-the-lynx"
@@ -13413,6 +13674,15 @@
       "GREATER_ESSENCE_HASTE": [
         "crude-bow:suffix:of-renown"
       ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance4"
+      ],
       "LESSER_ESSENCE_INFINITE": [
         "crude-bow:suffix:of-the-lynx"
       ],
@@ -13503,6 +13773,15 @@
       ],
       "GREATER_ESSENCE_HASTE": [
         "crude-bow:suffix:of-renown"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance4"
       ],
       "LESSER_ESSENCE_INFINITE": [
         "crude-bow:suffix:of-the-lynx"
@@ -13606,6 +13885,15 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath",
         "stocky-mitts:suffix:of-the-leopard"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -13700,6 +13988,15 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath",
         "stocky-mitts:suffix:of-the-leopard"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -13794,6 +14091,15 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath",
         "stocky-mitts:suffix:of-the-leopard"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -13888,6 +14194,15 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath",
         "stocky-mitts:suffix:of-the-leopard"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -13982,6 +14297,15 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath",
         "stocky-mitts:suffix:of-the-leopard"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -14076,6 +14400,15 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath",
         "stocky-mitts:suffix:of-the-leopard"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -21323,6 +21656,15 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-leopard",
         "attuned-wand:suffix:of-the-sage"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -32371,6 +32713,15 @@
       "GREATER_ESSENCE_HASTE": [
         "crude-bow:suffix:of-renown"
       ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance4"
+      ],
       "LESSER_ESSENCE_INFINITE": [
         "crude-bow:suffix:of-the-lynx"
       ],
@@ -32461,6 +32812,15 @@
       ],
       "GREATER_ESSENCE_HASTE": [
         "crude-bow:suffix:of-renown"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance4"
       ],
       "LESSER_ESSENCE_INFINITE": [
         "crude-bow:suffix:of-the-lynx"
@@ -32553,6 +32913,15 @@
       "GREATER_ESSENCE_HASTE": [
         "crude-bow:suffix:of-renown"
       ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance4"
+      ],
       "LESSER_ESSENCE_INFINITE": [
         "crude-bow:suffix:of-the-lynx"
       ],
@@ -32644,6 +33013,15 @@
       "GREATER_ESSENCE_HASTE": [
         "crude-bow:suffix:of-renown"
       ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance4"
+      ],
       "LESSER_ESSENCE_INFINITE": [
         "crude-bow:suffix:of-the-lynx"
       ],
@@ -32734,6 +33112,15 @@
       ],
       "GREATER_ESSENCE_HASTE": [
         "crude-bow:suffix:of-renown"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance4"
       ],
       "LESSER_ESSENCE_INFINITE": [
         "crude-bow:suffix:of-the-lynx"
@@ -34205,6 +34592,15 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath",
         "stocky-mitts:suffix:of-the-leopard"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -34299,6 +34695,15 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath",
         "stocky-mitts:suffix:of-the-leopard"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -34393,6 +34798,15 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath",
         "stocky-mitts:suffix:of-the-leopard"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -34487,6 +34901,15 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath",
         "stocky-mitts:suffix:of-the-leopard"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -34581,6 +35004,15 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath",
         "stocky-mitts:suffix:of-the-leopard"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -34675,6 +35107,15 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath",
         "stocky-mitts:suffix:of-the-leopard"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -50901,6 +51342,15 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-leopard",
         "attuned-wand:suffix:of-the-sage"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -50995,6 +51445,15 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-leopard",
         "attuned-wand:suffix:of-the-sage"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -51089,6 +51548,15 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-leopard",
         "attuned-wand:suffix:of-the-sage"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -51183,6 +51651,15 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-leopard",
         "attuned-wand:suffix:of-the-sage"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -51277,6 +51754,15 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-leopard",
         "attuned-wand:suffix:of-the-sage"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -51371,6 +51857,15 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-leopard",
         "attuned-wand:suffix:of-the-sage"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -51465,6 +51960,15 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-leopard",
         "attuned-wand:suffix:of-the-sage"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -51559,6 +52063,15 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-leopard",
         "attuned-wand:suffix:of-the-sage"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -51653,6 +52166,15 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-leopard",
         "attuned-wand:suffix:of-the-sage"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -51747,6 +52269,15 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-leopard",
         "attuned-wand:suffix:of-the-sage"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -51841,6 +52372,15 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-leopard",
         "attuned-wand:suffix:of-the-sage"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -51935,6 +52475,15 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-leopard",
         "attuned-wand:suffix:of-the-sage"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -52029,6 +52578,15 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-leopard",
         "attuned-wand:suffix:of-the-sage"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -52123,6 +52681,15 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-leopard",
         "attuned-wand:suffix:of-the-sage"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -60485,6 +61052,15 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -60576,6 +61152,15 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -60667,6 +61252,15 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -60758,6 +61352,15 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -60849,6 +61452,15 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -60940,6 +61552,15 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -61031,6 +61652,15 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -61122,6 +61752,15 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -61213,6 +61852,15 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -61304,6 +61952,15 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -61395,6 +62052,15 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -61486,6 +62152,15 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -61577,6 +62252,15 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -61668,6 +62352,15 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -61759,6 +62452,15 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -61850,6 +62552,15 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -61941,6 +62652,15 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -62032,6 +62752,15 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -62123,6 +62852,15 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -62214,6 +62952,15 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -62305,6 +63052,15 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -62396,6 +63152,15 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -62487,6 +63252,15 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -62578,6 +63352,15 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -62669,6 +63452,15 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -62760,6 +63552,15 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
@@ -62851,6 +63652,15 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
+      ],
+      "LESSER_ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance2"
+      ],
+      "ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance3"
+      ],
+      "GREATER_ESSENCE_SEEKING": [
+        "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance4"
       ]
     },
     "replacements": {
