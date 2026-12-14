@@ -878,48 +878,48 @@
     "breach-ring": 25,
     "refined-breach-ring": 25,
     "rending-staff": 44,
-    "broadsword": 44,
-    "falchion": 44,
-    "kopis": 44,
-    "machete": 44,
-    "sabre": 44,
-    "scimitar": 44,
-    "shortsword": 44,
-    "slaughter-blade": 44,
-    "arced-blade": 44,
-    "arming-longsword": 44,
-    "balanced-longsword": 44,
-    "bastard-sword": 44,
-    "corroded-longsword": 44,
-    "flourished-longsword": 44,
-    "lithe-blade": 44,
-    "glass-shank": 44,
-    "honed-dagger": 44,
-    "parrying-dagger": 44,
-    "simple-dagger": 44,
-    "amphora-trap": 44,
-    "basket-trap": 44,
-    "bladed-trap": 44,
-    "clay-trap": 44,
-    "lethal-trap": 44,
-    "urn-trap": 44,
-    "solar": 45,
+    "broadsword": 45,
+    "falchion": 45,
+    "kopis": 45,
+    "machete": 45,
+    "sabre": 45,
+    "scimitar": 45,
+    "shortsword": 45,
+    "slaughter-blade": 45,
+    "arced-blade": 45,
+    "arming-longsword": 45,
+    "balanced-longsword": 45,
+    "bastard-sword": 45,
+    "corroded-longsword": 45,
+    "flourished-longsword": 45,
+    "lithe-blade": 45,
+    "glass-shank": 45,
+    "honed-dagger": 45,
+    "parrying-dagger": 45,
+    "simple-dagger": 45,
+    "amphora-trap": 45,
+    "basket-trap": 45,
+    "bladed-trap": 45,
+    "clay-trap": 45,
+    "lethal-trap": 45,
+    "urn-trap": 45,
+    "solar": 46,
     "stocky": 2,
     "bow": 24,
     "wand": 28,
     "body": 0,
     "sceptre": 27,
-    "belt": 46,
+    "belt": 47,
     "helmet": 1,
-    "ring": 47,
-    "ruby": 48,
-    "emerald": 49,
-    "sapphire": 50,
-    "diamond": 51,
-    "time-lost-ruby": 52,
-    "time-lost-emerald": 53,
-    "time-lost-sapphire": 54,
-    "time-lost-diamond": 55
+    "ring": 48,
+    "ruby": 49,
+    "emerald": 50,
+    "sapphire": 51,
+    "diamond": 52,
+    "time-lost-ruby": 53,
+    "time-lost-emerald": 54,
+    "time-lost-sapphire": 55,
+    "time-lost-diamond": 56
   },
   "rows": [
     {
@@ -1471,6 +1471,12 @@
     },
     {
       "targets": {
+        "ESSENCE_HYSTERIA": {
+          "ids": [
+            "stocky-mitts:suffix:of-fury"
+          ],
+          "level": 45
+        },
         "ESSENCE_HORROR": {
           "ids": [
             "stocky-mitts:suffix:essence-socketed-augment-effect"
@@ -1711,6 +1717,16 @@
         }
       },
       "details": {
+        "stocky-mitts:suffix:of-fury": {
+          "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/60c3288f8110a53a1b097c75abf8f51651814038acd0073682a2d6fa78e76c26",
+          "stats": [
+            {
+              "id": "base_critical_strike_multiplier_+",
+              "min": 25,
+              "max": 29
+            }
+          ]
+        },
         "stocky-mitts:suffix:essence-socketed-augment-effect": {
           "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FEssenceLocalRuneAndSoulCoreEffect1",
           "stats": [
@@ -1836,6 +1852,12 @@
     },
     {
       "targets": {
+        "ESSENCE_HYSTERIA": {
+          "ids": [
+            "stocky-mitts:suffix:of-fury"
+          ],
+          "level": 45
+        },
         "ESSENCE_HORROR": {
           "ids": [
             "stocky-mitts:suffix:essence-socketed-augment-effect"
@@ -2076,6 +2098,16 @@
         }
       },
       "details": {
+        "stocky-mitts:suffix:of-fury": {
+          "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/60c3288f8110a53a1b097c75abf8f51651814038acd0073682a2d6fa78e76c26",
+          "stats": [
+            {
+              "id": "base_critical_strike_multiplier_+",
+              "min": 25,
+              "max": 29
+            }
+          ]
+        },
         "stocky-mitts:suffix:essence-socketed-augment-effect": {
           "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FEssenceLocalRuneAndSoulCoreEffect1",
           "stats": [
@@ -2201,6 +2233,12 @@
     },
     {
       "targets": {
+        "ESSENCE_HYSTERIA": {
+          "ids": [
+            "stocky-mitts:suffix:of-fury"
+          ],
+          "level": 45
+        },
         "ESSENCE_HORROR": {
           "ids": [
             "stocky-mitts:suffix:essence-socketed-augment-effect"
@@ -2444,6 +2482,16 @@
         }
       },
       "details": {
+        "stocky-mitts:suffix:of-fury": {
+          "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/60c3288f8110a53a1b097c75abf8f51651814038acd0073682a2d6fa78e76c26",
+          "stats": [
+            {
+              "id": "base_critical_strike_multiplier_+",
+              "min": 25,
+              "max": 29
+            }
+          ]
+        },
         "stocky-mitts:suffix:essence-socketed-augment-effect": {
           "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FEssenceLocalRuneAndSoulCoreEffect1",
           "stats": [
@@ -2569,6 +2617,12 @@
     },
     {
       "targets": {
+        "ESSENCE_HYSTERIA": {
+          "ids": [
+            "stocky-mitts:suffix:of-fury"
+          ],
+          "level": 45
+        },
         "ESSENCE_HORROR": {
           "ids": [
             "stocky-mitts:suffix:essence-socketed-augment-effect"
@@ -2806,6 +2860,16 @@
         }
       },
       "details": {
+        "stocky-mitts:suffix:of-fury": {
+          "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/60c3288f8110a53a1b097c75abf8f51651814038acd0073682a2d6fa78e76c26",
+          "stats": [
+            {
+              "id": "base_critical_strike_multiplier_+",
+              "min": 25,
+              "max": 29
+            }
+          ]
+        },
         "stocky-mitts:suffix:essence-socketed-augment-effect": {
           "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FEssenceLocalRuneAndSoulCoreEffect1",
           "stats": [
@@ -2931,6 +2995,12 @@
     },
     {
       "targets": {
+        "ESSENCE_HYSTERIA": {
+          "ids": [
+            "stocky-mitts:suffix:of-fury"
+          ],
+          "level": 45
+        },
         "ESSENCE_HORROR": {
           "ids": [
             "stocky-mitts:suffix:essence-socketed-augment-effect"
@@ -3171,6 +3241,16 @@
         }
       },
       "details": {
+        "stocky-mitts:suffix:of-fury": {
+          "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/60c3288f8110a53a1b097c75abf8f51651814038acd0073682a2d6fa78e76c26",
+          "stats": [
+            {
+              "id": "base_critical_strike_multiplier_+",
+              "min": 25,
+              "max": 29
+            }
+          ]
+        },
         "stocky-mitts:suffix:essence-socketed-augment-effect": {
           "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FEssenceLocalRuneAndSoulCoreEffect1",
           "stats": [
@@ -3296,6 +3376,12 @@
     },
     {
       "targets": {
+        "ESSENCE_HYSTERIA": {
+          "ids": [
+            "stocky-mitts:suffix:of-fury"
+          ],
+          "level": 45
+        },
         "ESSENCE_HORROR": {
           "ids": [
             "stocky-mitts:suffix:essence-socketed-augment-effect"
@@ -3536,6 +3622,16 @@
         }
       },
       "details": {
+        "stocky-mitts:suffix:of-fury": {
+          "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/60c3288f8110a53a1b097c75abf8f51651814038acd0073682a2d6fa78e76c26",
+          "stats": [
+            {
+              "id": "base_critical_strike_multiplier_+",
+              "min": 25,
+              "max": 29
+            }
+          ]
+        },
         "stocky-mitts:suffix:essence-socketed-augment-effect": {
           "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FEssenceLocalRuneAndSoulCoreEffect1",
           "stats": [
@@ -11063,6 +11159,24 @@
           ],
           "level": 1
         },
+        "LESSER_ESSENCE_SORCERY": {
+          "ids": [
+            "ordinary:1.0:foci:MoreSpellDamageOnFocus2"
+          ],
+          "level": 12
+        },
+        "ESSENCE_SORCERY": {
+          "ids": [
+            "ordinary:1.0:foci:MoreSpellDamageOnFocus3"
+          ],
+          "level": 25
+        },
+        "GREATER_ESSENCE_SORCERY": {
+          "ids": [
+            "ordinary:1.0:foci:MoreSpellDamageOnFocus4"
+          ],
+          "level": 40
+        },
         "LESSER_ESSENCE_ALACRITY": {
           "ids": [
             "ordinary:1.0:foci:IncreasedCastSpeed2"
@@ -11293,6 +11407,12 @@
     },
     {
       "targets": {
+        "ESSENCE_HYSTERIA": {
+          "ids": [
+            "ordinary:1.0:quivers:DamageWithBows5"
+          ],
+          "level": 60
+        },
         "MYSTIC_ALLOY": {
           "ids": [
             "equipment:suffix:alloy-chance-to-chain1"
@@ -13850,6 +13970,30 @@
           ]
         }
       },
+      "coupled": true
+    },
+    {
+      "targets": {
+        "LESSER_ESSENCE_SORCERY": {
+          "ids": [
+            "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon2"
+          ],
+          "level": 8
+        },
+        "ESSENCE_SORCERY": {
+          "ids": [
+            "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon4"
+          ],
+          "level": 33
+        },
+        "GREATER_ESSENCE_SORCERY": {
+          "ids": [
+            "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon6"
+          ],
+          "level": 60
+        }
+      },
+      "details": {},
       "coupled": true
     },
     {

@@ -90,6 +90,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -187,6 +190,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -287,6 +293,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -381,6 +390,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -478,6 +490,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -575,6 +590,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -6682,6 +6700,9 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
+      "LESSER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus2"
+      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -6691,6 +6712,9 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
+      "ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus3"
+      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -6699,6 +6723,9 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
+      ],
+      "GREATER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus4"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -6778,6 +6805,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "ordinary:1.0:quivers:DamageWithBows5"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -6800,6 +6830,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "ordinary:1.0:quivers:DamageWithBows5"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -6822,6 +6855,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "ordinary:1.0:quivers:DamageWithBows5"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -6844,6 +6880,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "ordinary:1.0:quivers:DamageWithBows5"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -6866,6 +6905,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "ordinary:1.0:quivers:DamageWithBows5"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -6888,6 +6930,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "ordinary:1.0:quivers:DamageWithBows5"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -6910,6 +6955,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "ordinary:1.0:quivers:DamageWithBows5"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -6932,6 +6980,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "ordinary:1.0:quivers:DamageWithBows5"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -6954,6 +7005,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "ordinary:1.0:quivers:DamageWithBows5"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -6976,6 +7030,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "ordinary:1.0:quivers:DamageWithBows5"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -6998,6 +7055,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "ordinary:1.0:quivers:DamageWithBows5"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -19569,6 +19629,9 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
+      "LESSER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus2"
+      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -19578,6 +19641,9 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
+      "ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus3"
+      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -19586,6 +19652,9 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
+      ],
+      "GREATER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus4"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -19657,6 +19726,9 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
+      "LESSER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus2"
+      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -19666,6 +19738,9 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
+      "ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus3"
+      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -19674,6 +19749,9 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
+      ],
+      "GREATER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus4"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -19828,6 +19906,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -19922,6 +20003,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -20019,6 +20103,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -20116,6 +20203,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -20216,6 +20306,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -20313,6 +20406,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -20410,6 +20506,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -20507,6 +20606,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -20604,6 +20706,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -20701,6 +20806,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -20798,6 +20906,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -20895,6 +21006,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -35151,6 +35265,9 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
+      "LESSER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus2"
+      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -35160,6 +35277,9 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
+      "ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus3"
+      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -35168,6 +35288,9 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
+      ],
+      "GREATER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus4"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -35239,6 +35362,9 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
+      "LESSER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus2"
+      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -35248,6 +35374,9 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
+      "ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus3"
+      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -35256,6 +35385,9 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
+      ],
+      "GREATER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus4"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -35327,6 +35459,9 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
+      "LESSER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus2"
+      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -35336,6 +35471,9 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
+      "ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus3"
+      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -35344,6 +35482,9 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
+      ],
+      "GREATER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus4"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -35415,6 +35556,9 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
+      "LESSER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus2"
+      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -35424,6 +35568,9 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
+      "ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus3"
+      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -35432,6 +35579,9 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
+      ],
+      "GREATER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus4"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -35503,6 +35653,9 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
+      "LESSER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus2"
+      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -35512,6 +35665,9 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
+      "ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus3"
+      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -35520,6 +35676,9 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
+      ],
+      "GREATER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus4"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -35591,6 +35750,9 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
+      "LESSER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus2"
+      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -35600,6 +35762,9 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
+      "ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus3"
+      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -35608,6 +35773,9 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
+      ],
+      "GREATER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus4"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -35679,6 +35847,9 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
+      "LESSER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus2"
+      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -35688,6 +35859,9 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
+      "ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus3"
+      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -35696,6 +35870,9 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
+      ],
+      "GREATER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus4"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -35767,6 +35944,9 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
+      "LESSER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus2"
+      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -35776,6 +35956,9 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
+      "ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus3"
+      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -35784,6 +35967,9 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
+      ],
+      "GREATER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus4"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -35855,6 +36041,9 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
+      "LESSER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus2"
+      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -35864,6 +36053,9 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
+      "ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus3"
+      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -35872,6 +36064,9 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
+      ],
+      "GREATER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus4"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -35943,6 +36138,9 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
+      "LESSER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus2"
+      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -35952,6 +36150,9 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
+      "ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus3"
+      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -35960,6 +36161,9 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
+      ],
+      "GREATER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus4"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -36031,6 +36235,9 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
+      "LESSER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus2"
+      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -36040,6 +36247,9 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
+      "ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus3"
+      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -36048,6 +36258,9 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
+      ],
+      "GREATER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus4"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -36119,6 +36332,9 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
+      "LESSER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus2"
+      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -36128,6 +36344,9 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
+      "ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus3"
+      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -36136,6 +36355,9 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
+      ],
+      "GREATER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus4"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -36207,6 +36429,9 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
+      "LESSER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus2"
+      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -36216,6 +36441,9 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
+      "ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus3"
+      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -36224,6 +36452,9 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
+      ],
+      "GREATER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus4"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -36295,6 +36526,9 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
+      "LESSER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus2"
+      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -36304,6 +36538,9 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
+      "ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus3"
+      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -36312,6 +36549,9 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
+      ],
+      "GREATER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus4"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -36383,6 +36623,9 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
+      "LESSER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus2"
+      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -36392,6 +36635,9 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
+      "ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus3"
+      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -36400,6 +36646,9 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
+      ],
+      "GREATER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus4"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -36471,6 +36720,9 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
+      "LESSER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus2"
+      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -36480,6 +36732,9 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
+      "ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus3"
+      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -36488,6 +36743,9 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
+      ],
+      "GREATER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus4"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -36559,6 +36817,9 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
+      "LESSER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus2"
+      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -36568,6 +36829,9 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
+      "ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus3"
+      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -36576,6 +36840,9 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
+      ],
+      "GREATER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus4"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -36647,6 +36914,9 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
+      "LESSER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus2"
+      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -36656,6 +36926,9 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
+      "ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus3"
+      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -36664,6 +36937,9 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
+      ],
+      "GREATER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus4"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -36735,6 +37011,9 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
+      "LESSER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus2"
+      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -36744,6 +37023,9 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
+      "ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus3"
+      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -36752,6 +37034,9 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
+      ],
+      "GREATER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus4"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -36823,6 +37108,9 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
+      "LESSER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus2"
+      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -36832,6 +37120,9 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
+      "ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus3"
+      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -36840,6 +37131,9 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
+      ],
+      "GREATER_ESSENCE_SORCERY": [
+        "ordinary:1.0:foci:MoreSpellDamageOnFocus4"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -36994,6 +37288,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -37091,6 +37388,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -37188,6 +37488,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -37285,6 +37588,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -37382,6 +37688,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -37479,6 +37788,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -37573,6 +37885,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -37667,6 +37982,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -37761,6 +38079,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -37855,6 +38176,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -37949,6 +38273,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -38043,6 +38370,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -38137,6 +38467,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -38234,6 +38567,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -38331,6 +38667,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -38428,6 +38767,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -38525,6 +38867,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -38622,6 +38967,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -38719,6 +39067,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -38816,6 +39167,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -38913,6 +39267,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -39010,6 +39367,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -39107,6 +39467,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -39204,6 +39567,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -39301,6 +39667,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -39401,6 +39770,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -39501,6 +39873,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -39601,6 +39976,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -39701,6 +40079,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -39801,6 +40182,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -39898,6 +40282,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -39995,6 +40382,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -40092,6 +40482,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -40189,6 +40582,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -40286,6 +40682,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -40383,6 +40782,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -40480,6 +40882,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -40577,6 +40982,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -40671,6 +41079,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -40765,6 +41176,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -40859,6 +41273,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -40953,6 +41370,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -41050,6 +41470,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -41147,6 +41570,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -41244,6 +41670,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -41341,6 +41770,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -41438,6 +41870,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -41535,6 +41970,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -41632,6 +42070,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -41732,6 +42173,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -41832,6 +42276,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -41932,6 +42379,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -42029,6 +42479,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -42126,6 +42579,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -42223,6 +42679,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -42317,6 +42776,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -42411,6 +42873,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -42505,6 +42970,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -42602,6 +43070,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -42699,6 +43170,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -42796,6 +43270,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -42893,6 +43370,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -42990,6 +43470,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -43087,6 +43570,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -43187,6 +43673,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -43287,6 +43776,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -43387,6 +43879,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -43484,6 +43979,9 @@
       ]
     },
     "replacements": {
+      "ESSENCE_HYSTERIA": [
+        "stocky-mitts:suffix:of-fury"
+      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -64050,7 +64548,17 @@
     }
   },
   "rending-staff": {
-    "fixed": {},
+    "fixed": {
+      "LESSER_ESSENCE_SORCERY": [
+        "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon2"
+      ],
+      "ESSENCE_SORCERY": [
+        "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon4"
+      ],
+      "GREATER_ESSENCE_SORCERY": [
+        "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon6"
+      ]
+    },
     "replacements": {}
   },
   "broadsword": {

@@ -36,6 +36,65 @@ import org.springframework.test.web.servlet.setup.MockMvcBuilders;
 
 /** 같은 1.0 작업대 아이템을 제작지원 및 기존 탐색 요청 경계로 보내 검증한다. */
 class CatalogReleaseCraftingTest {
+  /** 확인된 고정 에센스 결과가 가용성·실행에 연결되고, 전용 옵션은 일반 추첨에 들어가지 않는다. */
+  @Test
+  void verifiedHysteriaAndSorceryTargetsApplyWithTheirPublishedRanges() {
+    var config = new CatalogConfiguration();
+    var solar = config.itemCatalog(config.workbenchDefinitions());
+    var workbench =
+        config.workbenchService(
+            solar, config.workbenchSimulator(solar, config.craftingEngine(solar)));
+    for (var key : List.of("stocky", "broadhead-quiver", "voodoo-focus", "rending-staff")) {
+      var initial = workbench.initial(key, 82).state();
+      var simulator =
+          workbench.simulator(
+              new ItemState(
+                  initial.snapshotId(),
+                  initial.baseItemId(),
+                  82,
+                  initial.rarity(),
+                  initial.implicits(),
+                  List.of(),
+                  initial.conditions()));
+      var catalog = simulator.catalog();
+      var suffix =
+          catalog.modifiers().values().stream()
+              .filter(d -> d.weight() > 0 && d.affixType() == AffixType.SUFFIX)
+              .filter(d -> !d.familyIds().contains("CriticalStrikeMultiplier"))
+              .findFirst()
+              .orElseThrow();
+      var rolls = new java.util.LinkedHashMap<String, Long>();
+      suffix.stats().forEach(stat -> rolls.put(stat.id(), stat.min()));
+      boolean replace = key.equals("stocky") || key.equals("broadhead-quiver");
+      var state =
+          new ItemState(
+              initial.snapshotId(),
+              initial.baseItemId(),
+              82,
+              replace ? ItemState.Rarity.RARE : ItemState.Rarity.MAGIC,
+              initial.implicits(),
+              List.of(new ModifierInstance(suffix.id(), rolls)),
+              initial.conditions());
+      var currency =
+          replace ? WorkbenchCurrency.ESSENCE_HYSTERIA : WorkbenchCurrency.LESSER_ESSENCE_SORCERY;
+      var result = simulator.apply(state, currency, Set.of(), new Random(42));
+      assertThat(result.applied()).as("%s: %s", key, result.reason()).isTrue();
+      String modifier =
+          switch (key) {
+            case "stocky" -> "stocky-mitts:suffix:of-fury";
+            case "broadhead-quiver" -> "ordinary:1.0:quivers:DamageWithBows5";
+            case "voodoo-focus" -> "ordinary:1.0:foci:MoreSpellDamageOnFocus2";
+            default -> "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon2";
+          };
+      assertThat(result.state().explicits()).anyMatch(d -> d.modifierId().equals(modifier));
+      if (key.equals("stocky")) {
+        assertThat(catalog.find(modifier).orElseThrow().weight()).isZero();
+        assertThat(simulator.exaltChoices(state, WorkbenchCurrency.EXALTED, Set.of()))
+            .noneMatch(choice -> choice.modifierId().equals(modifier));
+      }
+    }
+  }
+
   /** 보통 주얼과 시간에 잊힌 주얼은 가중치가 확인될 때까지 일반 추첨을 막는다. */
   @Test
   void unverifiedJewelWeightsStillBlockOrdinaryCrafting() {

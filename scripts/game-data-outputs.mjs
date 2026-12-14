@@ -316,6 +316,13 @@ export function gameDataOutputs(versionDirectory) {
 
   const craftingRegistry = raw('game-data/crafting/registry-v2.json')
   const fallback = craftingRegistry.ordinaryWeightFallback
+  const verifiedEssenceDescriptions = new Map(
+    Object.entries(release?.verifiedEssenceSources ?? {}).map(([action, source]) => {
+      const entry = craftingRegistry.entries.find(row => row.action === action)
+      assert(entry && source.url.endsWith('/' + entry.id), `Essence description identity: ${action}`)
+      return [entry.id, source.locales]
+    }),
+  )
   let availability
   if (release) {
     validateReleaseFamilies(release, [...bases.values()].map(({ file }) => catalogFamily(file)))
@@ -347,6 +354,7 @@ export function gameDataOutputs(versionDirectory) {
   const pendingTierRows = new Map()
   const removedByPool = new Map()
   const poolModifiers = new Map()
+  const verifiedEssencesByBase = new Map()
   const jewelDefinitions = {}
   for (const file of allFiles(catalogRoot)) {
     const relative = path.relative(catalogRoot, file).replaceAll('\\', '/')
@@ -386,6 +394,30 @@ export function gameDataOutputs(versionDirectory) {
         const remainingIds = new Set(value.modifiers.map(({ id }) => id))
         value.modifiers.push(...original.filter(({ id, weight }) => weight > 0 && !remainingIds.has(id)))
         applyVerifiedOrdinaryPool(value, reviewedPool, ordinary.definitions)
+      }
+      const reviewedEssences = release.verifiedEssenceTargets?.[catalogFamily(file)]
+      if (reviewedEssences) {
+        const targets = {}
+        for (const [kind, actions] of Object.entries(reviewedEssences)) {
+          assert(kind === 'fixed' || kind === 'replacements', kind)
+          targets[kind] = {}
+          for (const [action, { modifierId, stats, materialOnly }] of Object.entries(actions)) {
+            const evidence = release.verifiedEssenceSources?.[action]
+            assert(evidence?.observed.length && evidence?.sha256, `Missing reviewed material evidence: ${action}`)
+            const result = value.modifiers.find(({ id }) => id === modifierId)
+            assert(result?.layer === 'EXPLICIT', `${value.base.id}:${action}:${modifierId}`)
+            assert.deepEqual(result.stats, stats, `${value.base.id}:${action}`)
+            if (materialOnly) {
+              assert.equal(result.weight, 0, modifierId)
+              // This roll remains possible through its verified essence alone.
+              result.tags = result.tags.filter(tag => tag !== 'retired_1_0')
+            } else {
+              assert(result.weight > 0, `Expected an active ordinary result: ${modifierId}`)
+            }
+            targets[kind][action] = [modifierId]
+          }
+        }
+        verifiedEssencesByBase.set(value.base.id, targets)
       }
       const previous = new Map(original.map((modifier) => [modifier.id, modifier]))
       for (const modifier of value.modifiers) {
@@ -488,6 +520,12 @@ export function gameDataOutputs(versionDirectory) {
     )
   }
   const essenceBindings = bindings('game-data/crafting/essences/targets.json')
+  for (const [base, targets] of verifiedEssencesByBase) {
+    const previous = essenceBindings[base] ?? {}
+    essenceBindings[base] = { ...previous }
+    for (const [kind, actions] of Object.entries(targets))
+      essenceBindings[base][kind] = { ...previous[kind], ...actions }
+  }
   const alloyBindings = bindings('game-data/crafting/alloys/targets.json')
   const alloyReplacements = new Map()
   const replacedEquipmentIds = {}
@@ -558,7 +596,7 @@ export function gameDataOutputs(versionDirectory) {
       )
       .map(([id, row]) => [
         baseKeys[id],
-        { fixed: row.fixed, replacements: row.replacements },
+        { fixed: row.fixed, replacements: row.replacements ?? {} },
       ]),
   )
   for (const base of Object.values(top)) {
@@ -566,7 +604,10 @@ export function gameDataOutputs(versionDirectory) {
       compatibility.baseOverrides[base.key]?.legacyCatalog ??
       compatibility.families[base.family]?.legacyCatalog
     if (!legacyCatalog && !own(essences, base.key))
-      essences[base.key] = { fixed: {}, replacements: {} }
+      essences[base.key] = {
+        fixed: {},
+        replacements: essenceBindings[base.id]?.replacements ?? {},
+      }
   }
   backend('catalog/top-base-essences.json', essences)
   const equipmentTargets = {}
@@ -759,6 +800,11 @@ export function gameDataOutputs(versionDirectory) {
             `Missing material text: ${id}`,
           )
           const tooltip = { ...materialText[id], ...facts }
+          const verified = verifiedEssenceDescriptions.get(id)?.en
+          if (verified) {
+            tooltip.lines = verified.lines
+            tooltip.sourceUrl = verified.url
+          }
           for (const { itemClass, locale, current } of augmentEffectReplacements.get(id) ?? []) {
             if (locale !== 'en') continue
             const prefix = `${itemClass}: `
@@ -1042,7 +1088,8 @@ export function gameDataOutputs(versionDirectory) {
             value[id][locale].effects[itemClass] = current
       emit('frontend/src/shared/i18n/' + relative, value)
     } else if (relative === 'gameTerms.json' &&
-        (augmentEffectReplacements.size || Object.keys(termAdditions).length)) {
+        (augmentEffectReplacements.size || verifiedEssenceDescriptions.size ||
+          Object.keys(termAdditions).length)) {
       let projected = bytes.toString('utf8')
       for (const [id, changes] of augmentEffectReplacements)
         for (const change of changes) {
@@ -1054,6 +1101,21 @@ export function gameDataOutputs(versionDirectory) {
             assert.equal(projected.split(token).length, 2, `${id}:${change.locale}:${previous}`)
             projected = projected.replace(token, () => JSON.stringify(current))
           }
+        }
+      for (const [id, localized] of verifiedEssenceDescriptions)
+        for (const [locale, proof] of Object.entries(localized)) {
+          const term = value[locale]?.[id]
+          assert(term && proof.sha256 && proof.lines.length, `Missing reviewed essence text: ${locale}:${id}`)
+          const section = `  ${JSON.stringify(locale)}: {\n`
+          const key = `    ${JSON.stringify(id)}: `
+          const from = projected.indexOf(section)
+          const start = projected.indexOf(key, from + section.length)
+          const end = projected.indexOf('\n    }', start) + '\n    }'.length
+          assert(from >= 0 && start > from && end > start, `Missing essence term bytes: ${locale}:${id}`)
+          assert.deepEqual(JSON.parse(projected.slice(start + key.length, end)), term)
+          Object.assign(term, { lines: proof.lines, sourceUrl: proof.url })
+          const block = JSON.stringify(term, null, 2).replaceAll('\n', '\n    ')
+          projected = projected.slice(0, start) + key + block + projected.slice(end)
         }
       for (const [locale, terms] of Object.entries(termAdditions)) {
         assert(own(value, locale), `Unrecognized base term locale: ${locale}`)

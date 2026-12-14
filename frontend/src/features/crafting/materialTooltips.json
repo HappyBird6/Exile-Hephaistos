@@ -305,8 +305,9 @@
     "lines": [
       "Stack Size: 1 / 10",
       "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
-      "Focus or Wand: (35—44)% increased Spell Damage",
-      "Staff: (69—88)% increased Spell Damage"
+      "Wand: (24—26)% more Spell Damage",
+      "Focus: (13—15)% more Spell Damage",
+      "Staff: (38—43)% more Spell Damage"
     ],
     "sourceUrl": "https://poe2db.tw/us/Lesser_Essence_of_Sorcery",
     "sourcePage": "https://poe2db.tw/us/Essence"
@@ -433,8 +434,9 @@
     "lines": [
       "Stack Size: 1 / 10",
       "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
-      "Focus or Wand: (55—64)% increased Spell Damage",
-      "Staff: (109—128)% increased Spell Damage"
+      "Wand: (32—36)% more Spell Damage",
+      "Focus: (16—17)% more Spell Damage",
+      "Staff: (51—57)% more Spell Damage"
     ],
     "sourceUrl": "https://poe2db.tw/us/Essence_of_Sorcery",
     "sourcePage": "https://poe2db.tw/us/Essence"
@@ -561,8 +563,9 @@
     "lines": [
       "Stack Size: 1 / 10",
       "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
-      "Focus or Wand: (75—89)% increased Spell Damage",
-      "Staff: (149—188)% increased Spell Damage"
+      "Wand: (42—46)% more Spell Damage",
+      "Focus: (18—19)% more Spell Damage",
+      "Staff: (67—76)% more Spell Damage"
     ],
     "sourceUrl": "https://poe2db.tw/us/Greater_Essence_of_Sorcery",
     "sourcePage": "https://poe2db.tw/us/Essence"
@@ -773,7 +776,7 @@
       "Amulet: (19—21)% of Damage taken Recouped as Life",
       "Belt: +(254—304) to Stun Threshold",
       "Shield: (20—24)% increased Block chance",
-      "Quiver: (43—50)% increased Damage with Bow Skills",
+      "Quiver: (36—40)% increased Damage with Bow Skills",
       "Focus: (20—23)% increased Energy Shield Recharge Rate"
     ],
     "sourceUrl": "https://poe2db.tw/us/Essence_of_Hysteria",

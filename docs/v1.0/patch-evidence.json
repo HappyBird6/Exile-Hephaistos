@@ -199,6 +199,26 @@
         "Complete base registration and 8-language presentation for the new weapon classes.",
         "The ordinary pools do not supply verified special influence weights or material costs."
       ]
+    },
+    "pathOfBuildingJewelWeights": {
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/868135ae474ee4014a32e3bd6a4a1d7a6e1ad4e9/src/Data/ModJewel.lua",
+      "retrievedAt": "2026-12-14T05:09:51+00:00",
+      "sha256": "a2f20e13664212bb60129c8d5e8c4383dc2e2084049697a38dffb6a6cb0f8764",
+      "matchedSourceModifierIdsByBase": {
+        "Diamond": 158,
+        "Emerald": 76,
+        "Ruby": 53,
+        "Sapphire": 60,
+        "Time-Lost_Diamond": 158,
+        "Time-Lost_Emerald": 78,
+        "Time-Lost_Ruby": 56,
+        "Time-Lost_Sapphire": 63
+      },
+      "observedWeights": [
+        0,
+        1
+      ],
+      "finding": "This export matches the eligible identities and binary eligibility markers. Other ordinary groups also use 1 in this export where Craft of Exile publishes non-uniform weights. The export does not establish the natural Jewel draw distribution."
     }
   }
 }

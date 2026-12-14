@@ -657,5 +657,558 @@
       "stocky-mitts:prefix:entombing",
       "stocky-mitts:prefix:electrocuting"
     ]
+  },
+  "verifiedEssenceTargets": {
+    "gloves": {
+      "replacements": {
+        "ESSENCE_HYSTERIA": {
+          "modifierId": "stocky-mitts:suffix:of-fury",
+          "stats": [
+            {
+              "id": "base_critical_strike_multiplier_+",
+              "min": 25,
+              "max": 29
+            }
+          ],
+          "materialOnly": true
+        }
+      }
+    },
+    "quivers": {
+      "replacements": {
+        "ESSENCE_HYSTERIA": {
+          "modifierId": "ordinary:1.0:quivers:DamageWithBows5",
+          "stats": [
+            {
+              "id": "damage_+%_with_bow_skills",
+              "min": 36,
+              "max": 40
+            }
+          ]
+        }
+      }
+    },
+    "foci": {
+      "fixed": {
+        "LESSER_ESSENCE_SORCERY": {
+          "modifierId": "ordinary:1.0:foci:MoreSpellDamageOnFocus2",
+          "stats": [
+            {
+              "id": "foci_mod_all_spell_damage_+%_final",
+              "min": 13,
+              "max": 15
+            }
+          ]
+        },
+        "ESSENCE_SORCERY": {
+          "modifierId": "ordinary:1.0:foci:MoreSpellDamageOnFocus3",
+          "stats": [
+            {
+              "id": "foci_mod_all_spell_damage_+%_final",
+              "min": 16,
+              "max": 17
+            }
+          ]
+        },
+        "GREATER_ESSENCE_SORCERY": {
+          "modifierId": "ordinary:1.0:foci:MoreSpellDamageOnFocus4",
+          "stats": [
+            {
+              "id": "foci_mod_all_spell_damage_+%_final",
+              "min": 18,
+              "max": 19
+            }
+          ]
+        }
+      }
+    },
+    "staves": {
+      "fixed": {
+        "LESSER_ESSENCE_SORCERY": {
+          "modifierId": "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon2",
+          "stats": [
+            {
+              "id": "staff_mod_all_spell_damage_+%_final",
+              "min": 38,
+              "max": 43
+            }
+          ]
+        },
+        "ESSENCE_SORCERY": {
+          "modifierId": "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon4",
+          "stats": [
+            {
+              "id": "staff_mod_all_spell_damage_+%_final",
+              "min": 51,
+              "max": 57
+            }
+          ]
+        },
+        "GREATER_ESSENCE_SORCERY": {
+          "modifierId": "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon6",
+          "stats": [
+            {
+              "id": "staff_mod_all_spell_damage_+%_final",
+              "min": 67,
+              "max": 76
+            }
+          ]
+        }
+      }
+    }
+  },
+  "verifiedEssenceSources": {
+    "ESSENCE_HYSTERIA": {
+      "url": "https://poe2db.tw/us/Essence_of_Hysteria",
+      "retrievedAt": "2026-12-14T04:59:36+00:00",
+      "sha256": "909feb06343f8db4ab53b982db80f1daf89ecc2832ef60a7c5cb73f5c3b53492",
+      "observed": [
+        "Gloves: (25—29)% increased Critical Damage Bonus",
+        "Quiver: (36—40)% increased Damage with Bow Skills"
+      ],
+      "locales": {
+        "en": {
+          "url": "https://poe2db.tw/us/Essence_of_Hysteria",
+          "sha256": "909feb06343f8db4ab53b982db80f1daf89ecc2832ef60a7c5cb73f5c3b53492",
+          "lines": [
+            "Stack Size: 1 / 10",
+            "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+            "Helmet: +1 to Level of all Minion Skills",
+            "Body Armour: (64—97) to (98—145) Physical Thorns damage",
+            "Gloves: (25—29)% increased Critical Damage Bonus",
+            "Boots: 30% increased Movement Speed",
+            "Ring: (50—59)% increased Mana Regeneration Rate",
+            "Amulet: (19—21)% of Damage taken Recouped as Life",
+            "Belt: +(254—304) to Stun Threshold",
+            "Shield: (20—24)% increased Block chance",
+            "Quiver: (36—40)% increased Damage with Bow Skills",
+            "Focus: (20—23)% increased Energy Shield Recharge Rate"
+          ]
+        },
+        "ko": {
+          "url": "https://poe2db.tw/kr/Essence_of_Hysteria",
+          "sha256": "83c952e10db88af57ef7ecb6f80eaf83513690dc52ac16466339c7f4b535cfd8",
+          "lines": [
+            "중첩 개수: 1 / 10",
+            "희귀 아이템에서 무작위 속성을 제거하고 새로운 확정적 속성으로 보강합니다.",
+            "투구: 모든 소환수 스킬 레벨 +1",
+            "갑옷: (64—97)~(98—145) 물리 가시 피해",
+            "장갑: 치명타 피해 보너스 (25—29)% 증가",
+            "장화: 이동 속도 30% 증가",
+            "반지: 마나 재생 속도 (50—59)% 증가",
+            "목걸이: 받은 피해의 (19—21)%를 생명력으로 회생",
+            "허리띠: 기절 한계치 +(254—304)",
+            "방패: 막기 확률 (20—24)% 증가",
+            "화살통: 활 스킬로 주는 피해 (36—40)% 증가",
+            "집중구: 에너지 보호막 재충전 속도 (20—23)% 증가"
+          ]
+        },
+        "zh-CN": {
+          "url": "https://poe2db.tw/cn/Essence_of_Hysteria",
+          "sha256": "87002c49f66ae9f3a062b1a0661667fc3ad832d174c8ee2541bc0f2559ab22a6",
+          "lines": [
+            "堆叠数量: 1 / 10",
+            "移除一条随机词缀，并为一件稀有物品添加一条新的必定出现的词缀。",
+            "头盔: 所有召唤生物技能等级 +1",
+            "护甲: (64—97) - (98—145) 物理荆棘伤害",
+            "手套: 暴击伤害加成提高 (25—29)%",
+            "鞋子: 移动速度提高 30%",
+            "戒指: 魔力再生率提高 (50—59)%",
+            "项链: 将所受伤害的(19—21)%吸纳为生命",
+            "腰带: +(254—304) 晕眩阈值",
+            "盾牌: 格挡几率提高 (20—24)%",
+            "箭袋: 弓类技能伤害提高 (36—40)%",
+            "法器: 能量护盾充能率提高 (20—23)%"
+          ]
+        },
+        "zh-TW": {
+          "url": "https://poe2db.tw/tw/Essence_of_Hysteria",
+          "sha256": "c12d5381701ac8fd893df3a113ef1e168265e527e73ca133d7c3dddfb4a54bfa",
+          "lines": [
+            "堆疊數量: 1 / 10",
+            "移除一條隨機詞綴，且必定為一件稀有物品新增一條詞綴",
+            "頭盔: +1全部召喚物技能等級",
+            "身體護甲: (64—97)至(98—145)點物理荊棘傷害",
+            "手套: 增加(25—29)%暴擊傷害加成",
+            "長靴: 增加30%移動速度",
+            "戒指: 增加(50—59)%魔力回復率",
+            "項鍊: 承受的(19—21)%傷害補償為生命",
+            "腰帶: 暈眩門檻+(254—304)",
+            "盾牌: 增加(20—24)%格擋率",
+            "箭袋: 增加(36—40)%弓技能的傷害",
+            "法器: 增加(20—23)%能量護盾充能率"
+          ]
+        },
+        "ja": {
+          "url": "https://poe2db.tw/jp/Essence_of_Hysteria",
+          "sha256": "02a52924d3fef3a193b7d76e38d378e84014c703790a30128be9f267ee161832",
+          "lines": [
+            "スタック数: 1 / 10",
+            "ランダムなモッドを1個取り除き、レアアイテムに確定で新しいモッドを追加する",
+            "兜: 全てのミニオンスキルのレベル +1",
+            "鎧: (64—97)から(98—145)の物理棘ダメージ",
+            "手袋: クリティカルダメージボーナスが(25—29)%増加する",
+            "靴: 移動スピードが30%増加する",
+            "指輪: マナ自動回復レートが(50—59)%増加する",
+            "アミュレット: 受けたダメージの(19—21)%をライフとして回収する",
+            "ベルト: スタン閾値 +(254—304)",
+            "盾: ブロック率が(20—24)%増加する",
+            "矢筒: 弓スキルのダメージが(36—40)%増加する",
+            "フォーカス: エナジーシールドリチャージレートが(20—23)%増加する"
+          ]
+        },
+        "es": {
+          "url": "https://poe2db.tw/sp/Essence_of_Hysteria",
+          "sha256": "006f246367e7d6b7ddea3af67f9ac0f09544ed79934c151ffc96c8b1ee0af67e",
+          "lines": [
+            "Tamaño de la pila: 1 / 10",
+            "Elimina un modificador aleatorio y mejora un objeto raro otorgándole un nuevo modificador garantizado",
+            "Casco: +1 al nivel de todas las habilidades de esbirros",
+            "Armadura: De (64—97) a (98—145) de daño físico de las espinas",
+            "Guantes: Bonificación de daño crítico aumentada un (25—29)%",
+            "Botas: Velocidad de movimiento aumentada un 30%",
+            "Anillo: Velocidad de regeneración de maná aumentada un (50—59)%",
+            "Amuleto: El (19—21)% del daño recibido se recobra como vida",
+            "Cinturón: +(254—304) al umbral de aturdimiento",
+            "Escudo: Probabilidad de bloqueo aumentada un (20—24)%",
+            "Carcaj: Daño aumentado un (36—40)% con habilidades de arco",
+            "Foco: Velocidad de recarga del escudo de energía aumentada un (20—23)%"
+          ]
+        },
+        "ru": {
+          "url": "https://poe2db.tw/ru/Essence_of_Hysteria",
+          "sha256": "519183b045ccb52fed75140c5e492a8c388e7821fc6679640cbd0eb9136b9fb5",
+          "lines": [
+            "Размер стопки: 1 / 10",
+            "Удаляет случайное свойство и усиливает редкий предмет, наделяя его новым гарантированным свойством",
+            "Шлем: +1 к уровню всех камней умений приспешников",
+            "Нательный доспех: От (64—97) до (98—145) физического урона шипами",
+            "Перчатки: (25—29)% увеличение бонуса к критическому урону",
+            "Сапоги: 30% повышение скорости передвижения",
+            "Кольцо: (50—59)% повышение скорости регенерации маны",
+            "Амулет: (19—21)% полученного урона восполняется в виде здоровья",
+            "Пояс: +(254—304) к порогу оглушения",
+            "Щит: (20—24)% увеличение шанса блока",
+            "Колчан: (36—40)% увеличение урона умениями лука",
+            "Фокус: (20—23)% повышение скорости перезарядки энергетического щита"
+          ]
+        },
+        "th": {
+          "url": "https://poe2db.tw/th/Essence_of_Hysteria",
+          "sha256": "9ec98030211c5f354429abf190c967b44afe8a97383c8e0dad74df6b183739e8",
+          "lines": [
+            "ขนาดกอง: 1 / 10",
+            "ลบม็อดแบบสุ่ม 1 อย่าง แล้วเพิ่ม ม็อดที่ระบุ 1 อย่างให้กับ ไอเทมแรร์",
+            "หมวก: เลเวลของ สกิลมิเนียน ทุกสกิล +1",
+            "เสื้อเกราะ: ความเสียหาย ผิวหนาม กายภาพ (64—97) ถึง (98—145)",
+            "ถุงมือ: เพิ่มโบนัสความเสียหายคริติคอล (25—29)%",
+            "รองเท้า: เพิ่มความเร็วในการเคลื่อนที่ 30%",
+            "แหวน: เพิ่มความเร็วในการ ฟื้นฟูมานา (50—59)%",
+            "สร้อย: ความเสียหายที่ได้รับ (19—21)% ถูกเยียวยาเป็น พลังชีวิต",
+            "เข็มขัด: ความยากในการติดสถานะ สตัน +(254—304)",
+            "โล่: เพิ่มโอกาสบล็อค (20—24)%",
+            "ซองธนู: เพิ่มความเสียหายด้วย สกิลธนู (36—40)%",
+            "โฟกัส: เพิ่มความเร็วในการ รีชาร์จโล่พลังงาน (20—23)%"
+          ]
+        }
+      }
+    },
+    "LESSER_ESSENCE_SORCERY": {
+      "url": "https://poe2db.tw/us/Lesser_Essence_of_Sorcery",
+      "retrievedAt": "2026-12-14T04:59:36+00:00",
+      "sha256": "18b043bd9ea7cd5ffdaf2c7af1535bdda2961e0b4e5fa4a5fdc95d8bed2406d7",
+      "observed": [
+        "Focus: (13—15)% more Spell Damage",
+        "Staff: (38—43)% more Spell Damage"
+      ],
+      "locales": {
+        "en": {
+          "url": "https://poe2db.tw/us/Lesser_Essence_of_Sorcery",
+          "sha256": "18b043bd9ea7cd5ffdaf2c7af1535bdda2961e0b4e5fa4a5fdc95d8bed2406d7",
+          "lines": [
+            "Stack Size: 1 / 10",
+            "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+            "Wand: (24—26)% more Spell Damage",
+            "Focus: (13—15)% more Spell Damage",
+            "Staff: (38—43)% more Spell Damage"
+          ]
+        },
+        "ko": {
+          "url": "https://poe2db.tw/kr/Lesser_Essence_of_Sorcery",
+          "sha256": "ea8084c4ff52e83ea8689a8adbecca6303f384497327796fa38e0f00e21dbec1",
+          "lines": [
+            "중첩 개수: 1 / 10",
+            "마법 아이템을 희귀 아이템으로 업그레이드하여, 확정적인 속성을 1개 추가합니다.",
+            "마법봉: 주문 피해 (24—26)% 증폭",
+            "집중구: 주문 피해 (13—15)% 증폭",
+            "지팡이: 주문 피해 (38—43)% 증폭"
+          ]
+        },
+        "zh-CN": {
+          "url": "https://poe2db.tw/cn/Lesser_Essence_of_Sorcery",
+          "sha256": "094569d8438aafa20a996f5c5aa721205727222dd17034ad02669cb95aa98f04",
+          "lines": [
+            "堆叠数量: 1 / 10",
+            "将一件魔法物品升级为稀有物品，必定增加一项词缀",
+            "法杖: 法术伤害总增 (24—26)%",
+            "法器: 法术伤害总增 (13—15)%",
+            "长杖: 法术伤害总增 (38—43)%"
+          ]
+        },
+        "zh-TW": {
+          "url": "https://poe2db.tw/tw/Lesser_Essence_of_Sorcery",
+          "sha256": "8ecfea16fb171ba7293a5e388ca4724ebdda6ddbda12f37feeb5a03f13639a8e",
+          "lines": [
+            "堆疊數量: 1 / 10",
+            "將一件魔法物品升級成稀有物品，且必定新增 1 條詞綴",
+            "法杖: (24—26)%更多法術傷害",
+            "法器: (13—15)%更多法術傷害",
+            "長杖: (38—43)%更多法術傷害"
+          ]
+        },
+        "ja": {
+          "url": "https://poe2db.tw/jp/Lesser_Essence_of_Sorcery",
+          "sha256": "6addb0f50737a63ac57f01e854f4642dc343fcce442bf694001eac32f68bc58a",
+          "lines": [
+            "スタック数: 1 / 10",
+            "マジックアイテムを、保証されたモッドを1個含むレアアイテムにアップグレードする。",
+            "ワンド: スペルダメージが(24—26)%上昇する",
+            "フォーカス: スペルダメージが(13—15)%上昇する",
+            "スタッフ: スペルダメージが(38—43)%上昇する"
+          ]
+        },
+        "es": {
+          "url": "https://poe2db.tw/sp/Lesser_Essence_of_Sorcery",
+          "sha256": "fddf1ba63e2d91e8df9242c0baf935aa7cfb3d3a8bab0f988885d0c8f44a268a",
+          "lines": [
+            "Tamaño de la pila: 1 / 10",
+            "Mejora un objeto de mágico a raro y le agrega un modificador garantizado",
+            "Varita: (24—26)% más de daño de hechizos",
+            "Foco: (13—15)% más de daño de hechizos",
+            "Báculo: (38—43)% más de daño de hechizos"
+          ]
+        },
+        "ru": {
+          "url": "https://poe2db.tw/ru/Lesser_Essence_of_Sorcery",
+          "sha256": "f441453e826df7fe27c1884c9cbf767061535e49f4666c2d6f903d6cfac39ba6",
+          "lines": [
+            "Размер стопки: 1 / 10",
+            "Улучшает волшебный предмет до редкого, добавляя гарантированное свойство",
+            "Жезл: На (24—26)% больше урона от чар",
+            "Фокус: На (13—15)% больше урона от чар",
+            "Посох: На (38—43)% больше урона от чар"
+          ]
+        },
+        "th": {
+          "url": "https://poe2db.tw/th/Lesser_Essence_of_Sorcery",
+          "sha256": "30375260a86c5cc682c0e6d0ddb2c2e8bd2f426411e7cf21b185b15cd7548037",
+          "lines": [
+            "ขนาดกอง: 1 / 10",
+            "อัพเกรด ไอเทมเมจิก ให้เป็น ไอเทมแรร์ และเพิ่มม็อดที่ระบุ 1 อย่าง",
+            "ไม้กายสิทธิ์: เพิ่มความเสียหาย เวท อีก (24—26)%",
+            "โฟกัส: เพิ่มความเสียหาย เวท อีก (13—15)%",
+            "ไม้พลอง: เพิ่มความเสียหาย เวท อีก (38—43)%"
+          ]
+        }
+      }
+    },
+    "ESSENCE_SORCERY": {
+      "url": "https://poe2db.tw/us/Essence_of_Sorcery",
+      "retrievedAt": "2026-12-14T04:59:36+00:00",
+      "sha256": "b182e5db800025b367604ad54c5574988a90e18160563ff2398aa628dc2df568",
+      "observed": [
+        "Focus: (16—17)% more Spell Damage",
+        "Staff: (51—57)% more Spell Damage"
+      ],
+      "locales": {
+        "en": {
+          "url": "https://poe2db.tw/us/Essence_of_Sorcery",
+          "sha256": "b182e5db800025b367604ad54c5574988a90e18160563ff2398aa628dc2df568",
+          "lines": [
+            "Stack Size: 1 / 10",
+            "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+            "Wand: (32—36)% more Spell Damage",
+            "Focus: (16—17)% more Spell Damage",
+            "Staff: (51—57)% more Spell Damage"
+          ]
+        },
+        "ko": {
+          "url": "https://poe2db.tw/kr/Essence_of_Sorcery",
+          "sha256": "bc5534f0dbaff7657bd4ae2885013df4ac54fd732903f80c7c952f6b29082db1",
+          "lines": [
+            "중첩 개수: 1 / 10",
+            "마법 아이템을 희귀 아이템으로 업그레이드하여, 확정적인 속성을 1개 추가합니다.",
+            "마법봉: 주문 피해 (32—36)% 증폭",
+            "집중구: 주문 피해 (16—17)% 증폭",
+            "지팡이: 주문 피해 (51—57)% 증폭"
+          ]
+        },
+        "zh-CN": {
+          "url": "https://poe2db.tw/cn/Essence_of_Sorcery",
+          "sha256": "2f57e10ae469827c6aefaea8f72e0836726f30d1a5da72a19193f8aa12345c44",
+          "lines": [
+            "堆叠数量: 1 / 10",
+            "将一件魔法物品升级为稀有物品，必定增加一项词缀",
+            "法杖: 法术伤害总增 (32—36)%",
+            "法器: 法术伤害总增 (16—17)%",
+            "长杖: 法术伤害总增 (51—57)%"
+          ]
+        },
+        "zh-TW": {
+          "url": "https://poe2db.tw/tw/Essence_of_Sorcery",
+          "sha256": "8fd276d8366c691142d80c6c2dd71698f9ed79c3eb38e86bac3bdc0f798ed120",
+          "lines": [
+            "堆疊數量: 1 / 10",
+            "將一件魔法物品升級成稀有物品，且必定新增 1 條詞綴",
+            "法杖: (32—36)%更多法術傷害",
+            "法器: (16—17)%更多法術傷害",
+            "長杖: (51—57)%更多法術傷害"
+          ]
+        },
+        "ja": {
+          "url": "https://poe2db.tw/jp/Essence_of_Sorcery",
+          "sha256": "511ba76501497c934b01abbfe73aa9441a5f478d75f55d655a7a194a7c88a1be",
+          "lines": [
+            "スタック数: 1 / 10",
+            "マジックアイテムを、保証されたモッドを1個含むレアアイテムにアップグレードする。",
+            "ワンド: スペルダメージが(32—36)%上昇する",
+            "フォーカス: スペルダメージが(16—17)%上昇する",
+            "スタッフ: スペルダメージが(51—57)%上昇する"
+          ]
+        },
+        "es": {
+          "url": "https://poe2db.tw/sp/Essence_of_Sorcery",
+          "sha256": "0e42e0fffeb12ce0f8cb65b18abf807fb15d15410c0b3feca4dd7d932f80e924",
+          "lines": [
+            "Tamaño de la pila: 1 / 10",
+            "Mejora un objeto de mágico a raro y le agrega un modificador garantizado",
+            "Varita: (32—36)% más de daño de hechizos",
+            "Foco: (16—17)% más de daño de hechizos",
+            "Báculo: (51—57)% más de daño de hechizos"
+          ]
+        },
+        "ru": {
+          "url": "https://poe2db.tw/ru/Essence_of_Sorcery",
+          "sha256": "a7d3cec742a6c1cd693fcadd45f39db5dac98cfab6485e467fd58cead59a9455",
+          "lines": [
+            "Размер стопки: 1 / 10",
+            "Улучшает волшебный предмет до редкого, добавляя гарантированное свойство",
+            "Жезл: На (32—36)% больше урона от чар",
+            "Фокус: На (16—17)% больше урона от чар",
+            "Посох: На (51—57)% больше урона от чар"
+          ]
+        },
+        "th": {
+          "url": "https://poe2db.tw/th/Essence_of_Sorcery",
+          "sha256": "c2e5c81ac4048f93187a3176bd141861208d7678211d736de8576c5a9555c157",
+          "lines": [
+            "ขนาดกอง: 1 / 10",
+            "อัพเกรด ไอเทมเมจิก ให้เป็น ไอเทมแรร์ และเพิ่มม็อดที่ระบุ 1 อย่าง",
+            "ไม้กายสิทธิ์: เพิ่มความเสียหาย เวท อีก (32—36)%",
+            "โฟกัส: เพิ่มความเสียหาย เวท อีก (16—17)%",
+            "ไม้พลอง: เพิ่มความเสียหาย เวท อีก (51—57)%"
+          ]
+        }
+      }
+    },
+    "GREATER_ESSENCE_SORCERY": {
+      "url": "https://poe2db.tw/us/Greater_Essence_of_Sorcery",
+      "retrievedAt": "2026-12-14T04:59:36+00:00",
+      "sha256": "2e92f077797a85ea6daf66e0def77d8eca07aca77422f2e01c7971a7b0b9e9bb",
+      "observed": [
+        "Focus: (18—19)% more Spell Damage",
+        "Staff: (67—76)% more Spell Damage"
+      ],
+      "locales": {
+        "en": {
+          "url": "https://poe2db.tw/us/Greater_Essence_of_Sorcery",
+          "sha256": "2e92f077797a85ea6daf66e0def77d8eca07aca77422f2e01c7971a7b0b9e9bb",
+          "lines": [
+            "Stack Size: 1 / 10",
+            "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+            "Wand: (42—46)% more Spell Damage",
+            "Focus: (18—19)% more Spell Damage",
+            "Staff: (67—76)% more Spell Damage"
+          ]
+        },
+        "ko": {
+          "url": "https://poe2db.tw/kr/Greater_Essence_of_Sorcery",
+          "sha256": "1f9d33ff00acd06a6c8c79edb3ff82c5c5711baccaf5a2339c0272bec8eee9fc",
+          "lines": [
+            "중첩 개수: 1 / 10",
+            "마법 아이템을 희귀 아이템으로 업그레이드하여, 확정적인 속성을 1개 추가합니다.",
+            "마법봉: 주문 피해 (42—46)% 증폭",
+            "집중구: 주문 피해 (18—19)% 증폭",
+            "지팡이: 주문 피해 (67—76)% 증폭"
+          ]
+        },
+        "zh-CN": {
+          "url": "https://poe2db.tw/cn/Greater_Essence_of_Sorcery",
+          "sha256": "43abbec72da2f073349f8bbd675448d41a45296457404a527da31de9832d7ea4",
+          "lines": [
+            "堆叠数量: 1 / 10",
+            "将一件魔法物品升级为稀有物品，必定增加一项词缀",
+            "法杖: 法术伤害总增 (42—46)%",
+            "法器: 法术伤害总增 (18—19)%",
+            "长杖: 法术伤害总增 (67—76)%"
+          ]
+        },
+        "zh-TW": {
+          "url": "https://poe2db.tw/tw/Greater_Essence_of_Sorcery",
+          "sha256": "90d3ea3b21bab27be49a0597aa2793a0e6da63dafdec801389e505ff0c265bc2",
+          "lines": [
+            "堆疊數量: 1 / 10",
+            "將一件魔法物品升級成稀有物品，且必定新增 1 條詞綴",
+            "法杖: (42—46)%更多法術傷害",
+            "法器: (18—19)%更多法術傷害",
+            "長杖: (67—76)%更多法術傷害"
+          ]
+        },
+        "ja": {
+          "url": "https://poe2db.tw/jp/Greater_Essence_of_Sorcery",
+          "sha256": "48c29a619239d6a55c806f2717d3dba60426506e872d598a84d292a4957f490b",
+          "lines": [
+            "スタック数: 1 / 10",
+            "マジックアイテムを、保証されたモッドを1個含むレアアイテムにアップグレードする。",
+            "ワンド: スペルダメージが(42—46)%上昇する",
+            "フォーカス: スペルダメージが(18—19)%上昇する",
+            "スタッフ: スペルダメージが(67—76)%上昇する"
+          ]
+        },
+        "es": {
+          "url": "https://poe2db.tw/sp/Greater_Essence_of_Sorcery",
+          "sha256": "0d42e3bdd619f99f7b7cc8f3d308093b90b93788fabcb6154e3f0e56e25895eb",
+          "lines": [
+            "Tamaño de la pila: 1 / 10",
+            "Mejora un objeto de mágico a raro y le agrega un modificador garantizado",
+            "Varita: (42—46)% más de daño de hechizos",
+            "Foco: (18—19)% más de daño de hechizos",
+            "Báculo: (67—76)% más de daño de hechizos"
+          ]
+        },
+        "ru": {
+          "url": "https://poe2db.tw/ru/Greater_Essence_of_Sorcery",
+          "sha256": "f3c0a0beecd9ba9aff869b6ffb590800436887381f4b3b6c9c1f28cef685a098",
+          "lines": [
+            "Размер стопки: 1 / 10",
+            "Улучшает волшебный предмет до редкого, добавляя гарантированное свойство",
+            "Жезл: На (42—46)% больше урона от чар",
+            "Фокус: На (18—19)% больше урона от чар",
+            "Посох: На (67—76)% больше урона от чар"
+          ]
+        },
+        "th": {
+          "url": "https://poe2db.tw/th/Greater_Essence_of_Sorcery",
+          "sha256": "71b7ae242ef68efe7649db1e237c3fb80168d93ba106f0d16146ac4d9474c2f6",
+          "lines": [
+            "ขนาดกอง: 1 / 10",
+            "อัพเกรด ไอเทมเมจิก ให้เป็น ไอเทมแรร์ และเพิ่มม็อดที่ระบุ 1 อย่าง",
+            "ไม้กายสิทธิ์: เพิ่มความเสียหาย เวท อีก (42—46)%",
+            "โฟกัส: เพิ่มความเสียหาย เวท อีก (18—19)%",
+            "ไม้พลอง: เพิ่มความเสียหาย เวท อีก (67—76)%"
+          ]
+        }
+      }
+    }
   }
 }
