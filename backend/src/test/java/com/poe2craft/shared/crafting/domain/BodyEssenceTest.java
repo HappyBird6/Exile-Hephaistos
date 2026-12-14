@@ -36,7 +36,12 @@ import org.junit.jupiter.api.Test;
  */
 class BodyEssenceTest {
   final ItemCatalog catalog = ItemCatalogLoader.loadDefault();
-  final WorkbenchSimulator simulator = new WorkbenchSimulator(catalog, new CraftingEngine(catalog));
+  final WorkbenchSimulator simulator =
+      new WorkbenchSimulator(
+          catalog,
+          new CraftingEngine(catalog),
+          Set.of(),
+          WorkbenchDefinitions.active().targets(catalog.base().id()).fixed());
   final ItemState root = SolarAmulet.initial(catalog);
   final List<WorkbenchCurrency> actions =
       List.of(
@@ -63,10 +68,16 @@ class BodyEssenceTest {
 
   @Test
   void eachTierAddsItsSingleGuaranteedLifeRangeAndPreservesMagicModifiers() {
-    long[][] ranges = {{20, 29}, {70, 84}, {85, 99}};
+    // Solar overrides the generic target for the two higher grades.
+    var expected =
+        List.of(
+            "amulet:prefix:healthy",
+            "ordinary:1.0:amulets:IncreasedLife6",
+            "ordinary:1.0:amulets:IncreasedLife7");
+    long[][] ranges = {{20, 29}, {80, 99}, {100, 119}};
     for (int tier = 0; tier < actions.size(); tier++) {
       var action = actions.get(tier);
-      var definition = catalog.find(action.fixedModifierId()).orElseThrow();
+      var definition = catalog.find(expected.get(tier)).orElseThrow();
       assertThat(definition.stats().getFirst().min()).isEqualTo(ranges[tier][0]);
       assertThat(definition.stats().getFirst().max()).isEqualTo(ranges[tier][1]);
       for (var before :

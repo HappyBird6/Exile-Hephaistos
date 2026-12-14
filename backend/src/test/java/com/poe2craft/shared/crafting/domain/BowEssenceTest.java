@@ -111,14 +111,14 @@ class BowEssenceTest {
 
   @Test
   void ordinaryPoolIsCompleteAndDefaultSolarIsUnchanged() {
-    assertThat(catalog.modifiers()).hasSize(146);
+    assertThat(catalog.modifiers()).hasSize(156);
     assertThat(catalog.modifiers().values().stream().filter(d -> d.weight() > 0).count())
-        .isEqualTo(140);
+        .isEqualTo(144);
     assertThat(catalog.base().hasImplicit()).isFalse();
     assertThat(catalog.metadata().prefixCount()).isEqualTo(75);
-    assertThat(catalog.metadata().suffixCount()).isEqualTo(71);
+    assertThat(catalog.metadata().suffixCount()).isEqualTo(81);
     assertThat(catalog.metadata().prefixWeight()).isEqualTo(44755);
-    assertThat(catalog.metadata().suffixWeight()).isEqualTo(52277);
+    assertThat(catalog.metadata().suffixWeight()).isEqualTo(56275);
     assertThat(catalog.modifiers().values().stream().filter(d -> d.stats().size() > 1).count())
         .isEqualTo(50);
     assertThat(catalog.find("crude-bow:prefix:focused").orElseThrow().stats())
@@ -127,7 +127,7 @@ class BowEssenceTest {
     assertThat(catalog.find("crude-bow:suffix:of-skill").orElseThrow().stats())
         .extracting(ModifierDefinition.StatRange::id)
         .containsExactly("local_attack_speed_+%");
-    assertThat(ItemCatalogLoader.loadDefault().modifiers()).hasSize(218);
+    assertThat(ItemCatalogLoader.loadDefault().modifiers()).hasSize(240);
   }
 
   @Test
@@ -156,7 +156,7 @@ class BowEssenceTest {
       assertThat(new ItemStateValidator(catalog).validate(result.state())).isEmpty();
     }
     assertThat(simulator.actions(state(82, ItemState.Rarity.NORMAL, List.of()), Set.of()))
-        .hasSize(82)
+        .hasSize(90)
         .extracting(WorkbenchSimulator.Availability::action)
         .containsOnlyOnce(
             WorkbenchCurrency.LESSER_ESSENCE_INFINITE,
@@ -164,7 +164,7 @@ class BowEssenceTest {
             WorkbenchCurrency.GREATER_ESSENCE_INFINITE);
     var solar = ItemCatalogLoader.loadDefault();
     var old = new WorkbenchSimulator(solar, new CraftingEngine(solar));
-    assertThat(old.actions(SolarAmulet.initial(solar, 82, 15), Set.of())).hasSize(81);
+    assertThat(old.actions(SolarAmulet.initial(solar, 82, 15), Set.of())).hasSize(88);
     assertThat(
             old.apply(
                     SolarAmulet.initial(solar, 82, 15),

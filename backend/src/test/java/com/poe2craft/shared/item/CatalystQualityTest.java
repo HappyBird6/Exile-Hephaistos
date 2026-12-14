@@ -116,10 +116,13 @@ class CatalystQualityTest {
                 .orElseThrow()
                 .status())
         .isEqualTo("UNSCALABLE");
-    assertThat(
-            new ItemStateValidator(catalog)
-                .validate(state(CatalystQuality.Type.FLESH, 41, List.of())))
-        .isNotEmpty();
+    // Existing quality survives removal of its cap. New uses still respect the current limit.
+    assertThat(QualityLimitRules.HARD_CAP).isEqualTo(50);
+    for (int amount : List.of(41, 50)) {
+      var inherited = state(CatalystQuality.Type.FLESH, amount, List.of());
+      assertThat(new ItemStateValidator(catalog).validate(inherited)).isEmpty();
+      assertThat(QualityLimitRules.describe(inherited, catalog).maximumQuality()).isEqualTo(20);
+    }
   }
 
   @Test
