@@ -53,7 +53,9 @@ class GoalDefinitionsLoaderTest {
   @Test
   void reviewedDataHasExactCountsAndRejectsInvalidDefinitions() throws Exception {
     var bundled = GoalDefinitionsLoader.load();
-    assertEquals(321, bundled.stats().size());
+    assertEquals(344, bundled.stats().size());
+    assertEquals(
+        304, bundled.stats().stream().filter(s -> Boolean.TRUE.equals(s.evaluationOnly())).count());
     assertEquals(57, GoalDefinitionsLoader.loadHistoricalV6().stats().size());
     assertEquals(6, bundled.pseudos().size());
     var data = data();
