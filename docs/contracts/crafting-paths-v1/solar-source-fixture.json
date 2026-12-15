@@ -10,14 +10,14 @@
     },
     {
       "path": "crafting/ruleset-v1.json",
-      "sha256": "0bf352243a74eaa64f271ac3d255951bae22d4e55131765aa391757f119940fc"
+      "sha256": "45226edeed92edb1f08748a13a439bea13a0d55ea2caf2d7e7a319a36f424144"
     },
     {
       "path": "crafting/goalfilter/definitions-v1.json",
-      "sha256": "49c20994806122c1b51220081a7de6ba2b7e7cab7272403a199b92fbcd6d100b"
+      "sha256": "515d76690f21586b35ac2f25ff1ff7baa91454a5805151470c26748f0eabbbb1"
     }
   ],
-  "rulesetIdentity": "reviewed-equipment-1.0-v3-f1d4dbc88e3a85bc84377ec0860512630a1d586c2c254a3033a0098b7cc0d318",
+  "rulesetIdentity": "reviewed-equipment-1.0-v3-d6c956f97bc37e640a1876fb9ec54bdddb859c7e8ef6cfaf4f3c975dcf8f3084",
   "gameSeason": "UNVERIFIED",
   "gamePatch": "1.0",
   "startItem": {
