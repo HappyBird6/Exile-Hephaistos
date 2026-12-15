@@ -106,6 +106,19 @@ class StrictExaltedScenarioTest {
                         WorkbenchOmen.GREATER_EXALTATION))
                 .status())
         .isEqualTo(AutomaticCraftingPlan.Status.UNAVAILABLE);
+    var successor =
+        new AutomaticCraftingAction(
+            WorkbenchCurrency.PERFECT_ESSENCE_ENHANCEMENT,
+            Set.of(),
+            AutomaticCurrencyPolicy.Purpose.ORDINARY);
+    var choices =
+        new GoalDirectedPlanner(kernel, f.evaluation(start, goal), List.of(action, successor))
+            .choices(start);
+    assertThat(choices)
+        .anyMatch(
+            choice ->
+                choice.initial().equals(List.of(action))
+                    && choice.cycle().equals(List.of(successor)));
     var before = kernel.plan(start, action);
     assertThat(before.status()).as(before.reason()).isEqualTo(AutomaticCraftingPlan.Status.READY);
     var law = kernel.expand(start, action, 100000);

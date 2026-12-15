@@ -136,7 +136,11 @@ public final class GoalDirectedPlanner {
                                 next.uniformCandidates(),
                                 next.sourceUrl()))
                         .stream()
-                        .anyMatch(target -> advances(source, target)));
+                        .anyMatch(
+                            target ->
+                                advances(source, target)
+                                    && (added.size() == 1
+                                        || advances(branch.remaining(), target))));
   }
 
   private boolean guaranteedProtectedRemoval(ItemState source, AutomaticCraftingPlan plan) {
@@ -423,7 +427,11 @@ public final class GoalDirectedPlanner {
     }
     // Preparations are admitted only with an eligible, goal-acquiring successor, never all pairs.
     for (var preparation : prerequisites) {
-      var prepared = kernel.representatives(kernel.plan(source, preparation));
+      var preparationPlan = kernel.plan(source, preparation);
+      var prepared =
+          preparationPlan.doubleExaltation()
+              ? List.<ItemState>of()
+              : kernel.representatives(preparationPlan);
       for (var acquisition : inventory) {
         if (!allowChaos && acquisition.currency() == WorkbenchCurrency.CHAOS) continue;
         if (preparation.currency() == WorkbenchCurrency.EXALTED) {
@@ -466,7 +474,11 @@ public final class GoalDirectedPlanner {
             && acquisition.currency().replacementModifiers().isEmpty()) continue;
         boolean useful = false;
         var checkedSuccessors = new HashSet<AutomaticCraftingPlan>();
-        for (var state : prepared) {
+        var witnesses =
+            preparationPlan.doubleExaltation()
+                ? kernel.replacementWitnesses(preparationPlan, acquisition)
+                : prepared;
+        for (var state : witnesses) {
           if (tierPreparation
               && (!preserves(progress, state)
                   || matched(evaluate.apply(state)) != matched(progress))) continue;

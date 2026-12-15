@@ -105,6 +105,7 @@ import java.util.*;
  *       action}(행동). 반환: {@code AutomaticCraftingPlan}.
  *   <li>{@code eligiblePlan(item, action)}은 정책 검사를 통과한 작업에 수동 제작의 후보 풀을 적용한다.
  *   <li>{@code exaltDraw(original, current, first)}는 원본의 방향과 현재 옵션에 따라 다음 찬미 후보를 계산한다.
+ *   <li>{@code replacementWitnesses(plan, action)}은 후속 교체의 제거 방향을 강제하는 두 줄 준비 사례를 찾는다.
  *   <li>{@code representatives(plan)}: 대표상태목록 처리에서 {@code plan.branches}, {@code
  *       branch.candidates}을(를) 사용한다. 입력: {@code plan}(계획). 반환: {@code List<ItemState>}.
  *   <li>{@code withRollPartition(partition, objective)}: 수치굴림·분할을(를) 반영한 값을 구한다. 입력: {@code
@@ -826,6 +827,55 @@ public final class AutomaticCraftingKernel {
         false,
         "https://poe2db.tw/us/Omen_of_Greater_Exaltation",
         first);
+  }
+
+  /**
+   * Policy 168 requires the two additions to force the replacement side. For a target-first essence
+   * every removal must be valid. With two unfractured additions on that side, neither may conflict
+   * with any target family. Keep every possible surviving roll, but only one compatible disposable
+   * partner for each. This is an existence check only, never a probability law.
+   */
+  List<ItemState> replacementWitnesses(AutomaticCraftingPlan plan, AutomaticCraftingAction action) {
+    var branch = plan.branches().getFirst();
+    var original = branch.remaining();
+    var slots = new ItemStateValidator(catalog).slots(original);
+    if (slots.remainingPrefixes() + slots.remainingSuffixes() != 2) return List.of();
+    var side = branch.candidates().getFirst().affixType();
+    var currency = action.currency();
+    var targets =
+        simulator.sourceMaterialTargets(currency, original.itemLevel()).stream()
+            .map(id -> catalog.find(id).orElseThrow())
+            .toList();
+    if (targets.stream().noneMatch(target -> target.affixType() == side)) return List.of();
+    if (currency.isAlloy() || currency.isLiquid()) return representatives(plan);
+    var blocked = new HashSet<String>();
+    targets.forEach(target -> blocked.addAll(target.familyIds()));
+    var singles =
+        representatives(
+            new AutomaticCraftingPlan(plan.status(), "", plan.branches(), false, plan.sourceUrl()));
+    var witnesses = new ArrayList<ItemState>();
+    for (var retained : singles) {
+      var kept =
+          retained.explicits().stream()
+              .filter(m -> !original.explicits().contains(m))
+              .findFirst()
+              .orElseThrow();
+      if (!Collections.disjoint(catalog.find(kept.modifierId()).orElseThrow().familyIds(), blocked))
+        continue;
+      var pool = exaltDraw(original, retained, false).branches().getFirst().candidates();
+      for (var filler : pool) {
+        if (!Collections.disjoint(filler.familyIds(), blocked)) continue;
+        var one = new AutomaticCraftingPlan.Branch(retained, List.of(filler));
+        var pair =
+            representatives(
+                new AutomaticCraftingPlan(
+                    plan.status(), "", List.of(one), false, plan.sourceUrl()));
+        if (pair.isEmpty()) continue;
+        witnesses.add(pair.getFirst());
+        break;
+      }
+    }
+    return witnesses;
   }
 
   /**

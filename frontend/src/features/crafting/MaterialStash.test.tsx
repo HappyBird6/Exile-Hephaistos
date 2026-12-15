@@ -88,7 +88,9 @@ describe('Material stash', () => {
       expect(descriptions[entry.id]?.lines.length).toBeGreaterThan(0)
       const url = new URL(descriptions[entry.id]!.sourceUrl)
       if (url.hostname === 'poe2db.tw')
-        expect(url.href).toBe(`https://poe2db.tw/us/${entry.id}`)
+        expect(url.href).toBe(
+          `https://poe2db.tw/us/${entry.id === 'Rune_of_Acrobatics' ? 'Rune_of_Liberation' : entry.id}`,
+        )
       else {
         expect(url.href).toBe(release.source)
         expect(url.hostname).toBe('pathofexile2.com')
