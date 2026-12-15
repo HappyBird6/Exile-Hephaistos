@@ -6,9 +6,9 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { spawnSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
-import { releaseBaseDisplay, catalogSourceDirectory, verifiedOrdinaryPools } from '../catalog-release.mjs'
+import { validateAugmentReviews, releaseBaseDisplay, catalogSourceDirectory, verifiedOrdinaryPools } from '../catalog-release.mjs'
 import { gameDataOutputs, verifiedDraws } from '../game-data-outputs.mjs'
-import { projectedSlotStat, validatePriorIds, allocate, domains, synchronize, validateJewelDefinitions, validateReleaseBindings, versionRoot } from '../versioned-game-data.mjs'
+import { validatePublishedIds, projectedSlotStat, validatePriorIds, allocate, domains, synchronize, validateJewelDefinitions, validateReleaseBindings, versionRoot } from '../versioned-game-data.mjs'
 
 test('IDs survive sorting changes, retirement, restoration and JSON round trips', () => {
   const initial = allocate(null, ['zulu', 'middle'], 'bases')
@@ -763,4 +763,56 @@ test('Stone and Idol targets retain separate effects and localized values', () =
     .locales.en[0].values, ['13', '27'])
   assert.equal(augments.find(row => row.id === 'Idol_of_Maxarius').effects.Sceptres.en,
     'Flasks gain 0.3 charges per Second')
+})
+
+test('published 1.0 IDs cannot be swapped even when both keys are new since 0.5.5', () => {
+  const read = file => JSON.parse(fs.readFileSync(path.join(repository, versionRoot, file)))
+  const lock = read('patch-evidence.json').publishedMappings.domains.bases
+  const mapping = read('mappings/bases.json')
+  const [a, b] = mapping.entries.filter(row => ['b014r', 'b014s'].includes(row.id))
+  a.retired = true
+  mapping.entries.push({ id: 'bzzzz', sourceKey: 'future' })
+  validatePublishedIds(mapping, lock)
+  const key = a.sourceKey
+  a.sourceKey = b.sourceKey
+  b.sourceKey = key
+  assert.throws(() => validatePublishedIds(mapping, lock), /Changed published ID/)
+})
+
+test('changed augments require one status and verified Legacies require a binding and group', () => {
+  const read = file => JSON.parse(fs.readFileSync(path.join(repository, versionRoot, file)))
+  const release = read('crafting-changes.json')
+  const ids = read('patch-evidence.json').changedAugmentIds
+  const validate = () => validateAugmentReviews(release, ids)
+  validate()
+  release.pendingRuneIds = release.pendingRuneIds.filter(id => id !== 'Rune_of_Acrobatics')
+  assert.throws(validate, /Incomplete augment review/)
+  release.pendingRuneIds.push('Rune_of_Acrobatics')
+  release.retiredAugments.push('Rune_of_Acrobatics')
+  assert.throws(validate, /Conflicting augment status/)
+  release.retiredAugments.pop()
+  for (const [id, row] of Object.entries(release.socketReview)) {
+    if (!id.startsWith('Legacy_of_') || !row.verified) continue
+    delete row.socketBound
+    assert.throws(validate, /Missing socket binding/)
+    row.socketBound = true
+    const group = row.limitGroup
+    delete row.limitGroup
+    assert.throws(validate, /Invalid Legacy group/)
+    row.limitGroup = group
+  }
+})
+
+test('saved 1.0 effects reconstruct the full published 98edb8c9 and 960ad67f template sets', () => {
+  const read = file => JSON.parse(fs.readFileSync(path.join(repository, 'frontend/src/features/crafting', file)))
+  const current = read('augmentEffectTemplates.json')
+  const history = read('augmentHistory.json')
+  for (const [identity, expected] of Object.entries({
+    'reviewed-equipment-1.0-v3-95041964ecce6682582f735a4f6ae9d548d76e6c8d4ea4c508904a4659614cf5': '1364117d618b2aecac92465d925c71d4f63520dccfe90b788f29075588edf482',
+    'reviewed-equipment-1.0-v3-c320c8dec03e61e3db02e525a6be3413ce6692fbc543b79fbb0580d8456a0e14': 'dbe2ef3df279a73bf69803f7b5dc81b6c9742587f5c376d82feec8c6411ace5b',
+  })) {
+    assert(Object.hasOwn(history, identity))
+    const restored = { ...current, ...history[identity] }
+    assert.equal(createHash('sha256').update(JSON.stringify(Object.entries(restored).sort())).digest('hex'), expected)
+  }
 })

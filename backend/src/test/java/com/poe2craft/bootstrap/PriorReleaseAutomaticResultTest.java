@@ -146,18 +146,18 @@ class PriorReleaseAutomaticResultTest {
       assertThat(actual.required(field)).as(field).isEqualTo(expected.required(field));
   }
 
-  /** 동일한 Solar 입력에 98edb8c9에서 추출한 규칙과 목표 서명을 적용한 복원 계약이다. */
-  @Test
-  void opensPreLegacyRuneCatalogOnlyForItsOriginalGoalVersion() throws Exception {
+  /** 동일한 Solar 입력에 귀속 변경 전 두 버전의 규칙과 목표 서명을 적용한다. */
+  @ParameterizedTest
+  @org.junit.jupiter.params.provider.CsvSource({
+    "reviewed-equipment-1.0-v3-95041964ecce6682582f735a4f6ae9d548d76e6c8d4ea4c508904a4659614cf5,hephaistos-goal-v1-1c93ca1d018d30b1f72316c71f171a7ad9919937e1a7b1a17ca96fe7612eed7d",
+    "reviewed-equipment-1.0-v3-c320c8dec03e61e3db02e525a6be3413ce6692fbc543b79fbb0580d8456a0e14,hephaistos-goal-v1-05443eb97a784c01a9d77f0ca4acf079d73b238400cadffecea47601fe861ad5"
+  })
+  void opensPriorRuneCatalogOnlyForItsOriginalGoalVersion(String identity, String version)
+      throws Exception {
     var request = (ObjectNode) json.readTree(fixture("automatic-12839c87")).required("request");
-    ((ObjectNode) request.at("/start/provenance"))
-        .put(
-            "rulesetIdentity",
-            "reviewed-equipment-1.0-v3-95041964ecce6682582f735a4f6ae9d548d76e6c8d4ea4c508904a4659614cf5");
+    ((ObjectNode) request.at("/start/provenance")).put("rulesetIdentity", identity);
     var goal = (ObjectNode) request.required("goal");
-    goal.put(
-        "catalogVersion",
-        "hephaistos-goal-v1-1c93ca1d018d30b1f72316c71f171a7ad9919937e1a7b1a17ca96fe7612eed7d");
+    goal.put("catalogVersion", version);
     var saved = json.treeToValue(request, MethodSearchProtocol.Create.class);
     assertThat(PriorReleaseSearchCatalog.supports(saved)).isTrue();
     assertThat(PriorReleaseSearchCatalog.open(saved).catalog().base().id())

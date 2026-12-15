@@ -8458,5 +8458,120 @@
       ]
     }
   },
-  "latestPatch": "1.0.0b"
+  "latestPatch": "1.0.0b",
+  "changedAugmentIds": [
+    "Body_Rune",
+    "Desert_Rune",
+    "Fox_Idol",
+    "Glacial_Rune",
+    "Greater_Body_Rune",
+    "Greater_Desert_Rune",
+    "Greater_Glacial_Rune",
+    "Greater_Iron_Rune",
+    "Greater_Mind_Rune",
+    "Greater_Stone_Rune",
+    "Greater_Storm_Rune",
+    "Greater_Vision_Rune",
+    "Idol_of_Maxarius",
+    "Idol_of_Thruldana",
+    "Iron_Rune",
+    "Legacy_of_Bristleboar",
+    "Legacy_of_Edyrns_Tusks",
+    "Legacy_of_Elevore",
+    "Legacy_of_Hoghunt",
+    "Legacy_of_Kingsguard",
+    "Legacy_of_Lifesprig",
+    "Legacy_of_Runeseekers_Call",
+    "Legacy_of_Spiteful_Floret",
+    "Legacy_of_The_Blood_Thorn",
+    "Legacy_of_The_Smiling_Knight",
+    "Legacy_of_The_Unleashed",
+    "Legacy_of_Wanderlust",
+    "Lesser_Body_Rune",
+    "Lesser_Desert_Rune",
+    "Lesser_Glacial_Rune",
+    "Lesser_Iron_Rune",
+    "Lesser_Mind_Rune",
+    "Lesser_Stone_Rune",
+    "Lesser_Storm_Rune",
+    "Lesser_Vision_Rune",
+    "Mind_Rune",
+    "Perfect_Body_Rune",
+    "Perfect_Desert_Rune",
+    "Perfect_Glacial_Rune",
+    "Perfect_Iron_Rune",
+    "Perfect_Mind_Rune",
+    "Perfect_Stone_Rune",
+    "Perfect_Storm_Rune",
+    "Perfect_Vision_Rune",
+    "Rune_of_Acrobatics",
+    "Saqawals_Rune_of_the_Sky",
+    "Soul_Core_of_Vizoma",
+    "Stone_Rune",
+    "Storm_Rune",
+    "Thruds_Might",
+    "Vision_Rune",
+    "Warding_Rune_of_Equinox"
+  ],
+  "publishedMappings": {
+    "commit": "960ad67fcc752af244325784777f4736d3d036bd",
+    "domains": {
+      "actions": {
+        "count": 172,
+        "sha256": "1729601b471582be9a1522615ba2b3580c6669c88b15a353092dff4549586121"
+      },
+      "augments": {
+        "count": 289,
+        "sha256": "7e7d69fd7e418776c9a9378a68e1c447fb122573abe72dd9544174e71f833a36"
+      },
+      "bases": {
+        "count": 1610,
+        "sha256": "bffa6c5d8936f4ab6a54dc1f4b5e6a2aa0dd1f31bdee84a895d1ab2d8e283bad"
+      },
+      "families": {
+        "count": 603,
+        "sha256": "92c3bf634d5df9bbe0a6d0e32834d7d272bef4391871a3c4947241545c4b25d6"
+      },
+      "itemClasses": {
+        "count": 36,
+        "sha256": "1cc6ab03d3f5e8b096201db185686e1126a7af2cd262b7b79f88cd3168e3fc49"
+      },
+      "materials": {
+        "count": 224,
+        "sha256": "20b686c207eff78175c69ed94c7a624e43b222795ae9fce2dcd5a3c93d45c0b4"
+      },
+      "messages": {
+        "count": 505,
+        "sha256": "3653796305ffb04f6b2cdb81296e6e3e16ce3e6f596ff52718365e8f91976d93"
+      },
+      "modifiers": {
+        "count": 5061,
+        "sha256": "1284b8853e86a9c568a505f45d28692a0a2b2502967c811c008de2b4cdd0a4d1"
+      },
+      "omens": {
+        "count": 20,
+        "sha256": "e59b846a0a6d1c92c9d97def67a3d3d82c819f56f77b3d317b8d53b47ee76ee8"
+      },
+      "pseudos": {
+        "count": 6,
+        "sha256": "2261cab7b25ffa8c967f42c317e0d63beed28d28e2a35e3a5610b2932552ac1f"
+      },
+      "stats": {
+        "count": 419,
+        "sha256": "0e7613d63258b9eedee85e9691088250fd2225e4d57f915845e6fed9f097ce8e"
+      },
+      "tags": {
+        "count": 74,
+        "sha256": "222bbf00c9213aaf2fe3faea5a663311f86d8aca839166a08d1355e7df54b842"
+      },
+      "templates": {
+        "count": 4428,
+        "sha256": "9e37d20bf904bd3c918ad3d04bd8423818da45228c6e96f4491d1080fc18b996"
+      },
+      "terms": {
+        "count": 1329,
+        "sha256": "3f4e56b3b1fe1b05d79cf7090c678a82bcdce75b3c532e24e01e5c72dbf6bf46"
+      }
+    }
+  }
 }

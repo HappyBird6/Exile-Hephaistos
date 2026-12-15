@@ -147,13 +147,20 @@ export function verifyPendingPools(availability, ordinary) {
   assert.deepEqual([...availability.pendingPoolBaseIds].sort(), pending.sort(), 'Unresolved weight evidence mismatch')
 }
 
-export function releaseBlockers(review, availability, coinGaps, unreviewed = [], emptyReviews = []) {
+export function pendingSceptreAugments(augments, policies) {
+  if (policies.families.sceptres.socketExecutionMaximum > 0) return []
+  return augments.filter(item => item.selectionEnabled && item.effects.Sceptres &&
+    (!item.selectionClasses || item.selectionClasses.includes('Sceptres'))).map(item => item.id)
+}
+
+export function releaseBlockers(review, availability, coinGaps, unreviewed = [], emptyReviews = [], sceptreAugments = []) {
   const counts = {
     acquisitionUnverified: (review.statuses['acquisition-unverified'] ?? 0) + review.additional.length,
     indexOnly: review.statuses['index-only'] ?? 0,
     conditionalUpgrades: review.statuses['conditional-upgrade'] ?? 0,
     unregisteredChanges: availability.pendingBases.length,
     pendingPoolWeights: availability.pendingPoolBaseIds.length,
+    pendingSceptreAugments: sceptreAugments.length,
     pendingAugments: availability.pendingRuneIds.length,
     pendingCurrencyRules: availability.pendingCurrencyIds.length,
     pendingMaterials: availability.pendingMaterials.length,
@@ -254,14 +261,15 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
   const upgrades = recipeCandidates(published, patch.externalChecks.runeforging.recipes)
   const emptyReviews = read(new URL('../docs/v1.0/verified-reveal-pools.json', import.meta.url)).reviewedEmpty
   const unreviewed = synchronize(fileURLToPath(new URL('..', import.meta.url)))
+  const sceptreAugments = pendingSceptreAugments(augments, policies)
   const blockers = releaseBlockers(review, availability, patch.externalChecks.prosperosCoin.executionGaps,
-    unreviewed, emptyReviews)
+    unreviewed, emptyReviews, sceptreAugments)
   console.log('Unresolved release evidence:', JSON.stringify(blockers))
   if (mode === '--release-check') assert.equal(Object.keys(blockers).length, 0, 'Release evidence is incomplete')
   if (mode === '--write') writeFileSync(output, JSON.stringify({
     ...candidate, rosterComparison, materialComparison, publishedIdComparison,
     registeredWithoutPublishedId, ordinaryPoolEvidence,
-    bindings, upgrades, unreviewed, emptyReviews, availability, elementalFluxConversions, prosperosCoin,
+    bindings, upgrades, unreviewed, emptyReviews, sceptreAugments, availability, elementalFluxConversions, prosperosCoin,
     blockers, identityStatus: review.statuses, outsideIndex: review.additional,
   }, null, 2) + '\n', { flag: 'wx' })
   const matched = candidate.bases.filter((base) => base.status === 'changed').length

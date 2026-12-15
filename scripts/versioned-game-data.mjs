@@ -227,6 +227,12 @@ export function validatePriorIds(prior, current) {
     assert.equal(keys.get(id), sourceKey, 'Missing or reassigned prior ID: ' + prior.domain + '/' + id)
 }
 
+// Lock published pairs only. A key can retire and new IDs can still be appended.
+export function validatePublishedIds(mapping, lock) {
+  const pairs = mapping.entries.slice(0, lock.count).map(({ id, sourceKey }) => [id, sourceKey])
+  assert.equal(digest(JSON.stringify(pairs)), lock.sha256, 'Changed published ID: ' + mapping.domain)
+}
+
 export function synchronize(root, write = false) {
   const directory = path.join(root, versionRoot)
   const target = path.join(directory, 'manifest.json')
@@ -274,6 +280,7 @@ export function synchronize(root, write = false) {
   assert.deepEqual([...new Set(orphaned)], [], 'Source data was removed or a runtime file has no canonical source; review and archive it explicitly')
   const unreviewed = unreviewedGoalStats(resources)
   if (unreviewed.length) console.log(`Goal stats requiring a unit or evaluation rule (${unreviewed.length}): ${unreviewed.join(', ')}`)
+  const published = release && read(path.join(directory, 'patch-evidence.json')).publishedMappings.domains
   const keys = collect(resources), mappings = []
   // Validate every mapping before writing any runtime mirrors.
   const outputs = []
@@ -286,6 +293,7 @@ export function synchronize(root, write = false) {
     if (release) {
       assert(fs.existsSync(baseline), 'Missing historical mapping: ' + relative)
       validatePriorIds(read(baseline), value)
+      validatePublishedIds(value, published[domain])
     }
     const contents = json(value)
     outputs.push([file, contents])

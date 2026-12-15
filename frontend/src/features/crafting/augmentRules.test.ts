@@ -183,3 +183,53 @@ it('uses the published destruction weights only when the pool is active', () => 
     ).toBe(250)
   }
 })
+
+it('preserves the socket binding through a saved quarterstaff round trip', () => {
+  const empty = item('Quarterstaves')
+  const id = 'Legacy_of_The_Blood_Thorn'
+  expect(canInstallAugment(empty, id, 0)).toBe(true)
+  const staff = item('Quarterstaves', [id])
+  for (const state of [staff, JSON.parse(JSON.stringify(staff))]) {
+    expect(canInstallAugment(state, 'Perfect_Desert_Rune', 0)).toBe(false)
+    expect(canInstallAugment(state, 'Perfect_Desert_Rune', 1)).toBe(true)
+  }
+})
+
+it.each([
+  ['0.5.5', '+2 to Level of all Spell Skills', 6, 12, 75],
+  [
+    'reviewed-equipment-1.0-v3-95041964ecce6682582f735a4f6ae9d548d76e6c8d4ea4c508904a4659614cf5',
+    'After spending 200 Mana your next plant skill will be Overgrown',
+    12,
+    18,
+    65,
+  ],
+  [
+    'reviewed-equipment-1.0-v3-c320c8dec03e61e3db02e525a6be3413ce6692fbc543b79fbb0580d8456a0e14',
+    'After spending 200 Mana your next plant skill will be Overgrown',
+    12,
+    18,
+    65,
+  ],
+] as const)(
+  'restores wand effects and amplification for %s',
+  (identity, spell, lesser, perfect, boost) => {
+    const effects = (...ids: string[]) =>
+      installedAugmentEffects(
+        item('Wands', ids),
+        'en',
+        false,
+        {},
+        identity,
+      ).map((row) => row.english)
+    expect(effects('Legacy_of_Lifesprig')).toEqual([spell])
+    expect(effects('Lesser_Storm_Rune')[0]).toContain(`${lesser}%`)
+    expect(effects('Perfect_Storm_Rune')[0]).toContain(`${perfect}%`)
+    expect(effects('Legacy_of_Runeseekers_Call', 'Perfect_Storm_Rune')).toEqual(
+      [
+        `${boost}% increased effect of Socketed Runes`,
+        `Gain ${Math.trunc((perfect * (100 + boost)) / 100)}% of Damage as Extra Lightning Damage`,
+      ],
+    )
+  },
+)

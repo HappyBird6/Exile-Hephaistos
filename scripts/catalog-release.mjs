@@ -7,7 +7,27 @@ const read = (file) => JSON.parse(fs.readFileSync(file, 'utf8'))
 export function catalogRelease(directory) {
   const file = path.join(directory, 'crafting-changes.json')
   if (!fs.existsSync(file)) return null
-  return read(file)
+  const release = read(file)
+  validateAugmentReviews(release, read(path.join(directory, 'patch-evidence.json')).changedAugmentIds)
+  return release
+}
+
+export function validateAugmentReviews(release, changedIds) {
+  const verified = new Set([...Object.keys(release.runeNumbers), ...Object.keys(release.runeEffectText)])
+  for (const [id, review] of Object.entries(release.socketReview)) {
+    if (!review.verified) {
+      assert(release.pendingRuneIds.includes(id), 'Missing pending augment: ' + id)
+      continue
+    }
+    if (id.startsWith('Legacy_of_')) {
+      assert.equal(review.socketBound, true, 'Missing socket binding: ' + id)
+      assert.equal(review.limitGroup, "Aldur's Legacy", 'Invalid Legacy group: ' + id)
+    }
+    verified.add(id)
+  }
+  const classified = [...verified, ...release.pendingRuneIds, ...release.retiredAugments]
+  assert.equal(new Set(classified).size, classified.length, 'Conflicting augment status')
+  assert.deepEqual(classified.sort(), [...changedIds].sort(), 'Incomplete augment review')
 }
 
 export function catalogSourceDirectory(directory, release = catalogRelease(directory)) {

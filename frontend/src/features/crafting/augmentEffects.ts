@@ -1,3 +1,4 @@
+import augmentHistory from './augmentHistory.json'
 import priorTemplates from './priorAugmentTemplates.json'
 import { runeEffectPending } from './releaseGates'
 import { decimalFraction } from './currency-prices/decimalAmount'
@@ -95,14 +96,12 @@ function socketEffectPercent(
 function runeEffectPercent(
   augmentId: string,
   genericPercent: number,
-  historical = false,
+  previousTemplates?: typeof source,
 ): number {
   const current = augmentRule(augmentId).runeEffectPercent
   if (!current) return 0
-  const prior = historical
-    ? (priorTemplates as typeof source)[augmentId]?.ordinary[0]?.locales.en?.[0]
-        ?.values[0]
-    : undefined
+  const prior =
+    previousTemplates?.[augmentId]?.ordinary[0]?.locales.en?.[0]?.values[0]
   return Math.trunc((Number(prior ?? current) * genericPercent) / 100)
 }
 
@@ -111,7 +110,7 @@ export function installedAugmentEffects(
   locale: Locale,
   bonded = false,
   definitions: Record<string, Definition> = {},
-  historical = false,
+  historical: boolean | string = false,
 ): {
   slot: number
   id: string
@@ -119,6 +118,13 @@ export function installedAugmentEffects(
   english: string
   bonded: boolean
 }[] {
+  const previousTemplates =
+    historical === false
+      ? undefined
+      : typeof historical === 'string' &&
+          Object.hasOwn(augmentHistory, historical)
+        ? (augmentHistory as Record<string, typeof source>)[historical]
+        : (priorTemplates as typeof source)
   const itemClass = augmentItemClass(state.baseItemId)
   const genericPercent = socketEffectPercent(state, definitions)
   return (state.installedAugments ?? []).flatMap((installed) => {
@@ -136,7 +142,11 @@ export function installedAugmentEffects(
             .reduce(
               (sum, a) =>
                 sum +
-                runeEffectPercent(a.augmentId, genericPercent, historical),
+                runeEffectPercent(
+                  a.augmentId,
+                  genericPercent,
+                  previousTemplates,
+                ),
               0,
             )
         : 0
@@ -148,9 +158,7 @@ export function installedAugmentEffects(
     ).flatMap((group) => {
       const effectMultiplier =
         group === 'ordinary' && structuralAugment(entry.id) ? 1 : multiplier
-      const previous = historical
-        ? (priorTemplates as typeof source)[entry.id]
-        : undefined
+      const previous = previousTemplates?.[entry.id]
       const effects = (previous ?? source[entry.id])?.[group]?.find((row) =>
         row.classes.includes(itemClass),
       )?.locales
@@ -174,7 +182,7 @@ export function installedAugmentEffects(
             bonded: group === 'bonded',
           },
         ]
-      if (group === 'bonded') return []
+      if (group === 'bonded' || previous) return []
       // New catalog entries can provide numeric effect sentences before a source-span bundle exists.
       const raw = (entry.effects as Record<string, Record<string, string>>)[
         itemClass

@@ -739,6 +739,7 @@ export function gameDataOutputs(versionDirectory) {
   const socketTerms = new Map()
   if (release) {
     const previous = applySocketReview(release, augments, augmentTemplates)
+    browser('augmentHistory.json', raw('i18n/augments/history.json'))
     browser('priorAugmentTemplates.json', { ...previous, ...priorRunes })
     for (const item of augments) {
       const review = release.socketReview[item.id]

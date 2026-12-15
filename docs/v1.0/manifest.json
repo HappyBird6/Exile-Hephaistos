@@ -6382,7 +6382,7 @@
     },
     {
       "path": "crafting-changes.json",
-      "sha256": "4dce30891bb6cfad27d928f8db9f9fb1680a9d57d1ef2af81f596d20ee7cc491"
+      "sha256": "dfd91afe2a305d9ca9bbbc2f240621dfe65110dbe84b466434ae481837bcf81c"
     },
     {
       "path": "external-roster.json",
@@ -6981,6 +6981,10 @@
       "sha256": "e83a6596b043e8acf160aa795b1ec8bb17afef3168805317e07b346048a76dde"
     },
     {
+      "path": "i18n/augments/history.json",
+      "sha256": "66400ced9023a9bd3392a86eb82da64eeb7d5402fe37686eb41b45dd6752883f"
+    },
+    {
       "path": "i18n/catalog/base-terms.json",
       "sha256": "2709a6531c4080753289c8dc1693d0742f51689c5d6ce26c4d2035c93cf2d220"
     },
@@ -6994,11 +6998,11 @@
     },
     {
       "path": "patch-evidence.json",
-      "sha256": "7cdf5c194df1cd25cf163cb643f31e46bb85d8cd47cf2848f6d7ebcef7ed8320"
+      "sha256": "24324666382138eaa3f42b2a30922708ff204ab3a22b9c10944e8748ea6148f1"
     },
     {
       "path": "ruleset-v1.json",
-      "sha256": "b213fd7cb0d516bd7393e08665493c6373fc45a7decde2e0984c7e24ba459f49"
+      "sha256": "0bf352243a74eaa64f271ac3d255951bae22d4e55131765aa391757f119940fc"
     },
     {
       "path": "verified-ordinary-pools.json",
@@ -7168,7 +7172,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/augment-crafting.json",
-      "sha256": "50cb079baf147e8143a29b3a90c5560a5c8969bd73f7b3a439897860f891e54f"
+      "sha256": "04d58e37aec109857ff31e7f7cea5916f3648724b72c914cb14f8140885d6d8c"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/augment-effect-templates.json",
@@ -10392,7 +10396,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/ruleset-v1.json",
-      "sha256": "b213fd7cb0d516bd7393e08665493c6373fc45a7decde2e0984c7e24ba459f49"
+      "sha256": "0bf352243a74eaa64f271ac3d255951bae22d4e55131765aa391757f119940fc"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/supported-base-sets-v1.json",
@@ -10401,6 +10405,10 @@
     {
       "runtimePath": "backend/src/main/resources/crafting/workbench-definitions-v1.json",
       "sha256": "762626ec4d0565c934eb80274b5f6df8dd38c2a52f23692b7c8ea69ebaf3a67d"
+    },
+    {
+      "runtimePath": "frontend/src/features/crafting/augmentHistory.json",
+      "sha256": "66400ced9023a9bd3392a86eb82da64eeb7d5402fe37686eb41b45dd6752883f"
     },
     {
       "runtimePath": "frontend/src/features/crafting/base-picker/baseImageSources.json",

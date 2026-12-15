@@ -123,6 +123,31 @@ class SocketAugmentsTest {
   }
 
   @Test
+  void legacyRemainsBoundAfterRestoringTheItem() throws Exception {
+    var root = empty(2);
+    var staff =
+        new ItemState(
+            root.snapshotId(),
+            "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff10",
+            root.itemLevel(),
+            root.rarity(),
+            List.of(),
+            List.of(),
+            root.conditions(),
+            2);
+    var installed = SocketAugments.install(staff, 0, "Legacy_of_The_Blood_Thorn");
+    var mapper = new com.fasterxml.jackson.databind.ObjectMapper();
+    var restored = mapper.readValue(mapper.writeValueAsBytes(installed), ItemState.class);
+    for (var item : List.of(installed, restored)) {
+      assertThatThrownBy(() -> SocketAugments.install(item, 0, "Perfect_Desert_Rune"))
+          .isInstanceOf(IllegalArgumentException.class)
+          .hasMessageContaining("Socket-bound");
+      assertThat(SocketAugments.install(item, 1, "Perfect_Desert_Rune").installedAugments())
+          .hasSize(2);
+    }
+  }
+
+  @Test
   void installsReplacesAndPreservesThroughOrdinaryCrafting() {
     var one = SocketAugments.install(empty(2), 0, "Perfect_Desert_Rune");
     var two = SocketAugments.install(one, 1, "Perfect_Glacial_Rune");

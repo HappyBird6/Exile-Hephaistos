@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { readdirSync, readFileSync } from 'node:fs'
 import { test } from 'node:test'
-import { recipeCandidates, verifyPendingPools, acquisitionCoverage, releaseBlockers, buildCandidate, compareRoster, includeLegacyRegistrations, reviewIdentities } from '../base-catalog-candidate.mjs'
+import { pendingSceptreAugments, recipeCandidates, verifyPendingPools, acquisitionCoverage, releaseBlockers, buildCandidate, compareRoster, includeLegacyRegistrations, reviewIdentities } from '../base-catalog-candidate.mjs'
 import { readBaseCard } from '../base-audit/poe2db-base-card.mjs'
 
 const read = (relative) => JSON.parse(readFileSync(new URL(relative, import.meta.url), 'utf8'))
@@ -307,4 +307,15 @@ test('release refuses erased weight gaps and separates evidence from ineligibili
   assert.equal(releaseBlockers(review, data, [], [], [empty]).pendingRevealRules, 1)
   empty.ineligibilityEvidence = { url: 'https://example.org/rules', reason: 'cannot be modified' }
   assert.deepEqual(releaseBlockers(review, data, [], [], [empty]), {})
+})
+
+test('sceptre Idol effects remain blocked independently of the pending rune list', () => {
+  const augments = read('../../frontend/src/features/crafting/augments.json')
+  const policies = read('../../backend/src/main/resources/catalog/base-policies.json')
+  const pending = pendingSceptreAugments(augments, policies)
+  assert.deepEqual(pending.sort(), ['Idol_of_Maxarius', 'Idol_of_Thruldana'])
+  const data = { pendingBases: [], pendingPoolBaseIds: [], pendingRuneIds: [], pendingCurrencyIds: [], pendingMaterials: [], fluxes: [] }
+  assert.deepEqual(releaseBlockers({ statuses: {}, additional: [] }, data, [], [], [], pending), { pendingSceptreAugments: 2 })
+  policies.families.sceptres.socketExecutionMaximum = 1
+  assert.deepEqual(pendingSceptreAugments(augments, policies), [])
 })

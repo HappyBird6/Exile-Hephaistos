@@ -1584,7 +1584,9 @@
             ]
           }
         }
-      }
+      },
+      "socketBound": true,
+      "limitGroup": "Aldur's Legacy"
     },
     "Legacy_of_The_Unleashed": {
       "metadataId": "Metadata/Items/SoulCores/RuneOlrothsLegacyTheUnleashed",
@@ -1751,7 +1753,9 @@
             ]
           }
         }
-      }
+      },
+      "socketBound": true,
+      "limitGroup": "Aldur's Legacy"
     },
     "Legacy_of_Hoghunt": {
       "metadataId": "Metadata/Items/SoulCores/RuneOlrothsLegacyHoghunt",
@@ -1933,7 +1937,9 @@
             ]
           }
         }
-      }
+      },
+      "socketBound": true,
+      "limitGroup": "Aldur's Legacy"
     },
     "Legacy_of_Edyrns_Tusks": {
       "metadataId": "Metadata/Items/SoulCores/RuneOlrothsLegacyEdyrnsTusks",
@@ -2094,7 +2100,9 @@
             ]
           }
         }
-      }
+      },
+      "socketBound": true,
+      "limitGroup": "Aldur's Legacy"
     },
     "Legacy_of_The_Blood_Thorn": {
       "metadataId": "Metadata/Items/SoulCores/RuneOlrothsLegacyTheBloodThorn",
@@ -2255,7 +2263,9 @@
             ]
           }
         }
-      }
+      },
+      "socketBound": true,
+      "limitGroup": "Aldur's Legacy"
     },
     "Legacy_of_Elevore": {
       "metadataId": "Metadata/Items/SoulCores/RuneOlrothsLegacyElevore",
@@ -2392,7 +2402,9 @@
             ]
           }
         }
-      }
+      },
+      "socketBound": true,
+      "limitGroup": "Aldur's Legacy"
     },
     "Legacy_of_Spiteful_Floret": {
       "metadataId": "Metadata/Items/SoulCores/RuneOlrothsLegacySpitefulFloret",
@@ -2545,7 +2557,9 @@
             ]
           }
         }
-      }
+      },
+      "socketBound": true,
+      "limitGroup": "Aldur's Legacy"
     },
     "Thruds_Might": {
       "metadataId": "Metadata/Items/SoulCores/RuneWarpingDestructionInfluence",

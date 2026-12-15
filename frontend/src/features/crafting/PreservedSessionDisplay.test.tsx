@@ -7,6 +7,8 @@ import {
   within,
 } from '@testing-library/react'
 import { afterEach, beforeEach, expect, it, vi } from 'vitest'
+import { HistoryCard } from './session-history/HistoryCard'
+import bases from './topBases.json'
 import { CraftingPage } from './CraftingPage'
 import { useItemDraft } from './draft'
 import { setLocale } from '../../shared/i18n/i18n'
@@ -176,4 +178,37 @@ it('still shows options when the server rejects continuation', async () => {
   expect(JSON.parse(localStorage.getItem(historyStorageKey)!).films).toEqual(
     saved.films,
   )
+})
+
+it.each([
+  [
+    'reviewed-equipment-0.5.5-v21-ee26977899f4158a9a39f61c21e037bdaca15f5202b08b227c964e2a0281abe6',
+    '+2 to Level of all Spell Skills',
+  ],
+  [
+    'reviewed-equipment-1.0-v3-95041964ecce6682582f735a4f6ae9d548d76e6c8d4ea4c508904a4659614cf5',
+    'After spending 200 Mana your next plant skill will be Overgrown',
+  ],
+])('displays saved Lifesprig text for %s', (identity, expected) => {
+  const wand = {
+    ...root,
+    baseItemId: bases.bone.id,
+    implicits: [],
+    augmentSockets: 1,
+    installedAugments: [{ slotIndex: 0, augmentId: 'Legacy_of_Lifesprig' }],
+  }
+  client.setQueryData(
+    ['crafting', 'initial', 'bone', wand.itemLevel, 'manual'],
+    initial,
+  )
+  const saved = startFilm(emptyFilms(), wand, 'saved', identity)
+  const film = JSON.parse(
+    JSON.stringify(saved.films[0]),
+  ) as (typeof saved.films)[number]
+  const { container } = render(
+    <QueryClientProvider client={client}>
+      <HistoryCard film={film} frame={film.frames[0]!} />
+    </QueryClientProvider>,
+  )
+  expect(container.textContent).toContain(expected)
 })
