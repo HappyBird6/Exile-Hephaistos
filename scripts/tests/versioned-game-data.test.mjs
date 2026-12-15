@@ -785,12 +785,14 @@ test('changed augments require one status and verified Legacies require a bindin
   const ids = read('patch-evidence.json').changedAugmentIds
   const validate = () => validateAugmentReviews(release, ids)
   validate()
-  release.pendingRuneIds = release.pendingRuneIds.filter(id => id !== 'Rune_of_Acrobatics')
+  const reviewed = release.socketReview.Rune_of_Acrobatics
+  delete release.socketReview.Rune_of_Acrobatics
   assert.throws(validate, /Incomplete augment review/)
   release.pendingRuneIds.push('Rune_of_Acrobatics')
-  release.retiredAugments.push('Rune_of_Acrobatics')
+  validate()
+  release.socketReview.Rune_of_Acrobatics = reviewed
   assert.throws(validate, /Conflicting augment status/)
-  release.retiredAugments.pop()
+  release.pendingRuneIds.pop()
   for (const [id, row] of Object.entries(release.socketReview)) {
     if (!id.startsWith('Legacy_of_') || !row.verified) continue
     delete row.socketBound
@@ -809,10 +811,48 @@ test('saved 1.0 effects reconstruct the full published 98edb8c9 and 960ad67f tem
   const history = read('augmentHistory.json')
   for (const [identity, expected] of Object.entries({
     'reviewed-equipment-1.0-v3-95041964ecce6682582f735a4f6ae9d548d76e6c8d4ea4c508904a4659614cf5': '1364117d618b2aecac92465d925c71d4f63520dccfe90b788f29075588edf482',
+    'reviewed-equipment-1.0-v3-f1d4dbc88e3a85bc84377ec0860512630a1d586c2c254a3033a0098b7cc0d318': 'dbe2ef3df279a73bf69803f7b5dc81b6c9742587f5c376d82feec8c6411ace5b',
     'reviewed-equipment-1.0-v3-c320c8dec03e61e3db02e525a6be3413ce6692fbc543b79fbb0580d8456a0e14': 'dbe2ef3df279a73bf69803f7b5dc81b6c9742587f5c376d82feec8c6411ace5b',
   })) {
     assert(Object.hasOwn(history, identity))
     const restored = { ...current, ...history[identity] }
     assert.equal(createHash('sha256').update(JSON.stringify(Object.entries(restored).sort())).digest('hex'), expected)
+  }
+})
+
+test('reviewed equipment effects keep their units and evaluation-only scope', () => {
+  const rows = JSON.parse(fs.readFileSync(path.join(repository, versionRoot, 'game-data/crafting/goalfilter/release-stat-units.json')))
+  const reviewed = [
+    "local_display_grants_spear_throw_skill",
+    "local_weapon_implicit_hidden_added_maximum_lightning_damage",
+    "local_weapon_implicit_hidden_added_minimum_lightning_damage",
+    "local_item_benefit_socketable_as_if_helmet",
+    "local_weapon_implicit_hidden_added_maximum_chaos_damage",
+    "local_weapon_implicit_hidden_added_minimum_chaos_damage",
+    "melee_splash",
+    "local_socketed_items_effect_+%",
+    "reduce_enemy_elemental_resistance_%",
+    "attack_speed_+%_while_missing_ward",
+    "local_ward_+%",
+    "chance_to_intimidate_enemies_in_presence_on_killing_blow_%",
+    "local_weapon_purifies_corpse_on_killing_blow_chance_%",
+    "local_apply_snare_on_hit",
+    "base_physical_damage_can_pin",
+    "local_damage_lucky_with_ambushing_skills",
+    "local_chance_to_inflict_bleeding_%_with_ambushing_skills",
+    "local_item_benefit_socketable_as_if_boots",
+    "local_item_benefit_socketable_as_if_gloves",
+    "local_weapon_implicit_strikes_are_vampirically_boosted_once_every_x_ms",
+    "buried_blade_is_ancestrally_boosted",
+    "ambushing_strikes_are_lunaris_boosted",
+    "local_culling_strike_vs_unique_enemy"
+]
+  for (const id of reviewed) {
+    const found = rows.filter(row => row.sourceStatId === id)
+    assert.equal(found.length, 1, id)
+    assert.equal(found[0].unit, id.includes('%') ? 'percent' : 'flat', id)
+    assert.equal(found[0].evaluationOnly, true, id)
+    assert.ok(found[0].sourceModifierId, id)
+    if (id.endsWith('_ms')) assert.match(found[0].label, /Seconds/)
   }
 })

@@ -8727,6 +8727,138 @@
       }
     ]
   },
+  "Fox_Idol": {
+    "ordinary": [
+      {
+        "classes": [
+          "Body Armours"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Idols socketed in this item gain the benefits of their Bonded modifiers, display additional socketable mods for idols [1]",
+              "values": []
+            }
+          ],
+          "ko": [
+            {
+              "template": "이 아이템에 장착한 우상이 결속된 속성의 효과를 받음, display additional socketable mods for idols [1]",
+              "values": []
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "镶嵌在该物品上的雕像获得其自身的绑定词缀的强化效果, display additional socketable mods for idols [1]",
+              "values": []
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "鑲嵌在此物品中的魔偶獲得其命定詞綴的加成效果, display additional socketable mods for idols [1]",
+              "values": []
+            }
+          ],
+          "ja": [
+            {
+              "template": "このアイテムにソケットされたアイドルはその絆モッドの恩恵を獲得する, display additional socketable mods for idols [1]",
+              "values": []
+            }
+          ],
+          "es": [
+            {
+              "template": "Los ídolos engarzados en este objeto ganan los beneficios de sus modificadores chamánicos, display additional socketable mods for idols [1]",
+              "values": []
+            }
+          ],
+          "ru": [
+            {
+              "template": "Размещенные в этом предмете идолы получают преимущества от своих связанных свойств, display additional socketable mods for idols [1]",
+              "values": []
+            }
+          ],
+          "th": [
+            {
+              "template": "เทวรูป ที่ใส่ในไอเทมนี้ ได้รับผลจาก ม็อดสายสัมพันธ์ ด้วย, display additional socketable mods for idols [1]",
+              "values": []
+            }
+          ]
+        }
+      }
+    ],
+    "bonded": [
+      {
+        "classes": [
+          "Body Armours"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% to Quality of all Skills",
+              "values": [
+                "+5"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "모든 스킬의 퀄리티 {v0}%",
+              "values": [
+                "+5"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "所有技能品质 {v0}%",
+              "values": [
+                "+5"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}%至全部技能的品質",
+              "values": [
+                "+5"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "全てのスキルの品質 {v0}%",
+              "values": [
+                "+5"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0}% a la calidad de todas las habilidades",
+              "values": [
+                "+5"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% к качеству всех умений",
+              "values": [
+                "+5"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "ค่าคุณภาพของ สกิล ทุกสกิล {v0}%",
+              "values": [
+                "+5"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
   "Idol_of_Thruldana": {
     "ordinary": [
       {
@@ -9196,6 +9328,312 @@
       }
     ],
     "bonded": []
+  },
+  "Rune_of_Acrobatics": {
+    "ordinary": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans",
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Flasks gain {v0} charges per Second",
+              "values": [
+                "0.2"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "플라스크가 1초마다 충전 {v0} 획득",
+              "values": [
+                "0.2"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "药剂每秒获得 {v0} 次充能",
+              "values": [
+                "0.2"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "藥劑每秒獲得{v0}充能",
+              "values": [
+                "0.2"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "フラスコは毎秒{v0}のチャージを獲得する",
+              "values": [
+                "0.2"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Los frascos ganan {v0} cargas por segundo",
+              "values": [
+                "0.2"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "Флаконы получают зарядов в секунду: {v0}",
+              "values": [
+                "0.2"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "ขวดยา ได้รับ {v0} ชาร์จต่อวินาที",
+              "values": [
+                "0.2"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Boots"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0} metres to Dodge Roll distance",
+              "values": [
+                "+0.3"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "회피 구르기 거리 {v0}미터",
+              "values": [
+                "+0.3"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "闪避翻滚距离 {v0} 米",
+              "values": [
+                "+0.3"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "閃避翻滾距離{v0}公尺",
+              "values": [
+                "+0.3"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "ドッジロールの距離 {v0}m",
+              "values": [
+                "+0.3"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} metros a la distancia de esquivar rodando",
+              "values": [
+                "+0.3"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0} м к расстоянию кувырка",
+              "values": [
+                "+0.3"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "ระยะการกลิ้งหลบ {v0} เมตร",
+              "values": [
+                "+0.3"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "bonded": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans",
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Charms gain {v0} charges per Second",
+              "values": [
+                "0.25"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "호신부가 1초마다 충전 {v0} 획득",
+              "values": [
+                "0.25"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "咒符每秒获得 {v0} 次充能",
+              "values": [
+                "0.25"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "護符每秒獲得{v0}充能",
+              "values": [
+                "0.25"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "チャームは毎秒{v0}のチャージを獲得する",
+              "values": [
+                "0.25"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Los viales ganan {v0} cargas por segundo",
+              "values": [
+                "0.25"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "Обереги получают зарядов в секунду: {v0}",
+              "values": [
+                "0.25"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "ของขลัง ได้รับ {v0} ชาร์จต่อวินาที",
+              "values": [
+                "0.25"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Boots"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased Armour if you haven't Dodge Rolled Recently",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "최근 4초 이내 회피 구르기를 사용하지 않은 경우 방어도 {v0}% 증가",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "若你近期没有使用闪避翻滚，则护甲提高 {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "若你近期未閃避翻滾，增加{v0}%護甲值",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "直近ドッジロールをしていなければアーマーが{v0}%増加する",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Armadura aumentada un {v0}% si no has esquivado rodando recientemente",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% увеличение брони, если недавно вы не совершали кувырок",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มค่าเกราะ {v0}% หากคุณไม่ได้กลิ้งหลบมาเร็วๆ นี้",
+              "values": [
+                "30"
+              ]
+            }
+          ]
+        }
+      }
+    ]
   },
   "Lesser_Desert_Rune": {
     "ordinary": [

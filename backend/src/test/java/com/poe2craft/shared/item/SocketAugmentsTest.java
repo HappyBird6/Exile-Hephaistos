@@ -216,7 +216,7 @@ class SocketAugmentsTest {
             .isEqualTo(old.installedAugments().get(0));
       }
     }
-    assertThat(selectable).isEqualTo(259);
+    assertThat(selectable).isEqualTo(261);
     assertThat(SocketAugments.catalog().findValuesAsText("id"))
         .contains("Lesser_Tempered_Rune", "Tempered_Rune", "Greater_Tempered_Rune")
         .doesNotContain("Perfect_Tempered_Rune");

@@ -548,9 +548,14 @@ class CatalogReleaseCraftingTest {
           assertThat(alloy.state().explicits())
               .extracting(ModifierInstance::modifierId)
               .containsExactly(modifierId);
-          assertThat(
-                  simulator.recipePlan(item, WorkbenchCurrency.CELESTIAL_ALLOY, Set.of()).reason())
-              .contains("Manual use available");
+          var plan = simulator.recipePlan(item, WorkbenchCurrency.CELESTIAL_ALLOY, Set.of());
+          assertThat(plan.branches())
+              .singleElement()
+              .satisfies(
+                  branch ->
+                      assertThat(branch.candidates())
+                          .extracting(m -> m.id())
+                          .containsExactly(modifierId));
         });
     assertThat(
             CatalogReleaseAvailability.materialPending(
@@ -559,7 +564,7 @@ class CatalogReleaseCraftingTest {
   }
 
   @Test
-  void appliesCelestialAlloyToMartialWeaponButDeclinesProbabilityCalculation() {
+  void appliesCelestialAlloyAndPlansItsGuaranteedMartialModifier() {
     var config = new CatalogConfiguration();
     var solar = config.itemCatalog(config.workbenchDefinitions());
     var workbench =
@@ -615,8 +620,13 @@ class CatalogReleaseCraftingTest {
               assertThat(option.values()).doesNotContainKey("local_attack_speed_+%");
               assertThat(option.values().get("local_critical_strike_chance_+%")).isBetween(5L, 8L);
             });
-    assertThat(simulator.recipePlan(item, WorkbenchCurrency.CELESTIAL_ALLOY, Set.of()).reason())
-        .contains("Manual use available");
+    assertThat(simulator.recipePlan(item, WorkbenchCurrency.CELESTIAL_ALLOY, Set.of()).branches())
+        .isNotEmpty()
+        .allSatisfy(
+            branch ->
+                assertThat(branch.candidates())
+                    .extracting(m -> m.id())
+                    .containsExactly("equipment:prefix:alloy-accuracy-critical-chance-hybrid1-v2"));
   }
 
   @Test
@@ -825,14 +835,14 @@ class CatalogReleaseCraftingTest {
                 .content(json.writeValueAsString(Map.of("item", stone, "goal", goal))))
         .andExpect(status().isOk());
 
-    var pending =
-        item.withAugments(List.of(new ItemState.InstalledAugment(0, "Rune_of_Acrobatics")));
+    var liberation = SocketAugments.install(base, 0, "Rune_of_Acrobatics");
+    assertThat(com.poe2craft.shared.item.SocketAugmentText.effects(liberation))
+        .containsExactly("+1 Charm Slots");
     mvc.perform(
             post(support)
                 .contentType(MediaType.APPLICATION_JSON)
-                .content(json.writeValueAsString(Map.of("item", pending, "goal", goal))))
-        .andExpect(status().isUnprocessableEntity())
-        .andExpect(jsonPath("$.issues[0].code").value("RUNE_EFFECT_UNCONFIRMED"));
+                .content(json.writeValueAsString(Map.of("item", liberation, "goal", goal))))
+        .andExpect(status().isOk());
     mvc.perform(
             post("/api/v1/crafting/path-searches")
                 .contentType(MediaType.APPLICATION_JSON)

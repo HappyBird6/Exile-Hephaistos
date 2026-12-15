@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "dataVersion": "1.0",
-  "latestHotfix": 1,
+  "latestHotfix": 2,
   "officialIndex": {
     "url": "https://pathofexile2.com/internal-api/community/posts?tags%5B%5D=patch-notes&limit=25",
     "retrievedAt": "2026-12-14T04:44:26Z",
@@ -9,10 +9,10 @@
   },
   "officialIndexRecheck": {
     "url": "https://pathofexile2.com/internal-api/community/posts?tags%5B%5D=patch-notes&limit=25",
-    "retrievedAt": "2026-12-15T04:14:33+00:00",
-    "sha256": "b10c4771d4ad45900aceff520e76726944c72ef44d6e77654674d05734299f9f",
-    "latestPatchPostId": 8957,
-    "latestHotfix": 1,
+    "sha256": "95b8994d655eef8dcc3008c0a3e712e5d4f4b078287e94617bf7856bd19261d1",
+    "retrievedAt": "2026-12-15T10:10:27+00:00",
+    "latestPatchPostId": 9380,
+    "latestHotfix": 2,
     "patch": "1.0.0b"
   },
   "posts": [
@@ -158,6 +158,17 @@
       "equipmentAndCraftingNotes": [
         "Fixed a bug where The Mutable Star unique body armour granted a larger bonus to effective armour than intended."
       ]
+    },
+    {
+      "patch": "1.0.0b",
+      "hotfix": 2,
+      "title": "1.0.0b Hotfix 2",
+      "url": "https://pathofexile2.com/community/post/9380",
+      "publishedAt": "2026-12-15T07:20:37+00:00",
+      "retrievedAt": "2026-12-15T10:10:27+00:00",
+      "sha256": "e53412577071c7de6d37768ec7db13421981a1452e2bab1e0343af50f459bde7",
+      "digestScope": "officialIndexRecheck.data[id].content, compact UTF-8 JSON in source key order",
+      "equipmentAndCraftingNotes": []
     }
   ],
   "externalChecks": {
@@ -8571,6 +8582,7021 @@
       "terms": {
         "count": 1329,
         "sha256": "3f4e56b3b1fe1b05d79cf7090c678a82bcdce75b3c532e24e01e5c72dbf6bf46"
+      }
+    }
+  },
+  "releaseAudit": {
+    "sources": {
+      "base_items": {
+        "url": "https://repoe-fork.github.io/poe2/base_items.json",
+        "sha256": "8116f0177c49cf6bf657fc416bdabb3bba43ee2e34efdacf546ef2e247012475",
+        "retrievedAt": "2026-12-15T10:14:47+00:00"
+      },
+      "mods": {
+        "url": "https://repoe-fork.github.io/poe2/mods.json",
+        "sha256": "f56574ac09794186980ff9db1384c292a8db6bece38657c52d6fd8fbe37f392f",
+        "retrievedAt": "2026-12-15T10:14:21+00:00"
+      },
+      "augments": {
+        "url": "https://repoe-fork.github.io/poe2/augments.json",
+        "sha256": "01399692697ca5beafe94e70cdbdb026e387010bf8c17a39a65b53cf9d533285",
+        "retrievedAt": "2026-12-15T10:15:18+00:00"
+      },
+      "mods_by_base": {
+        "url": "https://repoe-fork.github.io/poe2/mods_by_base.json",
+        "sha256": "4b9a83bab021c2ecde2f2b5a6f993c47cd3f451c2d21a791f5bf5abf9320b815",
+        "retrievedAt": "2026-12-15T10:15:20+00:00"
+      },
+      "VerisiumCrafts": {
+        "url": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/3d6df1a6600976d50131baa5698e606f31e51db5/src/Data/VerisiumCrafts.lua",
+        "sha256": "51316c68ca2848cde863f44f808aefd82ec7d4b549cdb40fb989cf5a526a03a6",
+        "retrievedAt": "2026-12-15T10:11:32+00:00"
+      },
+      "ModRunes": {
+        "url": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/3d6df1a6600976d50131baa5698e606f31e51db5/src/Data/ModRunes.lua",
+        "sha256": "fe76a92022c678e75fd1f66ebab123e4d3530e7e6149979aa4fb9779be2ad20d",
+        "retrievedAt": "2026-12-15T10:11:34+00:00"
+      },
+      "ModJewel": {
+        "url": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/3d6df1a6600976d50131baa5698e606f31e51db5/src/Data/ModJewel.lua",
+        "sha256": "a2f20e13664212bb60129c8d5e8c4383dc2e2084049697a38dffb6a6cb0f8764",
+        "retrievedAt": "2026-12-15T10:11:33+00:00"
+      },
+      "Bases/sceptre": {
+        "url": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/3d6df1a6600976d50131baa5698e606f31e51db5/src/Data/Bases/sceptre.lua",
+        "sha256": "dd16f8ceed5cc0b7eaa164caeef5c2298dee1d6ddecc4da769c0e16b88ed0340",
+        "retrievedAt": "2026-12-15T10:11:44+00:00"
+      },
+      "Celestial_Alloy": {
+        "url": "https://poe2db.tw/us/Celestial_Alloy",
+        "sha256": "50c8d559ed8608675739d463f50a522d635516ee28c90348b46257681afbf913",
+        "retrievedAt": "2026-12-15T10:12:45+00:00"
+      },
+      "Artificers_Orb": {
+        "url": "https://poe2db.tw/us/Artificers_Orb",
+        "sha256": "498c25eec014a8baf0b053bc57992ea6fbc1346d927c186cc7eef303b762dbac",
+        "retrievedAt": "2026-12-15T10:12:42+00:00"
+      },
+      "Soul_Core_of_Vizoma": {
+        "url": "https://poe2db.tw/us/Soul_Core_of_Vizoma",
+        "sha256": "319efab5b97b42d6ee239102cb0f95d36ffdaad2f4e7c4afae0ad6373d8574de",
+        "retrievedAt": "2026-12-15T10:12:45+00:00"
+      },
+      "Runeforging": {
+        "url": "https://poe2db.tw/us/Runeforging",
+        "sha256": "4536a17d4163fe6a12a474ed22beb8641677685e2b323b842ecae524a088994f",
+        "retrievedAt": "2026-12-15T10:12:44+00:00"
+      },
+      "Ancient_Concentrated_Liquid_Fear": {
+        "url": "https://poe2db.tw/us/Ancient_Concentrated_Liquid_Fear",
+        "sha256": "cbfd0188dcd8db48311b60bee77d09086c4569905cb85822a5971cd557c7d325",
+        "retrievedAt": "2026-12-15T10:27:30+00:00"
+      },
+      "Ancient_Liquid_Despair": {
+        "url": "https://poe2db.tw/us/Ancient_Liquid_Despair",
+        "sha256": "5e2921867a40397cac965811a20a5aa59c34999e05ba44c57112dcd267c61379",
+        "retrievedAt": "2026-12-15T10:27:29+00:00"
+      },
+      "Ancient_Potent_Liquid_Melancholy": {
+        "url": "https://poe2db.tw/us/Ancient_Potent_Liquid_Melancholy",
+        "sha256": "920dff61b8bc7e6665b8bded59c530a7e36b7563513fcfda1a0b11f3ab138e0c",
+        "retrievedAt": "2026-12-15T10:27:30+00:00"
+      },
+      "Concentrated_Liquid_Fear": {
+        "url": "https://poe2db.tw/us/Concentrated_Liquid_Fear",
+        "sha256": "9033d2951242e09b45a38cbd5ba7e3f55d2561fd24ef9192e0d3a674cb7d4d3c",
+        "retrievedAt": "2026-12-15T10:27:30+00:00"
+      }
+    },
+    "releaseStates": {
+      "Metadata/Items/Belts/BeltDemigods1": "unique_only",
+      "Metadata/Items/Armours/BodyArmours/BodyDemigods1": "unique_only",
+      "Metadata/Items/Armours/Boots/BootsDemigods1": "unique_only",
+      "Metadata/Items/Armours/Gloves/GlovesDemigods1": "unique_only",
+      "Metadata/Items/Armours/Helmets/HelmetWreath1": "unique_only",
+      "Metadata/Items/Armours/Helmets/HelmetDemigods1": "unique_only",
+      "Metadata/Items/Jewels/JewelTimeless": "unique_only",
+      "Metadata/Items/Rings/RingDemigods1": "unique_only",
+      "Metadata/Items/Armours/Shields/ShieldDemigods": "unique_only",
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/TwoHandSwordDev": "unreleased"
+    },
+    "coins": {
+      "0": [
+        "AssassinCoinAnsweredCall1",
+        "AssassinCoinAvatarofEvolution1",
+        "AssassinCoinBaryaofKelari1",
+        "AssassinCoinBaryaofNavira1",
+        "AssassinCoinBaryaofRhuzan1",
+        "AssassinCoinBeidatsGaze1",
+        "AssassinCoinBeidatsHand1",
+        "AssassinCoinBeidatsWill1",
+        "AssassinCoinBlackenedHeart1",
+        "AssassinCoinBrewConcoction1",
+        "AssassinCoinColossalCapacity1",
+        "AssassinCoinCrystallinePhylactory1",
+        "AssassinCoinDruidicChampion1",
+        "AssassinCoinEternalLife1",
+        "AssassinCoinFireSpellOnHit1",
+        "AssassinCoinHollowResonance1",
+        "AssassinCoinJadeHeritage1",
+        "AssassinCoinNavirasFracturing1",
+        "AssassinCoinNecromanticConduit1",
+        "AssassinCoinQuicksandHourglass1",
+        "AssassinCoinRhuzansReckoning1",
+        "AssassinCoinRhuzansTrap1",
+        "AssassinCoinSapOfNightmares3",
+        "AssassinCoinTheLesserHarmCritical1",
+        "AssassinCoinTravellersWisdomCostEfficiency1",
+        "AssassinCoinTravellersWisdomDamage1",
+        "AssassinCoinTravellersWisdomDefence1"
+      ],
+      "1": [
+        "AssassinCoinASolidPlan1",
+        "AssassinCoinAlteredFleshColdToFire1",
+        "AssassinCoinAlteredFleshLightningToFire1",
+        "AssassinCoinAlteredFleshPhysToFire1",
+        "AssassinCoinAncestralEmpowerment1",
+        "AssassinCoinAnvilsWeight1",
+        "AssassinCoinApexoftheMoment1",
+        "AssassinCoinAvidiy1",
+        "AssassinCoinAzmeriBrew1",
+        "AssassinCoinAzmeriBrew2",
+        "AssassinCoinBackStabs1",
+        "AssassinCoinBullseye1",
+        "AssassinCoinCalledShots1",
+        "AssassinCoinCathasBalance1",
+        "AssassinCoinChayulasGift1",
+        "AssassinCoinChayulasGift2",
+        "AssassinCoinCoalStoker1",
+        "AssassinCoinCrimsonPower1",
+        "AssassinCoinCrushingImpacts1",
+        "AssassinCoinDefensiveStyles1",
+        "AssassinCoinDreamersPath1",
+        "AssassinCoinEarthbreaker1",
+        "AssassinCoinElementalExpression1",
+        "AssassinCoinElementalExpression2",
+        "AssassinCoinElementalExpression3",
+        "AssassinCoinElementalExpression4",
+        "AssassinCoinEndlessMunitions1",
+        "AssassinCoinEnduringElixers1",
+        "AssassinCoinEnterTheDark1",
+        "AssassinCoinFarShot1",
+        "AssassinCoinForcedOutcome1",
+        "AssassinCoinForceofWill1",
+        "AssassinCoinForgedInFlame1",
+        "AssassinCoinFromtheAshes1",
+        "AssassinCoinFuriousWellspring1",
+        "AssassinCoinGatheringWinds1",
+        "AssassinCoinGraspOfTheVoid1",
+        "AssassinCoinGraspOfTheVoid2",
+        "AssassinCoinGraspingWounds1",
+        "AssassinCoinHarmonyWithin1",
+        "AssassinCoinHeavySnows1",
+        "AssassinCoinHeraldOfTheDreamer1",
+        "AssassinCoinHollowFocus1",
+        "AssassinCoinHollowForm1",
+        "AssassinCoinHollowForm2",
+        "AssassinCoinHulkingForm1",
+        "AssassinCoinIAmTheBlizzard1",
+        "AssassinCoinIAmTheBlizzard2",
+        "AssassinCoinIAmTheThunder1",
+        "AssassinCoinIAmTheThunder2",
+        "AssassinCoinIdolatry1",
+        "AssassinCoinIdolatry2",
+        "AssassinCoinImpodingImpacts1",
+        "AssassinCoinIncessantCacophony1",
+        "AssassinCoinIntoTheBreach1",
+        "AssassinCoinIntricateSigils1",
+        "AssassinCoinKeeperOfTheFlame1",
+        "AssassinCoinKelarisJudgement1",
+        "AssassinCoinKelarisMalediction1",
+        "AssassinCoinLeadMeThroughGrace1",
+        "AssassinCoinLeadTheCrusade1",
+        "AssassinCoinLucidDreaming1",
+        "AssassinCoinLurkInTheShadows1",
+        "AssassinCoinManifestWeapon1",
+        "AssassinCoinMartialAdept1",
+        "AssassinCoinMartialMaster1",
+        "AssassinCoinMartialMaster2",
+        "AssassinCoinMeditate1",
+        "AssassinCoinMountainsplitter1",
+        "AssassinCoinMuliplyingSquallsColdLimit1",
+        "AssassinCoinMuliplyingSquallsFireLimit1",
+        "AssassinCoinMuliplyingSquallsLightningLimit1",
+        "AssassinCoinMysteriousLineage1",
+        "AssassinCoinMysticAttunement1",
+        "AssassinCoinNavirasOasis1",
+        "AssassinCoinNavirasWell1",
+        "AssassinCoinNoMercy1",
+        "AssassinCoinNowandAgainEcho1",
+        "AssassinCoinNowandAgainRepeat1",
+        "AssassinCoinOnewithWinter1",
+        "AssassinCoinOverwhelmingToxicity1",
+        "AssassinCoinPenetrate1",
+        "AssassinCoinPointBlank1",
+        "AssassinCoinPrefixAdditionalMaximumImpale1",
+        "AssassinCoinPrefixAdditionalMaximumImpale2",
+        "AssassinCoinPrefixAilmentEffect1",
+        "AssassinCoinPrefixAilmentEffect2",
+        "AssassinCoinPrefixAllDefences1",
+        "AssassinCoinPrefixAllDefences2",
+        "AssassinCoinPrefixAmbushDamage1",
+        "AssassinCoinPrefixAmbushDamage2",
+        "AssassinCoinPrefixAreaOfEffect1",
+        "AssassinCoinPrefixAreaOfEffect2",
+        "AssassinCoinPrefixAttackDamage1",
+        "AssassinCoinPrefixAttackDamage2",
+        "AssassinCoinPrefixBeltFlaskRecovery1",
+        "AssassinCoinPrefixBeltFlaskRecovery2",
+        "AssassinCoinPrefixBlindEffect1",
+        "AssassinCoinPrefixBlindEffect2",
+        "AssassinCoinPrefixChaosDamage1",
+        "AssassinCoinPrefixChaosDamage2",
+        "AssassinCoinPrefixChaosResistance1",
+        "AssassinCoinPrefixChaosResistance2",
+        "AssassinCoinPrefixColdResistance1",
+        "AssassinCoinPrefixColdResistance2",
+        "AssassinCoinPrefixCriticalStrikeChance1",
+        "AssassinCoinPrefixCriticalStrikeChance2",
+        "AssassinCoinPrefixCriticalStrikeMultiplier1",
+        "AssassinCoinPrefixCriticalStrikeMultiplier2",
+        "AssassinCoinPrefixCurseEffect1",
+        "AssassinCoinPrefixCurseEffect2",
+        "AssassinCoinPrefixDamageVsRareOrUnique1",
+        "AssassinCoinPrefixDamageVsRareOrUnique2",
+        "AssassinCoinPrefixDamageWithShades1",
+        "AssassinCoinPrefixDamageWithShades2",
+        "AssassinCoinPrefixDamageasExtraCold1",
+        "AssassinCoinPrefixDamageasExtraCold2",
+        "AssassinCoinPrefixDamageasExtraFire1",
+        "AssassinCoinPrefixDamageasExtraFire2",
+        "AssassinCoinPrefixDamageasExtraLightning1",
+        "AssassinCoinPrefixDamageasExtraLightning2",
+        "AssassinCoinPrefixDamagingAilmentDuration1",
+        "AssassinCoinPrefixDamagingAilmentDuration2",
+        "AssassinCoinPrefixDexterity1",
+        "AssassinCoinPrefixDexterity2",
+        "AssassinCoinPrefixElectrocuteDamageIncrease1",
+        "AssassinCoinPrefixElectrocuteDamageIncrease2",
+        "AssassinCoinPrefixElectrocuteDuration1",
+        "AssassinCoinPrefixElectrocuteDuration2",
+        "AssassinCoinPrefixElementalDamagePercent1",
+        "AssassinCoinPrefixElementalDamagePercent2",
+        "AssassinCoinPrefixElementalPenetration1",
+        "AssassinCoinPrefixElementalPenetration2",
+        "AssassinCoinPrefixEnergyGeneration1",
+        "AssassinCoinPrefixEnergyGeneration2",
+        "AssassinCoinPrefixEnergyShieldDelay1",
+        "AssassinCoinPrefixEnergyShieldDelay2",
+        "AssassinCoinPrefixEvasionAppliesToDeflection1",
+        "AssassinCoinPrefixEvasionAppliesToDeflection2",
+        "AssassinCoinPrefixExertedAttackDamage1",
+        "AssassinCoinPrefixExertedAttackDamage2",
+        "AssassinCoinPrefixFasterAilmentDamageForJewel1",
+        "AssassinCoinPrefixFasterAilmentDamageForJewel2",
+        "AssassinCoinPrefixFireResistance1",
+        "AssassinCoinPrefixFireResistance2",
+        "AssassinCoinPrefixFreezeDamageIncrease1",
+        "AssassinCoinPrefixFreezeDamageIncrease2",
+        "AssassinCoinPrefixFreezeDuration1",
+        "AssassinCoinPrefixFreezeDuration2",
+        "AssassinCoinPrefixGlobalCooldownRecovery1",
+        "AssassinCoinPrefixGlobalCooldownRecovery2",
+        "AssassinCoinPrefixGlobalEnergyShieldPercent1",
+        "AssassinCoinPrefixGlobalEnergyShieldPercent2",
+        "AssassinCoinPrefixGlobalEvasionRatingPercent1",
+        "AssassinCoinPrefixGlobalEvasionRatingPercent2",
+        "AssassinCoinPrefixGloryGeneration1",
+        "AssassinCoinPrefixGloryGeneration2",
+        "AssassinCoinPrefixImpaleEffect1",
+        "AssassinCoinPrefixImpaleEffect2",
+        "AssassinCoinPrefixImpaleSurpassingChanceExtraction1",
+        "AssassinCoinPrefixImpaleSurpassingChanceExtraction2",
+        "AssassinCoinPrefixIncreasedAccuracyPercent1",
+        "AssassinCoinPrefixIncreasedAccuracyPercent2",
+        "AssassinCoinPrefixIncreasedAilmentThreshold1",
+        "AssassinCoinPrefixIncreasedAilmentThreshold2",
+        "AssassinCoinPrefixIncreasedBlockChance1",
+        "AssassinCoinPrefixIncreasedBlockChance2",
+        "AssassinCoinPrefixIncreasedStunThreshold1",
+        "AssassinCoinPrefixIncreasedStunThreshold2",
+        "AssassinCoinPrefixIntelligence1",
+        "AssassinCoinPrefixIntelligence2",
+        "AssassinCoinPrefixLifeLeechAmount1",
+        "AssassinCoinPrefixLifeLeechAmount2",
+        "AssassinCoinPrefixLifeRecoupForJewel1",
+        "AssassinCoinPrefixLifeRecoupForJewel2",
+        "AssassinCoinPrefixLifeRegenerationRate1",
+        "AssassinCoinPrefixLifeRegenerationRate2",
+        "AssassinCoinPrefixLightningResistance1",
+        "AssassinCoinPrefixLightningResistance2",
+        "AssassinCoinPrefixManaCostEfficiency1",
+        "AssassinCoinPrefixManaCostEfficiency2",
+        "AssassinCoinPrefixManaRegeneration1",
+        "AssassinCoinPrefixManaRegeneration2",
+        "AssassinCoinPrefixMarkEffect1",
+        "AssassinCoinPrefixMarkEffect2",
+        "AssassinCoinPrefixMaximumDarkness1",
+        "AssassinCoinPrefixMaximumDarkness2",
+        "AssassinCoinPrefixMaximumLifeIncreasePercent1",
+        "AssassinCoinPrefixMaximumLifeIncreasePercent2",
+        "AssassinCoinPrefixMaximumLifeOnKillPercent1",
+        "AssassinCoinPrefixMaximumLifeOnKillPercent2",
+        "AssassinCoinPrefixMaximumManaIncreasePercent1",
+        "AssassinCoinPrefixMaximumManaIncreasePercent2",
+        "AssassinCoinPrefixMaximumManaOnKillPercent1",
+        "AssassinCoinPrefixMaximumManaOnKillPercent2",
+        "AssassinCoinPrefixMovementSpeedWhileStealth1",
+        "AssassinCoinPrefixMovementSpeedWhileStealth2",
+        "AssassinCoinPrefixMovementVelocity1",
+        "AssassinCoinPrefixMovementVelocity2",
+        "AssassinCoinPrefixPhysicalDamagePercent1",
+        "AssassinCoinPrefixPhysicalDamagePercent2",
+        "AssassinCoinPrefixPinBuildup1",
+        "AssassinCoinPrefixPinBuildup2",
+        "AssassinCoinPrefixPinDuration1",
+        "AssassinCoinPrefixPinDuration2",
+        "AssassinCoinPrefixProjectileSpeed1",
+        "AssassinCoinPrefixProjectileSpeed2",
+        "AssassinCoinPrefixRemnantEffect1",
+        "AssassinCoinPrefixRemnantEffect2",
+        "AssassinCoinPrefixRemnantPickupRadiusIncrease1",
+        "AssassinCoinPrefixRemnantPickupRadiusIncrease2",
+        "AssassinCoinPrefixShadeDuration1",
+        "AssassinCoinPrefixShadeDuration2",
+        "AssassinCoinPrefixShadeLife1",
+        "AssassinCoinPrefixShadeLife2",
+        "AssassinCoinPrefixSkillEffectDuration1",
+        "AssassinCoinPrefixSkillEffectDuration2",
+        "AssassinCoinPrefixStrength1",
+        "AssassinCoinPrefixStrength2",
+        "AssassinCoinPrefixStunDamageIncrease1",
+        "AssassinCoinPrefixStunDamageIncrease2",
+        "AssassinCoinPrefixWarcrySpeed1",
+        "AssassinCoinPrefixWarcrySpeed2",
+        "AssassinCoinPrefixWitheredEffect1",
+        "AssassinCoinPrefixWitheredEffect2",
+        "AssassinCoinPriceofPower1",
+        "AssassinCoinProtectMeFromHarm1",
+        "AssassinCoinPyromanticPact1",
+        "AssassinCoinReactiveGrowth1",
+        "AssassinCoinReaper1",
+        "AssassinCoinRefractedInfusion1",
+        "AssassinCoinRelentlessPursuit1",
+        "AssassinCoinRenlysTraining1",
+        "AssassinCoinRighteousBastion1",
+        "AssassinCoinRunicMeridians1",
+        "AssassinCoinRunningAssault1",
+        "AssassinCoinRupturetheSoul1",
+        "AssassinCoinSacredFlow1",
+        "AssassinCoinSacredRituals1",
+        "AssassinCoinSanguimancy1",
+        "AssassinCoinSanguineTides1",
+        "AssassinCoinSapOfNightmares1",
+        "AssassinCoinSapOfNightmares2",
+        "AssassinCoinShademaster1",
+        "AssassinCoinShaperofStorms1",
+        "AssassinCoinShaperofWinter1",
+        "AssassinCoinSlinkAway1",
+        "AssassinCoinSmithsMasterwork1",
+        "AssassinCoinSmithsMasterwork2",
+        "AssassinCoinSmithsMasterwork3",
+        "AssassinCoinSoullessFormDamageBypassEnergyShield1",
+        "AssassinCoinSoullessFormManaRecoveryBasedOnLife1",
+        "AssassinCoinStoneSkin1",
+        "AssassinCoinStormsRecollectionRemnantEffect1",
+        "AssassinCoinStormsRecollectionRemnantReach1",
+        "AssassinCoinStrikeTrue1",
+        "AssassinCoinStrikeTwice1",
+        "AssassinCoinSunderMyEnemies1",
+        "AssassinCoinSundertheFlesh1",
+        "AssassinCoinSustainablePractices1",
+        "AssassinCoinTemperWeapon1",
+        "AssassinCoinTheFourthTeachingBaseRechargeTime1",
+        "AssassinCoinTheFourthTeachingRechargeRate1",
+        "AssassinCoinTheLesserHarmDamage1",
+        "AssassinCoinTheSoulSpringsEternal1",
+        "AssassinCoinTheSoulSpringsEternal2",
+        "AssassinCoinTheStormLord1",
+        "AssassinCoinThreadsOfChaos1",
+        "AssassinCoinThrillingChase1",
+        "AssassinCoinTurningoftheSeasonsDamageAsRandomElement1",
+        "AssassinCoinTurningoftheSeasonsExposure1",
+        "AssassinCoinTurtleCharm1",
+        "AssassinCoinUnboundAvatar1",
+        "AssassinCoinUnboundAvatar2",
+        "AssassinCoinUnnammedHeartwoodCombined1",
+        "AssassinCoinUnnammedHeartwoodMaximumTotem1",
+        "AssassinCoinUnnammedHeartwoodTotemCostEfficiency1",
+        "AssassinCoinVarashtasIntuition1",
+        "AssassinCoinVitalitySiphon1",
+        "AssassinCoinWarcallersBellow1",
+        "AssassinCoinWatchHowIDoIt1",
+        "AssassinCoinWayOfTheMountain1",
+        "AssassinCoinWayOfTheStonefist1",
+        "AssassinCoinWeaponMasteryBombardment1",
+        "AssassinCoinWeaponMasteryBombardment2",
+        "AssassinCoinWeaponMasteryConsideration1",
+        "AssassinCoinWeaponMasteryConsideration2",
+        "AssassinCoinWeaponMasteryConsideration3",
+        "AssassinCoinWeaponMasteryConviction1",
+        "AssassinCoinWeaponMasteryConviction2",
+        "AssassinCoinWeaponMasteryConviction3",
+        "AssassinCoinWeaponMasteryDetermination1",
+        "AssassinCoinWeaponMasteryDetermination2",
+        "AssassinCoinWeaponMasteryDetermination3",
+        "AssassinCoinWeaponMasteryMalice1",
+        "AssassinCoinWeaponMasteryMalice2",
+        "AssassinCoinWeaponMasteryPinpoint1",
+        "AssassinCoinWeaponMasteryPinpoint2",
+        "AssassinCoinWeaponMasteryRuin1",
+        "AssassinCoinWeaponMasteryRuin2",
+        "AssassinCoinWeaponMasteryRuin3",
+        "AssassinCoinWhispersoftheFlesh1",
+        "AssassinCoinWildwoodPersistence1",
+        "AssassinCoinWildwoodPersistence2",
+        "AssassinCoinWoodenWall1"
+      ]
+    },
+    "notes": {
+      "base_items": "All 1910 indexed IDs and 7 supplemental relics are present. Only explicit unique_only and unreleased states exclude new ordinary bases. Released does not establish acquisition.",
+      "mods": "Coin and Jewel spawn weights use 0/1 eligibility markers. The roll distribution, active tiers, coin-specific behaviour and 8 Sceptre reveal pools remain unconfirmed.",
+      "augments": "RuneOfTheAncients16 retains the rune-of-acrobatics exchange code as Rune of Liberation. TalismanFox grants bonded effects only to other Idols in body armour. SoulCoreVision has no exchange identifier in the retrieved item card.",
+      "Artificers_Orb": "The listed targets exclude Sceptres. The exported socketLimit of 3 includes special sockets and cannot establish ordinary socket creation.",
+      "VerisiumCrafts": "Result IDs identify possible transformations. Neither recipes nor stat deltas prove rarity, retention of explicit mods, quality, sockets, fractures, corruption, sanctification or repeat eligibility."
+    },
+    "sceptreIdols": {
+      "Fox_Idol": {
+        "status": "pending",
+        "reason": "Ordinary socket creation and eligible item states require verification."
+      },
+      "Idol_of_Maxarius": {
+        "status": "pending",
+        "reason": "Ordinary socket creation and eligible item states require verification."
+      },
+      "Idol_of_Thruldana": {
+        "status": "pending",
+        "reason": "Ordinary socket creation and eligible item states require verification."
+      }
+    },
+    "pendingCurrencyIds": [
+      "CELESTIAL_ALLOY",
+      "ANCIENT_LIQUID_DESPAIR",
+      "CONCENTRATED_LIQUID_FEAR",
+      "ANCIENT_CONCENTRATED_LIQUID_FEAR",
+      "ANCIENT_POTENT_LIQUID_MELANCHOLY"
+    ],
+    "pendingMaterialNames": [
+      "Soul Core of Vizoma",
+      "Aldur's Legacy Runes",
+      "Conqueror treasury reforge material"
+    ],
+    "fluxIds": [
+      "CHILLING_FLUX",
+      "BLAZING_FLUX",
+      "CRACKLING_FLUX",
+      "VOID_FLUX"
+    ],
+    "pendingJewelModifiers": {
+      "ordinary": 16,
+      "timeLost": 14
+    },
+    "celestialAlloy": {
+      "rule": "deterministic",
+      "source": "Celestial_Alloy",
+      "text": "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+      "outcomes": {
+        "AlloySpellLevelManaHybrid1": "equipment:prefix:alloy-spell-level-mana-hybrid1",
+        "AlloyAccuracyCritChanceHybrid1": "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+      },
+      "bases": {
+        "AlloySpellLevelManaHybrid1": [
+          "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand11",
+          "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand12",
+          "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand13",
+          "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand2",
+          "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand3",
+          "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand4",
+          "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand5",
+          "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand6",
+          "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand7",
+          "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand8",
+          "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff12",
+          "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff13",
+          "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff14",
+          "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7",
+          "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique1",
+          "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique3",
+          "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique4"
+        ],
+        "AlloyAccuracyCritChanceHybrid1": [
+          "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger1",
+          "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10",
+          "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10Endgame",
+          "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger11",
+          "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger13",
+          "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3",
+          "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3Endgame",
+          "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger4",
+          "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5",
+          "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5Endgame",
+          "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6",
+          "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6Endgame",
+          "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7",
+          "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7Endgame",
+          "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8",
+          "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8Endgame",
+          "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger9",
+          "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger9Endgame",
+          "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDaggerUnique1",
+          "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace1",
+          "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace10Endgame",
+          "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace11",
+          "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace12",
+          "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace13",
+          "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace3",
+          "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace3Cruel",
+          "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace3Endgame",
+          "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace4",
+          "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace5Endgame",
+          "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace6",
+          "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace6Cruel",
+          "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace6Endgame",
+          "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace7",
+          "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace7Cruel",
+          "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace7Endgame",
+          "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace8Endgame",
+          "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace9",
+          "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear10Endgame",
+          "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear5Endgame",
+          "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear8Endgame",
+          "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword1",
+          "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword11",
+          "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12",
+          "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12Endgame",
+          "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword13",
+          "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword14",
+          "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword14Endgame",
+          "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword1Unique",
+          "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword2",
+          "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4",
+          "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4Endgame",
+          "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword6",
+          "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7",
+          "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7Endgame",
+          "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword8",
+          "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow1",
+          "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow10",
+          "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow11",
+          "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow12",
+          "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow13",
+          "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2",
+          "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Cruel",
+          "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Endgame",
+          "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow3Endgame",
+          "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow4",
+          "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5",
+          "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Cruel",
+          "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Endgame",
+          "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow6Endgame",
+          "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow7Endgame",
+          "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8",
+          "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8Cruel",
+          "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8Endgame",
+          "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow9Endgame",
+          "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow1",
+          "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow10Endgame",
+          "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow12",
+          "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow13",
+          "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow2Endgame",
+          "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3",
+          "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Cruel",
+          "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Endgame",
+          "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4",
+          "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Cruel",
+          "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Endgame",
+          "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow5Endgame",
+          "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow6",
+          "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow7Endgame",
+          "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8",
+          "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Cruel",
+          "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Endgame",
+          "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow9",
+          "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff1",
+          "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff10",
+          "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff10Endgame",
+          "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff11",
+          "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff12",
+          "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff13",
+          "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3",
+          "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3Cruel",
+          "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3Endgame",
+          "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff4Endgame",
+          "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff5",
+          "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff5Cruel",
+          "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff5Endgame",
+          "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff6",
+          "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff7",
+          "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff7Cruel",
+          "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff7Endgame",
+          "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff8Endgame",
+          "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman1",
+          "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman10",
+          "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman10Endgame",
+          "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman12",
+          "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman2",
+          "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman2Endgame",
+          "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman5",
+          "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman5Endgame",
+          "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman7Endgame",
+          "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman8",
+          "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman8Cruel",
+          "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman8Endgame",
+          "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace1",
+          "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace10Endgame",
+          "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace11",
+          "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace12",
+          "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace13",
+          "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace4",
+          "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace5Endgame",
+          "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace6",
+          "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace6Cruel",
+          "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace6Endgame",
+          "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7",
+          "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7Cruel",
+          "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7Endgame",
+          "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace8Endgame",
+          "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace9",
+          "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword1",
+          "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10",
+          "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10Endgame",
+          "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword11",
+          "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword13",
+          "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14",
+          "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14Endgame",
+          "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword15",
+          "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword15Endgame",
+          "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword16",
+          "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword2",
+          "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4",
+          "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4Endgame",
+          "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5",
+          "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5Endgame",
+          "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6",
+          "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6Endgame",
+          "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7",
+          "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7Endgame",
+          "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword8",
+          "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword9",
+          "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSwordUnique2"
+        ]
+      },
+      "scope": "Guaranteed added modifier identity only. Random removal probabilities and numeric roll distributions remain unverified."
+    },
+    "jewels": {
+      "source": "mods_by_base",
+      "fields": [
+        "generation_type",
+        "required_level",
+        "groups",
+        "stats",
+        "implicit_tags"
+      ],
+      "eligible": {
+        "Metadata/Items/Jewels/JewelDiamond": [
+          "JewelAccuracy",
+          "JewelAdditionalMaximumImpale",
+          "JewelAilmentChance",
+          "JewelAilmentEffect",
+          "JewelAilmentThreshold",
+          "JewelAilmentThresholdfromEnergyShield",
+          "JewelAmbushDamage",
+          "JewelAreaofEffect",
+          "JewelArmour",
+          "JewelArmourBreak",
+          "JewelArmourBreakDuration",
+          "JewelAttackDamage",
+          "JewelAttackSpeed",
+          "JewelBannerArea",
+          "JewelBannerDuration",
+          "JewelBannerValourGained",
+          "JewelBleedingDuration",
+          "JewelBleedingEffect",
+          "JewelBlindEffect",
+          "JewelBlock",
+          "JewelBowAccuracyRating",
+          "JewelBowDamage",
+          "JewelCastSpeed",
+          "JewelChainFromTerrain",
+          "JewelChaosDamage",
+          "JewelCharmChargesGained",
+          "JewelCharmDamageWhileUsing",
+          "JewelCharmDuration",
+          "JewelChillDuration",
+          "JewelColdDamage",
+          "JewelColdPenetration",
+          "JewelCompanionDamage",
+          "JewelCompanionLife",
+          "JewelCooldownSpeed",
+          "JewelCorpses",
+          "JewelCriticalAilmentEffect",
+          "JewelCriticalDamage",
+          "JewelCrossbowDamage",
+          "JewelCrossbowReloadSpeed",
+          "JewelCurseArea",
+          "JewelCurseDelay",
+          "JewelCurseDuration",
+          "JewelCurseEffect",
+          "JewelDaggerDamage",
+          "JewelDamageVsRareOrUnique",
+          "JewelDamagefromMana",
+          "JewelDamagevsArmourBrokenEnemies",
+          "JewelDamagingAilmentDuration",
+          "JewelDebuffExpiry",
+          "JewelElementalAilmentDuration",
+          "JewelElementalDamage",
+          "JewelEmpoweredAttackDamage",
+          "JewelEnergy",
+          "JewelEnergyShield",
+          "JewelEnergyShieldDelay",
+          "JewelEvasion",
+          "JewelFasterAilments",
+          "JewelFireDamage",
+          "JewelFirePenetration",
+          "JewelFlaskChargesGained",
+          "JewelFlaskDuration",
+          "JewelFocusEnergyShield",
+          "JewelForkingProjectiles",
+          "JewelFragmentDamage",
+          "JewelFreezeAmount",
+          "JewelFreezeThreshold",
+          "JewelHazardDamage",
+          "JewelHazardRearmChance",
+          "JewelHeraldDamage",
+          "JewelIgniteChance",
+          "JewelIgniteEffect",
+          "JewelImpaleMagnitude",
+          "JewelImpaleSurpassingExtract",
+          "JewelIncreasedDuration",
+          "JewelKnockback",
+          "JewelLifeCost",
+          "JewelLifeFlaskChargeGen",
+          "JewelLifeFlaskRecovery",
+          "JewelLifeLeech",
+          "JewelLifeRecoup",
+          "JewelLifeRegeneration",
+          "JewelLifeonKill",
+          "JewelLightningDamage",
+          "JewelLightningPenetration",
+          "JewelMaceDamage",
+          "JewelMaceStun",
+          "JewelManaFlaskChargeGen",
+          "JewelManaFlaskRecovery",
+          "JewelManaLeech",
+          "JewelManaRegeneration",
+          "JewelManaonKill",
+          "JewelMarkCastSpeed",
+          "JewelMarkDuration",
+          "JewelMarkEffect",
+          "JewelMaximumColdResistance",
+          "JewelMaximumFireResistance",
+          "JewelMaximumLightningResistance",
+          "JewelMaximumRage",
+          "JewelMeleeDamage",
+          "JewelMeleeDamageIfProjectileHitRecently",
+          "JewelMinionArea",
+          "JewelMinionAttackandCastSpeed",
+          "JewelMinionChaosResistance",
+          "JewelMinionCriticalMultiplier",
+          "JewelMinionDamage",
+          "JewelMinionLife",
+          "JewelMinionPhysicalDamageReduction",
+          "JewelMinionResistances",
+          "JewelMovementSpeed",
+          "JewelOfferingDuration",
+          "JewelOfferingLife",
+          "JewelParriedDebuffDuration",
+          "JewelParryDamage",
+          "JewelPhysicalDamage",
+          "JewelPiercingProjectiles",
+          "JewelPinBuildup",
+          "JewelPlantDamage",
+          "JewelPoisonDamage",
+          "JewelPoisonDuration",
+          "JewelPresenceRadius",
+          "JewelProjectileDamage",
+          "JewelProjectileDamageIfMeleeHitRecently",
+          "JewelProjectileSpeed",
+          "JewelQuarterstaffDamage",
+          "JewelQuarterstaffFreezeBuildup",
+          "JewelQuiverEffect",
+          "JewelRageonHit",
+          "JewelRagewhenHit",
+          "JewelSanddiskArea",
+          "JewelSanddiskTravelDistance",
+          "JewelShadeDuration",
+          "JewelShadeLife",
+          "JewelShapeshiftDamage",
+          "JewelShieldDefences",
+          "JewelShockChance",
+          "JewelShockDuration",
+          "JewelShockEffect",
+          "JewelSlowEffectOnSelf",
+          "JewelSpearDamage",
+          "JewelSpellDamage",
+          "JewelStunBuildup",
+          "JewelStunThreshold",
+          "JewelStunThresholdDuringParry",
+          "JewelStunThresholdIfNotStunnedRecently",
+          "JewelStunThresholdfromEnergyShield",
+          "JewelSurpassingFissure",
+          "JewelSwordDamage",
+          "JewelThorns",
+          "JewelTotemDamage",
+          "JewelTotemLife",
+          "JewelTotemPlacementSpeed",
+          "JewelTrapCooldownRecovery",
+          "JewelTrapDamage",
+          "JewelTriggeredSpellDamage",
+          "JewelWarcryCooldown",
+          "JewelWarcryDamage",
+          "JewelWarcrySpeed",
+          "JewelWitheredEffect"
+        ],
+        "Metadata/Items/Jewels/JewelDex": [
+          "JewelAccuracy",
+          "JewelAdditionalMaximumImpale",
+          "JewelAilmentChance",
+          "JewelAilmentEffect",
+          "JewelAilmentThreshold",
+          "JewelAmbushDamage",
+          "JewelAttackDamage",
+          "JewelAttackSpeed",
+          "JewelBlindEffect",
+          "JewelBowAccuracyRating",
+          "JewelBowDamage",
+          "JewelChainFromTerrain",
+          "JewelCharmChargesGained",
+          "JewelCharmDamageWhileUsing",
+          "JewelCharmDuration",
+          "JewelCompanionDamage",
+          "JewelCompanionLife",
+          "JewelCooldownSpeed",
+          "JewelCriticalAilmentEffect",
+          "JewelCriticalDamage",
+          "JewelCrossbowDamage",
+          "JewelCrossbowReloadSpeed",
+          "JewelDamageVsRareOrUnique",
+          "JewelDamagingAilmentDuration",
+          "JewelDebuffExpiry",
+          "JewelElementalAilmentDuration",
+          "JewelElementalDamage",
+          "JewelEvasion",
+          "JewelFasterAilments",
+          "JewelFlaskChargesGained",
+          "JewelFlaskDuration",
+          "JewelForkingProjectiles",
+          "JewelFragmentDamage",
+          "JewelHazardDamage",
+          "JewelHazardRearmChance",
+          "JewelHeraldDamage",
+          "JewelImpaleMagnitude",
+          "JewelImpaleSurpassingExtract",
+          "JewelLifeFlaskChargeGen",
+          "JewelLifeFlaskRecovery",
+          "JewelLightningDamage",
+          "JewelLightningPenetration",
+          "JewelManaFlaskChargeGen",
+          "JewelManaFlaskRecovery",
+          "JewelManaLeech",
+          "JewelMarkCastSpeed",
+          "JewelMarkDuration",
+          "JewelMarkEffect",
+          "JewelMaximumLightningResistance",
+          "JewelMeleeDamageIfProjectileHitRecently",
+          "JewelMovementSpeed",
+          "JewelParriedDebuffDuration",
+          "JewelParryDamage",
+          "JewelPiercingProjectiles",
+          "JewelPinBuildup",
+          "JewelPlantDamage",
+          "JewelPoisonDamage",
+          "JewelPoisonDuration",
+          "JewelProjectileDamage",
+          "JewelProjectileDamageIfMeleeHitRecently",
+          "JewelProjectileSpeed",
+          "JewelQuarterstaffDamage",
+          "JewelQuarterstaffFreezeBuildup",
+          "JewelQuiverEffect",
+          "JewelSanddiskArea",
+          "JewelSanddiskTravelDistance",
+          "JewelShadeDuration",
+          "JewelShadeLife",
+          "JewelShockChance",
+          "JewelShockDuration",
+          "JewelShockEffect",
+          "JewelSlowEffectOnSelf",
+          "JewelSpearDamage",
+          "JewelStunThresholdDuringParry",
+          "JewelStunThresholdIfNotStunnedRecently",
+          "JewelTrapCooldownRecovery"
+        ],
+        "Metadata/Items/Jewels/JewelStr": [
+          "JewelAreaofEffect",
+          "JewelArmour",
+          "JewelArmourBreak",
+          "JewelArmourBreakDuration",
+          "JewelAttackDamage",
+          "JewelBannerArea",
+          "JewelBannerDuration",
+          "JewelBannerValourGained",
+          "JewelBleedingDuration",
+          "JewelBleedingEffect",
+          "JewelBlock",
+          "JewelCriticalAilmentEffect",
+          "JewelCriticalDamage",
+          "JewelDamagevsArmourBrokenEnemies",
+          "JewelElementalDamage",
+          "JewelEmpoweredAttackDamage",
+          "JewelFireDamage",
+          "JewelFirePenetration",
+          "JewelIgniteChance",
+          "JewelIgniteEffect",
+          "JewelIncreasedDuration",
+          "JewelKnockback",
+          "JewelLifeCost",
+          "JewelLifeLeech",
+          "JewelLifeRegeneration",
+          "JewelMaceDamage",
+          "JewelMaceStun",
+          "JewelMaximumFireResistance",
+          "JewelMaximumRage",
+          "JewelMeleeDamage",
+          "JewelMinionArea",
+          "JewelMinionLife",
+          "JewelMinionPhysicalDamageReduction",
+          "JewelPhysicalDamage",
+          "JewelPlantDamage",
+          "JewelPresenceRadius",
+          "JewelRageonHit",
+          "JewelRagewhenHit",
+          "JewelSanddiskArea",
+          "JewelSanddiskTravelDistance",
+          "JewelShapeshiftDamage",
+          "JewelShieldDefences",
+          "JewelStunBuildup",
+          "JewelStunThreshold",
+          "JewelSurpassingFissure",
+          "JewelSwordDamage",
+          "JewelThorns",
+          "JewelTotemDamage",
+          "JewelTotemLife",
+          "JewelTotemPlacementSpeed",
+          "JewelWarcryCooldown",
+          "JewelWarcryDamage",
+          "JewelWarcrySpeed"
+        ],
+        "Metadata/Items/Jewels/JewelInt": [
+          "JewelAilmentChance",
+          "JewelAilmentEffect",
+          "JewelAilmentThresholdfromEnergyShield",
+          "JewelAreaofEffect",
+          "JewelCastSpeed",
+          "JewelChaosDamage",
+          "JewelChillDuration",
+          "JewelColdDamage",
+          "JewelColdPenetration",
+          "JewelCorpses",
+          "JewelCriticalAilmentEffect",
+          "JewelCriticalDamage",
+          "JewelCurseArea",
+          "JewelCurseDelay",
+          "JewelCurseDuration",
+          "JewelCurseEffect",
+          "JewelDaggerDamage",
+          "JewelDamagefromMana",
+          "JewelDamagingAilmentDuration",
+          "JewelDebuffExpiry",
+          "JewelElementalDamage",
+          "JewelEnergy",
+          "JewelEnergyShield",
+          "JewelEnergyShieldDelay",
+          "JewelFasterAilments",
+          "JewelFocusEnergyShield",
+          "JewelFragmentDamage",
+          "JewelFreezeAmount",
+          "JewelFreezeThreshold",
+          "JewelHazardRearmChance",
+          "JewelIgniteChance",
+          "JewelIgniteEffect",
+          "JewelIncreasedDuration",
+          "JewelLifeRecoup",
+          "JewelLifeonKill",
+          "JewelManaRegeneration",
+          "JewelManaonKill",
+          "JewelMaximumColdResistance",
+          "JewelMinionAttackandCastSpeed",
+          "JewelMinionChaosResistance",
+          "JewelMinionCriticalMultiplier",
+          "JewelMinionDamage",
+          "JewelMinionResistances",
+          "JewelOfferingDuration",
+          "JewelOfferingLife",
+          "JewelPlantDamage",
+          "JewelPresenceRadius",
+          "JewelQuarterstaffFreezeBuildup",
+          "JewelShadeDuration",
+          "JewelShadeLife",
+          "JewelShapeshiftDamage",
+          "JewelShockChance",
+          "JewelShockDuration",
+          "JewelShockEffect",
+          "JewelSpellDamage",
+          "JewelStunThresholdfromEnergyShield",
+          "JewelTrapCooldownRecovery",
+          "JewelTrapDamage",
+          "JewelTriggeredSpellDamage",
+          "JewelWitheredEffect"
+        ],
+        "Metadata/Items/Jewels/JewelRadiusDiamond": [
+          "JewelRadiusAccuracy",
+          "JewelRadiusAilmentChance",
+          "JewelRadiusAilmentEffect",
+          "JewelRadiusAilmentThreshold",
+          "JewelRadiusAilmentThresholdfromEnergyShield",
+          "JewelRadiusAmbushDamage",
+          "JewelRadiusAreaofEffect",
+          "JewelRadiusArmour",
+          "JewelRadiusArmourBreak",
+          "JewelRadiusArmourBreakDuration",
+          "JewelRadiusAttackDamage",
+          "JewelRadiusAttackSpeed",
+          "JewelRadiusBannerArea",
+          "JewelRadiusBannerDuration",
+          "JewelRadiusBannerValourGained",
+          "JewelRadiusBleedingDuration",
+          "JewelRadiusBleedingEffect",
+          "JewelRadiusBlindEffect",
+          "JewelRadiusBlock",
+          "JewelRadiusBowAccuracyRating",
+          "JewelRadiusBowDamage",
+          "JewelRadiusCastSpeed",
+          "JewelRadiusChainFromTerrain",
+          "JewelRadiusChaosDamage",
+          "JewelRadiusCharmChargesGained",
+          "JewelRadiusCharmDamageWhileUsing",
+          "JewelRadiusCharmDuration",
+          "JewelRadiusChillDuration",
+          "JewelRadiusColdDamage",
+          "JewelRadiusColdPenetration",
+          "JewelRadiusCompanionDamage",
+          "JewelRadiusCompanionLife",
+          "JewelRadiusCooldownSpeed",
+          "JewelRadiusCorpses",
+          "JewelRadiusCriticalAilmentEffect",
+          "JewelRadiusCriticalDamage",
+          "JewelRadiusCrossbowDamage",
+          "JewelRadiusCrossbowReloadSpeed",
+          "JewelRadiusCurseArea",
+          "JewelRadiusCurseDuration",
+          "JewelRadiusCurseEffect",
+          "JewelRadiusDaggerDamage",
+          "JewelRadiusDamageVsRareOrUnique",
+          "JewelRadiusDamagefromMana",
+          "JewelRadiusDamagevsArmourBrokenEnemies",
+          "JewelRadiusDamagingAilmentDuration",
+          "JewelRadiusDebuffExpiry",
+          "JewelRadiusElementalAilmentDuration",
+          "JewelRadiusElementalDamage",
+          "JewelRadiusEmpoweredAttackDamage",
+          "JewelRadiusEnergy",
+          "JewelRadiusEnergyShield",
+          "JewelRadiusEnergyShieldDelay",
+          "JewelRadiusEvasion",
+          "JewelRadiusFasterAilments",
+          "JewelRadiusFireDamage",
+          "JewelRadiusFirePenetration",
+          "JewelRadiusFlaskChargesGained",
+          "JewelRadiusFlaskDuration",
+          "JewelRadiusFocusEnergyShield",
+          "JewelRadiusForkingProjectiles",
+          "JewelRadiusFragmentDamage",
+          "JewelRadiusFreezeAmount",
+          "JewelRadiusFreezeThreshold",
+          "JewelRadiusHazardDamage",
+          "JewelRadiusHazardRearmChance",
+          "JewelRadiusHeraldDamage",
+          "JewelRadiusIgniteChance",
+          "JewelRadiusIgniteEffect",
+          "JewelRadiusImpaleMagnitude",
+          "JewelRadiusImpaleSurpassingExtract",
+          "JewelRadiusIncreasedDuration",
+          "JewelRadiusKnockback",
+          "JewelRadiusLargeSize",
+          "JewelRadiusLifeCost",
+          "JewelRadiusLifeFlaskChargeGen",
+          "JewelRadiusLifeFlaskRecovery",
+          "JewelRadiusLifeLeech",
+          "JewelRadiusLifeRecoup",
+          "JewelRadiusLifeRegeneration",
+          "JewelRadiusLifeonKill",
+          "JewelRadiusLightningDamage",
+          "JewelRadiusLightningPenetration",
+          "JewelRadiusMaceDamage",
+          "JewelRadiusMaceStun",
+          "JewelRadiusManaFlaskChargeGen",
+          "JewelRadiusManaFlaskRecovery",
+          "JewelRadiusManaLeech",
+          "JewelRadiusManaRegeneration",
+          "JewelRadiusManaonKill",
+          "JewelRadiusMarkCastSpeed",
+          "JewelRadiusMarkDuration",
+          "JewelRadiusMarkEffect",
+          "JewelRadiusMaximumRage",
+          "JewelRadiusMediumSize",
+          "JewelRadiusMeleeDamage",
+          "JewelRadiusMeleeDamageIfProjectileHitRecently",
+          "JewelRadiusMinionArea",
+          "JewelRadiusMinionAttackandCastSpeed",
+          "JewelRadiusMinionChaosResistance",
+          "JewelRadiusMinionCriticalChance",
+          "JewelRadiusMinionCriticalMultiplier",
+          "JewelRadiusMinionDamage",
+          "JewelRadiusMinionLife",
+          "JewelRadiusMinionPhysicalDamageReduction",
+          "JewelRadiusMinionResistances",
+          "JewelRadiusMovementSpeed",
+          "JewelRadiusNotableEffectNew",
+          "JewelRadiusOfferingDuration",
+          "JewelRadiusOfferingLife",
+          "JewelRadiusParriedDebuffDuration",
+          "JewelRadiusParryDamage",
+          "JewelRadiusPhysicalDamage",
+          "JewelRadiusPiercingProjectiles",
+          "JewelRadiusPinBuildup",
+          "JewelRadiusPlantDamage",
+          "JewelRadiusPoisonDamage",
+          "JewelRadiusPoisonDuration",
+          "JewelRadiusPresenceRadius",
+          "JewelRadiusProjectileDamage",
+          "JewelRadiusProjectileDamageIfMeleeHitRecently",
+          "JewelRadiusProjectileSpeed",
+          "JewelRadiusQuarterstaffDamage",
+          "JewelRadiusQuarterstaffFreezeBuildup",
+          "JewelRadiusQuiverEffect",
+          "JewelRadiusRageonHit",
+          "JewelRadiusRagewhenHit",
+          "JewelRadiusSanddiskArea",
+          "JewelRadiusSanddiskTravelDistance",
+          "JewelRadiusShadeDuration",
+          "JewelRadiusShadeLife",
+          "JewelRadiusShapeshiftDamage",
+          "JewelRadiusShieldDefences",
+          "JewelRadiusShockChance",
+          "JewelRadiusShockDuration",
+          "JewelRadiusShockEffect",
+          "JewelRadiusSlowEffectOnSelf",
+          "JewelRadiusSmallNodeEffect",
+          "JewelRadiusSpearDamage",
+          "JewelRadiusSpellDamage",
+          "JewelRadiusStunBuildup",
+          "JewelRadiusStunThreshold",
+          "JewelRadiusStunThresholdDuringParry",
+          "JewelRadiusStunThresholdIfNotStunnedRecently",
+          "JewelRadiusStunThresholdfromEnergyShield",
+          "JewelRadiusSurpassingFissure",
+          "JewelRadiusSwordDamage",
+          "JewelRadiusThorns",
+          "JewelRadiusTotemDamage",
+          "JewelRadiusTotemLife",
+          "JewelRadiusTotemPlacementSpeed",
+          "JewelRadiusTrapCooldownRecovery",
+          "JewelRadiusTrapDamage",
+          "JewelRadiusTriggeredSpellDamage",
+          "JewelRadiusWarcryCooldown",
+          "JewelRadiusWarcryDamage",
+          "JewelRadiusWarcrySpeed",
+          "JewelRadiusWitheredEffect"
+        ],
+        "Metadata/Items/Jewels/JewelRadiusDex": [
+          "JewelRadiusAccuracy",
+          "JewelRadiusAilmentChance",
+          "JewelRadiusAilmentEffect",
+          "JewelRadiusAilmentThreshold",
+          "JewelRadiusAmbushDamage",
+          "JewelRadiusAttackDamage",
+          "JewelRadiusAttackSpeed",
+          "JewelRadiusBlindEffect",
+          "JewelRadiusBowAccuracyRating",
+          "JewelRadiusBowDamage",
+          "JewelRadiusChainFromTerrain",
+          "JewelRadiusCharmChargesGained",
+          "JewelRadiusCharmDamageWhileUsing",
+          "JewelRadiusCharmDuration",
+          "JewelRadiusCompanionDamage",
+          "JewelRadiusCompanionLife",
+          "JewelRadiusCooldownSpeed",
+          "JewelRadiusCriticalAilmentEffect",
+          "JewelRadiusCriticalDamage",
+          "JewelRadiusCrossbowDamage",
+          "JewelRadiusCrossbowReloadSpeed",
+          "JewelRadiusDamageVsRareOrUnique",
+          "JewelRadiusDamagingAilmentDuration",
+          "JewelRadiusDebuffExpiry",
+          "JewelRadiusElementalAilmentDuration",
+          "JewelRadiusElementalDamage",
+          "JewelRadiusEvasion",
+          "JewelRadiusFasterAilments",
+          "JewelRadiusFlaskChargesGained",
+          "JewelRadiusFlaskDuration",
+          "JewelRadiusForkingProjectiles",
+          "JewelRadiusFragmentDamage",
+          "JewelRadiusHazardDamage",
+          "JewelRadiusHazardRearmChance",
+          "JewelRadiusHeraldDamage",
+          "JewelRadiusImpaleMagnitude",
+          "JewelRadiusImpaleSurpassingExtract",
+          "JewelRadiusLargeSize",
+          "JewelRadiusLifeFlaskChargeGen",
+          "JewelRadiusLifeFlaskRecovery",
+          "JewelRadiusLightningDamage",
+          "JewelRadiusLightningPenetration",
+          "JewelRadiusManaFlaskChargeGen",
+          "JewelRadiusManaFlaskRecovery",
+          "JewelRadiusManaLeech",
+          "JewelRadiusMarkCastSpeed",
+          "JewelRadiusMarkDuration",
+          "JewelRadiusMarkEffect",
+          "JewelRadiusMediumSize",
+          "JewelRadiusMeleeDamageIfProjectileHitRecently",
+          "JewelRadiusMovementSpeed",
+          "JewelRadiusNotableEffectNew",
+          "JewelRadiusParriedDebuffDuration",
+          "JewelRadiusParryDamage",
+          "JewelRadiusPiercingProjectiles",
+          "JewelRadiusPinBuildup",
+          "JewelRadiusPlantDamage",
+          "JewelRadiusPoisonDamage",
+          "JewelRadiusPoisonDuration",
+          "JewelRadiusProjectileDamage",
+          "JewelRadiusProjectileDamageIfMeleeHitRecently",
+          "JewelRadiusProjectileSpeed",
+          "JewelRadiusQuarterstaffDamage",
+          "JewelRadiusQuarterstaffFreezeBuildup",
+          "JewelRadiusQuiverEffect",
+          "JewelRadiusSanddiskArea",
+          "JewelRadiusSanddiskTravelDistance",
+          "JewelRadiusShadeDuration",
+          "JewelRadiusShadeLife",
+          "JewelRadiusShockChance",
+          "JewelRadiusShockDuration",
+          "JewelRadiusShockEffect",
+          "JewelRadiusSlowEffectOnSelf",
+          "JewelRadiusSmallNodeEffect",
+          "JewelRadiusSpearDamage",
+          "JewelRadiusStunThresholdDuringParry",
+          "JewelRadiusStunThresholdIfNotStunnedRecently",
+          "JewelRadiusTrapCooldownRecovery"
+        ],
+        "Metadata/Items/Jewels/JewelRadiusStr": [
+          "JewelRadiusAreaofEffect",
+          "JewelRadiusArmour",
+          "JewelRadiusArmourBreak",
+          "JewelRadiusArmourBreakDuration",
+          "JewelRadiusAttackDamage",
+          "JewelRadiusBannerArea",
+          "JewelRadiusBannerDuration",
+          "JewelRadiusBannerValourGained",
+          "JewelRadiusBleedingDuration",
+          "JewelRadiusBleedingEffect",
+          "JewelRadiusBlock",
+          "JewelRadiusCriticalAilmentEffect",
+          "JewelRadiusCriticalDamage",
+          "JewelRadiusDamagevsArmourBrokenEnemies",
+          "JewelRadiusElementalDamage",
+          "JewelRadiusEmpoweredAttackDamage",
+          "JewelRadiusFireDamage",
+          "JewelRadiusFirePenetration",
+          "JewelRadiusIgniteChance",
+          "JewelRadiusIgniteEffect",
+          "JewelRadiusIncreasedDuration",
+          "JewelRadiusKnockback",
+          "JewelRadiusLargeSize",
+          "JewelRadiusLifeCost",
+          "JewelRadiusLifeLeech",
+          "JewelRadiusLifeRegeneration",
+          "JewelRadiusMaceDamage",
+          "JewelRadiusMaceStun",
+          "JewelRadiusMaximumRage",
+          "JewelRadiusMediumSize",
+          "JewelRadiusMeleeDamage",
+          "JewelRadiusMinionArea",
+          "JewelRadiusMinionLife",
+          "JewelRadiusMinionPhysicalDamageReduction",
+          "JewelRadiusNotableEffectNew",
+          "JewelRadiusPhysicalDamage",
+          "JewelRadiusPlantDamage",
+          "JewelRadiusPresenceRadius",
+          "JewelRadiusRageonHit",
+          "JewelRadiusRagewhenHit",
+          "JewelRadiusSanddiskArea",
+          "JewelRadiusSanddiskTravelDistance",
+          "JewelRadiusShapeshiftDamage",
+          "JewelRadiusShieldDefences",
+          "JewelRadiusSmallNodeEffect",
+          "JewelRadiusStunBuildup",
+          "JewelRadiusStunThreshold",
+          "JewelRadiusSurpassingFissure",
+          "JewelRadiusSwordDamage",
+          "JewelRadiusThorns",
+          "JewelRadiusTotemDamage",
+          "JewelRadiusTotemLife",
+          "JewelRadiusTotemPlacementSpeed",
+          "JewelRadiusWarcryCooldown",
+          "JewelRadiusWarcryDamage",
+          "JewelRadiusWarcrySpeed"
+        ],
+        "Metadata/Items/Jewels/JewelRadiusInt": [
+          "JewelRadiusAilmentChance",
+          "JewelRadiusAilmentEffect",
+          "JewelRadiusAilmentThresholdfromEnergyShield",
+          "JewelRadiusAreaofEffect",
+          "JewelRadiusCastSpeed",
+          "JewelRadiusChaosDamage",
+          "JewelRadiusChillDuration",
+          "JewelRadiusColdDamage",
+          "JewelRadiusColdPenetration",
+          "JewelRadiusCorpses",
+          "JewelRadiusCriticalAilmentEffect",
+          "JewelRadiusCriticalDamage",
+          "JewelRadiusCurseArea",
+          "JewelRadiusCurseDuration",
+          "JewelRadiusCurseEffect",
+          "JewelRadiusDaggerDamage",
+          "JewelRadiusDamagefromMana",
+          "JewelRadiusDamagingAilmentDuration",
+          "JewelRadiusDebuffExpiry",
+          "JewelRadiusElementalDamage",
+          "JewelRadiusEnergy",
+          "JewelRadiusEnergyShield",
+          "JewelRadiusEnergyShieldDelay",
+          "JewelRadiusFasterAilments",
+          "JewelRadiusFocusEnergyShield",
+          "JewelRadiusFragmentDamage",
+          "JewelRadiusFreezeAmount",
+          "JewelRadiusFreezeThreshold",
+          "JewelRadiusHazardRearmChance",
+          "JewelRadiusIgniteChance",
+          "JewelRadiusIgniteEffect",
+          "JewelRadiusIncreasedDuration",
+          "JewelRadiusLargeSize",
+          "JewelRadiusLifeRecoup",
+          "JewelRadiusLifeonKill",
+          "JewelRadiusManaRegeneration",
+          "JewelRadiusManaonKill",
+          "JewelRadiusMediumSize",
+          "JewelRadiusMinionAttackandCastSpeed",
+          "JewelRadiusMinionChaosResistance",
+          "JewelRadiusMinionCriticalChance",
+          "JewelRadiusMinionCriticalMultiplier",
+          "JewelRadiusMinionDamage",
+          "JewelRadiusMinionResistances",
+          "JewelRadiusNotableEffectNew",
+          "JewelRadiusOfferingDuration",
+          "JewelRadiusOfferingLife",
+          "JewelRadiusPlantDamage",
+          "JewelRadiusPresenceRadius",
+          "JewelRadiusQuarterstaffFreezeBuildup",
+          "JewelRadiusShadeDuration",
+          "JewelRadiusShadeLife",
+          "JewelRadiusShapeshiftDamage",
+          "JewelRadiusShockChance",
+          "JewelRadiusShockDuration",
+          "JewelRadiusShockEffect",
+          "JewelRadiusSmallNodeEffect",
+          "JewelRadiusSpellDamage",
+          "JewelRadiusStunThresholdfromEnergyShield",
+          "JewelRadiusTrapCooldownRecovery",
+          "JewelRadiusTrapDamage",
+          "JewelRadiusTriggeredSpellDamage",
+          "JewelRadiusWitheredEffect"
+        ]
+      },
+      "modifiers": {
+        "JewelAccuracy": [
+          "prefix",
+          1,
+          [
+            "IncreasedAccuracyPercent"
+          ],
+          [
+            {
+              "id": "accuracy_rating_+%",
+              "max": 9,
+              "min": 6
+            }
+          ],
+          [
+            "attack"
+          ]
+        ],
+        "JewelAdditionalMaximumImpale": [
+          "suffix",
+          1,
+          [
+            "AdditionalMaximumImpale"
+          ],
+          [
+            {
+              "id": "number_of_additional_maximum_impale_stacks",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          [
+            "physical_damage",
+            "damage",
+            "physical"
+          ]
+        ],
+        "JewelAilmentChance": [
+          "suffix",
+          1,
+          [
+            "AilmentChance"
+          ],
+          [
+            {
+              "id": "ailment_chance_+%",
+              "max": 12,
+              "min": 8
+            }
+          ],
+          [
+            "ailment"
+          ]
+        ],
+        "JewelAilmentEffect": [
+          "prefix",
+          1,
+          [
+            "AilmentEffect"
+          ],
+          [
+            {
+              "id": "ailment_effect_+%",
+              "max": 12,
+              "min": 8
+            }
+          ],
+          [
+            "damage",
+            "ailment"
+          ]
+        ],
+        "JewelAilmentThreshold": [
+          "suffix",
+          1,
+          [
+            "AilmentThreshold"
+          ],
+          [
+            {
+              "id": "ailment_threshold_+%",
+              "max": 18,
+              "min": 12
+            }
+          ],
+          [
+            "ailment"
+          ]
+        ],
+        "JewelAilmentThresholdfromEnergyShield": [
+          "suffix",
+          1,
+          [
+            "AilmentThresholdfromEnergyShield"
+          ],
+          [
+            {
+              "id": "add_%_maximum_energy_shield_to_ailment_threshold",
+              "max": 12,
+              "min": 8
+            }
+          ],
+          [
+            "ailment"
+          ]
+        ],
+        "JewelAmbushDamage": [
+          "prefix",
+          1,
+          [
+            "AmbushDamage"
+          ],
+          [
+            {
+              "id": "ambushing_skill_damage_+%",
+              "max": 15,
+              "min": 10
+            }
+          ],
+          [
+            "damage"
+          ]
+        ],
+        "JewelAreaofEffect": [
+          "prefix",
+          1,
+          [
+            "AreaOfEffect"
+          ],
+          [
+            {
+              "id": "base_skill_area_of_effect_+%",
+              "max": 6,
+              "min": 4
+            }
+          ],
+          []
+        ],
+        "JewelArmour": [
+          "prefix",
+          1,
+          [
+            "IncreasedPhysicalDamageReductionRatingPercent"
+          ],
+          [
+            {
+              "id": "physical_damage_reduction_rating_+%",
+              "max": 18,
+              "min": 12
+            }
+          ],
+          [
+            "defences",
+            "armour"
+          ]
+        ],
+        "JewelArmourBreak": [
+          "prefix",
+          1,
+          [
+            "ArmourBreak"
+          ],
+          [
+            {
+              "id": "armour_break_amount_+%",
+              "max": 12,
+              "min": 8
+            }
+          ],
+          []
+        ],
+        "JewelArmourBreakDuration": [
+          "suffix",
+          1,
+          [
+            "ArmourBreakDuration"
+          ],
+          [
+            {
+              "id": "armour_break_and_sundered_armour_duration_+%",
+              "max": 18,
+              "min": 12
+            }
+          ],
+          []
+        ],
+        "JewelAttackDamage": [
+          "prefix",
+          1,
+          [
+            "AttackDamage"
+          ],
+          [
+            {
+              "id": "attack_damage_+%",
+              "max": 12,
+              "min": 8
+            }
+          ],
+          [
+            "damage",
+            "attack"
+          ]
+        ],
+        "JewelAttackSpeed": [
+          "suffix",
+          1,
+          [
+            "IncreasedAttackSpeed"
+          ],
+          [
+            {
+              "id": "attack_speed_+%",
+              "max": 4,
+              "min": 2
+            }
+          ],
+          [
+            "attack",
+            "speed"
+          ]
+        ],
+        "JewelBannerArea": [
+          "prefix",
+          1,
+          [
+            "BannerArea"
+          ],
+          [
+            {
+              "id": "banner_area_of_effect_+%",
+              "max": 12,
+              "min": 9
+            }
+          ],
+          []
+        ],
+        "JewelBannerDuration": [
+          "suffix",
+          1,
+          [
+            "BannerDuration"
+          ],
+          [
+            {
+              "id": "banner_duration_+%",
+              "max": 24,
+              "min": 16
+            }
+          ],
+          []
+        ],
+        "JewelBannerValourGained": [
+          "suffix",
+          1,
+          [
+            "BannerValourGained"
+          ],
+          [
+            {
+              "id": "glory_generation_+%_for_banners",
+              "max": 21,
+              "min": 14
+            }
+          ],
+          []
+        ],
+        "JewelBleedingDuration": [
+          "suffix",
+          1,
+          [
+            "BleedDuration"
+          ],
+          [
+            {
+              "id": "base_bleed_duration_+%",
+              "max": 9,
+              "min": 6
+            }
+          ],
+          [
+            "bleed",
+            "physical",
+            "attack",
+            "ailment"
+          ]
+        ],
+        "JewelBleedingEffect": [
+          "prefix",
+          1,
+          [
+            "BleedingDamage"
+          ],
+          [
+            {
+              "id": "base_bleeding_effect_+%",
+              "max": 12,
+              "min": 8
+            }
+          ],
+          [
+            "bleed",
+            "physical_damage",
+            "damage",
+            "physical",
+            "attack",
+            "ailment"
+          ]
+        ],
+        "JewelBlindEffect": [
+          "prefix",
+          1,
+          [
+            "BlindEffect"
+          ],
+          [
+            {
+              "id": "blind_effect_+%",
+              "max": 9,
+              "min": 6
+            }
+          ],
+          []
+        ],
+        "JewelBlock": [
+          "prefix",
+          1,
+          [
+            "IncreasedBlockChance"
+          ],
+          [
+            {
+              "id": "block_chance_+%",
+              "max": 6,
+              "min": 4
+            }
+          ],
+          [
+            "block"
+          ]
+        ],
+        "JewelBowAccuracyRating": [
+          "prefix",
+          1,
+          [
+            "SpecificWeaponAccuracy"
+          ],
+          [
+            {
+              "id": "bow_accuracy_rating_+%",
+              "max": 12,
+              "min": 8
+            }
+          ],
+          [
+            "attack"
+          ]
+        ],
+        "JewelBowDamage": [
+          "prefix",
+          1,
+          [
+            "SpecificWeaponDamage"
+          ],
+          [
+            {
+              "id": "bow_damage_+%",
+              "max": 12,
+              "min": 9
+            }
+          ],
+          [
+            "damage",
+            "attack"
+          ]
+        ],
+        "JewelCastSpeed": [
+          "suffix",
+          1,
+          [
+            "IncreasedCastSpeed"
+          ],
+          [
+            {
+              "id": "base_cast_speed_+%",
+              "max": 4,
+              "min": 2
+            }
+          ],
+          [
+            "caster_speed",
+            "caster",
+            "speed"
+          ]
+        ],
+        "JewelChainFromTerrain": [
+          "suffix",
+          1,
+          [
+            "ChainFromTerrain"
+          ],
+          [
+            {
+              "id": "projectile_chance_to_chain_1_extra_time_from_terrain_%",
+              "max": 5,
+              "min": 3
+            }
+          ],
+          []
+        ],
+        "JewelChaosDamage": [
+          "prefix",
+          1,
+          [
+            "IncreasedChaosDamage"
+          ],
+          [
+            {
+              "id": "chaos_damage_+%",
+              "max": 12,
+              "min": 8
+            }
+          ],
+          [
+            "chaos_damage",
+            "damage",
+            "chaos"
+          ]
+        ],
+        "JewelCharmChargesGained": [
+          "suffix",
+          1,
+          [
+            "CharmChargesGained"
+          ],
+          [
+            {
+              "id": "charm_charges_gained_+%",
+              "max": 12,
+              "min": 8
+            }
+          ],
+          [
+            "charm"
+          ]
+        ],
+        "JewelCharmDamageWhileUsing": [
+          "prefix",
+          1,
+          [
+            "CharmDamageWhileUsing"
+          ],
+          [
+            {
+              "id": "damage_+%_while_using_charm",
+              "max": 18,
+              "min": 12
+            }
+          ],
+          [
+            "charm",
+            "damage"
+          ]
+        ],
+        "JewelCharmDuration": [
+          "suffix",
+          1,
+          [
+            "CharmDuration"
+          ],
+          [
+            {
+              "id": "charm_duration_+%",
+              "max": 12,
+              "min": 8
+            }
+          ],
+          [
+            "charm"
+          ]
+        ],
+        "JewelChillDuration": [
+          "suffix",
+          1,
+          [
+            "IncreasedChillDuration"
+          ],
+          [
+            {
+              "id": "chill_duration_+%",
+              "max": 24,
+              "min": 16
+            }
+          ],
+          [
+            "elemental",
+            "cold",
+            "ailment"
+          ]
+        ],
+        "JewelColdDamage": [
+          "prefix",
+          1,
+          [
+            "ColdDamagePercentage"
+          ],
+          [
+            {
+              "id": "cold_damage_+%",
+              "max": 12,
+              "min": 8
+            }
+          ],
+          [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "cold"
+          ]
+        ],
+        "JewelColdPenetration": [
+          "prefix",
+          1,
+          [
+            "ColdResistancePenetration"
+          ],
+          [
+            {
+              "id": "base_reduce_enemy_cold_resistance_%",
+              "max": 9,
+              "min": 6
+            }
+          ],
+          [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "cold"
+          ]
+        ],
+        "JewelCompanionDamage": [
+          "prefix",
+          1,
+          [
+            "CompanionDamage"
+          ],
+          [
+            {
+              "id": "companion_damage_+%",
+              "max": 18,
+              "min": 12
+            }
+          ],
+          [
+            "minion_damage",
+            "damage",
+            "minion"
+          ]
+        ],
+        "JewelCompanionLife": [
+          "prefix",
+          1,
+          [
+            "CompanionLife"
+          ],
+          [
+            {
+              "id": "companion_maximum_life_+%",
+              "max": 18,
+              "min": 12
+            }
+          ],
+          [
+            "resource",
+            "life",
+            "minion"
+          ]
+        ],
+        "JewelCooldownSpeed": [
+          "suffix",
+          1,
+          [
+            "CooldownRecovery"
+          ],
+          [
+            {
+              "id": "base_cooldown_speed_+%",
+              "max": 5,
+              "min": 3
+            }
+          ],
+          []
+        ],
+        "JewelCorpses": [
+          "prefix",
+          1,
+          [
+            "AllDamage"
+          ],
+          [
+            {
+              "id": "damage_+%_if_you_have_consumed_a_corpse_recently",
+              "max": 18,
+              "min": 12
+            }
+          ],
+          [
+            "damage"
+          ]
+        ],
+        "JewelCriticalAilmentEffect": [
+          "prefix",
+          1,
+          [
+            "CriticalAilmentEffect"
+          ],
+          [
+            {
+              "id": "critical_hit_damaging_ailment_effect_+%",
+              "max": 18,
+              "min": 12
+            }
+          ],
+          [
+            "damage",
+            "critical",
+            "ailment"
+          ]
+        ],
+        "JewelCriticalDamage": [
+          "suffix",
+          1,
+          [
+            "CriticalStrikeMultiplier"
+          ],
+          [
+            {
+              "id": "base_critical_strike_multiplier_+",
+              "max": 18,
+              "min": 12
+            }
+          ],
+          [
+            "damage",
+            "critical"
+          ]
+        ],
+        "JewelCrossbowDamage": [
+          "prefix",
+          1,
+          [
+            "CrossbowDamage"
+          ],
+          [
+            {
+              "id": "crossbow_damage_+%",
+              "max": 12,
+              "min": 9
+            }
+          ],
+          [
+            "damage",
+            "attack"
+          ]
+        ],
+        "JewelCrossbowReloadSpeed": [
+          "suffix",
+          1,
+          [
+            "CrossbowReloadSpeed"
+          ],
+          [
+            {
+              "id": "reload_speed_+%",
+              "max": 15,
+              "min": 10
+            }
+          ],
+          [
+            "attack",
+            "speed"
+          ]
+        ],
+        "JewelCurseArea": [
+          "prefix",
+          1,
+          [
+            "CurseAreaOfEffect"
+          ],
+          [
+            {
+              "id": "curse_area_of_effect_+%",
+              "max": 12,
+              "min": 8
+            }
+          ],
+          [
+            "caster",
+            "curse"
+          ]
+        ],
+        "JewelCurseDelay": [
+          "suffix",
+          1,
+          [
+            "CurseDelay"
+          ],
+          [
+            {
+              "id": "curse_delay_+%",
+              "max": -8,
+              "min": -8
+            }
+          ],
+          [
+            "caster",
+            "curse"
+          ]
+        ],
+        "JewelCurseDuration": [
+          "suffix",
+          1,
+          [
+            "BaseCurseDuration"
+          ],
+          [
+            {
+              "id": "base_curse_duration_+%",
+              "max": 24,
+              "min": 16
+            }
+          ],
+          [
+            "caster",
+            "curse"
+          ]
+        ],
+        "JewelCurseEffect": [
+          "prefix",
+          1,
+          [
+            "CurseEffectiveness"
+          ],
+          [
+            {
+              "id": "curse_effect_+%",
+              "max": 4,
+              "min": 2
+            }
+          ],
+          [
+            "caster",
+            "curse"
+          ]
+        ],
+        "JewelDaggerDamage": [
+          "prefix",
+          1,
+          [
+            "SpecificWeaponDamage"
+          ],
+          [
+            {
+              "id": "dagger_damage_+%",
+              "max": 12,
+              "min": 9
+            }
+          ],
+          [
+            "damage",
+            "attack"
+          ]
+        ],
+        "JewelDamageVsRareOrUnique": [
+          "prefix",
+          1,
+          [
+            "DamageVsRareOrUnique"
+          ],
+          [
+            {
+              "id": "damage_+%_to_rare_and_unique_enemies",
+              "max": 18,
+              "min": 12
+            }
+          ],
+          [
+            "damage"
+          ]
+        ],
+        "JewelDamagefromMana": [
+          "suffix",
+          1,
+          [
+            "DamageRemovedFromManaBeforeLife"
+          ],
+          [
+            {
+              "id": "base_damage_removed_from_mana_before_life_%",
+              "max": 6,
+              "min": 6
+            }
+          ],
+          [
+            "resource",
+            "life",
+            "mana"
+          ]
+        ],
+        "JewelDamagevsArmourBrokenEnemies": [
+          "prefix",
+          1,
+          [
+            "DamagevsArmourBrokenEnemies"
+          ],
+          [
+            {
+              "id": "damage_+%_against_enemies_with_fully_broken_armour",
+              "max": 24,
+              "min": 16
+            }
+          ],
+          [
+            "damage"
+          ]
+        ],
+        "JewelDamagingAilmentDuration": [
+          "suffix",
+          1,
+          [
+            "DamagingAilmentDuration"
+          ],
+          [
+            {
+              "id": "damaging_ailment_duration_+%",
+              "max": 9,
+              "min": 6
+            }
+          ],
+          [
+            "ailment"
+          ]
+        ],
+        "JewelDebuffExpiry": [
+          "suffix",
+          1,
+          [
+            "DebuffTime"
+          ],
+          [
+            {
+              "id": "debuff_time_passed_+%",
+              "max": 9,
+              "min": 6
+            }
+          ],
+          []
+        ],
+        "JewelElementalAilmentDuration": [
+          "suffix",
+          1,
+          [
+            "ElementalAilmentDuration"
+          ],
+          [
+            {
+              "id": "ignite_shock_chill_duration_+%",
+              "max": 9,
+              "min": 6
+            }
+          ],
+          [
+            "elemental",
+            "fire",
+            "cold",
+            "lightning",
+            "ailment"
+          ]
+        ],
+        "JewelElementalDamage": [
+          "prefix",
+          1,
+          [
+            "ElementalDamagePercent"
+          ],
+          [
+            {
+              "id": "elemental_damage_+%",
+              "max": 12,
+              "min": 8
+            }
+          ],
+          [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "fire",
+            "cold",
+            "lightning"
+          ]
+        ],
+        "JewelEmpoweredAttackDamage": [
+          "prefix",
+          1,
+          [
+            "ExertedAttackDamage"
+          ],
+          [
+            {
+              "id": "empowered_attack_damage_+%",
+              "max": 18,
+              "min": 12
+            }
+          ],
+          [
+            "damage",
+            "attack"
+          ]
+        ],
+        "JewelEnergy": [
+          "suffix",
+          1,
+          [
+            "Energy"
+          ],
+          [
+            {
+              "id": "energy_generated_+%",
+              "max": 8,
+              "min": 4
+            }
+          ],
+          []
+        ],
+        "JewelEnergyShield": [
+          "prefix",
+          1,
+          [
+            "EnergyShieldPercent"
+          ],
+          [
+            {
+              "id": "maximum_energy_shield_+%",
+              "max": 18,
+              "min": 12
+            }
+          ],
+          [
+            "defences",
+            "energy_shield"
+          ]
+        ],
+        "JewelEnergyShieldDelay": [
+          "prefix",
+          1,
+          [
+            "EnergyShieldDelay"
+          ],
+          [
+            {
+              "id": "energy_shield_delay_-%",
+              "max": 15,
+              "min": 10
+            }
+          ],
+          [
+            "defences",
+            "energy_shield"
+          ]
+        ],
+        "JewelEvasion": [
+          "prefix",
+          1,
+          [
+            "EvasionRatingPercent"
+          ],
+          [
+            {
+              "id": "evasion_rating_+%",
+              "max": 18,
+              "min": 12
+            }
+          ],
+          [
+            "defences",
+            "evasion"
+          ]
+        ],
+        "JewelFasterAilments": [
+          "suffix",
+          1,
+          [
+            "FasterAilmentDamage"
+          ],
+          [
+            {
+              "id": "damaging_ailments_deal_damage_+%_faster",
+              "max": 6,
+              "min": 4
+            }
+          ],
+          [
+            "damage",
+            "ailment"
+          ]
+        ],
+        "JewelFireDamage": [
+          "prefix",
+          1,
+          [
+            "FireDamagePercentage"
+          ],
+          [
+            {
+              "id": "fire_damage_+%",
+              "max": 12,
+              "min": 8
+            }
+          ],
+          [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "fire"
+          ]
+        ],
+        "JewelFirePenetration": [
+          "prefix",
+          1,
+          [
+            "FireResistancePenetration"
+          ],
+          [
+            {
+              "id": "base_reduce_enemy_fire_resistance_%",
+              "max": 9,
+              "min": 6
+            }
+          ],
+          [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "fire"
+          ]
+        ],
+        "JewelFlaskChargesGained": [
+          "suffix",
+          1,
+          [
+            "BeltFlaskChargesGained"
+          ],
+          [
+            {
+              "id": "flask_charges_gained_+%",
+              "max": 9,
+              "min": 6
+            }
+          ],
+          [
+            "flask"
+          ]
+        ],
+        "JewelFlaskDuration": [
+          "suffix",
+          1,
+          [
+            "FlaskDuration"
+          ],
+          [
+            {
+              "id": "flask_duration_+%",
+              "max": 9,
+              "min": 6
+            }
+          ],
+          [
+            "flask"
+          ]
+        ],
+        "JewelFocusEnergyShield": [
+          "prefix",
+          1,
+          [
+            "FocusEnergyShield"
+          ],
+          [
+            {
+              "id": "energy_shield_from_focus_+%",
+              "max": 48,
+              "min": 32
+            }
+          ],
+          [
+            "defences",
+            "energy_shield"
+          ]
+        ],
+        "JewelForkingProjectiles": [
+          "suffix",
+          1,
+          [
+            "ForkingProjectiles"
+          ],
+          [
+            {
+              "id": "chance_to_fork_extra_projectile_%",
+              "max": 15,
+              "min": 10
+            }
+          ],
+          []
+        ],
+        "JewelFragmentDamage": [
+          "prefix",
+          1,
+          [
+            "HazardRearmChance"
+          ],
+          [
+            {
+              "id": "fragment_skill_damage_+%",
+              "max": 15,
+              "min": 10
+            }
+          ],
+          [
+            "damage"
+          ]
+        ],
+        "JewelFreezeAmount": [
+          "suffix",
+          1,
+          [
+            "FreezeDamageIncrease"
+          ],
+          [
+            {
+              "id": "hit_damage_freeze_multiplier_+%",
+              "max": 18,
+              "min": 12
+            }
+          ],
+          [
+            "elemental",
+            "cold",
+            "ailment"
+          ]
+        ],
+        "JewelFreezeThreshold": [
+          "suffix",
+          1,
+          [
+            "FreezeThreshold"
+          ],
+          [
+            {
+              "id": "freeze_threshold_+%",
+              "max": 30,
+              "min": 20
+            }
+          ],
+          [
+            "elemental",
+            "cold",
+            "ailment"
+          ]
+        ],
+        "JewelHazardDamage": [
+          "prefix",
+          1,
+          [
+            "HazardDamage"
+          ],
+          [
+            {
+              "id": "hazard_damage_+%",
+              "max": 18,
+              "min": 12
+            }
+          ],
+          [
+            "damage"
+          ]
+        ],
+        "JewelHazardRearmChance": [
+          "suffix",
+          1,
+          [
+            "HazardRearmChance"
+          ],
+          [
+            {
+              "id": "hazard_rearm_surpassing_%_chance",
+              "max": 6,
+              "min": 4
+            }
+          ],
+          []
+        ],
+        "JewelHeraldDamage": [
+          "prefix",
+          1,
+          [
+            "HeraldDamage"
+          ],
+          [
+            {
+              "id": "damage_+%_with_herald_skills",
+              "max": 24,
+              "min": 16
+            }
+          ],
+          [
+            "damage"
+          ]
+        ],
+        "JewelIgniteChance": [
+          "suffix",
+          1,
+          [
+            "IgniteChanceIncrease"
+          ],
+          [
+            {
+              "id": "ignite_chance_+%",
+              "max": 18,
+              "min": 12
+            }
+          ],
+          [
+            "elemental",
+            "fire",
+            "ailment"
+          ]
+        ],
+        "JewelIgniteEffect": [
+          "prefix",
+          1,
+          [
+            "IgniteEffect"
+          ],
+          [
+            {
+              "id": "base_ignite_effect_+%",
+              "max": 12,
+              "min": 8
+            }
+          ],
+          [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "fire",
+            "ailment"
+          ]
+        ],
+        "JewelImpaleMagnitude": [
+          "prefix",
+          1,
+          [
+            "ImpaleEffect"
+          ],
+          [
+            {
+              "id": "impale_magnitude_+%",
+              "max": 12,
+              "min": 8
+            }
+          ],
+          [
+            "physical"
+          ]
+        ],
+        "JewelImpaleSurpassingExtract": [
+          "prefix",
+          1,
+          [
+            "ImpaleSurpassingChanceExtraction"
+          ],
+          [
+            {
+              "id": "surpassing_chance_%_to_extract_up_to_an_additional_impale_stack",
+              "max": 10,
+              "min": 6
+            }
+          ],
+          [
+            "physical_damage",
+            "damage",
+            "physical"
+          ]
+        ],
+        "JewelIncreasedDuration": [
+          "suffix",
+          1,
+          [
+            "SkillEffectDuration"
+          ],
+          [
+            {
+              "id": "skill_effect_duration_+%",
+              "max": 9,
+              "min": 6
+            }
+          ],
+          []
+        ],
+        "JewelKnockback": [
+          "suffix",
+          1,
+          [
+            "Knockback"
+          ],
+          [
+            {
+              "id": "knockback_distance_+%",
+              "max": 12,
+              "min": 8
+            }
+          ],
+          []
+        ],
+        "JewelLifeCost": [
+          "suffix",
+          1,
+          [
+            "LifeCost"
+          ],
+          [
+            {
+              "id": "base_skill_cost_life_instead_of_mana_%",
+              "max": 6,
+              "min": 4
+            }
+          ],
+          [
+            "resource",
+            "life"
+          ]
+        ],
+        "JewelLifeFlaskChargeGen": [
+          "suffix",
+          1,
+          [
+            "FlaskChargeGenerationPercent"
+          ],
+          [
+            {
+              "id": "life_flask_charges_gained_+%",
+              "max": 18,
+              "min": 12
+            }
+          ],
+          [
+            "flask"
+          ]
+        ],
+        "JewelLifeFlaskRecovery": [
+          "suffix",
+          1,
+          [
+            "FlaskLifeRecovery"
+          ],
+          [
+            {
+              "id": "flask_life_to_recover_+%",
+              "max": 12,
+              "min": 8
+            }
+          ],
+          [
+            "flask",
+            "resource",
+            "life"
+          ]
+        ],
+        "JewelLifeLeech": [
+          "suffix",
+          1,
+          [
+            "LifeLeech"
+          ],
+          [
+            {
+              "id": "base_life_leech_amount_+%",
+              "max": 12,
+              "min": 8
+            }
+          ],
+          [
+            "resource",
+            "life"
+          ]
+        ],
+        "JewelLifeRecoup": [
+          "suffix",
+          1,
+          [
+            "DamageTakenGainedAsLife"
+          ],
+          [
+            {
+              "id": "damage_taken_goes_to_life_over_4_seconds_%",
+              "max": 3,
+              "min": 2
+            }
+          ],
+          [
+            "resource",
+            "life"
+          ]
+        ],
+        "JewelLifeRegeneration": [
+          "suffix",
+          1,
+          [
+            "LifeRegenerationRate"
+          ],
+          [
+            {
+              "id": "life_regeneration_rate_+%",
+              "max": 9,
+              "min": 6
+            }
+          ],
+          [
+            "resource",
+            "life"
+          ]
+        ],
+        "JewelLifeonKill": [
+          "suffix",
+          1,
+          [
+            "MaximumLifeOnKillPercent"
+          ],
+          [
+            {
+              "id": "recover_%_maximum_life_on_kill",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          [
+            "resource",
+            "life"
+          ]
+        ],
+        "JewelLightningDamage": [
+          "prefix",
+          1,
+          [
+            "LightningDamagePercentage"
+          ],
+          [
+            {
+              "id": "lightning_damage_+%",
+              "max": 12,
+              "min": 8
+            }
+          ],
+          [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "lightning"
+          ]
+        ],
+        "JewelLightningPenetration": [
+          "prefix",
+          1,
+          [
+            "LightningResistancePenetration"
+          ],
+          [
+            {
+              "id": "base_reduce_enemy_lightning_resistance_%",
+              "max": 9,
+              "min": 6
+            }
+          ],
+          [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "lightning"
+          ]
+        ],
+        "JewelMaceDamage": [
+          "prefix",
+          1,
+          [
+            "SpecificWeaponDamage"
+          ],
+          [
+            {
+              "id": "mace_damage_+%",
+              "max": 12,
+              "min": 9
+            }
+          ],
+          [
+            "damage",
+            "attack"
+          ]
+        ],
+        "JewelMaceStun": [
+          "suffix",
+          1,
+          [
+            "MaceStun"
+          ],
+          [
+            {
+              "id": "mace_hit_damage_stun_multiplier_+%",
+              "max": 24,
+              "min": 16
+            }
+          ],
+          [
+            "attack"
+          ]
+        ],
+        "JewelManaFlaskChargeGen": [
+          "suffix",
+          1,
+          [
+            "FlaskChargeGenerationPercent"
+          ],
+          [
+            {
+              "id": "mana_flask_charges_gained_+%",
+              "max": 18,
+              "min": 12
+            }
+          ],
+          [
+            "flask"
+          ]
+        ],
+        "JewelManaFlaskRecovery": [
+          "suffix",
+          1,
+          [
+            "FlaskManaRecovery"
+          ],
+          [
+            {
+              "id": "flask_mana_to_recover_+%",
+              "max": 12,
+              "min": 8
+            }
+          ],
+          [
+            "flask",
+            "resource",
+            "mana"
+          ]
+        ],
+        "JewelManaLeech": [
+          "suffix",
+          1,
+          [
+            "ManaLeechAmount"
+          ],
+          [
+            {
+              "id": "base_mana_leech_amount_+%",
+              "max": 12,
+              "min": 8
+            }
+          ],
+          [
+            "resource",
+            "mana"
+          ]
+        ],
+        "JewelManaRegeneration": [
+          "suffix",
+          1,
+          [
+            "ManaRegeneration"
+          ],
+          [
+            {
+              "id": "mana_regeneration_rate_+%",
+              "max": 12,
+              "min": 8
+            }
+          ],
+          [
+            "resource",
+            "mana"
+          ]
+        ],
+        "JewelManaonKill": [
+          "suffix",
+          1,
+          [
+            "ManaGainedOnKillPercentage"
+          ],
+          [
+            {
+              "id": "maximum_mana_%_gained_on_kill",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          [
+            "resource",
+            "mana"
+          ]
+        ],
+        "JewelMarkCastSpeed": [
+          "suffix",
+          1,
+          [
+            "CurseCastSpeed"
+          ],
+          [
+            {
+              "id": "mark_use_speed_+%",
+              "max": 12,
+              "min": 8
+            }
+          ],
+          [
+            "speed"
+          ]
+        ],
+        "JewelMarkDuration": [
+          "suffix",
+          1,
+          [
+            "MarkDuration"
+          ],
+          [
+            {
+              "id": "mark_skill_duration_+%",
+              "max": 30,
+              "min": 20
+            }
+          ],
+          []
+        ],
+        "JewelMarkEffect": [
+          "prefix",
+          1,
+          [
+            "CurseEffectiveness"
+          ],
+          [
+            {
+              "id": "mark_effect_+%",
+              "max": 8,
+              "min": 4
+            }
+          ],
+          []
+        ],
+        "JewelMaximumColdResistance": [
+          "suffix",
+          1,
+          [
+            "MaximumColdResist"
+          ],
+          [
+            {
+              "id": "base_maximum_cold_damage_resistance_%",
+              "max": 1,
+              "min": 1
+            }
+          ],
+          [
+            "cold_resistance",
+            "elemental_resistance",
+            "elemental",
+            "cold",
+            "resistance"
+          ]
+        ],
+        "JewelMaximumFireResistance": [
+          "suffix",
+          1,
+          [
+            "MaximumFireResist"
+          ],
+          [
+            {
+              "id": "base_maximum_fire_damage_resistance_%",
+              "max": 1,
+              "min": 1
+            }
+          ],
+          [
+            "elemental_resistance",
+            "fire_resistance",
+            "elemental",
+            "fire",
+            "resistance"
+          ]
+        ],
+        "JewelMaximumLightningResistance": [
+          "suffix",
+          1,
+          [
+            "MaximumLightningResistance"
+          ],
+          [
+            {
+              "id": "base_maximum_lightning_damage_resistance_%",
+              "max": 1,
+              "min": 1
+            }
+          ],
+          [
+            "elemental_resistance",
+            "lightning_resistance",
+            "elemental",
+            "lightning",
+            "resistance"
+          ]
+        ],
+        "JewelMaximumRage": [
+          "prefix",
+          1,
+          [
+            "MaximumRage"
+          ],
+          [
+            {
+              "id": "maximum_rage",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          []
+        ],
+        "JewelMeleeDamage": [
+          "prefix",
+          1,
+          [
+            "MeleeDamage"
+          ],
+          [
+            {
+              "id": "melee_damage_+%",
+              "max": 12,
+              "min": 8
+            }
+          ],
+          [
+            "damage",
+            "attack"
+          ]
+        ],
+        "JewelMeleeDamageIfProjectileHitRecently": [
+          "prefix",
+          1,
+          [
+            "MeleeDamageIfProjectileHitRecently"
+          ],
+          [
+            {
+              "id": "melee_damage_+%_if_youve_dealt_projectile_attack_hit_recently",
+              "max": 18,
+              "min": 12
+            }
+          ],
+          [
+            "damage",
+            "attack"
+          ]
+        ],
+        "JewelMinionArea": [
+          "prefix",
+          1,
+          [
+            "MinionAreaOfEffect"
+          ],
+          [
+            {
+              "id": "minion_skill_area_of_effect_+%",
+              "max": 8,
+              "min": 5
+            }
+          ],
+          [
+            "minion"
+          ]
+        ],
+        "JewelMinionAttackandCastSpeed": [
+          "suffix",
+          1,
+          [
+            "MinionAttackSpeedAndCastSpeed"
+          ],
+          [
+            {
+              "id": "minion_attack_and_cast_speed_+%",
+              "max": 4,
+              "min": 2
+            }
+          ],
+          [
+            "caster_speed",
+            "minion_speed",
+            "attack",
+            "caster",
+            "speed",
+            "minion"
+          ]
+        ],
+        "JewelMinionChaosResistance": [
+          "suffix",
+          1,
+          [
+            "MinionChaosResistance"
+          ],
+          [
+            {
+              "id": "minion_chaos_resistance_%",
+              "max": 12,
+              "min": 8
+            }
+          ],
+          [
+            "chaos_resistance",
+            "minion_resistance",
+            "chaos",
+            "resistance",
+            "minion"
+          ]
+        ],
+        "JewelMinionCriticalMultiplier": [
+          "suffix",
+          1,
+          [
+            "MinionCriticalStrikeMultiplier"
+          ],
+          [
+            {
+              "id": "minion_critical_strike_multiplier_+",
+              "max": 24,
+              "min": 16
+            }
+          ],
+          [
+            "minion_damage",
+            "damage",
+            "minion",
+            "critical"
+          ]
+        ],
+        "JewelMinionDamage": [
+          "prefix",
+          1,
+          [
+            "MinionDamage"
+          ],
+          [
+            {
+              "id": "minion_damage_+%",
+              "max": 12,
+              "min": 8
+            }
+          ],
+          [
+            "minion_damage",
+            "damage",
+            "minion"
+          ]
+        ],
+        "JewelMinionLife": [
+          "prefix",
+          1,
+          [
+            "MinionLife"
+          ],
+          [
+            {
+              "id": "minion_maximum_life_+%",
+              "max": 12,
+              "min": 8
+            }
+          ],
+          [
+            "resource",
+            "life",
+            "minion"
+          ]
+        ],
+        "JewelMinionPhysicalDamageReduction": [
+          "suffix",
+          1,
+          [
+            "MinionPhysicalDamageReduction"
+          ],
+          [
+            {
+              "id": "minion_additional_physical_damage_reduction_%",
+              "max": 12,
+              "min": 9
+            }
+          ],
+          [
+            "physical",
+            "minion"
+          ]
+        ],
+        "JewelMinionResistances": [
+          "suffix",
+          1,
+          [
+            "MinionElementalResistances"
+          ],
+          [
+            {
+              "id": "minion_elemental_resistance_%",
+              "max": 9,
+              "min": 6
+            }
+          ],
+          [
+            "cold_resistance",
+            "elemental_resistance",
+            "fire_resistance",
+            "lightning_resistance",
+            "minion_resistance",
+            "elemental",
+            "fire",
+            "cold",
+            "lightning",
+            "resistance",
+            "minion"
+          ]
+        ],
+        "JewelMovementSpeed": [
+          "suffix",
+          1,
+          [
+            "MovementVelocity"
+          ],
+          [
+            {
+              "id": "base_movement_velocity_+%",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          [
+            "speed"
+          ]
+        ],
+        "JewelOfferingDuration": [
+          "suffix",
+          1,
+          [
+            "OfferingDuration"
+          ],
+          [
+            {
+              "id": "offering_duration_+%",
+              "max": 24,
+              "min": 16
+            }
+          ],
+          [
+            "minion"
+          ]
+        ],
+        "JewelOfferingLife": [
+          "prefix",
+          1,
+          [
+            "OfferingLife"
+          ],
+          [
+            {
+              "id": "offering_life_+%",
+              "max": 24,
+              "min": 16
+            }
+          ],
+          [
+            "resource",
+            "life",
+            "minion"
+          ]
+        ],
+        "JewelParriedDebuffDuration": [
+          "suffix",
+          1,
+          [
+            "ParriedDebuff"
+          ],
+          [
+            {
+              "id": "parry_skill_effect_duration_+%",
+              "max": 15,
+              "min": 10
+            }
+          ],
+          [
+            "block"
+          ]
+        ],
+        "JewelParryDamage": [
+          "prefix",
+          1,
+          [
+            "AllDamage"
+          ],
+          [
+            {
+              "id": "parry_damage_+%",
+              "max": 24,
+              "min": 16
+            }
+          ],
+          [
+            "block",
+            "damage"
+          ]
+        ],
+        "JewelPhysicalDamage": [
+          "prefix",
+          1,
+          [
+            "PhysicalDamagePercent"
+          ],
+          [
+            {
+              "id": "physical_damage_+%",
+              "max": 12,
+              "min": 8
+            }
+          ],
+          [
+            "physical_damage",
+            "damage",
+            "physical"
+          ]
+        ],
+        "JewelPiercingProjectiles": [
+          "suffix",
+          1,
+          [
+            "ChanceToPierce"
+          ],
+          [
+            {
+              "id": "base_chance_to_pierce_%",
+              "max": 18,
+              "min": 12
+            }
+          ],
+          []
+        ],
+        "JewelPinBuildup": [
+          "suffix",
+          1,
+          [
+            "PinBuildup"
+          ],
+          [
+            {
+              "id": "hit_damage_pin_multiplier_+%",
+              "max": 18,
+              "min": 12
+            }
+          ],
+          []
+        ],
+        "JewelPlantDamage": [
+          "prefix",
+          1,
+          [
+            "DamageForm"
+          ],
+          [
+            {
+              "id": "plant_skill_damage_+%",
+              "max": 15,
+              "min": 5
+            }
+          ],
+          [
+            "damage"
+          ]
+        ],
+        "JewelPoisonDamage": [
+          "prefix",
+          1,
+          [
+            "PoisonEffect"
+          ],
+          [
+            {
+              "id": "base_poison_effect_+%",
+              "max": 12,
+              "min": 8
+            }
+          ],
+          [
+            "damage",
+            "ailment"
+          ]
+        ],
+        "JewelPoisonDuration": [
+          "suffix",
+          1,
+          [
+            "PoisonDuration"
+          ],
+          [
+            {
+              "id": "base_poison_duration_+%",
+              "max": 9,
+              "min": 6
+            }
+          ],
+          [
+            "poison",
+            "chaos",
+            "ailment"
+          ]
+        ],
+        "JewelPresenceRadius": [
+          "prefix",
+          1,
+          [
+            "PresenceRadius"
+          ],
+          [
+            {
+              "id": "presence_area_+%",
+              "max": 24,
+              "min": 16
+            }
+          ],
+          [
+            "aura"
+          ]
+        ],
+        "JewelProjectileDamage": [
+          "prefix",
+          1,
+          [
+            "ProjectileDamage"
+          ],
+          [
+            {
+              "id": "projectile_damage_+%",
+              "max": 12,
+              "min": 8
+            }
+          ],
+          [
+            "damage"
+          ]
+        ],
+        "JewelProjectileDamageIfMeleeHitRecently": [
+          "prefix",
+          1,
+          [
+            "ProjectileDamageIfMeleeHitRecently"
+          ],
+          [
+            {
+              "id": "projectile_damage_+%_if_youve_dealt_melee_hit_recently",
+              "max": 18,
+              "min": 12
+            }
+          ],
+          [
+            "damage",
+            "attack"
+          ]
+        ],
+        "JewelProjectileSpeed": [
+          "prefix",
+          1,
+          [
+            "ProjectileSpeed"
+          ],
+          [
+            {
+              "id": "base_projectile_speed_+%",
+              "max": 8,
+              "min": 4
+            }
+          ],
+          [
+            "speed"
+          ]
+        ],
+        "JewelQuarterstaffDamage": [
+          "prefix",
+          1,
+          [
+            "SpecificWeaponDamage"
+          ],
+          [
+            {
+              "id": "quarterstaff_damage_+%",
+              "max": 12,
+              "min": 9
+            }
+          ],
+          [
+            "damage",
+            "attack"
+          ]
+        ],
+        "JewelQuarterstaffFreezeBuildup": [
+          "suffix",
+          1,
+          [
+            "QuarterstaffFreezeBuildup"
+          ],
+          [
+            {
+              "id": "quarterstaff_hit_damage_freeze_multiplier_+%",
+              "max": 18,
+              "min": 12
+            }
+          ],
+          [
+            "elemental",
+            "cold",
+            "ailment"
+          ]
+        ],
+        "JewelQuiverEffect": [
+          "prefix",
+          1,
+          [
+            "EquipmentModifierEffect"
+          ],
+          [
+            {
+              "id": "quiver_mod_effect_+%",
+              "max": 6,
+              "min": 4
+            }
+          ],
+          []
+        ],
+        "JewelRadiusAccuracy": [
+          "prefix",
+          1,
+          [
+            "IncreasedAccuracyPercent"
+          ],
+          [
+            {
+              "id": "accuracy_rating_+%",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          [
+            "attack"
+          ]
+        ],
+        "JewelRadiusAilmentChance": [
+          "suffix",
+          1,
+          [
+            "AilmentChance"
+          ],
+          [
+            {
+              "id": "ailment_chance_+%",
+              "max": 6,
+              "min": 4
+            }
+          ],
+          [
+            "ailment"
+          ]
+        ],
+        "JewelRadiusAilmentEffect": [
+          "prefix",
+          1,
+          [
+            "AilmentEffect"
+          ],
+          [
+            {
+              "id": "ailment_effect_+%",
+              "max": 6,
+              "min": 4
+            }
+          ],
+          [
+            "damage",
+            "ailment"
+          ]
+        ],
+        "JewelRadiusAilmentThreshold": [
+          "suffix",
+          1,
+          [
+            "AilmentThreshold"
+          ],
+          [
+            {
+              "id": "ailment_threshold_+%",
+              "max": 3,
+              "min": 2
+            }
+          ],
+          [
+            "ailment"
+          ]
+        ],
+        "JewelRadiusAilmentThresholdfromEnergyShield": [
+          "suffix",
+          1,
+          [
+            "AilmentThresholdfromEnergyShield"
+          ],
+          [
+            {
+              "id": "add_%_maximum_energy_shield_to_ailment_threshold",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          [
+            "ailment"
+          ]
+        ],
+        "JewelRadiusAmbushDamage": [
+          "prefix",
+          1,
+          [
+            "AmbushDamage"
+          ],
+          [
+            {
+              "id": "ambushing_skill_damage_+%",
+              "max": 3,
+              "min": 2
+            }
+          ],
+          [
+            "damage"
+          ]
+        ],
+        "JewelRadiusAreaofEffect": [
+          "prefix",
+          1,
+          [
+            "AreaOfEffect"
+          ],
+          [
+            {
+              "id": "base_skill_area_of_effect_+%",
+              "max": 3,
+              "min": 2
+            }
+          ],
+          []
+        ],
+        "JewelRadiusArmour": [
+          "prefix",
+          1,
+          [
+            "IncreasedPhysicalDamageReductionRatingPercent"
+          ],
+          [
+            {
+              "id": "physical_damage_reduction_rating_+%",
+              "max": 3,
+              "min": 2
+            }
+          ],
+          [
+            "defences",
+            "armour"
+          ]
+        ],
+        "JewelRadiusArmourBreak": [
+          "prefix",
+          1,
+          [
+            "ArmourBreak"
+          ],
+          [
+            {
+              "id": "armour_break_amount_+%",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          []
+        ],
+        "JewelRadiusArmourBreakDuration": [
+          "suffix",
+          1,
+          [
+            "ArmourBreakDuration"
+          ],
+          [
+            {
+              "id": "armour_break_and_sundered_armour_duration_+%",
+              "max": 9,
+              "min": 6
+            }
+          ],
+          []
+        ],
+        "JewelRadiusAttackDamage": [
+          "prefix",
+          1,
+          [
+            "AttackDamage"
+          ],
+          [
+            {
+              "id": "attack_damage_+%",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          [
+            "damage",
+            "attack"
+          ]
+        ],
+        "JewelRadiusAttackSpeed": [
+          "suffix",
+          1,
+          [
+            "IncreasedAttackSpeed"
+          ],
+          [
+            {
+              "id": "attack_speed_+%",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          [
+            "attack",
+            "speed"
+          ]
+        ],
+        "JewelRadiusBannerArea": [
+          "prefix",
+          1,
+          [
+            "BannerArea"
+          ],
+          [
+            {
+              "id": "banner_area_of_effect_+%",
+              "max": 3,
+              "min": 2
+            }
+          ],
+          []
+        ],
+        "JewelRadiusBannerDuration": [
+          "suffix",
+          1,
+          [
+            "BannerDuration"
+          ],
+          [
+            {
+              "id": "banner_duration_+%",
+              "max": 4,
+              "min": 3
+            }
+          ],
+          []
+        ],
+        "JewelRadiusBannerValourGained": [
+          "suffix",
+          1,
+          [
+            "BannerValourGained"
+          ],
+          [
+            {
+              "id": "glory_generation_+%_for_banners",
+              "max": 12,
+              "min": 8
+            }
+          ],
+          []
+        ],
+        "JewelRadiusBleedingDuration": [
+          "suffix",
+          1,
+          [
+            "BleedDuration"
+          ],
+          [
+            {
+              "id": "base_bleed_duration_+%",
+              "max": 6,
+              "min": 4
+            }
+          ],
+          [
+            "bleed",
+            "physical",
+            "attack",
+            "ailment"
+          ]
+        ],
+        "JewelRadiusBleedingEffect": [
+          "prefix",
+          1,
+          [
+            "BleedingDamage"
+          ],
+          [
+            {
+              "id": "base_bleeding_effect_+%",
+              "max": 6,
+              "min": 4
+            }
+          ],
+          [
+            "bleed",
+            "physical_damage",
+            "damage",
+            "physical",
+            "attack",
+            "ailment"
+          ]
+        ],
+        "JewelRadiusBlindEffect": [
+          "prefix",
+          1,
+          [
+            "BlindEffect"
+          ],
+          [
+            {
+              "id": "blind_effect_+%",
+              "max": 5,
+              "min": 3
+            }
+          ],
+          []
+        ],
+        "JewelRadiusBlock": [
+          "prefix",
+          1,
+          [
+            "IncreasedBlockChance"
+          ],
+          [
+            {
+              "id": "block_chance_+%",
+              "max": 3,
+              "min": 1
+            }
+          ],
+          [
+            "block"
+          ]
+        ],
+        "JewelRadiusBowAccuracyRating": [
+          "prefix",
+          1,
+          [
+            "SpecificWeaponAccuracy"
+          ],
+          [
+            {
+              "id": "bow_accuracy_rating_+%",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          [
+            "attack"
+          ]
+        ],
+        "JewelRadiusBowDamage": [
+          "prefix",
+          1,
+          [
+            "SpecificWeaponDamage"
+          ],
+          [
+            {
+              "id": "bow_damage_+%",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          [
+            "damage",
+            "attack"
+          ]
+        ],
+        "JewelRadiusCastSpeed": [
+          "suffix",
+          1,
+          [
+            "IncreasedCastSpeed"
+          ],
+          [
+            {
+              "id": "base_cast_speed_+%",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          [
+            "caster_speed",
+            "caster",
+            "speed"
+          ]
+        ],
+        "JewelRadiusChainFromTerrain": [
+          "suffix",
+          1,
+          [
+            "ChainFromTerrain"
+          ],
+          [
+            {
+              "id": "projectile_chance_to_chain_1_extra_time_from_terrain_%",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          []
+        ],
+        "JewelRadiusChaosDamage": [
+          "prefix",
+          1,
+          [
+            "IncreasedChaosDamage"
+          ],
+          [
+            {
+              "id": "chaos_damage_+%",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          [
+            "chaos_damage",
+            "damage",
+            "chaos"
+          ]
+        ],
+        "JewelRadiusCharmChargesGained": [
+          "suffix",
+          1,
+          [
+            "CharmChargesGained"
+          ],
+          [
+            {
+              "id": "charm_charges_gained_+%",
+              "max": 6,
+              "min": 4
+            }
+          ],
+          [
+            "charm"
+          ]
+        ],
+        "JewelRadiusCharmDamageWhileUsing": [
+          "prefix",
+          1,
+          [
+            "CharmDamageWhileUsing"
+          ],
+          [
+            {
+              "id": "damage_+%_while_using_charm",
+              "max": 3,
+              "min": 2
+            }
+          ],
+          [
+            "charm",
+            "damage"
+          ]
+        ],
+        "JewelRadiusCharmDuration": [
+          "suffix",
+          1,
+          [
+            "CharmDuration"
+          ],
+          [
+            {
+              "id": "charm_duration_+%",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          [
+            "charm"
+          ]
+        ],
+        "JewelRadiusChillDuration": [
+          "suffix",
+          1,
+          [
+            "IncreasedChillDuration"
+          ],
+          [
+            {
+              "id": "chill_duration_+%",
+              "max": 12,
+              "min": 8
+            }
+          ],
+          [
+            "elemental",
+            "cold",
+            "ailment"
+          ]
+        ],
+        "JewelRadiusColdDamage": [
+          "prefix",
+          1,
+          [
+            "ColdDamagePercentage"
+          ],
+          [
+            {
+              "id": "cold_damage_+%",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "cold"
+          ]
+        ],
+        "JewelRadiusColdPenetration": [
+          "prefix",
+          1,
+          [
+            "ColdResistancePenetration"
+          ],
+          [
+            {
+              "id": "base_reduce_enemy_cold_resistance_%",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "cold"
+          ]
+        ],
+        "JewelRadiusCompanionDamage": [
+          "prefix",
+          1,
+          [
+            "CompanionDamage"
+          ],
+          [
+            {
+              "id": "companion_damage_+%",
+              "max": 3,
+              "min": 2
+            }
+          ],
+          [
+            "minion_damage",
+            "damage",
+            "minion"
+          ]
+        ],
+        "JewelRadiusCompanionLife": [
+          "prefix",
+          1,
+          [
+            "CompanionLife"
+          ],
+          [
+            {
+              "id": "companion_maximum_life_+%",
+              "max": 3,
+              "min": 2
+            }
+          ],
+          [
+            "resource",
+            "life",
+            "minion"
+          ]
+        ],
+        "JewelRadiusCooldownSpeed": [
+          "suffix",
+          1,
+          [
+            "CooldownRecovery"
+          ],
+          [
+            {
+              "id": "base_cooldown_speed_+%",
+              "max": 3,
+              "min": 1
+            }
+          ],
+          []
+        ],
+        "JewelRadiusCorpses": [
+          "prefix",
+          1,
+          [
+            "AllDamage"
+          ],
+          [
+            {
+              "id": "damage_+%_if_you_have_consumed_a_corpse_recently",
+              "max": 3,
+              "min": 2
+            }
+          ],
+          [
+            "damage"
+          ]
+        ],
+        "JewelRadiusCriticalAilmentEffect": [
+          "prefix",
+          1,
+          [
+            "CriticalAilmentEffect"
+          ],
+          [
+            {
+              "id": "critical_hit_damaging_ailment_effect_+%",
+              "max": 9,
+              "min": 6
+            }
+          ],
+          [
+            "damage",
+            "critical",
+            "ailment"
+          ]
+        ],
+        "JewelRadiusCriticalDamage": [
+          "suffix",
+          1,
+          [
+            "CriticalStrikeMultiplier"
+          ],
+          [
+            {
+              "id": "base_critical_strike_multiplier_+",
+              "max": 9,
+              "min": 6
+            }
+          ],
+          [
+            "damage",
+            "critical"
+          ]
+        ],
+        "JewelRadiusCrossbowDamage": [
+          "prefix",
+          1,
+          [
+            "CrossbowDamage"
+          ],
+          [
+            {
+              "id": "crossbow_damage_+%",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          [
+            "damage",
+            "attack"
+          ]
+        ],
+        "JewelRadiusCrossbowReloadSpeed": [
+          "suffix",
+          1,
+          [
+            "CrossbowReloadSpeed"
+          ],
+          [
+            {
+              "id": "reload_speed_+%",
+              "max": 7,
+              "min": 5
+            }
+          ],
+          [
+            "attack",
+            "speed"
+          ]
+        ],
+        "JewelRadiusCurseArea": [
+          "prefix",
+          1,
+          [
+            "CurseAreaOfEffect"
+          ],
+          [
+            {
+              "id": "curse_area_of_effect_+%",
+              "max": 6,
+              "min": 4
+            }
+          ],
+          [
+            "caster",
+            "curse"
+          ]
+        ],
+        "JewelRadiusCurseDuration": [
+          "suffix",
+          1,
+          [
+            "BaseCurseDuration"
+          ],
+          [
+            {
+              "id": "base_curse_duration_+%",
+              "max": 4,
+              "min": 2
+            }
+          ],
+          [
+            "caster",
+            "curse"
+          ]
+        ],
+        "JewelRadiusCurseEffect": [
+          "prefix",
+          1,
+          [
+            "CurseEffectiveness"
+          ],
+          [
+            {
+              "id": "curse_effect_+%",
+              "max": 1,
+              "min": 1
+            }
+          ],
+          [
+            "caster",
+            "curse"
+          ]
+        ],
+        "JewelRadiusDaggerDamage": [
+          "prefix",
+          1,
+          [
+            "SpecificWeaponDamage"
+          ],
+          [
+            {
+              "id": "dagger_damage_+%",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          [
+            "damage",
+            "attack"
+          ]
+        ],
+        "JewelRadiusDamageVsRareOrUnique": [
+          "prefix",
+          1,
+          [
+            "DamageVsRareOrUnique"
+          ],
+          [
+            {
+              "id": "damage_+%_to_rare_and_unique_enemies",
+              "max": 3,
+              "min": 2
+            }
+          ],
+          [
+            "damage"
+          ]
+        ],
+        "JewelRadiusDamagefromMana": [
+          "suffix",
+          1,
+          [
+            "DamageRemovedFromManaBeforeLife"
+          ],
+          [
+            {
+              "id": "base_damage_removed_from_mana_before_life_%",
+              "max": 1,
+              "min": 1
+            }
+          ],
+          [
+            "resource",
+            "life",
+            "mana"
+          ]
+        ],
+        "JewelRadiusDamagevsArmourBrokenEnemies": [
+          "prefix",
+          1,
+          [
+            "DamagevsArmourBrokenEnemies"
+          ],
+          [
+            {
+              "id": "damage_+%_against_enemies_with_fully_broken_armour",
+              "max": 4,
+              "min": 3
+            }
+          ],
+          [
+            "damage"
+          ]
+        ],
+        "JewelRadiusDamagingAilmentDuration": [
+          "suffix",
+          1,
+          [
+            "DamagingAilmentDuration"
+          ],
+          [
+            {
+              "id": "damaging_ailment_duration_+%",
+              "max": 5,
+              "min": 4
+            }
+          ],
+          [
+            "ailment"
+          ]
+        ],
+        "JewelRadiusDebuffExpiry": [
+          "suffix",
+          1,
+          [
+            "DebuffTime"
+          ],
+          [
+            {
+              "id": "debuff_time_passed_+%",
+              "max": 5,
+              "min": 3
+            }
+          ],
+          []
+        ],
+        "JewelRadiusElementalAilmentDuration": [
+          "suffix",
+          1,
+          [
+            "ElementalAilmentDuration"
+          ],
+          [
+            {
+              "id": "ignite_shock_chill_duration_+%",
+              "max": 5,
+              "min": 3
+            }
+          ],
+          [
+            "elemental",
+            "fire",
+            "cold",
+            "lightning",
+            "ailment"
+          ]
+        ],
+        "JewelRadiusElementalDamage": [
+          "prefix",
+          1,
+          [
+            "ElementalDamagePercent"
+          ],
+          [
+            {
+              "id": "elemental_damage_+%",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "fire",
+            "cold",
+            "lightning"
+          ]
+        ],
+        "JewelRadiusEmpoweredAttackDamage": [
+          "prefix",
+          1,
+          [
+            "ExertedAttackDamage"
+          ],
+          [
+            {
+              "id": "empowered_attack_damage_+%",
+              "max": 3,
+              "min": 2
+            }
+          ],
+          [
+            "damage",
+            "attack"
+          ]
+        ],
+        "JewelRadiusEnergy": [
+          "suffix",
+          1,
+          [
+            "Energy"
+          ],
+          [
+            {
+              "id": "energy_generated_+%",
+              "max": 4,
+              "min": 2
+            }
+          ],
+          []
+        ],
+        "JewelRadiusEnergyShield": [
+          "prefix",
+          1,
+          [
+            "EnergyShieldPercent"
+          ],
+          [
+            {
+              "id": "maximum_energy_shield_+%",
+              "max": 3,
+              "min": 2
+            }
+          ],
+          [
+            "defences",
+            "energy_shield"
+          ]
+        ],
+        "JewelRadiusEnergyShieldDelay": [
+          "prefix",
+          1,
+          [
+            "EnergyShieldDelay"
+          ],
+          [
+            {
+              "id": "energy_shield_delay_-%",
+              "max": 7,
+              "min": 5
+            }
+          ],
+          [
+            "defences",
+            "energy_shield"
+          ]
+        ],
+        "JewelRadiusEvasion": [
+          "prefix",
+          1,
+          [
+            "EvasionRatingPercent"
+          ],
+          [
+            {
+              "id": "evasion_rating_+%",
+              "max": 3,
+              "min": 2
+            }
+          ],
+          [
+            "defences",
+            "evasion"
+          ]
+        ],
+        "JewelRadiusFasterAilments": [
+          "suffix",
+          1,
+          [
+            "FasterAilmentDamage"
+          ],
+          [
+            {
+              "id": "damaging_ailments_deal_damage_+%_faster",
+              "max": 3,
+              "min": 2
+            }
+          ],
+          [
+            "damage",
+            "ailment"
+          ]
+        ],
+        "JewelRadiusFireDamage": [
+          "prefix",
+          1,
+          [
+            "FireDamagePercentage"
+          ],
+          [
+            {
+              "id": "fire_damage_+%",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "fire"
+          ]
+        ],
+        "JewelRadiusFirePenetration": [
+          "prefix",
+          1,
+          [
+            "FireResistancePenetration"
+          ],
+          [
+            {
+              "id": "base_reduce_enemy_fire_resistance_%",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "fire"
+          ]
+        ],
+        "JewelRadiusFlaskChargesGained": [
+          "suffix",
+          1,
+          [
+            "BeltFlaskChargesGained"
+          ],
+          [
+            {
+              "id": "flask_charges_gained_+%",
+              "max": 5,
+              "min": 3
+            }
+          ],
+          [
+            "flask"
+          ]
+        ],
+        "JewelRadiusFlaskDuration": [
+          "suffix",
+          1,
+          [
+            "FlaskDuration"
+          ],
+          [
+            {
+              "id": "flask_duration_+%",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          [
+            "flask"
+          ]
+        ],
+        "JewelRadiusFocusEnergyShield": [
+          "prefix",
+          1,
+          [
+            "FocusEnergyShield"
+          ],
+          [
+            {
+              "id": "energy_shield_from_focus_+%",
+              "max": 24,
+              "min": 16
+            }
+          ],
+          [
+            "defences",
+            "energy_shield"
+          ]
+        ],
+        "JewelRadiusForkingProjectiles": [
+          "suffix",
+          1,
+          [
+            "ForkingProjectiles"
+          ],
+          [
+            {
+              "id": "chance_to_fork_extra_projectile_%",
+              "max": 7,
+              "min": 5
+            }
+          ],
+          []
+        ],
+        "JewelRadiusFragmentDamage": [
+          "prefix",
+          1,
+          [
+            "HazardRearmChance"
+          ],
+          [
+            {
+              "id": "fragment_skill_damage_+%",
+              "max": 3,
+              "min": 2
+            }
+          ],
+          [
+            "damage"
+          ]
+        ],
+        "JewelRadiusFreezeAmount": [
+          "suffix",
+          1,
+          [
+            "FreezeDamageIncrease"
+          ],
+          [
+            {
+              "id": "hit_damage_freeze_multiplier_+%",
+              "max": 9,
+              "min": 6
+            }
+          ],
+          [
+            "elemental",
+            "cold",
+            "ailment"
+          ]
+        ],
+        "JewelRadiusFreezeThreshold": [
+          "suffix",
+          1,
+          [
+            "FreezeThreshold"
+          ],
+          [
+            {
+              "id": "freeze_threshold_+%",
+              "max": 4,
+              "min": 2
+            }
+          ],
+          [
+            "elemental",
+            "cold",
+            "ailment"
+          ]
+        ],
+        "JewelRadiusHazardDamage": [
+          "prefix",
+          1,
+          [
+            "HazardDamage"
+          ],
+          [
+            {
+              "id": "hazard_damage_+%",
+              "max": 3,
+              "min": 2
+            }
+          ],
+          [
+            "damage"
+          ]
+        ],
+        "JewelRadiusHazardRearmChance": [
+          "suffix",
+          1,
+          [
+            "HazardRearmChance"
+          ],
+          [
+            {
+              "id": "hazard_rearm_surpassing_%_chance",
+              "max": 5,
+              "min": 3
+            }
+          ],
+          []
+        ],
+        "JewelRadiusHeraldDamage": [
+          "prefix",
+          1,
+          [
+            "HeraldDamage"
+          ],
+          [
+            {
+              "id": "damage_+%_with_herald_skills",
+              "max": 4,
+              "min": 2
+            }
+          ],
+          [
+            "damage"
+          ]
+        ],
+        "JewelRadiusIgniteChance": [
+          "suffix",
+          1,
+          [
+            "IgniteChanceIncrease"
+          ],
+          [
+            {
+              "id": "ignite_chance_+%",
+              "max": 3,
+              "min": 2
+            }
+          ],
+          [
+            "elemental",
+            "fire",
+            "ailment"
+          ]
+        ],
+        "JewelRadiusIgniteEffect": [
+          "prefix",
+          1,
+          [
+            "IgniteEffect"
+          ],
+          [
+            {
+              "id": "base_ignite_effect_+%",
+              "max": 6,
+              "min": 4
+            }
+          ],
+          [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "fire",
+            "ailment"
+          ]
+        ],
+        "JewelRadiusImpaleMagnitude": [
+          "prefix",
+          1,
+          [
+            "ImpaleEffect"
+          ],
+          [
+            {
+              "id": "impale_magnitude_+%",
+              "max": 3,
+              "min": 2
+            }
+          ],
+          [
+            "physical"
+          ]
+        ],
+        "JewelRadiusImpaleSurpassingExtract": [
+          "suffix",
+          1,
+          [
+            "ImpaleSurpassingChanceExtraction"
+          ],
+          [
+            {
+              "id": "surpassing_chance_%_to_extract_up_to_an_additional_impale_stack",
+              "max": 4,
+              "min": 3
+            }
+          ],
+          [
+            "physical_damage",
+            "damage",
+            "physical"
+          ]
+        ],
+        "JewelRadiusIncreasedDuration": [
+          "suffix",
+          1,
+          [
+            "SkillEffectDuration"
+          ],
+          [
+            {
+              "id": "skill_effect_duration_+%",
+              "max": 5,
+              "min": 3
+            }
+          ],
+          []
+        ],
+        "JewelRadiusKnockback": [
+          "suffix",
+          1,
+          [
+            "Knockback"
+          ],
+          [
+            {
+              "id": "knockback_distance_+%",
+              "max": 6,
+              "min": 4
+            }
+          ],
+          []
+        ],
+        "JewelRadiusLargeSize": [
+          "prefix",
+          1,
+          [
+            "JewelRadiusLargerRadius"
+          ],
+          [
+            {
+              "id": "local_jewel_effect_base_radius",
+              "max": 300,
+              "min": 300
+            },
+            {
+              "id": "local_jewel_display_radius_change",
+              "max": 2,
+              "min": 2
+            },
+            {
+              "id": "local_jewel_small_passive_in_radius_effect_+%",
+              "max": -25,
+              "min": -25
+            }
+          ],
+          []
+        ],
+        "JewelRadiusLifeCost": [
+          "suffix",
+          1,
+          [
+            "LifeCost"
+          ],
+          [
+            {
+              "id": "base_skill_cost_life_instead_of_mana_%",
+              "max": 3,
+              "min": 2
+            }
+          ],
+          [
+            "resource",
+            "life"
+          ]
+        ],
+        "JewelRadiusLifeFlaskChargeGen": [
+          "suffix",
+          1,
+          [
+            "FlaskChargeGenerationPercent"
+          ],
+          [
+            {
+              "id": "life_flask_charges_gained_+%",
+              "max": 9,
+              "min": 6
+            }
+          ],
+          [
+            "flask"
+          ]
+        ],
+        "JewelRadiusLifeFlaskRecovery": [
+          "suffix",
+          1,
+          [
+            "FlaskLifeRecovery"
+          ],
+          [
+            {
+              "id": "flask_life_to_recover_+%",
+              "max": 3,
+              "min": 2
+            }
+          ],
+          [
+            "flask",
+            "resource",
+            "life"
+          ]
+        ],
+        "JewelRadiusLifeLeech": [
+          "suffix",
+          1,
+          [
+            "LifeLeech"
+          ],
+          [
+            {
+              "id": "base_life_leech_amount_+%",
+              "max": 3,
+              "min": 2
+            }
+          ],
+          [
+            "resource",
+            "life"
+          ]
+        ],
+        "JewelRadiusLifeRecoup": [
+          "suffix",
+          1,
+          [
+            "DamageTakenGainedAsLife"
+          ],
+          [
+            {
+              "id": "damage_taken_goes_to_life_over_4_seconds_%",
+              "max": 1,
+              "min": 1
+            }
+          ],
+          [
+            "resource",
+            "life"
+          ]
+        ],
+        "JewelRadiusLifeRegeneration": [
+          "suffix",
+          1,
+          [
+            "LifeRegenerationRate"
+          ],
+          [
+            {
+              "id": "life_regeneration_rate_+%",
+              "max": 5,
+              "min": 3
+            }
+          ],
+          [
+            "resource",
+            "life"
+          ]
+        ],
+        "JewelRadiusLifeonKill": [
+          "suffix",
+          1,
+          [
+            "MaximumLifeOnKillPercent"
+          ],
+          [
+            {
+              "id": "recover_%_maximum_life_on_kill",
+              "max": 1,
+              "min": 1
+            }
+          ],
+          [
+            "resource",
+            "life"
+          ]
+        ],
+        "JewelRadiusLightningDamage": [
+          "prefix",
+          1,
+          [
+            "LightningDamagePercentage"
+          ],
+          [
+            {
+              "id": "lightning_damage_+%",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "lightning"
+          ]
+        ],
+        "JewelRadiusLightningPenetration": [
+          "prefix",
+          1,
+          [
+            "LightningResistancePenetration"
+          ],
+          [
+            {
+              "id": "base_reduce_enemy_lightning_resistance_%",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "lightning"
+          ]
+        ],
+        "JewelRadiusMaceDamage": [
+          "prefix",
+          1,
+          [
+            "SpecificWeaponDamage"
+          ],
+          [
+            {
+              "id": "mace_damage_+%",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          [
+            "damage",
+            "attack"
+          ]
+        ],
+        "JewelRadiusMaceStun": [
+          "suffix",
+          1,
+          [
+            "MaceStun"
+          ],
+          [
+            {
+              "id": "mace_hit_damage_stun_multiplier_+%",
+              "max": 12,
+              "min": 8
+            }
+          ],
+          [
+            "attack"
+          ]
+        ],
+        "JewelRadiusManaFlaskChargeGen": [
+          "suffix",
+          1,
+          [
+            "FlaskChargeGenerationPercent"
+          ],
+          [
+            {
+              "id": "mana_flask_charges_gained_+%",
+              "max": 9,
+              "min": 6
+            }
+          ],
+          [
+            "flask"
+          ]
+        ],
+        "JewelRadiusManaFlaskRecovery": [
+          "suffix",
+          1,
+          [
+            "FlaskManaRecovery"
+          ],
+          [
+            {
+              "id": "flask_mana_to_recover_+%",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          [
+            "flask",
+            "resource",
+            "mana"
+          ]
+        ],
+        "JewelRadiusManaLeech": [
+          "suffix",
+          1,
+          [
+            "ManaLeechAmount"
+          ],
+          [
+            {
+              "id": "base_mana_leech_amount_+%",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          [
+            "resource",
+            "mana"
+          ]
+        ],
+        "JewelRadiusManaRegeneration": [
+          "suffix",
+          1,
+          [
+            "ManaRegeneration"
+          ],
+          [
+            {
+              "id": "mana_regeneration_rate_+%",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          [
+            "resource",
+            "mana"
+          ]
+        ],
+        "JewelRadiusManaonKill": [
+          "suffix",
+          1,
+          [
+            "ManaGainedOnKillPercentage"
+          ],
+          [
+            {
+              "id": "maximum_mana_%_gained_on_kill",
+              "max": 1,
+              "min": 1
+            }
+          ],
+          [
+            "resource",
+            "mana"
+          ]
+        ],
+        "JewelRadiusMarkCastSpeed": [
+          "suffix",
+          1,
+          [
+            "CurseCastSpeed"
+          ],
+          [
+            {
+              "id": "mark_use_speed_+%",
+              "max": 3,
+              "min": 2
+            }
+          ],
+          [
+            "speed"
+          ]
+        ],
+        "JewelRadiusMarkDuration": [
+          "suffix",
+          1,
+          [
+            "MarkDuration"
+          ],
+          [
+            {
+              "id": "mark_skill_duration_+%",
+              "max": 4,
+              "min": 3
+            }
+          ],
+          []
+        ],
+        "JewelRadiusMarkEffect": [
+          "prefix",
+          1,
+          [
+            "CurseEffectiveness"
+          ],
+          [
+            {
+              "id": "mark_effect_+%",
+              "max": 3,
+              "min": 2
+            }
+          ],
+          []
+        ],
+        "JewelRadiusMaximumRage": [
+          "prefix",
+          1,
+          [
+            "MaximumRage"
+          ],
+          [
+            {
+              "id": "maximum_rage",
+              "max": 1,
+              "min": 1
+            }
+          ],
+          []
+        ],
+        "JewelRadiusMediumSize": [
+          "prefix",
+          1,
+          [
+            "JewelRadiusLargerRadius"
+          ],
+          [
+            {
+              "id": "local_jewel_effect_base_radius",
+              "max": 150,
+              "min": 150
+            },
+            {
+              "id": "local_jewel_display_radius_change",
+              "max": 1,
+              "min": 1
+            }
+          ],
+          []
+        ],
+        "JewelRadiusMeleeDamage": [
+          "prefix",
+          1,
+          [
+            "MeleeDamage"
+          ],
+          [
+            {
+              "id": "melee_damage_+%",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          [
+            "damage",
+            "attack"
+          ]
+        ],
+        "JewelRadiusMeleeDamageIfProjectileHitRecently": [
+          "prefix",
+          1,
+          [
+            "MeleeDamageIfProjectileHitRecently"
+          ],
+          [
+            {
+              "id": "melee_damage_+%_if_youve_dealt_projectile_attack_hit_recently",
+              "max": 3,
+              "min": 2
+            }
+          ],
+          [
+            "damage",
+            "attack"
+          ]
+        ],
+        "JewelRadiusMinionArea": [
+          "prefix",
+          1,
+          [
+            "MinionAreaOfEffect"
+          ],
+          [
+            {
+              "id": "minion_skill_area_of_effect_+%",
+              "max": 5,
+              "min": 3
+            }
+          ],
+          [
+            "minion"
+          ]
+        ],
+        "JewelRadiusMinionAttackandCastSpeed": [
+          "suffix",
+          1,
+          [
+            "MinionAttackSpeedAndCastSpeed"
+          ],
+          [
+            {
+              "id": "minion_attack_and_cast_speed_+%",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          [
+            "caster_speed",
+            "minion_speed",
+            "attack",
+            "caster",
+            "speed",
+            "minion"
+          ]
+        ],
+        "JewelRadiusMinionChaosResistance": [
+          "suffix",
+          1,
+          [
+            "MinionChaosResistance"
+          ],
+          [
+            {
+              "id": "minion_chaos_resistance_%",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          [
+            "chaos_resistance",
+            "minion_resistance",
+            "chaos",
+            "resistance",
+            "minion"
+          ]
+        ],
+        "JewelRadiusMinionCriticalChance": [
+          "suffix",
+          1,
+          [
+            "MinionCriticalStrikeChance"
+          ],
+          [
+            {
+              "id": "minion_critical_strike_chance_+%",
+              "max": 9,
+              "min": 6
+            }
+          ],
+          [
+            "minion",
+            "critical"
+          ]
+        ],
+        "JewelRadiusMinionCriticalMultiplier": [
+          "suffix",
+          1,
+          [
+            "MinionCriticalStrikeMultiplier"
+          ],
+          [
+            {
+              "id": "minion_critical_strike_multiplier_+",
+              "max": 12,
+              "min": 8
+            }
+          ],
+          [
+            "minion_damage",
+            "damage",
+            "minion",
+            "critical"
+          ]
+        ],
+        "JewelRadiusMinionDamage": [
+          "prefix",
+          1,
+          [
+            "MinionDamage"
+          ],
+          [
+            {
+              "id": "minion_damage_+%",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          [
+            "minion_damage",
+            "damage",
+            "minion"
+          ]
+        ],
+        "JewelRadiusMinionLife": [
+          "prefix",
+          1,
+          [
+            "MinionLife"
+          ],
+          [
+            {
+              "id": "minion_maximum_life_+%",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          [
+            "resource",
+            "life",
+            "minion"
+          ]
+        ],
+        "JewelRadiusMinionPhysicalDamageReduction": [
+          "suffix",
+          1,
+          [
+            "MinionPhysicalDamageReduction"
+          ],
+          [
+            {
+              "id": "minion_additional_physical_damage_reduction_%",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          [
+            "physical",
+            "minion"
+          ]
+        ],
+        "JewelRadiusMinionResistances": [
+          "suffix",
+          1,
+          [
+            "MinionElementalResistances"
+          ],
+          [
+            {
+              "id": "minion_elemental_resistance_%",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          [
+            "cold_resistance",
+            "elemental_resistance",
+            "fire_resistance",
+            "lightning_resistance",
+            "minion_resistance",
+            "elemental",
+            "fire",
+            "cold",
+            "lightning",
+            "resistance",
+            "minion"
+          ]
+        ],
+        "JewelRadiusMovementSpeed": [
+          "suffix",
+          1,
+          [
+            "MovementVelocity"
+          ],
+          [
+            {
+              "id": "base_movement_velocity_+%",
+              "max": 1,
+              "min": 1
+            }
+          ],
+          [
+            "speed"
+          ]
+        ],
+        "JewelRadiusNotableEffectNew": [
+          "suffix",
+          1,
+          [
+            "JewelRadiusNotableEffect"
+          ],
+          [
+            {
+              "id": "local_jewel_notable_passive_in_radius_effect_+%",
+              "max": 24,
+              "min": 16
+            }
+          ],
+          []
+        ],
+        "JewelRadiusOfferingDuration": [
+          "suffix",
+          1,
+          [
+            "OfferingDuration"
+          ],
+          [
+            {
+              "id": "offering_duration_+%",
+              "max": 12,
+              "min": 8
+            }
+          ],
+          [
+            "minion"
+          ]
+        ],
+        "JewelRadiusOfferingLife": [
+          "prefix",
+          1,
+          [
+            "OfferingLife"
+          ],
+          [
+            {
+              "id": "offering_life_+%",
+              "max": 3,
+              "min": 2
+            }
+          ],
+          [
+            "resource",
+            "life",
+            "minion"
+          ]
+        ],
+        "JewelRadiusParriedDebuffDuration": [
+          "suffix",
+          1,
+          [
+            "ParriedDebuff"
+          ],
+          [
+            {
+              "id": "parry_skill_effect_duration_+%",
+              "max": 9,
+              "min": 6
+            }
+          ],
+          [
+            "block"
+          ]
+        ],
+        "JewelRadiusParryDamage": [
+          "prefix",
+          1,
+          [
+            "AllDamage"
+          ],
+          [
+            {
+              "id": "parry_damage_+%",
+              "max": 3,
+              "min": 2
+            }
+          ],
+          [
+            "block",
+            "damage"
+          ]
+        ],
+        "JewelRadiusPhysicalDamage": [
+          "prefix",
+          1,
+          [
+            "PhysicalDamagePercent"
+          ],
+          [
+            {
+              "id": "physical_damage_+%",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          [
+            "physical_damage",
+            "damage",
+            "physical"
+          ]
+        ],
+        "JewelRadiusPiercingProjectiles": [
+          "suffix",
+          1,
+          [
+            "ChanceToPierce"
+          ],
+          [
+            {
+              "id": "base_chance_to_pierce_%",
+              "max": 9,
+              "min": 6
+            }
+          ],
+          []
+        ],
+        "JewelRadiusPinBuildup": [
+          "suffix",
+          1,
+          [
+            "PinBuildup"
+          ],
+          [
+            {
+              "id": "hit_damage_pin_multiplier_+%",
+              "max": 9,
+              "min": 6
+            }
+          ],
+          []
+        ],
+        "JewelRadiusPlantDamage": [
+          "prefix",
+          1,
+          [
+            "DamageForm"
+          ],
+          [
+            {
+              "id": "plant_skill_damage_+%",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          [
+            "damage"
+          ]
+        ],
+        "JewelRadiusPoisonDamage": [
+          "prefix",
+          1,
+          [
+            "PoisonEffect"
+          ],
+          [
+            {
+              "id": "base_poison_effect_+%",
+              "max": 6,
+              "min": 4
+            }
+          ],
+          [
+            "damage",
+            "ailment"
+          ]
+        ],
+        "JewelRadiusPoisonDuration": [
+          "suffix",
+          1,
+          [
+            "PoisonDuration"
+          ],
+          [
+            {
+              "id": "base_poison_duration_+%",
+              "max": 6,
+              "min": 4
+            }
+          ],
+          [
+            "poison",
+            "chaos",
+            "ailment"
+          ]
+        ],
+        "JewelRadiusPresenceRadius": [
+          "prefix",
+          1,
+          [
+            "PresenceRadius"
+          ],
+          [
+            {
+              "id": "presence_area_+%",
+              "max": 12,
+              "min": 8
+            }
+          ],
+          [
+            "aura"
+          ]
+        ],
+        "JewelRadiusProjectileDamage": [
+          "prefix",
+          1,
+          [
+            "ProjectileDamage"
+          ],
+          [
+            {
+              "id": "projectile_damage_+%",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          [
+            "damage"
+          ]
+        ],
+        "JewelRadiusProjectileDamageIfMeleeHitRecently": [
+          "prefix",
+          1,
+          [
+            "ProjectileDamageIfMeleeHitRecently"
+          ],
+          [
+            {
+              "id": "projectile_damage_+%_if_youve_dealt_melee_hit_recently",
+              "max": 3,
+              "min": 2
+            }
+          ],
+          [
+            "damage",
+            "attack"
+          ]
+        ],
+        "JewelRadiusProjectileSpeed": [
+          "prefix",
+          1,
+          [
+            "ProjectileSpeed"
+          ],
+          [
+            {
+              "id": "base_projectile_speed_+%",
+              "max": 3,
+              "min": 2
+            }
+          ],
+          [
+            "speed"
+          ]
+        ],
+        "JewelRadiusQuarterstaffDamage": [
+          "prefix",
+          1,
+          [
+            "SpecificWeaponDamage"
+          ],
+          [
+            {
+              "id": "quarterstaff_damage_+%",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          [
+            "damage",
+            "attack"
+          ]
+        ],
+        "JewelRadiusQuarterstaffFreezeBuildup": [
+          "suffix",
+          1,
+          [
+            "QuarterstaffFreezeBuildup"
+          ],
+          [
+            {
+              "id": "quarterstaff_hit_damage_freeze_multiplier_+%",
+              "max": 9,
+              "min": 6
+            }
+          ],
+          [
+            "elemental",
+            "cold",
+            "ailment"
+          ]
+        ],
+        "JewelRadiusQuiverEffect": [
+          "prefix",
+          1,
+          [
+            "EquipmentModifierEffect"
+          ],
+          [
+            {
+              "id": "quiver_mod_effect_+%",
+              "max": 3,
+              "min": 2
+            }
+          ],
+          []
+        ],
+        "JewelRadiusRageonHit": [
+          "suffix",
+          1,
+          [
+            "RageOnHit"
+          ],
+          [
+            {
+              "id": "gain_x_rage_on_melee_hit",
+              "max": 1,
+              "min": 1
+            }
+          ],
+          [
+            "attack"
+          ]
+        ],
+        "JewelRadiusRagewhenHit": [
+          "suffix",
+          1,
+          [
+            "GainRage"
+          ],
+          [
+            {
+              "id": "gain_x_rage_when_hit",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          []
+        ],
+        "JewelRadiusSanddiskArea": [
+          "suffix",
+          1,
+          [
+            "SanddiskArea"
+          ],
+          [
+            {
+              "id": "sand_disk_area_of_effect_+%",
+              "max": 4,
+              "min": 3
+            }
+          ],
+          [
+            "physical"
+          ]
+        ],
+        "JewelRadiusSanddiskTravelDistance": [
+          "suffix",
+          1,
+          [
+            "SanddiskTravelDistance"
+          ],
+          [
+            {
+              "id": "sand_disk_movement_speed_+%",
+              "max": 4,
+              "min": 3
+            }
+          ],
+          [
+            "physical"
+          ]
+        ],
+        "JewelRadiusShadeDuration": [
+          "suffix",
+          1,
+          [
+            "ShadeDuration"
+          ],
+          [
+            {
+              "id": "shade_duration_+%",
+              "max": 3,
+              "min": 2
+            }
+          ],
+          []
+        ],
+        "JewelRadiusShadeLife": [
+          "suffix",
+          1,
+          [
+            "ShadeLife"
+          ],
+          [
+            {
+              "id": "shade_maximum_life_+%",
+              "max": 3,
+              "min": 2
+            }
+          ],
+          [
+            "resource",
+            "life"
+          ]
+        ],
+        "JewelRadiusShapeshiftDamage": [
+          "prefix",
+          1,
+          [
+            "DamageForm"
+          ],
+          [
+            {
+              "id": "damage_+%_while_shapeshifted",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          [
+            "damage"
+          ]
+        ],
+        "JewelRadiusShieldDefences": [
+          "prefix",
+          1,
+          [
+            "ShieldArmourIncrease"
+          ],
+          [
+            {
+              "id": "shield_armour_evasion_energy_shield_+%",
+              "max": 14,
+              "min": 9
+            }
+          ],
+          [
+            "defences"
+          ]
+        ],
+        "JewelRadiusShockChance": [
+          "suffix",
+          1,
+          [
+            "ShockChanceIncrease"
+          ],
+          [
+            {
+              "id": "shock_chance_+%",
+              "max": 3,
+              "min": 2
+            }
+          ],
+          [
+            "elemental",
+            "lightning",
+            "ailment"
+          ]
+        ],
+        "JewelRadiusShockDuration": [
+          "suffix",
+          1,
+          [
+            "ShockDuration"
+          ],
+          [
+            {
+              "id": "shock_duration_+%",
+              "max": 3,
+              "min": 2
+            }
+          ],
+          [
+            "elemental",
+            "lightning",
+            "ailment"
+          ]
+        ],
+        "JewelRadiusShockEffect": [
+          "prefix",
+          1,
+          [
+            "ShockEffect"
+          ],
+          [
+            {
+              "id": "shock_effect_+%",
+              "max": 7,
+              "min": 5
+            }
+          ],
+          [
+            "elemental",
+            "lightning",
+            "ailment"
+          ]
+        ],
+        "JewelRadiusSlowEffectOnSelf": [
+          "suffix",
+          1,
+          [
+            "SlowPotency"
+          ],
+          [
+            {
+              "id": "base_slow_potency_+%",
+              "max": -2,
+              "min": -5
+            }
+          ],
+          []
+        ],
+        "JewelRadiusSmallNodeEffect": [
+          "suffix",
+          1,
+          [
+            "JewelRadiusSmallNodeEffect"
+          ],
+          [
+            {
+              "id": "local_jewel_small_passive_in_radius_effect_+%",
+              "max": 24,
+              "min": 16
+            }
+          ],
+          []
+        ],
+        "JewelRadiusSpearDamage": [
+          "prefix",
+          1,
+          [
+            "SpearDamage"
+          ],
+          [
+            {
+              "id": "spear_damage_+%",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          [
+            "damage",
+            "attack"
+          ]
+        ],
+        "JewelRadiusSpellDamage": [
+          "prefix",
+          1,
+          [
+            "WeaponCasterDamagePrefix"
+          ],
+          [
+            {
+              "id": "spell_damage_+%",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          [
+            "caster_damage",
+            "damage",
+            "caster"
+          ]
+        ],
+        "JewelRadiusStunBuildup": [
+          "suffix",
+          1,
+          [
+            "StunDamageIncrease"
+          ],
+          [
+            {
+              "id": "hit_damage_stun_multiplier_+%",
+              "max": 9,
+              "min": 6
+            }
+          ],
+          []
+        ],
+        "JewelRadiusStunThreshold": [
+          "suffix",
+          1,
+          [
+            "IncreasedStunThreshold"
+          ],
+          [
+            {
+              "id": "stun_threshold_+%",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          []
+        ],
+        "JewelRadiusStunThresholdDuringParry": [
+          "suffix",
+          1,
+          [
+            "StunThresholdDuringParry"
+          ],
+          [
+            {
+              "id": "parry_stun_threshold_+%_during_parry",
+              "max": 12,
+              "min": 8
+            }
+          ],
+          [
+            "block"
+          ]
+        ],
+        "JewelRadiusStunThresholdIfNotStunnedRecently": [
+          "suffix",
+          1,
+          [
+            "IncreasedStunThresholdIfNoRecentStun"
+          ],
+          [
+            {
+              "id": "stun_threshold_+%_when_not_stunned_recently",
+              "max": 3,
+              "min": 2
+            }
+          ],
+          []
+        ],
+        "JewelRadiusStunThresholdfromEnergyShield": [
+          "suffix",
+          1,
+          [
+            "StunThresholdfromEnergyShield"
+          ],
+          [
+            {
+              "id": "add_%_maximum_energy_shield_to_stun_threshold",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          []
+        ],
+        "JewelRadiusSurpassingFissure": [
+          "suffix",
+          1,
+          [
+            "SurpassingChanceFissure"
+          ],
+          [
+            {
+              "id": "surpassing_chance_%_to_create_an_additional_fissure",
+              "max": 4,
+              "min": 3
+            }
+          ],
+          [
+            "physical",
+            "elemental",
+            "fire"
+          ]
+        ],
+        "JewelRadiusSwordDamage": [
+          "prefix",
+          1,
+          [
+            "SpecificWeaponDamage"
+          ],
+          [
+            {
+              "id": "sword_damage_+%",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          [
+            "damage",
+            "attack"
+          ]
+        ],
+        "JewelRadiusThorns": [
+          "prefix",
+          1,
+          [
+            "Thorns"
+          ],
+          [
+            {
+              "id": "thorns_damage_+%",
+              "max": 3,
+              "min": 2
+            }
+          ],
+          [
+            "damage"
+          ]
+        ],
+        "JewelRadiusTotemDamage": [
+          "prefix",
+          1,
+          [
+            "TotemDamage"
+          ],
+          [
+            {
+              "id": "totem_damage_+%",
+              "max": 3,
+              "min": 2
+            }
+          ],
+          [
+            "damage"
+          ]
+        ],
+        "JewelRadiusTotemLife": [
+          "prefix",
+          1,
+          [
+            "IncreasedTotemLife"
+          ],
+          [
+            {
+              "id": "totem_life_+%",
+              "max": 3,
+              "min": 2
+            }
+          ],
+          [
+            "resource",
+            "life"
+          ]
+        ],
+        "JewelRadiusTotemPlacementSpeed": [
+          "suffix",
+          1,
+          [
+            "SummonTotemCastSpeed"
+          ],
+          [
+            {
+              "id": "summon_totem_cast_speed_+%",
+              "max": 3,
+              "min": 2
+            }
+          ],
+          [
+            "speed"
+          ]
+        ],
+        "JewelRadiusTrapCooldownRecovery": [
+          "suffix",
+          1,
+          [
+            "TrapCooldownRecovery"
+          ],
+          [
+            {
+              "id": "placing_traps_cooldown_recovery_+%",
+              "max": 4,
+              "min": 3
+            }
+          ],
+          []
+        ],
+        "JewelRadiusTrapDamage": [
+          "prefix",
+          1,
+          [
+            "TrapDamage"
+          ],
+          [
+            {
+              "id": "trap_damage_+%",
+              "max": 2,
+              "min": 1
+            }
+          ],
+          [
+            "damage"
+          ]
+        ],
+        "JewelRadiusTriggeredSpellDamage": [
+          "prefix",
+          1,
+          [
+            "DamageWithTriggeredSpells"
+          ],
+          [
+            {
+              "id": "triggered_spell_spell_damage_+%",
+              "max": 3,
+              "min": 2
+            }
+          ],
+          [
+            "caster_damage",
+            "damage",
+            "caster"
+          ]
+        ],
+        "JewelRadiusWarcryCooldown": [
+          "suffix",
+          1,
+          [
+            "WarcryCooldownSpeed"
+          ],
+          [
+            {
+              "id": "warcry_cooldown_speed_+%",
+              "max": 6,
+              "min": 4
+            }
+          ],
+          []
+        ],
+        "JewelRadiusWarcryDamage": [
+          "prefix",
+          1,
+          [
+            "WarcryDamage"
+          ],
+          [
+            {
+              "id": "warcry_damage_+%",
+              "max": 3,
+              "min": 2
+            }
+          ],
+          [
+            "damage"
+          ]
+        ],
+        "JewelRadiusWarcrySpeed": [
+          "suffix",
+          1,
+          [
+            "WarcrySpeed"
+          ],
+          [
+            {
+              "id": "warcry_speed_+%",
+              "max": 3,
+              "min": 2
+            }
+          ],
+          [
+            "speed"
+          ]
+        ],
+        "JewelRadiusWitheredEffect": [
+          "prefix",
+          1,
+          [
+            "WitheredEffect"
+          ],
+          [
+            {
+              "id": "withered_magnitude_+%",
+              "max": 5,
+              "min": 3
+            }
+          ],
+          [
+            "chaos"
+          ]
+        ],
+        "JewelRageonHit": [
+          "suffix",
+          1,
+          [
+            "RageOnHit"
+          ],
+          [
+            {
+              "id": "gain_x_rage_on_melee_hit",
+              "max": 1,
+              "min": 1
+            }
+          ],
+          [
+            "attack"
+          ]
+        ],
+        "JewelRagewhenHit": [
+          "suffix",
+          1,
+          [
+            "GainRage"
+          ],
+          [
+            {
+              "id": "gain_x_rage_when_hit",
+              "max": 3,
+              "min": 1
+            }
+          ],
+          []
+        ],
+        "JewelSanddiskArea": [
+          "suffix",
+          1,
+          [
+            "SanddiskArea"
+          ],
+          [
+            {
+              "id": "sand_disk_area_of_effect_+%",
+              "max": 6,
+              "min": 4
+            }
+          ],
+          [
+            "physical"
+          ]
+        ],
+        "JewelSanddiskTravelDistance": [
+          "suffix",
+          1,
+          [
+            "SanddiskTravelDistance"
+          ],
+          [
+            {
+              "id": "sand_disk_movement_speed_+%",
+              "max": 6,
+              "min": 4
+            }
+          ],
+          [
+            "physical"
+          ]
+        ],
+        "JewelShadeDuration": [
+          "suffix",
+          1,
+          [
+            "ShadeDuration"
+          ],
+          [
+            {
+              "id": "shade_duration_+%",
+              "max": 15,
+              "min": 10
+            }
+          ],
+          []
+        ],
+        "JewelShadeLife": [
+          "suffix",
+          1,
+          [
+            "ShadeLife"
+          ],
+          [
+            {
+              "id": "shade_maximum_life_+%",
+              "max": 15,
+              "min": 10
+            }
+          ],
+          [
+            "resource",
+            "life"
+          ]
+        ],
+        "JewelShapeshiftDamage": [
+          "prefix",
+          1,
+          [
+            "DamageForm"
+          ],
+          [
+            {
+              "id": "damage_+%_while_shapeshifted",
+              "max": 15,
+              "min": 5
+            }
+          ],
+          [
+            "damage"
+          ]
+        ],
+        "JewelShieldDefences": [
+          "prefix",
+          1,
+          [
+            "ShieldArmourIncrease"
+          ],
+          [
+            {
+              "id": "shield_armour_evasion_energy_shield_+%",
+              "max": 30,
+              "min": 20
+            }
+          ],
+          [
+            "defences"
+          ]
+        ],
+        "JewelShockChance": [
+          "suffix",
+          1,
+          [
+            "ShockChanceIncrease"
+          ],
+          [
+            {
+              "id": "shock_chance_+%",
+              "max": 18,
+              "min": 12
+            }
+          ],
+          [
+            "elemental",
+            "lightning",
+            "ailment"
+          ]
+        ],
+        "JewelShockDuration": [
+          "suffix",
+          1,
+          [
+            "ShockDuration"
+          ],
+          [
+            {
+              "id": "shock_duration_+%",
+              "max": 24,
+              "min": 16
+            }
+          ],
+          [
+            "elemental",
+            "lightning",
+            "ailment"
+          ]
+        ],
+        "JewelShockEffect": [
+          "prefix",
+          1,
+          [
+            "ShockEffect"
+          ],
+          [
+            {
+              "id": "shock_effect_+%",
+              "max": 15,
+              "min": 10
+            }
+          ],
+          [
+            "elemental",
+            "lightning",
+            "ailment"
+          ]
+        ],
+        "JewelSlowEffectOnSelf": [
+          "suffix",
+          1,
+          [
+            "SlowPotency"
+          ],
+          [
+            {
+              "id": "base_slow_potency_+%",
+              "max": -6,
+              "min": -6
+            }
+          ],
+          []
+        ],
+        "JewelSpearDamage": [
+          "prefix",
+          1,
+          [
+            "SpearDamage"
+          ],
+          [
+            {
+              "id": "spear_damage_+%",
+              "max": 12,
+              "min": 9
+            }
+          ],
+          [
+            "damage",
+            "attack"
+          ]
+        ],
+        "JewelSpellDamage": [
+          "prefix",
+          1,
+          [
+            "WeaponCasterDamagePrefix"
+          ],
+          [
+            {
+              "id": "spell_damage_+%",
+              "max": 12,
+              "min": 8
+            }
+          ],
+          [
+            "caster_damage",
+            "damage",
+            "caster"
+          ]
+        ],
+        "JewelStunBuildup": [
+          "suffix",
+          1,
+          [
+            "StunDamageIncrease"
+          ],
+          [
+            {
+              "id": "hit_damage_stun_multiplier_+%",
+              "max": 18,
+              "min": 12
+            }
+          ],
+          []
+        ],
+        "JewelStunThreshold": [
+          "suffix",
+          1,
+          [
+            "IncreasedStunThreshold"
+          ],
+          [
+            {
+              "id": "stun_threshold_+%",
+              "max": 12,
+              "min": 9
+            }
+          ],
+          []
+        ],
+        "JewelStunThresholdDuringParry": [
+          "suffix",
+          1,
+          [
+            "StunThresholdDuringParry"
+          ],
+          [
+            {
+              "id": "parry_stun_threshold_+%_during_parry",
+              "max": 24,
+              "min": 16
+            }
+          ],
+          [
+            "block"
+          ]
+        ],
+        "JewelStunThresholdIfNotStunnedRecently": [
+          "suffix",
+          1,
+          [
+            "IncreasedStunThresholdIfNoRecentStun"
+          ],
+          [
+            {
+              "id": "stun_threshold_+%_when_not_stunned_recently",
+              "max": 24,
+              "min": 16
+            }
+          ],
+          []
+        ],
+        "JewelStunThresholdfromEnergyShield": [
+          "suffix",
+          1,
+          [
+            "StunThresholdfromEnergyShield"
+          ],
+          [
+            {
+              "id": "add_%_maximum_energy_shield_to_stun_threshold",
+              "max": 12,
+              "min": 8
+            }
+          ],
+          []
+        ],
+        "JewelSurpassingFissure": [
+          "suffix",
+          1,
+          [
+            "SurpassingChanceFissure"
+          ],
+          [
+            {
+              "id": "surpassing_chance_%_to_create_an_additional_fissure",
+              "max": 10,
+              "min": 6
+            }
+          ],
+          [
+            "physical",
+            "elemental",
+            "fire"
+          ]
+        ],
+        "JewelSwordDamage": [
+          "prefix",
+          1,
+          [
+            "SpecificWeaponDamage"
+          ],
+          [
+            {
+              "id": "sword_damage_+%",
+              "max": 12,
+              "min": 9
+            }
+          ],
+          [
+            "damage",
+            "attack"
+          ]
+        ],
+        "JewelThorns": [
+          "prefix",
+          1,
+          [
+            "Thorns"
+          ],
+          [
+            {
+              "id": "thorns_damage_+%",
+              "max": 18,
+              "min": 12
+            }
+          ],
+          [
+            "damage"
+          ]
+        ],
+        "JewelTotemDamage": [
+          "prefix",
+          1,
+          [
+            "TotemDamage"
+          ],
+          [
+            {
+              "id": "totem_damage_+%",
+              "max": 16,
+              "min": 12
+            }
+          ],
+          [
+            "damage"
+          ]
+        ],
+        "JewelTotemLife": [
+          "prefix",
+          1,
+          [
+            "IncreasedTotemLife"
+          ],
+          [
+            {
+              "id": "totem_life_+%",
+              "max": 18,
+              "min": 12
+            }
+          ],
+          [
+            "resource",
+            "life"
+          ]
+        ],
+        "JewelTotemPlacementSpeed": [
+          "suffix",
+          1,
+          [
+            "SummonTotemCastSpeed"
+          ],
+          [
+            {
+              "id": "summon_totem_cast_speed_+%",
+              "max": 18,
+              "min": 12
+            }
+          ],
+          [
+            "speed"
+          ]
+        ],
+        "JewelTrapCooldownRecovery": [
+          "suffix",
+          1,
+          [
+            "TrapCooldownRecovery"
+          ],
+          [
+            {
+              "id": "placing_traps_cooldown_recovery_+%",
+              "max": 10,
+              "min": 6
+            }
+          ],
+          []
+        ],
+        "JewelTrapDamage": [
+          "prefix",
+          1,
+          [
+            "TrapDamage"
+          ],
+          [
+            {
+              "id": "trap_damage_+%",
+              "max": 12,
+              "min": 9
+            }
+          ],
+          [
+            "damage"
+          ]
+        ],
+        "JewelTriggeredSpellDamage": [
+          "prefix",
+          1,
+          [
+            "DamageWithTriggeredSpells"
+          ],
+          [
+            {
+              "id": "triggered_spell_spell_damage_+%",
+              "max": 16,
+              "min": 12
+            }
+          ],
+          [
+            "caster_damage",
+            "damage",
+            "caster"
+          ]
+        ],
+        "JewelWarcryCooldown": [
+          "suffix",
+          1,
+          [
+            "WarcryCooldownSpeed"
+          ],
+          [
+            {
+              "id": "warcry_cooldown_speed_+%",
+              "max": 12,
+              "min": 8
+            }
+          ],
+          []
+        ],
+        "JewelWarcryDamage": [
+          "prefix",
+          1,
+          [
+            "WarcryDamage"
+          ],
+          [
+            {
+              "id": "warcry_damage_+%",
+              "max": 18,
+              "min": 12
+            }
+          ],
+          [
+            "damage"
+          ]
+        ],
+        "JewelWarcrySpeed": [
+          "suffix",
+          1,
+          [
+            "WarcrySpeed"
+          ],
+          [
+            {
+              "id": "warcry_speed_+%",
+              "max": 18,
+              "min": 12
+            }
+          ],
+          [
+            "speed"
+          ]
+        ],
+        "JewelWitheredEffect": [
+          "prefix",
+          1,
+          [
+            "WitheredEffect"
+          ],
+          [
+            {
+              "id": "withered_magnitude_+%",
+              "max": 9,
+              "min": 6
+            }
+          ],
+          [
+            "chaos"
+          ]
+        ]
+      },
+      "scope": "Source identities by base, including radius rules. The 16/14 aggregate in crafting-changes has no ID map. Do not assign it to an arbitrary subset. No distribution is inferred from the eligibility flag."
+    },
+    "liquids": {
+      "ANCIENT_CONCENTRATED_LIQUID_FEAR": {
+        "source": "Ancient_Concentrated_Liquid_Fear",
+        "displayMatches": {
+          "Ruby": "JewelRadiusCriticalDamage",
+          "Sapphire": "JewelRadiusCriticalDamage",
+          "Emerald": "JewelRadiusCriticalDamage"
+        },
+        "reason": "Display matches only. Crafted identity, conflicts, random removal and roll distributions need confirmation. Diamond is not inferred."
+      },
+      "ANCIENT_LIQUID_DESPAIR": {
+        "source": "Ancient_Liquid_Despair",
+        "displayMatches": {
+          "Ruby": "JewelRadiusRageonHit",
+          "Sapphire": "JewelRadiusIncreasedDuration",
+          "Emerald": "JewelRadiusAilmentEffect"
+        },
+        "reason": "Display matches only. Crafted identity, conflicts, random removal and roll distributions need confirmation. Diamond is not inferred."
+      },
+      "ANCIENT_POTENT_LIQUID_MELANCHOLY": {
+        "source": "Ancient_Potent_Liquid_Melancholy",
+        "displayMatches": {
+          "Ruby": "JewelRadiusLargeSize",
+          "Sapphire": "JewelRadiusLargeSize",
+          "Emerald": "JewelRadiusLargeSize"
+        },
+        "reason": "Display matches only. Crafted identity, conflicts, random removal and roll distributions need confirmation. Diamond is not inferred."
+      },
+      "CONCENTRATED_LIQUID_FEAR": {
+        "source": "Concentrated_Liquid_Fear",
+        "displayMatches": {
+          "Ruby": "JewelCriticalDamage",
+          "Sapphire": "JewelCriticalDamage",
+          "Emerald": "JewelCriticalDamage"
+        },
+        "reason": "Display matches only. Crafted identity, conflicts, random removal and roll distributions need confirmation. Diamond is not inferred."
       }
     }
   }

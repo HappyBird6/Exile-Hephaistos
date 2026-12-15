@@ -119,11 +119,12 @@ public final class GoalDirectedPlanner {
   private boolean consumesPreparedAffix(
       ItemState source, ItemState prepared, AutomaticCraftingPlan next) {
     var added = prepared.explicits().stream().filter(m -> !source.explicits().contains(m)).toList();
-    if (added.size() != 1 || added.getFirst().fractured()) return false;
+    if (added.isEmpty() || added.size() > 2 || added.stream().anyMatch(m -> m.fractured()))
+      return false;
     return next.branches().stream()
         .anyMatch(
             branch ->
-                !branch.remaining().explicits().contains(added.getFirst())
+                added.stream().anyMatch(m -> !branch.remaining().explicits().contains(m))
                     && branch.remaining().explicits().containsAll(source.explicits())
                     && branch.remaining().desecrated().equals(source.desecrated())
                     && kernel

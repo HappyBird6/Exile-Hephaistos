@@ -103,6 +103,8 @@ import java.util.*;
  *       boolean}.
  *   <li>{@code plan(item, action)}: 지원 규칙 아래 실행할 분기를 계획한다. 입력: {@code item}(아이템), {@code
  *       action}(행동). 반환: {@code AutomaticCraftingPlan}.
+ *   <li>{@code eligiblePlan(item, action)}은 정책 검사를 통과한 작업에 수동 제작의 후보 풀을 적용한다.
+ *   <li>{@code exaltDraw(original, current, first)}는 원본의 방향과 현재 옵션에 따라 다음 찬미 후보를 계산한다.
  *   <li>{@code representatives(plan)}: 대표상태목록 처리에서 {@code plan.branches}, {@code
  *       branch.candidates}을(를) 사용한다. 입력: {@code plan}(계획). 반환: {@code List<ItemState>}.
  *   <li>{@code withRollPartition(partition, objective)}: 수치굴림·분할을(를) 반영한 값을 구한다. 입력: {@code
@@ -759,7 +761,10 @@ public final class AutomaticCraftingKernel {
     if (action.purpose() == AutomaticCurrencyPolicy.Purpose.GOAL_ACQUISITION)
       return mutableAffixCount(item) == 0 && action.omens().isEmpty();
     return action.purpose() == AutomaticCurrencyPolicy.Purpose.TEMPORARY_AFFIX_FOR_REMOVAL
-        && (action.omens().equals(Set.of(WorkbenchOmen.SINISTRAL_EXALTATION))
+        && ((action.omens().equals(Set.of(WorkbenchOmen.GREATER_EXALTATION))
+                && simulator.exaltDrawDirection(item, action.omens()) != null
+                && simulator.exaltSequenceLength(item, action.currency(), action.omens()) == 2)
+            || action.omens().equals(Set.of(WorkbenchOmen.SINISTRAL_EXALTATION))
             || action.omens().equals(Set.of(WorkbenchOmen.DEXTRAL_EXALTATION))
             || (mutableAffixCount(item) == 0 && action.omens().isEmpty()));
   }
@@ -795,9 +800,32 @@ public final class AutomaticCraftingKernel {
                         != AutomaticCurrencyPolicy.Verdict.PERMITTED))
       return new AutomaticCraftingPlan(
           AutomaticCraftingPlan.Status.UNAVAILABLE, "POLICY_REJECTED", List.of(), false, "");
+    return eligiblePlan(item, action);
+  }
+
+  private AutomaticCraftingPlan eligiblePlan(ItemState item, AutomaticCraftingAction action) {
+    if (action.currency() == WorkbenchCurrency.EXALTED
+        && action.omens().contains(WorkbenchOmen.GREATER_EXALTATION)) {
+      return exaltDraw(item, item, true);
+    }
     return item.desecrated().isEmpty()
         ? simulator.automaticPlan(item, action)
         : slotPlan(item, action);
+  }
+
+  private AutomaticCraftingPlan exaltDraw(ItemState original, ItemState current, boolean first) {
+    var pool =
+        simulator.exaltSequencePool(
+            original, current, WorkbenchCurrency.EXALTED, Set.of(WorkbenchOmen.GREATER_EXALTATION));
+    return new AutomaticCraftingPlan(
+        pool.isEmpty()
+            ? AutomaticCraftingPlan.Status.UNAVAILABLE
+            : AutomaticCraftingPlan.Status.READY,
+        pool.isEmpty() ? "NO_EXALT_CANDIDATE" : "",
+        List.of(new AutomaticCraftingPlan.Branch(current, pool)),
+        false,
+        "https://poe2db.tw/us/Omen_of_Greater_Exaltation",
+        first);
   }
 
   /**
@@ -827,6 +855,12 @@ public final class AutomaticCraftingKernel {
           value = end + 1;
         }
       }
+    if (plan.doubleExaltation()) {
+      var original = plan.branches().getFirst().remaining();
+      return result.stream()
+          .flatMap(first -> representatives(exaltDraw(original, first, false)).stream())
+          .toList();
+    }
     return List.copyOf(result);
   }
 
@@ -1086,10 +1120,7 @@ public final class AutomaticCraftingKernel {
                       "https://poe2db.tw/us/Essence_of_the_Breach",
                       "User-approved abstract work to 40 quality; catalyst type, count and numeric scaling are not inferred."))));
     }
-    var plan =
-        state.desecrated().isEmpty()
-            ? simulator.automaticPlan(state, execution)
-            : slotPlan(state, execution);
+    var plan = eligiblePlan(state, execution);
     if (plan.status() != AutomaticCraftingPlan.Status.READY)
       return new PrimitiveCursor(
           blocked(
@@ -1291,7 +1322,7 @@ public final class AutomaticCraftingKernel {
                 null,
                 plan.sourceUrl(),
                 "Uniform outcome selection followed by uniform eligible removal for essence replacements; other operations use uniform eligible removal. No published removal weights."));
-      iterator =
+      Iterator<Generated> draws =
           flatten(
               plan.branches().iterator(),
               branch -> {
@@ -1303,7 +1334,7 @@ public final class AutomaticCraftingKernel {
                             : plan.branches().size());
                 var emittedCells = new HashSet<TierCell>();
                 var posterior =
-                    deferred
+                    deferred && !plan.doubleExaltation()
                         ? new AutomaticTierPartition(partition)
                             .members(branch.candidates(), uniform, budget)
                         : Map.<TierPartition.BandKey, TierPartition.Member>of();
@@ -1461,6 +1492,47 @@ public final class AutomaticCraftingKernel {
                           .iterator();
                     });
               });
+      // Keep the original item for both draws. Only the final pair consumes a budget unit.
+      iterator =
+          plan.doubleExaltation()
+              ? flatten(
+                  draws,
+                  first -> {
+                    var original = plan.branches().getFirst().remaining();
+                    var next = exaltDraw(original, first.state().item(), false);
+                    if (next.status() != AutomaticCraftingPlan.Status.READY) {
+                      boundary = boundary.add(first.mass());
+                      emitted = emitted.add(first.mass());
+                      return Collections.<Generated>emptyIterator();
+                    }
+                    var second =
+                        new PrimitiveCursor(
+                            next,
+                            first.state().tiers(),
+                            execution,
+                            budget,
+                            deferred,
+                            lineage,
+                            uniform,
+                            unsupportedRoll);
+                    return new Iterator<Generated>() {
+                      public boolean hasNext() {
+                        boolean more = second.iterator.hasNext();
+                        assumptions.addAll(second.assumptions);
+                        return more;
+                      }
+
+                      public Generated next() {
+                        var draw = second.iterator.next();
+                        var target = draw.state();
+                        return new Generated(
+                            new TierState(
+                                target.item(), target.tiers(), first.state().retained(), lineage),
+                            first.mass().multiply(draw.mass()));
+                      }
+                    };
+                  })
+              : draws;
     }
 
     private Generated generated(TierState state, Fraction mass) {

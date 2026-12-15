@@ -7084,12 +7084,12 @@
       "itemKey": "Rune_of_Accumulation"
     },
     "Rune_of_Acrobatics": {
-      "name": "Rune of Acrobatics",
+      "name": "Rune of Liberation",
       "lines": [
-        "Weapon: Flasks gain 0.2 charges per Second",
+        "Weapon: +1 Charm Slots",
         "Boots: +0.3 metres to Dodge Roll distance"
       ],
-      "sourceUrl": "https://poe2db.tw/us/Rune_of_Acrobatics",
+      "sourceUrl": "https://poe2db.tw/us/Rune_of_Liberation",
       "itemKey": "Rune_of_Acrobatics"
     },
     "Rune_of_Confrontation": {
@@ -7519,7 +7519,7 @@
     "Fox_Idol": {
       "name": "Fox Idol",
       "lines": [
-        "Body Armours: Idols socketed in this item gain the benefits of their Bonded modifiers, display additional socketable mods for idols [1]",
+        "Body Armours: Other Idols socketed in this item gain the benefits of their Bonded modifiers",
         "Sceptres: 50% increased Presence Area of Effect"
       ],
       "sourceUrl": "https://poe2db.tw/us/Fox_Idol",
@@ -17934,12 +17934,12 @@
       "itemKey": "Rune_of_Accumulation"
     },
     "Rune_of_Acrobatics": {
-      "name": "곡예의 룬",
+      "name": "해방의 룬",
       "lines": [
-        "무기: 플라스크가 1초마다 충전 0.2 획득",
+        "무기: 호신부 슬롯 +1개",
         "장화: 회피 구르기 거리 +0.3미터"
       ],
-      "sourceUrl": "https://poe2db.tw/kr/Rune_of_Acrobatics",
+      "sourceUrl": "https://poe2db.tw/us/Rune_of_Liberation",
       "itemKey": "Rune_of_Acrobatics"
     },
     "Rune_of_Confrontation": {
@@ -18340,7 +18340,7 @@
     "Fox_Idol": {
       "name": "여우 우상",
       "lines": [
-        "갑옷: 이 아이템에 장착한 우상이 결속된 속성의 효과를 받음, display additional socketable mods for idols [1]",
+        "갑옷: 이 아이템에 장착한 다른 우상이 결속된 속성의 혜택을 받음",
         "셉터: 접근 효과 범위 50% 증가"
       ],
       "sourceUrl": "https://poe2db.tw/kr/Fox_Idol",
@@ -28623,9 +28623,12 @@
       "itemKey": "Rune_of_Accumulation"
     },
     "Rune_of_Acrobatics": {
-      "name": "杂技符文",
-      "lines": ["武器: 药剂每秒获得 0.2 次充能", "鞋子: 闪避翻滚距离 +0.3 米"],
-      "sourceUrl": "https://poe2db.tw/cn/Rune_of_Acrobatics",
+      "name": "解放符文",
+      "lines": [
+        "武器: 咒符栏 +1",
+        "鞋子: 闪避翻滚距离 +0.3 米"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Rune_of_Liberation",
       "itemKey": "Rune_of_Acrobatics"
     },
     "Rune_of_Confrontation": {
@@ -29007,7 +29010,7 @@
     "Fox_Idol": {
       "name": "狐狸雕像",
       "lines": [
-        "护甲: 镶嵌在该物品上的雕像获得其自身的绑定词缀的强化效果, display additional socketable mods for idols [1]",
+        "护甲: 镶嵌在该物品上的其他雕像获得其自身的绑定词缀的强化效果",
         "权杖: 在场范围提高 50%"
       ],
       "sourceUrl": "https://poe2db.tw/cn/Fox_Idol",
@@ -39267,9 +39270,12 @@
       "itemKey": "Rune_of_Accumulation"
     },
     "Rune_of_Acrobatics": {
-      "name": "崇敬巧技符文",
-      "lines": ["武器: 藥劑每秒獲得0.2充能", "鞋子: 閃避翻滾距離+0.3公尺"],
-      "sourceUrl": "https://poe2db.tw/tw/Rune_of_Acrobatics",
+      "name": "崇敬解放符文",
+      "lines": [
+        "武器: +1護符欄位",
+        "鞋子: 閃避翻滾距離+0.3公尺"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Rune_of_Liberation",
       "itemKey": "Rune_of_Acrobatics"
     },
     "Rune_of_Confrontation": {
@@ -39654,7 +39660,7 @@
     "Fox_Idol": {
       "name": "狐狸魔偶",
       "lines": [
-        "胸甲: 鑲嵌在此物品中的魔偶獲得其命定詞綴的加成效果, display additional socketable mods for idols [1]",
+        "胸甲: 鑲嵌在此物品中的其他魔偶會獲得其命定詞綴的加成",
         "權杖: 增加50%存在範圍的範圍效果"
       ],
       "sourceUrl": "https://poe2db.tw/tw/Fox_Idol",
@@ -50097,12 +50103,12 @@
       "itemKey": "Rune_of_Accumulation"
     },
     "Rune_of_Acrobatics": {
-      "name": "軽業のルーン",
+      "name": "解放のルーン",
       "lines": [
-        "武器: フラスコは毎秒0.2のチャージを獲得する",
+        "武器: チャームスロット +1",
         "靴: ドッジロールの距離 +0.3m"
       ],
-      "sourceUrl": "https://poe2db.tw/jp/Rune_of_Acrobatics",
+      "sourceUrl": "https://poe2db.tw/us/Rune_of_Liberation",
       "itemKey": "Rune_of_Acrobatics"
     },
     "Rune_of_Confrontation": {
@@ -50519,7 +50525,7 @@
     "Fox_Idol": {
       "name": "キツネのアイドル",
       "lines": [
-        "鎧: このアイテムにソケットされたアイドルはその絆モッドの恩恵を獲得する, display additional socketable mods for idols [1]",
+        "鎧: このアイテムにソケットされた他のアイドルはその絆モッドの恩恵を獲得する",
         "セプター: 存在下の効果範囲が50%増加する"
       ],
       "sourceUrl": "https://poe2db.tw/jp/Fox_Idol",
@@ -60950,12 +60956,12 @@
       "itemKey": "Rune_of_Accumulation"
     },
     "Rune_of_Acrobatics": {
-      "name": "Runa de acrobacia",
+      "name": "Runa de liberación",
       "lines": [
-        "Arma: Los frascos ganan 0.2 cargas por segundo",
+        "Arma: +1 espacios para viales",
         "Botas: +0.3 metros a la distancia de esquivar rodando"
       ],
-      "sourceUrl": "https://poe2db.tw/sp/Rune_of_Acrobatics",
+      "sourceUrl": "https://poe2db.tw/us/Rune_of_Liberation",
       "itemKey": "Rune_of_Acrobatics"
     },
     "Rune_of_Confrontation": {
@@ -61396,7 +61402,7 @@
     "Fox_Idol": {
       "name": "Ídolo del zorro",
       "lines": [
-        "Armaduras corporales: Los ídolos engarzados en este objeto ganan los beneficios de sus modificadores chamánicos, display additional socketable mods for idols [1]",
+        "Armaduras corporales: Los otros ídolos engarzados en este objeto ganan los beneficios de sus modificadores chamánicos",
         "Cetros: Área de efecto de la presencia aumentada un 50%"
       ],
       "sourceUrl": "https://poe2db.tw/sp/Fox_Idol",
@@ -71371,13 +71377,13 @@
       "sourceUrl": "https://poe2db.tw/ru/Rune_of_Accumulation"
     },
     "Rune_of_Acrobatics": {
-      "name": "Руна акробатики",
+      "name": "Руна освобождения",
       "lines": [
-        "Оружие: Флаконы получают зарядов в секунду: 0.2",
+        "Оружие: +1 ячейки для оберегов",
         "Обувь: +0.3 м к расстоянию кувырка"
       ],
       "itemKey": "Rune_of_Acrobatics",
-      "sourceUrl": "https://poe2db.tw/ru/Rune_of_Acrobatics"
+      "sourceUrl": "https://poe2db.tw/us/Rune_of_Liberation"
     },
     "Rune_of_Confrontation": {
       "name": "Руна противоборства",
@@ -71815,7 +71821,7 @@
     "Fox_Idol": {
       "name": "Идол лисы",
       "lines": [
-        "Нательные доспехи: Размещенные в этом предмете идолы получают преимущества от своих связанных свойств, display additional socketable mods for idols [1]",
+        "Нательные доспехи: Другие размещенные в этом предмете идолы получают бонусы от их связанных свойств",
         "Скипетры: 50% увеличение области действия присутствия"
       ],
       "sourceUrl": "https://poe2db.tw/ru/Fox_Idol",
@@ -81728,13 +81734,13 @@
       "sourceUrl": "https://poe2db.tw/th/Rune_of_Accumulation"
     },
     "Rune_of_Acrobatics": {
-      "name": "อักขระกายกรรม",
+      "name": "อักขระแห่งการปลดแอก",
       "lines": [
-        "อาวุธ: ขวดยา ได้รับ 0.2 ชาร์จต่อวินาที",
+        "อาวุธ: ช่องของขลัง +1 ช่อง",
         "รองเท้า: ระยะการกลิ้งหลบ +0.3 เมตร"
       ],
       "itemKey": "Rune_of_Acrobatics",
-      "sourceUrl": "https://poe2db.tw/th/Rune_of_Acrobatics"
+      "sourceUrl": "https://poe2db.tw/us/Rune_of_Liberation"
     },
     "Rune_of_Confrontation": {
       "name": "อักขระเผชิญหน้า",
@@ -82170,7 +82176,7 @@
     "Fox_Idol": {
       "name": "เทวรูป จิ้งจอก",
       "lines": [
-        "เสื้อเกราะ: เทวรูป ที่ใส่ในไอเทมนี้ ได้รับผลจาก ม็อดสายสัมพันธ์ ด้วย, display additional socketable mods for idols [1]",
+        "เสื้อเกราะ: เทวรูป ชิ้นอื่นที่ใส่ในไอเทมนี้ ได้รับผลจาก ม็อดสายสัมพันธ์ของมัน",
         "คทา: เพิ่มพื้นที่ส่งผลของ ระยะปรากฏกาย 50%"
       ],
       "sourceUrl": "https://poe2db.tw/th/Fox_Idol",

@@ -1912,6 +1912,144 @@
       "unit": "percent",
       "evaluationOnly": true,
       "sourceDivisor": -1
+    },
+    {
+      "sourceStatId": "ambushing_strikes_are_lunaris_boosted",
+      "label": "Ambushing Strikes are Lunaris Boosted",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "attack_speed_+%_while_missing_ward",
+      "label": "Increased Attack Speed while missing Runic Ward",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "base_physical_damage_can_pin",
+      "label": "Physical Damage is Pinning",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "buried_blade_is_ancestrally_boosted",
+      "label": "Buried Blades are Ancestrally Boosted",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "chance_to_intimidate_enemies_in_presence_on_killing_blow_%",
+      "label": "Chance to Intimidate enemies in your Presence on kill",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_apply_snare_on_hit",
+      "label": "Snares targets Hit",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_chance_to_inflict_bleeding_%_with_ambushing_skills",
+      "label": "Bleeding chance with Ambushing Hits",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_culling_strike_vs_unique_enemy",
+      "label": "Culling Strike against Unique Enemies",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_damage_lucky_with_ambushing_skills",
+      "label": "Damage of Ambushing Hits with this weapon is Lucky",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_display_grants_spear_throw_skill",
+      "label": "Grants Spear Throw",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_item_benefit_socketable_as_if_boots",
+      "label": "Socketed items grant Boots bonuses",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_item_benefit_socketable_as_if_gloves",
+      "label": "Socketed items grant Gloves bonuses",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_item_benefit_socketable_as_if_helmet",
+      "label": "Socketed items grant Helmet bonuses",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_socketed_items_effect_+%",
+      "label": "Increased effect of Socketed Augment Items",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_ward_+%",
+      "label": "Increased Runic Ward",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_weapon_implicit_hidden_added_maximum_chaos_damage",
+      "label": "Maximum Chaos Damage",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_weapon_implicit_hidden_added_maximum_lightning_damage",
+      "label": "Maximum Lightning Damage",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_weapon_implicit_hidden_added_minimum_chaos_damage",
+      "label": "Minimum Chaos Damage",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_weapon_implicit_hidden_added_minimum_lightning_damage",
+      "label": "Minimum Lightning Damage",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_weapon_implicit_strikes_are_vampirically_boosted_once_every_x_ms",
+      "label": "Seconds between Vampirically Boosted Strikes",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_weapon_purifies_corpse_on_killing_blow_chance_%",
+      "label": "Chance to Purify on Killing Blow",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "melee_splash",
+      "label": "Strikes deal Splash Damage",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "reduce_enemy_elemental_resistance_%",
+      "label": "Elemental Resistance Penetration",
+      "unit": "percent",
+      "evaluationOnly": true
     }
   ],
   "pseudos": [

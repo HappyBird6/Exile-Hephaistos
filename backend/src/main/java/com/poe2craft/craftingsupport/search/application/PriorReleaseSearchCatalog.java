@@ -20,6 +20,18 @@ import java.util.zip.GZIPInputStream;
 
 /** 이전 배포 시점의 카탈로그와 모델을 저장 결과 읽기에만 사용한다. */
 public final class PriorReleaseSearchCatalog {
+  private static final String V10_4964 =
+      "reviewed-equipment-1.0-v3-f1d4dbc88e3a85bc84377ec0860512630a1d586c2c254a3033a0098b7cc0d318";
+
+  /** 유산 룬 효과 갱신 전의 자동 제작 결과에 사용한 정의와 모델을 읽는다. */
+  private static final class Release4964Archive {
+    static final Archive VALUE =
+        load(
+            V10_4964,
+            "4964437e",
+            "b5a49e902ecce260caea2d980249e0424f723bb6f9d1a79d19c97f6b369db15d");
+  }
+
   private static final String V10_960a =
       "reviewed-equipment-1.0-v3-c320c8dec03e61e3db02e525a6be3413ce6692fbc543b79fbb0580d8456a0e14";
 
@@ -161,7 +173,8 @@ public final class PriorReleaseSearchCatalog {
         || V10_2B35.equals(identity)
         || V10_1283.equals(identity)
         || V10_98ed.equals(identity)
-        || V10_960a.equals(identity);
+        || V10_960a.equals(identity)
+        || V10_4964.equals(identity);
   }
 
   /** 원본 출처, 베이스·스냅샷, 목표 판본을 확인한 뒤 당시의 표시 자료를 반환한다. */
@@ -178,6 +191,7 @@ public final class PriorReleaseSearchCatalog {
           case V10_DC610C26 -> ReleaseDc610c26Archive.VALUE;
           case V10_E119 -> ReleaseE119Archive.VALUE;
           case V10_2B35 -> Release2b35Archive.VALUE;
+          case V10_4964 -> Release4964Archive.VALUE;
           case V10_960a -> Release960aArchive.VALUE;
           case V10_98ed -> Release98edArchive.VALUE;
           case V10_1283 -> Release1283Archive.VALUE;

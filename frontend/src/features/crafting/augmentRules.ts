@@ -57,9 +57,15 @@ export const craftedCount = (
 ) =>
   item.explicits.filter((m) => isCraftedModifier(m, definitions[m.modifierId]))
     .length
-export const hasIdolBonded = (item: ConcreteItem) =>
+export const hasIdolBonded = (
+  item: ConcreteItem,
+  slot: number,
+  legacy: boolean,
+) =>
   (item.installedAugments ?? []).some(
-    (a) => augmentRule(a.augmentId).idolBonded === true,
+    (a) =>
+      (legacy || a.slotIndex !== slot) &&
+      augmentRule(a.augmentId).idolBonded === true,
   )
 export const structuralAugment = (id: string) => {
   const rule = augmentRule(id)

@@ -6381,8 +6381,12 @@
       "sha256": "a37110f37db75485b8f25b12c34472289eb4bc7d1cb11e600e72c1fe5527469f"
     },
     {
+      "path": "base-transitions.json",
+      "sha256": "2271d871e862c6b531ba6d5b263236ac19faf15ad4c3fd9141010eea554b3216"
+    },
+    {
       "path": "crafting-changes.json",
-      "sha256": "dfd91afe2a305d9ca9bbbc2f240621dfe65110dbe84b466434ae481837bcf81c"
+      "sha256": "3deeec2205f9f5be961342d8923077612d24f399e605ed000dbb0eaae718ac60"
     },
     {
       "path": "external-roster.json",
@@ -6974,7 +6978,7 @@
     },
     {
       "path": "game-data/crafting/goalfilter/release-stat-units.json",
-      "sha256": "438679a524fc260f8cf8f27656fe0e8c727804e39b36302daee592be84822164"
+      "sha256": "e34ef465a498d9ff827f6604e993df6c74b93cb2933b61311f02ac455c2caca9"
     },
     {
       "path": "game-data/sources.json",
@@ -6982,7 +6986,7 @@
     },
     {
       "path": "i18n/augments/history.json",
-      "sha256": "66400ced9023a9bd3392a86eb82da64eeb7d5402fe37686eb41b45dd6752883f"
+      "sha256": "6e73573e795af7c1ed77092eb15c6bb00ed5c4b3ac68d48fd7e9a5e31aa597c8"
     },
     {
       "path": "i18n/catalog/base-terms.json",
@@ -6998,11 +7002,11 @@
     },
     {
       "path": "patch-evidence.json",
-      "sha256": "24324666382138eaa3f42b2a30922708ff204ab3a22b9c10944e8748ea6148f1"
+      "sha256": "5a79e584ea85dff5889bcfbcbf9de1387976b11439b3f7c5f572e5d7be8f3845"
     },
     {
       "path": "ruleset-v1.json",
-      "sha256": "0bf352243a74eaa64f271ac3d255951bae22d4e55131765aa391757f119940fc"
+      "sha256": "45226edeed92edb1f08748a13a439bea13a0d55ea2caf2d7e7a319a36f424144"
     },
     {
       "path": "verified-ordinary-pools.json",
@@ -7176,11 +7180,11 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/augment-effect-templates.json",
-      "sha256": "6eb8b530e00a68b7dfcd6604700ab819db05a78df9374b187cb268e879169f90"
+      "sha256": "ccdcd237891506a1d2afc48f407d3ceff8da94a191d99e8e0657daeaa4d33314"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/augments.json",
-      "sha256": "173e82adc7c27e82a24eabd1057c9bf666904bceb2429f45c64acb2483ca9cbb"
+      "sha256": "0bf08c599cc346c7fb82e02bb482b8b696b781e1270c734dd3e6d6ff71c6427e"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/aureate-targe/catalog.json",
@@ -9220,7 +9224,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/release-availability.json",
-      "sha256": "71baddf3818c439c1170817a60e7a95e9aff18768868dcfd322a5568b7e9b372"
+      "sha256": "302ef3d62ac344481449f50c43d3709cd3203bd9edf45d508ac9ff2a01a68d29"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/rending-staff/catalog.json",
@@ -10356,7 +10360,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/goalfilter/definitions-v1.json",
-      "sha256": "49c20994806122c1b51220081a7de6ba2b7e7cab7272403a199b92fbcd6d100b"
+      "sha256": "515d76690f21586b35ac2f25ff1ff7baa91454a5805151470c26748f0eabbbb1"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/goalfilter/definitions-v3-readonly.json",
@@ -10396,7 +10400,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/ruleset-v1.json",
-      "sha256": "0bf352243a74eaa64f271ac3d255951bae22d4e55131765aa391757f119940fc"
+      "sha256": "45226edeed92edb1f08748a13a439bea13a0d55ea2caf2d7e7a319a36f424144"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/supported-base-sets-v1.json",
@@ -10408,7 +10412,7 @@
     },
     {
       "runtimePath": "frontend/src/features/crafting/augmentHistory.json",
-      "sha256": "66400ced9023a9bd3392a86eb82da64eeb7d5402fe37686eb41b45dd6752883f"
+      "sha256": "6e73573e795af7c1ed77092eb15c6bb00ed5c4b3ac68d48fd7e9a5e31aa597c8"
     },
     {
       "runtimePath": "frontend/src/features/crafting/base-picker/baseImageSources.json",
@@ -10432,19 +10436,23 @@
     },
     {
       "runtimePath": "frontend/src/features/crafting/materialTooltips.json",
-      "sha256": "bb5a548a66cd7827a92bdd8e1a9e71915314215bd377dda9c59bb4c1935f881a"
+      "sha256": "d8fef75e5ad479230298459c75ba86d0a4e912091d0fa06e2d24fe280989a831"
     },
     {
       "runtimePath": "frontend/src/features/crafting/materialVerification.json",
       "sha256": "ced13297a2238593ce759fcc082810b23259494e8827c3df256f0f50cb01c359"
     },
     {
+      "runtimePath": "frontend/src/features/crafting/priorAugmentNames.json",
+      "sha256": "18a4063bdc27c1b29b98ac877a35d1dcf88d72b5c71f2e22c86d2a4646cb3306"
+    },
+    {
       "runtimePath": "frontend/src/features/crafting/priorAugmentTemplates.json",
-      "sha256": "fdfab67f047292ff66e80993f5d55b5da481dc6f498592cfead69d61b2953b27"
+      "sha256": "5cbc0c0048f5eb1e3a44a570790e1a31621a9f2ec91464e73a8d704ceaa72e1d"
     },
     {
       "runtimePath": "frontend/src/features/crafting/releaseAvailability.json",
-      "sha256": "71baddf3818c439c1170817a60e7a95e9aff18768868dcfd322a5568b7e9b372"
+      "sha256": "302ef3d62ac344481449f50c43d3709cd3203bd9edf45d508ac9ff2a01a68d29"
     },
     {
       "runtimePath": "frontend/src/features/crafting/routeMaterialKinds.json",
@@ -10452,7 +10460,7 @@
     },
     {
       "runtimePath": "frontend/src/shared/i18n/augmentDisplay.json",
-      "sha256": "843186ea2f143b2e609d76f68cbd7b049da2bbd6583923d12950e563014a9ee6"
+      "sha256": "3e70c696e53caac140778115f68b15372b7605ee5dcb1039a865e7a936923067"
     },
     {
       "runtimePath": "frontend/src/shared/i18n/baseDisplay.json",
@@ -10460,7 +10468,7 @@
     },
     {
       "runtimePath": "frontend/src/shared/i18n/gameTerms.json",
-      "sha256": "9eedff39cc66942c1aacf9538fe972d05f7a8b5169858dd66a1177f7d18eafd4"
+      "sha256": "64e98cd939e7142de1141fa8ec89ab23886b6eb96d6acaa5da027e3275702f9e"
     },
     {
       "runtimePath": "frontend/src/shared/i18n/itemClassNames.json",

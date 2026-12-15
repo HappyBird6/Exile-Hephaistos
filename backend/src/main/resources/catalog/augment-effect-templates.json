@@ -38443,65 +38443,65 @@
         "locales": {
           "en": [
             {
-              "template": "Flasks gain {v0} charges per Second",
+              "template": "{v0} Charm Slots",
               "values": [
-                "0.2"
+                "+1"
               ]
             }
           ],
           "ko": [
             {
-              "template": "플라스크가 1초마다 충전 {v0} 획득",
+              "template": "호신부 슬롯 {v0}개",
               "values": [
-                "0.2"
-              ]
-            }
-          ],
-          "zh-CN": [
-            {
-              "template": "药剂每秒获得 {v0} 次充能",
-              "values": [
-                "0.2"
-              ]
-            }
-          ],
-          "zh-TW": [
-            {
-              "template": "藥劑每秒獲得{v0}充能",
-              "values": [
-                "0.2"
+                "+1"
               ]
             }
           ],
           "ja": [
             {
-              "template": "フラスコは毎秒{v0}のチャージを獲得する",
+              "template": "チャームスロット {v0}",
               "values": [
-                "0.2"
+                "+1"
               ]
             }
           ],
-          "es": [
+          "zh-TW": [
             {
-              "template": "Los frascos ganan {v0} cargas por segundo",
+              "template": "{v0}護符欄位",
               "values": [
-                "0.2"
+                "+1"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "咒符栏 {v0}",
+              "values": [
+                "+1"
               ]
             }
           ],
           "ru": [
             {
-              "template": "Флаконы получают зарядов в секунду: {v0}",
+              "template": "{v0} ячейки для оберегов",
               "values": [
-                "0.2"
+                "+1"
               ]
             }
           ],
           "th": [
             {
-              "template": "ขวดยา ได้รับ {v0} ชาร์จต่อวินาที",
+              "template": "ช่องของขลัง {v0} ช่อง",
               "values": [
-                "0.2"
+                "+1"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} espacios para viales",
+              "values": [
+                "+1"
               ]
             }
           ]
@@ -38528,9 +38528,9 @@
               ]
             }
           ],
-          "zh-CN": [
+          "ja": [
             {
-              "template": "闪避翻滚距离 {v0} 米",
+              "template": "ドッジロールの距離 {v0}m",
               "values": [
                 "+0.3"
               ]
@@ -38544,17 +38544,9 @@
               ]
             }
           ],
-          "ja": [
+          "zh-CN": [
             {
-              "template": "ドッジロールの距離 {v0}m",
-              "values": [
-                "+0.3"
-              ]
-            }
-          ],
-          "es": [
-            {
-              "template": "{v0} metros a la distancia de esquivar rodando",
+              "template": "闪避翻滚距离 {v0} 米",
               "values": [
                 "+0.3"
               ]
@@ -38571,6 +38563,14 @@
           "th": [
             {
               "template": "ระยะการกลิ้งหลบ {v0} เมตร",
+              "values": [
+                "+0.3"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} metros a la distancia de esquivar rodando",
               "values": [
                 "+0.3"
               ]
@@ -38609,9 +38609,9 @@
               ]
             }
           ],
-          "zh-CN": [
+          "ja": [
             {
-              "template": "咒符每秒获得 {v0} 次充能",
+              "template": "チャームは毎秒{v0}のチャージを獲得する",
               "values": [
                 "0.25"
               ]
@@ -38625,17 +38625,9 @@
               ]
             }
           ],
-          "ja": [
+          "zh-CN": [
             {
-              "template": "チャームは毎秒{v0}のチャージを獲得する",
-              "values": [
-                "0.25"
-              ]
-            }
-          ],
-          "es": [
-            {
-              "template": "Los viales ganan {v0} cargas por segundo",
+              "template": "咒符每秒获得 {v0} 次充能",
               "values": [
                 "0.25"
               ]
@@ -38652,6 +38644,14 @@
           "th": [
             {
               "template": "ของขลัง ได้รับ {v0} ชาร์จต่อวินาที",
+              "values": [
+                "0.25"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Los viales ganan {v0} cargas por segundo",
               "values": [
                 "0.25"
               ]
@@ -38680,9 +38680,9 @@
               ]
             }
           ],
-          "zh-CN": [
+          "ja": [
             {
-              "template": "若你近期没有使用闪避翻滚，则护甲提高 {v0}%",
+              "template": "直近ドッジロールをしていなければアーマーが{v0}%増加する",
               "values": [
                 "30"
               ]
@@ -38696,17 +38696,9 @@
               ]
             }
           ],
-          "ja": [
+          "zh-CN": [
             {
-              "template": "直近ドッジロールをしていなければアーマーが{v0}%増加する",
-              "values": [
-                "30"
-              ]
-            }
-          ],
-          "es": [
-            {
-              "template": "Armadura aumentada un {v0}% si no has esquivado rodando recientemente",
+              "template": "若你近期没有使用闪避翻滚，则护甲提高 {v0}%",
               "values": [
                 "30"
               ]
@@ -38723,6 +38715,14 @@
           "th": [
             {
               "template": "เพิ่มค่าเกราะ {v0}% หากคุณไม่ได้กลิ้งหลบมาเร็วๆ นี้",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Armadura aumentada un {v0}% si no has esquivado rodando recientemente",
               "values": [
                 "30"
               ]
@@ -59266,50 +59266,121 @@
         "locales": {
           "en": [
             {
-              "template": "Idols socketed in this item gain the benefits of their Bonded modifiers, display additional socketable mods for idols [1]",
+              "template": "Other Idols socketed in this item gain the benefits of their Bonded modifiers",
               "values": []
             }
           ],
           "ko": [
             {
-              "template": "이 아이템에 장착한 우상이 결속된 속성의 효과를 받음, display additional socketable mods for idols [1]",
-              "values": []
-            }
-          ],
-          "zh-CN": [
-            {
-              "template": "镶嵌在该物品上的雕像获得其自身的绑定词缀的强化效果, display additional socketable mods for idols [1]",
-              "values": []
-            }
-          ],
-          "zh-TW": [
-            {
-              "template": "鑲嵌在此物品中的魔偶獲得其命定詞綴的加成效果, display additional socketable mods for idols [1]",
+              "template": "이 아이템에 장착한 다른 우상이 결속된 속성의 혜택을 받음",
               "values": []
             }
           ],
           "ja": [
             {
-              "template": "このアイテムにソケットされたアイドルはその絆モッドの恩恵を獲得する, display additional socketable mods for idols [1]",
+              "template": "このアイテムにソケットされた他のアイドルはその絆モッドの恩恵を獲得する",
               "values": []
             }
           ],
-          "es": [
+          "zh-TW": [
             {
-              "template": "Los ídolos engarzados en este objeto ganan los beneficios de sus modificadores chamánicos, display additional socketable mods for idols [1]",
+              "template": "鑲嵌在此物品中的其他魔偶會獲得其命定詞綴的加成",
+              "values": []
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "镶嵌在该物品上的其他雕像获得其自身的绑定词缀的强化效果",
               "values": []
             }
           ],
           "ru": [
             {
-              "template": "Размещенные в этом предмете идолы получают преимущества от своих связанных свойств, display additional socketable mods for idols [1]",
+              "template": "Другие размещенные в этом предмете идолы получают бонусы от их связанных свойств",
               "values": []
             }
           ],
           "th": [
             {
-              "template": "เทวรูป ที่ใส่ในไอเทมนี้ ได้รับผลจาก ม็อดสายสัมพันธ์ ด้วย, display additional socketable mods for idols [1]",
+              "template": "เทวรูป ชิ้นอื่นที่ใส่ในไอเทมนี้ ได้รับผลจาก ม็อดสายสัมพันธ์ของมัน",
               "values": []
+            }
+          ],
+          "es": [
+            {
+              "template": "Los otros ídolos engarzados en este objeto ganan los beneficios de sus modificadores chamánicos",
+              "values": []
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Sceptres"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased Presence Area of Effect",
+              "values": [
+                "50"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "접근 효과 범위 {v0}% 증가",
+              "values": [
+                "50"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "存在下の効果範囲が{v0}%増加する",
+              "values": [
+                "50"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "增加{v0}%存在範圍的範圍效果",
+              "values": [
+                "50"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "在场范围提高 {v0}%",
+              "values": [
+                "50"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% увеличение области действия присутствия",
+              "values": [
+                "50"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มพื้นที่ส่งผลของ ระยะปรากฏกาย {v0}%",
+              "values": [
+                "50"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Área de efecto de la presencia aumentada un {v0}%",
+              "values": [
+                "50"
+              ]
             }
           ]
         }
@@ -59337,9 +59408,9 @@
               ]
             }
           ],
-          "zh-CN": [
+          "ja": [
             {
-              "template": "所有技能品质 {v0}%",
+              "template": "全てのスキルの品質 {v0}%",
               "values": [
                 "+5"
               ]
@@ -59353,17 +59424,9 @@
               ]
             }
           ],
-          "ja": [
+          "zh-CN": [
             {
-              "template": "全てのスキルの品質 {v0}%",
-              "values": [
-                "+5"
-              ]
-            }
-          ],
-          "es": [
-            {
-              "template": "{v0}% a la calidad de todas las habilidades",
+              "template": "所有技能品质 {v0}%",
               "values": [
                 "+5"
               ]
@@ -59382,6 +59445,85 @@
               "template": "ค่าคุณภาพของ สกิล ทุกสกิล {v0}%",
               "values": [
                 "+5"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0}% a la calidad de todas las habilidades",
+              "values": [
+                "+5"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Sceptres"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Minions have {v0}% increased Area of Effect",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "소환수 효과 범위 {v0}% 증가",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "ミニオンの効果範囲が{v0}%増加する",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "增加{v0}%召喚物的範圍效果",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "召唤生物的效果区域提高 {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "Приспешники имеют {v0}% увеличение области действия",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "มิเนียน มีพื้นที่ส่งผล เพิ่มขึ้น {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Los esbirros tienen el área de efecto aumentada un {v0}%",
+              "values": [
+                "30"
               ]
             }
           ]

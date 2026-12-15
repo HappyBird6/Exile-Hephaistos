@@ -98,9 +98,22 @@ it('keeps historical Rune amplification separate from the current socket-bound e
   }
   expect(observedAugmentEffects(precise)).toEqual(['12 / 12 / -12'])
 })
-it('withholds unconfirmed Fox effects and applies the confirmed Rabbit Bonded effect', () => {
+it('activates Bonded on other Idols but not on Fox itself', () => {
   const state = item('Body Armours', ['Fox_Idol'])
-  expect(installedAugmentEffects(state, 'en', true)).toEqual([])
+  expect(installedAugmentEffects(state, 'en').map((row) => row.bonded)).toEqual(
+    [false],
+  )
+  const pair = item('Body Armours', ['Fox_Idol', 'Rabbit_Idol'])
+  expect(
+    installedAugmentEffects(pair, 'en')
+      .filter((row) => row.bonded)
+      .map((row) => row.id),
+  ).toEqual(['Rabbit_Idol'])
+  expect(
+    installedAugmentEffects(pair, 'en', true)
+      .filter((row) => row.bonded)
+      .map((row) => row.id),
+  ).toEqual(['Fox_Idol', 'Rabbit_Idol'])
   const rabbit = item('Body Armours', ['Rabbit_Idol'])
   expect(
     installedAugmentEffects(rabbit, 'en', true)
@@ -233,3 +246,30 @@ it.each([
     )
   },
 )
+
+it('retains the old Rune of Acrobatics ID and separates its flask effect from Liberation', () => {
+  const state = item('Wands', ['Rune_of_Acrobatics'])
+  expect(installedAugmentEffects(state, 'en')[0]?.text).toBe('+1 Charm Slots')
+  expect(
+    installedAugmentEffects(
+      state,
+      'en',
+      false,
+      {},
+      'reviewed-equipment-1.0-v3-f1d4dbc88e3a85bc84377ec0860512630a1d586c2c254a3033a0098b7cc0d318',
+    )[0]?.text,
+  ).toBe('Flasks gain 0.2 charges per Second')
+})
+
+it('retains localized slot labels and replaces both reviewed tooltip rows', () => {
+  for (const locale of locales) {
+    for (const id of ['Fox_Idol', 'Rune_of_Acrobatics']) {
+      const lines = (terms[locale] as Record<string, { lines: string[] }>)[id]!
+        .lines
+      expect(lines).toHaveLength(2)
+      expect(lines.join(' ')).not.toContain('display additional socketable')
+    }
+  }
+  expect(terms.ko.Fox_Idol.lines[0]).toMatch(/^갑옷: .*다른 우상/)
+  expect(terms.ko.Rune_of_Acrobatics.lines[0]).toMatch(/^무기: /)
+})

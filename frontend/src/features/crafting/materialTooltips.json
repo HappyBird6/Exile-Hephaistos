@@ -4923,12 +4923,12 @@
     "sourceUrl": "https://poe2db.tw/us/Rune_of_Accumulation"
   },
   "Rune_of_Acrobatics": {
-    "name": "Rune of Acrobatics",
+    "name": "Rune of Liberation",
     "lines": [
-      "Weapon: Flasks gain 0.2 charges per Second",
+      "Weapon: +1 Charm Slots",
       "Boots: +0.3 metres to Dodge Roll distance"
     ],
-    "sourceUrl": "https://poe2db.tw/us/Rune_of_Acrobatics"
+    "sourceUrl": "https://poe2db.tw/us/Rune_of_Liberation"
   },
   "Rune_of_Confrontation": {
     "name": "Rune of Confrontation",
@@ -5329,7 +5329,7 @@
   "Fox_Idol": {
     "name": "Fox Idol",
     "lines": [
-      "Body Armours: Idols socketed in this item gain the benefits of their Bonded modifiers, display additional socketable mods for idols [1]",
+      "Body Armours: Other Idols socketed in this item gain the benefits of their Bonded modifiers",
       "Sceptres: 50% increased Presence Area of Effect"
     ],
     "sourceUrl": "https://poe2db.tw/us/Fox_Idol"

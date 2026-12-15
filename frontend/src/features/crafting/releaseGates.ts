@@ -7,7 +7,7 @@ const confirmedRuneClasses: Record<string, readonly string[]> =
 
 export function runeEffectPending(id: string, itemClass: string): boolean {
   return (
-    release.pendingRuneIds.includes(id) &&
+    (release.pendingRuneIds as string[]).includes(id) &&
     !confirmedRuneClasses[id]?.includes(itemClass)
   )
 }

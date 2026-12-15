@@ -8,7 +8,26 @@ export function catalogRelease(directory) {
   const file = path.join(directory, 'crafting-changes.json')
   if (!fs.existsSync(file)) return null
   const release = read(file)
-  validateAugmentReviews(release, read(path.join(directory, 'patch-evidence.json')).changedAugmentIds)
+  const { changedAugmentIds, releaseAudit: audit } = read(path.join(directory, 'patch-evidence.json'))
+  validateAugmentReviews(release, changedAugmentIds)
+  const ids = rows => [...rows].sort()
+  assert.deepEqual(ids(release.pendingCurrencyIds), ids(audit.pendingCurrencyIds), 'Currency evidence mismatch')
+  assert.deepEqual(ids(release.fluxes.map(row => row.id)), ids(audit.fluxIds), 'Flux evidence mismatch')
+  assert.deepEqual(ids(release.pendingMaterials.map(row => row.name)), ids(audit.pendingMaterialNames), 'Material evidence mismatch')
+  assert.deepEqual(release.pendingJewelModifiers, audit.pendingJewelModifiers, 'Jewel evidence mismatch')
+  const pools = read(path.join(directory, 'ordinary-pool-evidence.json')).unresolvedRegisteredPools
+  const eligible = Object.fromEntries(Object.values(pools).map(row => [row.baseIds[0],
+    ids([...row.confirmedDisplayModifierIds, ...row.radiusModifiersRequiringRawStatMapping])]))
+  assert.deepEqual(audit.jewels.eligible, eligible, 'Jewel pool source mismatch')
+  const liquidIds = release.pendingCurrencyIds.filter(id => id.includes('LIQUID'))
+  assert.deepEqual(ids(Object.keys(audit.liquids)), ids(liquidIds), 'Missing liquid evidence')
+  const modifiers = new Set(Object.values(eligible).flat())
+  for (const [id, liquid] of Object.entries(audit.liquids)) {
+    assert(liquid.source.toUpperCase() === id && audit.sources[liquid.source]?.sha256 && liquid.reason, id)
+    assert.deepEqual(ids(Object.keys(liquid.displayMatches)), ['Emerald', 'Ruby', 'Sapphire'])
+    for (const modifier of Object.values(liquid.displayMatches)) modifiers.add(modifier)
+  }
+  assert.deepEqual(ids(Object.keys(audit.jewels.modifiers)), ids(modifiers), 'Missing jewel definition')
   return release
 }
 
@@ -331,6 +350,12 @@ export function applySocketReview(release, augments, templates) {
   }
   for (const [id, evidence] of Object.entries(release.socketReview)) {
     const item = augments.find(a => a.id === id)
+    if (evidence.previousUrl) {
+      assert.equal(item.sourceUrl, evidence.previousUrl, id)
+      assert.equal(evidence.exchangeCode, 'rune-of-acrobatics')
+      for (const locale of Object.keys(item.names)) item.names[locale] = evidence.names[locale]
+      item.sourceUrl = evidence.url
+    }
     assert(item && evidence.url === item.sourceUrl && /^[a-f0-9]{64}$/.test(evidence.sha256), id)
     if (!evidence.verified) {
       assert(release.pendingRuneIds.includes(id), id)

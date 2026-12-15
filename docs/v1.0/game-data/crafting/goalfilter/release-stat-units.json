@@ -1004,5 +1004,166 @@
     "evaluationOnly": true,
     "sourceModifierId": "obliterator-bow:implicit:projectilerange",
     "sourceDivisor": -1
+  },
+  {
+    "sourceStatId": "ambushing_strikes_are_lunaris_boosted",
+    "label": "Ambushing Strikes are Lunaris Boosted",
+    "unit": "flat",
+    "evaluationOnly": true,
+    "sourceModifierId": "crescent-dagger:implicit:ordinary"
+  },
+  {
+    "sourceStatId": "attack_speed_+%_while_missing_ward",
+    "label": "Increased Attack Speed while missing Runic Ward",
+    "unit": "percent",
+    "evaluationOnly": true,
+    "sourceModifierId": "stocky-mitts:suffix:alloy-attack-speed-missing-ward"
+  },
+  {
+    "sourceStatId": "base_physical_damage_can_pin",
+    "label": "Physical Damage is Pinning",
+    "unit": "flat",
+    "evaluationOnly": true,
+    "sourceModifierId": "clamping-trap:implicit:ordinary"
+  },
+  {
+    "sourceStatId": "buried_blade_is_ancestrally_boosted",
+    "label": "Buried Blades are Ancestrally Boosted",
+    "unit": "flat",
+    "evaluationOnly": true,
+    "sourceModifierId": "ancestral-sword:implicit:ordinary"
+  },
+  {
+    "sourceStatId": "chance_to_intimidate_enemies_in_presence_on_killing_blow_%",
+    "label": "Chance to Intimidate enemies in your Presence on kill",
+    "unit": "percent",
+    "evaluationOnly": true,
+    "sourceModifierId": "dread-longsword:implicit:ordinary"
+  },
+  {
+    "sourceStatId": "local_apply_snare_on_hit",
+    "label": "Snares targets Hit",
+    "unit": "flat",
+    "evaluationOnly": true,
+    "sourceModifierId": "hook-trap:implicit:ordinary"
+  },
+  {
+    "sourceStatId": "local_chance_to_inflict_bleeding_%_with_ambushing_skills",
+    "label": "Bleeding chance with Ambushing Hits",
+    "unit": "percent",
+    "evaluationOnly": true,
+    "sourceModifierId": "obsidian-dagger:implicit:ordinary"
+  },
+  {
+    "sourceStatId": "local_culling_strike_vs_unique_enemy",
+    "label": "Culling Strike against Unique Enemies",
+    "unit": "flat",
+    "evaluationOnly": true,
+    "sourceModifierId": "claymore:implicit:ordinary"
+  },
+  {
+    "sourceStatId": "local_damage_lucky_with_ambushing_skills",
+    "label": "Damage of Ambushing Hits with this weapon is Lucky",
+    "unit": "flat",
+    "evaluationOnly": true,
+    "sourceModifierId": "engraved-knife:implicit:ordinary"
+  },
+  {
+    "sourceStatId": "local_display_grants_spear_throw_skill",
+    "label": "Grants Spear Throw",
+    "unit": "flat",
+    "evaluationOnly": true,
+    "sourceModifierId": "akoyan-spear:implicit:base"
+  },
+  {
+    "sourceStatId": "local_item_benefit_socketable_as_if_boots",
+    "label": "Socketed items grant Boots bonuses",
+    "unit": "flat",
+    "evaluationOnly": true,
+    "sourceModifierId": "stalking-belt:implicit:base"
+  },
+  {
+    "sourceStatId": "local_item_benefit_socketable_as_if_gloves",
+    "label": "Socketed items grant Gloves bonuses",
+    "unit": "flat",
+    "evaluationOnly": true,
+    "sourceModifierId": "grasping-ring:implicit:base"
+  },
+  {
+    "sourceStatId": "local_item_benefit_socketable_as_if_helmet",
+    "label": "Socketed items grant Helmet bonuses",
+    "unit": "flat",
+    "evaluationOnly": true,
+    "sourceModifierId": "corona-amulet:implicit:base"
+  },
+  {
+    "sourceStatId": "local_socketed_items_effect_+%",
+    "label": "Increased effect of Socketed Augment Items",
+    "unit": "percent",
+    "evaluationOnly": true,
+    "sourceModifierId": "stocky-mitts:suffix:essence-socketed-augment-effect"
+  },
+  {
+    "sourceStatId": "local_ward_+%",
+    "label": "Increased Runic Ward",
+    "unit": "percent",
+    "evaluationOnly": true,
+    "sourceModifierId": "stocky-mitts:prefix:alloy-local-runic-ward"
+  },
+  {
+    "sourceStatId": "local_weapon_implicit_hidden_added_maximum_chaos_damage",
+    "label": "Maximum Chaos Damage",
+    "unit": "flat",
+    "evaluationOnly": true,
+    "sourceModifierId": "fanatic-bow:implicit:weaponimplicitdamagetype"
+  },
+  {
+    "sourceStatId": "local_weapon_implicit_hidden_added_maximum_lightning_damage",
+    "label": "Maximum Lightning Damage",
+    "unit": "flat",
+    "evaluationOnly": true,
+    "sourceModifierId": "bolting-quarterstaff:implicit:base"
+  },
+  {
+    "sourceStatId": "local_weapon_implicit_hidden_added_minimum_chaos_damage",
+    "label": "Minimum Chaos Damage",
+    "unit": "flat",
+    "evaluationOnly": true,
+    "sourceModifierId": "fanatic-bow:implicit:weaponimplicitdamagetype"
+  },
+  {
+    "sourceStatId": "local_weapon_implicit_hidden_added_minimum_lightning_damage",
+    "label": "Minimum Lightning Damage",
+    "unit": "flat",
+    "evaluationOnly": true,
+    "sourceModifierId": "bolting-quarterstaff:implicit:base"
+  },
+  {
+    "sourceStatId": "local_weapon_implicit_strikes_are_vampirically_boosted_once_every_x_ms",
+    "label": "Seconds between Vampirically Boosted Strikes",
+    "unit": "flat",
+    "evaluationOnly": true,
+    "sourceModifierId": "gothic-sword:implicit:ordinary"
+  },
+  {
+    "sourceStatId": "local_weapon_purifies_corpse_on_killing_blow_chance_%",
+    "label": "Chance to Purify on Killing Blow",
+    "unit": "percent",
+    "evaluationOnly": true,
+    "sourceModifierId": "regalia-longsword:implicit:ordinary"
+  },
+  {
+    "sourceStatId": "melee_splash",
+    "label": "Strikes deal Splash Damage",
+    "unit": "flat",
+    "evaluationOnly": true,
+    "sourceModifierId": "fanatic-greathammer:implicit:base"
+  },
+  {
+    "sourceStatId": "reduce_enemy_elemental_resistance_%",
+    "label": "Elemental Resistance Penetration",
+    "unit": "percent",
+    "evaluationOnly": true,
+    "sourceModifierId": "stocky-mitts:prefix:alloy-elemental-penetration"
   }
 ]

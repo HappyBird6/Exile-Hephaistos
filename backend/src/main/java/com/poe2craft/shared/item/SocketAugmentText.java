@@ -181,22 +181,37 @@ public final class SocketAugmentText {
     } catch (IllegalArgumentException invalid) {
       return new Resolution(List.of(), List.copyOf(source));
     }
-    if (known.stream().anyMatch(a -> AugmentCraftingRules.effect(a.augmentId()).idolBonded())) {
-      for (var augment : known) {
-        if (!SocketAugments.kind(augment.augmentId()).equals("Idol")) continue;
-        var ordinary =
-            SocketAugmentEffects.render(base, augment.augmentId(), known, multiplier, false);
-        var combined =
-            new ArrayList<>(
-                SocketAugmentEffects.render(base, augment.augmentId(), known, multiplier, true));
-        combined.removeAll(ordinary);
+    if ("Body Armours".equals(BaseRegistry.augmentItemClass(base))
+        && known.stream().anyMatch(a -> AugmentCraftingRules.effect(a.augmentId()).idolBonded())) {
+      // The extra line belongs to another Idol. Match both lines as a unit before
+      // attempting the ordinary numeric inverse, and never grant Fox its own bonus.
+      for (var candidate : SocketAugments.definitions()) {
+        var id = candidate.path("id").asText();
+        if (known.size() >= sockets
+            || !SocketAugments.supports(base, id)
+            || !"Idol".equals(SocketAugments.kind(id))
+            || AugmentCraftingRules.effect(id).idolBonded()) continue;
+        var combined = SocketAugmentEffects.render(base, id, known, multiplier, true);
+        if (combined.size()
+            <= SocketAugmentEffects.render(base, id, known, multiplier, false).size()) continue;
+        var trial = new ArrayList<>(remaining);
         for (var line : combined) {
-          for (int i = 0; i < remaining.size(); i++)
-            if (normalize(remaining.get(i)).equals(normalize(line))) {
-              remaining.remove(i);
+          for (int i = 0; i < trial.size(); i++) {
+            if (normalize(trial.get(i)).equals(normalize(line))) {
+              trial.remove(i);
               break;
             }
+          }
         }
+        if (remaining.size() - trial.size() == combined.size()) {
+          known.add(new ItemState.InstalledAugment(known.size(), id));
+          remaining = trial;
+        }
+      }
+      try {
+        SocketAugments.validate(base, sockets, known);
+      } catch (IllegalArgumentException invalid) {
+        return new Resolution(List.of(), List.copyOf(source));
       }
     }
     if (remaining.isEmpty()) return new Resolution(List.copyOf(known), List.of());
@@ -323,8 +338,9 @@ public final class SocketAugmentText {
     var result = new ArrayList<String>();
     double multiplier = SocketAugmentEffects.multiplier(state, catalog);
     boolean idolBonded =
-        state.installedAugments().stream()
-            .anyMatch(a -> AugmentCraftingRules.effect(a.augmentId()).idolBonded());
+        "Body Armours".equals(BaseRegistry.augmentItemClass(state.baseItemId()))
+            && state.installedAugments().stream()
+                .anyMatch(a -> AugmentCraftingRules.effect(a.augmentId()).idolBonded());
     for (var installed : state.installedAugments())
       result.addAll(
           SocketAugmentEffects.render(
@@ -332,7 +348,9 @@ public final class SocketAugmentText {
               installed.augmentId(),
               state.installedAugments(),
               multiplier,
-              idolBonded && SocketAugments.kind(installed.augmentId()).equals("Idol")));
+              idolBonded
+                  && !AugmentCraftingRules.effect(installed.augmentId()).idolBonded()
+                  && SocketAugments.kind(installed.augmentId()).equals("Idol")));
     if (state.observations() != null) {
       double anchor =
           state.observations().augmentEffectScale() == null

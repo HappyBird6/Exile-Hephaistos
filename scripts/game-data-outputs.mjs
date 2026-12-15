@@ -683,9 +683,23 @@ export function gameDataOutputs(versionDirectory) {
           const confirmed = (availability.confirmedMaterialByBase ??= {})[base] ??= []
           confirmed.push(action)
         }
-  if (release?.verifiedAlloyDraws?.length)
+  if (release) {
+    const audit = JSON.parse(fs.readFileSync(path.join(versionDirectory, 'patch-evidence.json'))).releaseAudit
+    const proof = audit.celestialAlloy
+    const source = audit.sources[proof.source]
+    const alloy = release.verifiedAlloyTargets.find(row => row.action === 'CELESTIAL_ALLOY')
+    assert.equal(source.url, alloy.source.url)
+    assert(proof.text.includes('new guaranteed modifier') && proof.rule === 'deterministic')
+    assert.deepEqual(alloy.outcomes.map(row => row.sourceModifierId).sort(), Object.keys(proof.bases).sort())
+    const draws = alloy.outcomes.flatMap(({ sourceModifierId, binding, baseIds }) => {
+      assert.equal(proof.outcomes[sourceModifierId], binding)
+      assert.deepEqual([...baseIds].sort(), proof.bases[sourceModifierId], 'Incomplete guaranteed alloy outcomes')
+      const outcome = alloyReplacements.get(binding)?.definition.id ?? binding
+      return baseIds.map(baseId => ({ baseId, action: alloy.action, outcome, source: { ...source, rule: proof.rule } }))
+    })
     availability.verifiedDrawsByBase = verifiedDraws(
-      availability.confirmedMaterialByBase, equipmentTargets, release.verifiedAlloyDraws)
+      availability.confirmedMaterialByBase, equipmentTargets, draws)
+  }
   backend('catalog/equipment-currencies.json', {
     definitions: [...refs([
       ...new Set([
@@ -738,6 +752,9 @@ export function gameDataOutputs(versionDirectory) {
     : new Map()
   const socketTerms = new Map()
   if (release) {
+    browser('priorAugmentNames.json', Object.fromEntries(augments
+      .filter(item => release.socketReview[item.id]?.names)
+      .map(item => [item.id, item.names])))
     const previous = applySocketReview(release, augments, augmentTemplates)
     browser('augmentHistory.json', raw('i18n/augments/history.json'))
     browser('priorAugmentTemplates.json', { ...previous, ...priorRunes })
@@ -756,7 +773,25 @@ export function gameDataOutputs(versionDirectory) {
       socketTerms.set(item.id, texts)
     }
   }
-  const updateSocketLines = (lines, texts) => {
+  const updateSocketLines = (id, term, locale) => {
+    const texts = socketTerms.get(id)[locale]
+    const review = release.socketReview[id]
+    if (review.names) {
+      term.name = review.names[locale]
+      term.sourceUrl = review.url
+    }
+    // The two reviewed entries retain the same target order in every locale.
+    if (id === 'Fox_Idol' || id === 'Rune_of_Acrobatics') {
+      const targets = id === 'Fox_Idol' ? ['Body Armours', 'Sceptres'] : ['Bows', 'Boots']
+      assert.equal(term.lines.length, targets.length, id)
+      term.lines = targets.map((target, index) => {
+        const label = term.lines[index].split(': ')[0]
+        assert(label && texts[target], id)
+        return label + ': ' + texts[target]
+      })
+      return
+    }
+    const lines = term.lines
     for (const [target, text] of Object.entries(texts)) {
       const index = lines.findIndex(line => line.startsWith(target + ': '))
       lines[index < 0 ? lines.length : index] = target + ': ' + text
@@ -954,7 +989,7 @@ export function gameDataOutputs(versionDirectory) {
             tooltip.lines[index < 0 ? tooltip.lines.length : index] = prefix + current
             tooltip.sourceUrl = release.source
           }
-          if (socketTerms.has(id)) updateSocketLines(tooltip.lines, socketTerms.get(id).en)
+          if (socketTerms.has(id)) updateSocketLines(id, tooltip, 'en')
           return [id, tooltip]
         },
       ),
@@ -992,6 +1027,10 @@ export function gameDataOutputs(versionDirectory) {
       const units = path.join(directory, 'game-data/crafting/goalfilter/release-stat-units.json')
       if (fs.existsSync(sourceFile(units))) {
         const modifiers = new Map([...poolModifiers.values()].flatMap(pool => [...pool]))
+        for (const [name, entry] of outputs) {
+          if (!name.startsWith('backend/src/main/resources/catalog/')) continue
+          for (const modifier of entry.value?.modifiers ?? []) modifiers.set(modifier.id, modifier)
+        }
         const reviewed = new Set(value.stats.map(stat => stat.sourceStatId))
         for (const { sourceModifierId, ...stat } of document(units)) {
           assert(!reviewed.has(stat.sourceStatId), `Duplicate goal unit: ${stat.sourceStatId}`)
@@ -1260,6 +1299,7 @@ export function gameDataOutputs(versionDirectory) {
       for (const [id, texts] of socketTerms)
         for (const [locale, row] of Object.entries(value[id] ?? {}))
           for (const [target, text] of Object.entries(texts[locale])) {
+            if (release.socketReview[id].names) row.name = release.socketReview[id].names[locale]
             const group = augmentTemplates[id].ordinary.find(row => row.classes.includes(target))
             const pair = release.socketReview[id].changes?.[group.classes[0]]
             if (!row.effects[target] || release.socketReview[id].localizedGroups) row.effects[target] = text
@@ -1303,7 +1343,7 @@ export function gameDataOutputs(versionDirectory) {
       for (const [locale, terms] of Object.entries(value)) {
         for (const [id, texts] of socketTerms) {
           if (!terms[id]) continue
-          updateSocketLines(terms[id].lines, texts[locale])
+          updateSocketLines(id, terms[id], locale)
         }
       }
       // Rebuild only the affected term blocks, preserving the inherited formatting.

@@ -16,6 +16,7 @@ import java.util.*;
  *   <li>{@code reason}: 거절·중단·미지원 이유 ({@code String}).
  *   <li>{@code branches}: 분기목록 ({@code List<Branch>}).
  *   <li>{@code uniformCandidates}: 균등·후보목록 ({@code boolean}).
+ *   <li>{@code doubleExaltation}은 첫 추첨 결과로 다음 후보를 다시 계산할 때만 참이다. 단일 추첨 생성자는 거짓으로 설정한다.
  *   <li>{@code sourceUrl}: 검토에 사용한 원자료 URL ({@code String}).
  * </ul>
  *
@@ -39,7 +40,17 @@ public record AutomaticCraftingPlan(
     String reason,
     List<Branch> branches,
     boolean uniformCandidates,
-    String sourceUrl) {
+    String sourceUrl,
+    boolean doubleExaltation) {
+  public AutomaticCraftingPlan(
+      Status status,
+      String reason,
+      List<Branch> branches,
+      boolean uniformCandidates,
+      String sourceUrl) {
+    this(status, reason, branches, uniformCandidates, sourceUrl, false);
+  }
+
   /**
    * {@code AutomaticCraftingPlan}의 상태 구분값을 정의한다.
    *

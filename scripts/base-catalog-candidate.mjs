@@ -1,3 +1,4 @@
+import { isDeepStrictEqual } from 'node:util'
 import { buildCandidate } from './catalog-release.mjs'
 import { synchronize } from './versioned-game-data.mjs'
 import assert from 'node:assert/strict'
@@ -43,7 +44,7 @@ export function compareRoster(external, registrations, individualEvidence, class
 }
 
 // Allowed rarity and an entry in a data export do not establish that the item drops.
-export function reviewIdentities(published, registrations, evidence, coins) {
+export function reviewIdentities(published, registrations, evidence, coins, audit) {
   const { pageById, unmodifiableIds } = evidence
   const registered = new Set(Object.values(registrations).map(({ id }) => id))
   const known = new Map()
@@ -53,7 +54,13 @@ export function reviewIdentities(published, registrations, evidence, coins) {
     assert(!known.has(metadataId), `Duplicate published identity: ${metadataId}`)
     const page = pageById[metadataId]
     let status
-    if (acquisition === 'no-longer-obtainable') status = 'historical'
+    const state = audit?.releaseStates[metadataId]
+    if (state) {
+      assert(['unique_only', 'unreleased'].includes(state) && !registered.has(metadataId), metadataId)
+      assert.match(audit.sources.base_items.sha256, /^[a-f0-9]{64}$/)
+      assert.equal(audit.sources.base_items.url, 'https://repoe-fork.github.io/poe2/base_items.json')
+      status = state
+    } else if (acquisition === 'no-longer-obtainable') status = 'historical'
     else if (registered.has(metadataId)) status = 'registered'
     else if (unmodifiableIds.includes(metadataId)) status = 'unmodifiable'
     else if (coins.includes(metadataId)) status = 'ascendancy-coin'
@@ -77,7 +84,7 @@ export function reviewIdentities(published, registrations, evidence, coins) {
     assert(id.startsWith('Metadata/Items/Relics/'), `Unexpected source-only item: ${id}`)
     additional.push({ metadataId: id, page, status: 'acquisition-unverified' })
   }
-  for (const id of [...unmodifiableIds, ...coins, ...Object.keys(evidence.indexOnly)])
+  for (const id of [...unmodifiableIds, ...coins, ...Object.keys(evidence.indexOnly), ...Object.keys(audit?.releaseStates ?? {})])
     assert(known.has(id), `Orphaned classification: ${id}`)
   return { statuses, additional, known }
 }
@@ -147,10 +154,58 @@ export function verifyPendingPools(availability, ordinary) {
   assert.deepEqual([...availability.pendingPoolBaseIds].sort(), pending.sort(), 'Unresolved weight evidence mismatch')
 }
 
-export function pendingSceptreAugments(augments, policies) {
-  if (policies.families.sceptres.socketExecutionMaximum > 0) return []
-  return augments.filter(item => item.selectionEnabled && item.effects.Sceptres &&
-    (!item.selectionClasses || item.selectionClasses.includes('Sceptres'))).map(item => item.id)
+// An effect in the game files does not prove how to obtain a usable socket.
+export function pendingSceptreAugments(augments, policies, evidence = {}) {
+  const maximum = policies.families.sceptres.socketExecutionMaximum
+  const supported = new Map(augments.map(item => [item.id, item]))
+  const ids = new Set([...Object.keys(evidence), ...augments.filter(item =>
+    item.selectionEnabled && item.effects.Sceptres).map(item => item.id)])
+  return [...ids].filter(id => {
+    const proof = evidence[id]
+    const item = supported.get(id)
+    assert(item?.effects.Sceptres, 'Missing Sceptre effect: ' + id)
+    if (!proof || proof.status === 'pending') return true
+    assert(proof.url?.startsWith('https://') && /^[a-f0-9]{64}$/.test(proof.sha256) &&
+      proof.reason?.trim(), 'Missing Sceptre evidence: ' + id)
+    const allowed = maximum > 0 && item.selectionEnabled &&
+      (!item.selectionClasses || item.selectionClasses.includes('Sceptres'))
+    if (proof.status === 'ineligible') return allowed
+    return proof.status !== 'verified' || !allowed || proof.maximum !== maximum ||
+      !proof.socketSource?.trim() || !proof.installation?.trim()
+  })
+}
+
+export function verifyTransitions(published, evidence, recipes) {
+  const { upgrades, bases } = evidence
+  const index = new Map(published.map(row => [row.metadataId, row]))
+  const expected = published.filter(row => row.review.status === 'conditional-upgrade')
+  assert.deepEqual(Object.keys(upgrades).sort(), expected.map(row => row.metadataId).sort(), 'Upgrade roster mismatch')
+  const byResult = Map.groupBy(recipes, recipe => recipe.result)
+  const reviews = {}
+  for (const { metadataId: id, name } of expected) {
+    const result = bases[id]
+    const page = upgrades[id]
+    assert(result && result.name === name && page.slug && /^[a-f0-9]{64}$/.test(page.sha256), id)
+    const cards = byResult.get(name) ?? []
+    for (const row of page.recipes) {
+      assert(page.transformSources.includes(row.base) && row.sourceIds.length, id)
+      assert(Object.keys(row.materials).some(key => ['Exceptional_Verisium', 'Verisium'].includes(key)) &&
+        Object.values(row.materials).every(n => Number.isSafeInteger(n) && n > 0), 'Invalid recipe cost: ' + id)
+      for (const sourceId of row.sourceIds) {
+        const source = bases[sourceId]
+        assert(sourceId !== id && index.get(sourceId)?.name === row.base && source?.name === row.base &&
+          source.itemClass === result.itemClass && Array.isArray(source.implicits) &&
+          Array.isArray(result.implicits), 'Invalid transformation: ' + id)
+      }
+    }
+    const [row] = page.recipes
+    const status = !row ? 'missing-recipe' : page.recipes.length > 1 ? 'multiple-recipes'
+      : row.sourceIds.length > 1 ? 'multiple-sources'
+        : cards.length && !cards.some(card => card.base === row.base && card.unique === row.unique &&
+          isDeepStrictEqual(card.materials, row.materials)) ? 'conflict' : 'linked'
+    reviews[id] = { status, ...page }
+  }
+  return reviews
 }
 
 export function releaseBlockers(review, availability, coinGaps, unreviewed = [], emptyReviews = [], sceptreAugments = []) {
@@ -230,7 +285,7 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
   const published = publishedIdComparison.flatMap(({ entries }) => entries)
   const patch = read(new URL('../docs/v1.0/patch-evidence.json', import.meta.url))
   const review = reviewIdentities(published, registrations, evidence.variantReview,
-    patch.externalChecks.prosperosCoin.observed.metadataIds)
+    patch.externalChecks.prosperosCoin.observed.metadataIds, patch.releaseAudit)
   for (const entry of published) entry.review = review.known.get(entry.metadataId)
   const externalIds = new Set(published.map(({ metadataId }) => metadataId))
   const registeredWithoutPublishedId = Object.values(registrations)
@@ -259,9 +314,14 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
     if (row.status === 'changed') assert(changes.has(row.metadataId), 'Unaccounted change: ' + row.metadataId)
   verifyPendingPools(availability, ordinaryPoolEvidence)
   const upgrades = recipeCandidates(published, patch.externalChecks.runeforging.recipes)
+  const transitions = read(new URL('../docs/v1.0/base-transitions.json', import.meta.url))
+  const relations = verifyTransitions(published, transitions, patch.externalChecks.runeforging.recipes)
+  for (const row of upgrades) row.relation = relations[row.resultId]
+  console.log('Upgrade evidence:', JSON.stringify(Object.fromEntries(Object.entries(
+    Object.groupBy(Object.values(relations), row => row.status)).map(([key, rows]) => [key, rows.length]))))
   const emptyReviews = read(new URL('../docs/v1.0/verified-reveal-pools.json', import.meta.url)).reviewedEmpty
   const unreviewed = synchronize(fileURLToPath(new URL('..', import.meta.url)))
-  const sceptreAugments = pendingSceptreAugments(augments, policies)
+  const sceptreAugments = pendingSceptreAugments(augments, policies, patch.releaseAudit.sceptreIdols)
   const blockers = releaseBlockers(review, availability, patch.externalChecks.prosperosCoin.executionGaps,
     unreviewed, emptyReviews, sceptreAugments)
   console.log('Unresolved release evidence:', JSON.stringify(blockers))

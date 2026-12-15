@@ -21,6 +21,12 @@ class AugmentCatalogTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.catalog = {entry['id']: entry for entry in read(ROOT / 'frontend/src/features/crafting/augments.json')}
+        # Compare 0.5.5 captures to their own source before reviewing release overrides.
+        legacy = ROOT / 'docs/v0.5.5'
+        texts = read(legacy / 'i18n/augments/items.json')
+        cls.original = {row['id']: {**row, **texts[row['id']]}
+                        for row in read(legacy / 'game-data/crafting/augments/items.json')}
+        cls.changes = read(ROOT / 'docs/v1.0/crafting-changes.json')
         cls.audit = read(EVIDENCE / 'audit.json')
 
     def test_all_source_identities_have_an_explicit_decision(self):
@@ -35,7 +41,8 @@ class AugmentCatalogTest(unittest.TestCase):
         # Original collection decisions remain evidence; later reviewed crafting rules
         # extend support without rewriting the historical inventory.
         for identity in crafting:
-            self.assertTrue(self.catalog[identity]['selectionEnabled'], identity)
+            self.assertEqual(self.catalog[identity]['selectionEnabled'],
+                             identity not in self.changes['retiredAugments'] + self.changes['pendingRuneIds'], identity)
         for identity in ['Cadigans_Epiphany', 'Serles_Triumph', 'Masterwork_Rune', 'Fox_Idol', 'Legacy_of_Serles_Grit']:
             self.assertEqual(audit[identity]['status'], 'DEFERRED_SPECIAL')
         self.assertEqual(audit['Owl_Idol']['status'], 'UNSUPPORTED_TARGET')
@@ -64,7 +71,7 @@ class AugmentCatalogTest(unittest.TestCase):
     def test_old_names_effects_sources_ids_and_selection_are_preserved(self):
         for old in read(EVIDENCE / 'legacy-catalog.json'):
             for field in ['id', 'names', 'effects', 'sources', 'selectionEnabled']:
-                self.assertEqual(self.catalog[old['id']][field], old[field], (old['id'], field))
+                self.assertEqual(self.original[old['id']][field], old[field], (old['id'], field))
         self.assertNotIn('Perfect_Tempered_Rune', self.catalog)
         self.assertTrue(self.catalog['Greater_Tempered_Rune']['selectionEnabled'])
 
@@ -74,14 +81,25 @@ class AugmentCatalogTest(unittest.TestCase):
         terms = read(ROOT / 'frontend/src/shared/i18n/gameTerms.json')
         for locale, code in LOCALES.items():
             source = {row['id']: row for row in read(EVIDENCE / f'cards.{code}.json')}
-            for identity, entry in self.catalog.items():
+            for identity, entry in self.original.items():
                 self.assertTrue(entry['names'][locale], (identity, locale))
                 if identity in old:
                     continue
                 self.assertEqual(entry['names'][locale], source[identity]['name'])
-                self.assertEqual(terms[locale][identity]['name'], source[identity]['name'])
+                self.assertEqual(terms[locale][identity]['name'], self.catalog[identity]['names'][locale])
                 for effect in entry['effects'].values():
                     self.assertTrue(any(line.endswith(effect[locale]) for line in source[identity]['ordinary']), (identity, locale, effect[locale]))
+
+    def test_release_changes_are_explicit_and_old_ids_survive(self):
+        self.assertEqual(set(self.original), set(self.catalog))
+        reviewed = set(read(ROOT / 'docs/v1.0/patch-evidence.json')['changedAugmentIds'])
+        for identity, entry in self.original.items():
+            current = self.catalog[identity]
+            if identity not in reviewed:
+                self.assertEqual(current['effects'], entry['effects'], identity)
+                self.assertEqual(current['names'], entry['names'], identity)
+        self.assertEqual(self.catalog['Rune_of_Acrobatics']['names']['en'], 'Rune of Liberation')
+        self.assertEqual(self.original['Rune_of_Acrobatics']['names']['en'], 'Rune of Acrobatics')
 
     def test_assets_and_source_bytes_are_hash_bound(self):
         icons = read(ROOT / 'frontend/public/assets/augments/sources.json')

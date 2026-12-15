@@ -76,30 +76,30 @@ class AugmentClipboardRulesTest {
   }
 
   @Test
-  void foxRecoversItsIdentityAndConsumesItsAutomaticallyActiveBondedLineOnce() {
+  void foxOnlyGrantsBondedEffectsToOtherIdols() {
     var base = "Metadata/Items/Armours/BodyArmours/FourBodyStr3Endgame";
-    var lines =
+    String effect = "Other Idols socketed in this item gain the benefits of their Bonded modifiers";
+    var resolved = SocketAugmentText.resolve(base, 2, List.of(effect + " (rune)"));
+    assertThat(resolved.installed()).containsExactly(new ItemState.InstalledAugment(0, "Fox_Idol"));
+    assertThat(resolved.unidentified()).isEmpty();
+    var fox = new ItemState.InstalledAugment(0, "Fox_Idol");
+    var rabbit = new ItemState.InstalledAugment(1, "Rabbit_Idol");
+    var item =
+        new ItemState("saved", base, 82, ItemState.Rarity.RARE, List.of(), List.of(), Set.of(), 2)
+            .withAugments(List.of(fox, rabbit));
+    var lines = SocketAugmentText.effects(item);
+    assertThat(lines)
+        .contains(effect, "10% increased Quantity of Gold Dropped by Slain Enemies")
+        .doesNotContain("+5% to Quality of all Skills");
+    var restored = SocketAugmentText.resolve(base, 2, lines);
+    assertThat(restored.installed()).containsExactly(fox, rabbit);
+    assertThat(restored.unidentified()).isEmpty();
+    var legacy =
         List.of(
             "Idols socketed in this item gain the benefits of their Bonded modifiers (rune)",
             "+5% to Quality of all Skills (rune)");
-    var current = SocketAugmentText.resolve(base, 2, lines);
-    assertThat(current.installed()).isEmpty();
-    assertThat(current.unidentified()).containsExactlyElementsOf(lines);
-
-    // 0.5.5의 동일한 문구를 해석하는 알고리즘만 검사한다. 현행 1.0 후보에는 추가하지 않는다.
-    try (var historical =
-        org.mockito.Mockito.mockStatic(
-            CatalogReleaseAvailability.class, org.mockito.Mockito.CALLS_REAL_METHODS)) {
-      historical
-          .when(() -> CatalogReleaseAvailability.runePending(base, "Fox_Idol"))
-          .thenReturn(false);
-      var result = SocketAugmentText.resolve(base, 2, lines);
-      assertThat(result.unidentified()).isEmpty();
-      assertThat(result.installed())
-          .extracting(ItemState.InstalledAugment::augmentId)
-          .containsExactly("Fox_Idol");
-    }
-    assertThat(CatalogReleaseAvailability.runePending(base, "Fox_Idol")).isTrue();
+    assertThat(SocketAugmentText.resolve(base, 2, legacy).unidentified())
+        .containsExactlyElementsOf(legacy);
   }
 
   @Test

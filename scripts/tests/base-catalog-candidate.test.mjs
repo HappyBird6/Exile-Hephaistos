@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { readdirSync, readFileSync } from 'node:fs'
 import { test } from 'node:test'
-import { pendingSceptreAugments, recipeCandidates, verifyPendingPools, acquisitionCoverage, releaseBlockers, buildCandidate, compareRoster, includeLegacyRegistrations, reviewIdentities } from '../base-catalog-candidate.mjs'
+import { verifyTransitions, pendingSceptreAugments, recipeCandidates, verifyPendingPools, acquisitionCoverage, releaseBlockers, buildCandidate, compareRoster, includeLegacyRegistrations, reviewIdentities } from '../base-catalog-candidate.mjs'
 import { readBaseCard } from '../base-audit/poe2db-base-card.mjs'
 
 const read = (relative) => JSON.parse(readFileSync(new URL(relative, import.meta.url), 'utf8'))
@@ -117,7 +117,7 @@ test('records the official hotfix series and ties published range additions to a
   const patch = read('../../docs/v1.0/patch-evidence.json')
   const evidence = read('../../docs/v1.0/external-roster.json')
   assert.deepEqual(patch.posts.map(({ patch, hotfix }) => [patch, hotfix]), [
-    ...Array.from({ length: 10 }, (_, i) => ['1.0.0', i]), ['1.0.0b', 0], ['1.0.0b', 1],
+    ...Array.from({ length: 10 }, (_, i) => ['1.0.0', i]), ['1.0.0b', 0], ['1.0.0b', 1], ['1.0.0b', 2],
   ])
   assert.equal(patch.posts.at(-1).patch, patch.latestPatch)
   assert.equal(patch.posts.at(-1).hotfix, patch.latestHotfix)
@@ -312,10 +312,51 @@ test('release refuses erased weight gaps and separates evidence from ineligibili
 test('sceptre Idol effects remain blocked independently of the pending rune list', () => {
   const augments = read('../../frontend/src/features/crafting/augments.json')
   const policies = read('../../backend/src/main/resources/catalog/base-policies.json')
-  const pending = pendingSceptreAugments(augments, policies)
-  assert.deepEqual(pending.sort(), ['Idol_of_Maxarius', 'Idol_of_Thruldana'])
+  const { sceptreIdols } = read('../../docs/v1.0/patch-evidence.json').releaseAudit
+  const pending = pendingSceptreAugments(augments, policies, sceptreIdols)
+  assert.deepEqual(pending.sort(), ['Fox_Idol', 'Idol_of_Maxarius', 'Idol_of_Thruldana'])
   const data = { pendingBases: [], pendingPoolBaseIds: [], pendingRuneIds: [], pendingCurrencyIds: [], pendingMaterials: [], fluxes: [] }
-  assert.deepEqual(releaseBlockers({ statuses: {}, additional: [] }, data, [], [], [], pending), { pendingSceptreAugments: 2 })
+  assert.deepEqual(releaseBlockers({ statuses: {}, additional: [] }, data, [], [], [], pending), { pendingSceptreAugments: pending.length })
   policies.families.sceptres.socketExecutionMaximum = 1
-  assert.deepEqual(pendingSceptreAugments(augments, policies), [])
+  assert.deepEqual(pendingSceptreAugments(augments, policies, sceptreIdols).sort(), pending)
+  sceptreIdols.Fox_Idol = { status: 'verified', maximum: 1 }
+  assert.throws(() => pendingSceptreAugments(augments, policies, sceptreIdols), /Missing Sceptre evidence/)
+  Object.assign(sceptreIdols.Fox_Idol, { url: 'https://example.org', sha256: 'a'.repeat(64),
+    reason: 'fixture', socketSource: 'fixture', installation: 'fixture' })
+  assert.deepEqual(pendingSceptreAugments(augments, policies, sceptreIdols).sort(), pending.slice(1))
+})
+
+test('a result ID must have its own page, class-compatible source and positive costs', () => {
+  const data = read('../../docs/v1.0/base-transitions.json')
+  const published = Object.entries(data.bases).map(([metadataId, row]) =>
+    ({ metadataId, name: row.name, review: { status: data.upgrades[metadataId] ? 'conditional-upgrade' : 'registered' } }))
+  const { recipes } = read('../../docs/v1.0/patch-evidence.json').externalChecks.runeforging
+  const check = () => verifyTransitions(published, data, recipes)
+  const result = check()
+  const id = 'Metadata/Items/Armours/BodyArmours/FourBodyStr1Verisium'
+  assert.equal(result[id].status, 'linked')
+  const entry = data.upgrades[id]
+  const [row] = entry.recipes
+  assert.equal(row.materials.Verisium, 20)
+  assert.deepEqual(row.sourceIds, ['Metadata/Items/Armours/BodyArmours/FourBodyStr1'])
+  row.materials.Verisium = 0
+  assert.throws(check, /Invalid recipe cost/)
+  row.materials.Verisium = 20
+  row.sourceIds = [id]
+  assert.throws(check, /Invalid transformation/)
+  delete data.upgrades[id]
+  assert.throws(check, /Upgrade roster mismatch/)
+})
+
+test('explicit release states take precedence and cannot mask active registrations', () => {
+  const { releaseAudit } = read('../../docs/v1.0/patch-evidence.json')
+  const published = Object.keys(releaseAudit.releaseStates).map(metadataId => ({ metadataId, name: metadataId }))
+  const review = registrations => reviewIdentities(published, registrations,
+    { pageById: {}, unmodifiableIds: [], indexOnly: {} }, [], releaseAudit)
+  const result = review({})
+  for (const [id, status] of Object.entries(releaseAudit.releaseStates))
+    assert.equal(result.known.get(id).status, status)
+  assert.throws(() => review({ forged: { id: published[0].metadataId } }))
+  delete releaseAudit.sources.base_items.sha256
+  assert.throws(() => review({}))
 })

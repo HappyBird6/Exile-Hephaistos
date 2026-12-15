@@ -157,10 +157,7 @@
       }
     }
   },
-  "pendingRuneIds": [
-    "Rune_of_Acrobatics",
-    "Fox_Idol"
-  ],
+  "pendingRuneIds": [],
   "retiredAugments": [
     "Legacy_of_Kingsguard",
     "Lesser_Vision_Rune",
@@ -5060,7 +5057,273 @@
     "Fox_Idol": {
       "metadataId": "Metadata/Items/SoulCores/TalismanFox",
       "url": "https://poe2db.tw/us/Fox_Idol",
-      "sha256": "67d05e4889aafe2468fab8bf246fb9293a5e7b72047dc662cfc8f0ccfac2d55c"
+      "verified": true,
+      "sha256": "14f7bf53a28acf78dd147e1d84cfbcae4218912f30b3b10f3f9134692b6bb5e2",
+      "localeHashes": {
+        "en": "14f7bf53a28acf78dd147e1d84cfbcae4218912f30b3b10f3f9134692b6bb5e2",
+        "ko": "a5785eb671c7faf17acb921f306e19d45cecb98dd3af5e71636b6a4b4f219476",
+        "ja": "369eca410bddd3b3e677e78fe30b5823b2a68d0eff1ea5dde6a76fe0df816e7e",
+        "zh-TW": "cba78b9201f1d96fd550018036d9081071c72a7ff3d169006331e44bd09ad979",
+        "zh-CN": "1c10d4fde8a201abebee0b4928acd4a7ed58182a792239cbfe2ccb068df394e7",
+        "ru": "5ba3a2e907dffe688b5b5d5211d12e3adfc82592a27b5245685f267c5b256a63",
+        "th": "f7d6bbe84021154c5d1c4fd6560a36b6b8e517b110eb38e8feb14fa8b7579b4f",
+        "es": "1f0279c2e20ea9f5b6402655ab80d80420c88f2ebff44d82f2aba8f25e89c4b6"
+      },
+      "localizedGroups": {
+        "Body Armours": {
+          "ordinary": {
+            "en": [
+              {
+                "template": "Other Idols socketed in this item gain the benefits of their Bonded modifiers",
+                "values": []
+              }
+            ],
+            "ko": [
+              {
+                "template": "이 아이템에 장착한 다른 우상이 결속된 속성의 혜택을 받음",
+                "values": []
+              }
+            ],
+            "ja": [
+              {
+                "template": "このアイテムにソケットされた他のアイドルはその絆モッドの恩恵を獲得する",
+                "values": []
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "鑲嵌在此物品中的其他魔偶會獲得其命定詞綴的加成",
+                "values": []
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "镶嵌在该物品上的其他雕像获得其自身的绑定词缀的强化效果",
+                "values": []
+              }
+            ],
+            "ru": [
+              {
+                "template": "Другие размещенные в этом предмете идолы получают бонусы от их связанных свойств",
+                "values": []
+              }
+            ],
+            "th": [
+              {
+                "template": "เทวรูป ชิ้นอื่นที่ใส่ในไอเทมนี้ ได้รับผลจาก ม็อดสายสัมพันธ์ของมัน",
+                "values": []
+              }
+            ],
+            "es": [
+              {
+                "template": "Los otros ídolos engarzados en este objeto ganan los beneficios de sus modificadores chamánicos",
+                "values": []
+              }
+            ]
+          },
+          "bonded": {
+            "en": [
+              {
+                "template": "{v0}% to Quality of all Skills",
+                "values": [
+                  "+5"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "모든 스킬의 퀄리티 {v0}%",
+                "values": [
+                  "+5"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "全てのスキルの品質 {v0}%",
+                "values": [
+                  "+5"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "{v0}%至全部技能的品質",
+                "values": [
+                  "+5"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "所有技能品质 {v0}%",
+                "values": [
+                  "+5"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "{v0}% к качеству всех умений",
+                "values": [
+                  "+5"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "ค่าคุณภาพของ สกิล ทุกสกิล {v0}%",
+                "values": [
+                  "+5"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "{v0}% a la calidad de todas las habilidades",
+                "values": [
+                  "+5"
+                ]
+              }
+            ]
+          }
+        },
+        "Sceptres": {
+          "ordinary": {
+            "en": [
+              {
+                "template": "{v0}% increased Presence Area of Effect",
+                "values": [
+                  "50"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "접근 효과 범위 {v0}% 증가",
+                "values": [
+                  "50"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "存在下の効果範囲が{v0}%増加する",
+                "values": [
+                  "50"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "增加{v0}%存在範圍的範圍效果",
+                "values": [
+                  "50"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "在场范围提高 {v0}%",
+                "values": [
+                  "50"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "{v0}% увеличение области действия присутствия",
+                "values": [
+                  "50"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "เพิ่มพื้นที่ส่งผลของ ระยะปรากฏกาย {v0}%",
+                "values": [
+                  "50"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "Área de efecto de la presencia aumentada un {v0}%",
+                "values": [
+                  "50"
+                ]
+              }
+            ]
+          },
+          "bonded": {
+            "en": [
+              {
+                "template": "Minions have {v0}% increased Area of Effect",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "소환수 효과 범위 {v0}% 증가",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "ミニオンの効果範囲が{v0}%増加する",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "增加{v0}%召喚物的範圍效果",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "召唤生物的效果区域提高 {v0}%",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "Приспешники имеют {v0}% увеличение области действия",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "มิเนียน มีพื้นที่ส่งผล เพิ่มขึ้น {v0}%",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "Los esbirros tienen el área de efecto aumentada un {v0}%",
+                "values": [
+                  "30"
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "retrievedAt": "2026-12-15"
     },
     "Idol_of_Thruldana": {
       "metadataId": "Metadata/Items/SoulCores/TalismanSpecial2",
@@ -5666,6 +5929,305 @@
         ]
       },
       "verified": true
+    },
+    "Rune_of_Acrobatics": {
+      "metadataId": "Metadata/Items/SoulCores/RuneOfTheAncients16",
+      "url": "https://poe2db.tw/us/Rune_of_Liberation",
+      "names": {
+        "en": "Rune of Liberation",
+        "ko": "해방의 룬",
+        "ja": "解放のルーン",
+        "zh-TW": "崇敬解放符文",
+        "zh-CN": "解放符文",
+        "ru": "Руна освобождения",
+        "th": "อักขระแห่งการปลดแอก",
+        "es": "Runa de liberación"
+      },
+      "previousUrl": "https://poe2db.tw/us/Rune_of_Acrobatics",
+      "exchangeCode": "rune-of-acrobatics",
+      "verified": true,
+      "sha256": "5c67192688260b6feadbd77562fb6ae97c9855bc1469eb23d7b548e6f06d91e3",
+      "localeHashes": {
+        "en": "5c67192688260b6feadbd77562fb6ae97c9855bc1469eb23d7b548e6f06d91e3",
+        "ko": "a0fc16798213c906c1bea493bc43014e6693e7e5dcf1c35836060088d4320c8a",
+        "ja": "ea26314a2a0b489baeaf9b85a219a5d9b32253bf114e3dddfe120685103ea0ea",
+        "zh-TW": "d5e921ada565296a26695daf26762e3cc920940a40f99612633226cb665f9d62",
+        "zh-CN": "da4959c9eb321a3e863ae71f2cc4873dec8999fc0436b5cdf63044b98b9c58af",
+        "ru": "b8fa7e72e60ed61bbbb6644fffa1c5cfbdeeea7b9432c1028bf62f959f614226",
+        "th": "fbb782bef14764dbc5b6d63b7659b47b207f74a6f56a2c06228b1642b5176b7a",
+        "es": "ea88653549b1e2cb1f7c8916f6eb2eb9b688f1f0bb381c5825e457d5243ef1b0"
+      },
+      "localizedGroups": {
+        "Bows": {
+          "ordinary": {
+            "en": [
+              {
+                "template": "{v0} Charm Slots",
+                "values": [
+                  "+1"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "호신부 슬롯 {v0}개",
+                "values": [
+                  "+1"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "チャームスロット {v0}",
+                "values": [
+                  "+1"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "{v0}護符欄位",
+                "values": [
+                  "+1"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "咒符栏 {v0}",
+                "values": [
+                  "+1"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "{v0} ячейки для оберегов",
+                "values": [
+                  "+1"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "ช่องของขลัง {v0} ช่อง",
+                "values": [
+                  "+1"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "{v0} espacios para viales",
+                "values": [
+                  "+1"
+                ]
+              }
+            ]
+          },
+          "bonded": {
+            "en": [
+              {
+                "template": "Charms gain {v0} charges per Second",
+                "values": [
+                  "0.25"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "호신부가 1초마다 충전 {v0} 획득",
+                "values": [
+                  "0.25"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "チャームは毎秒{v0}のチャージを獲得する",
+                "values": [
+                  "0.25"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "護符每秒獲得{v0}充能",
+                "values": [
+                  "0.25"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "咒符每秒获得 {v0} 次充能",
+                "values": [
+                  "0.25"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "Обереги получают зарядов в секунду: {v0}",
+                "values": [
+                  "0.25"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "ของขลัง ได้รับ {v0} ชาร์จต่อวินาที",
+                "values": [
+                  "0.25"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "Los viales ganan {v0} cargas por segundo",
+                "values": [
+                  "0.25"
+                ]
+              }
+            ]
+          }
+        },
+        "Boots": {
+          "ordinary": {
+            "en": [
+              {
+                "template": "{v0} metres to Dodge Roll distance",
+                "values": [
+                  "+0.3"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "회피 구르기 거리 {v0}미터",
+                "values": [
+                  "+0.3"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "ドッジロールの距離 {v0}m",
+                "values": [
+                  "+0.3"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "閃避翻滾距離{v0}公尺",
+                "values": [
+                  "+0.3"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "闪避翻滚距离 {v0} 米",
+                "values": [
+                  "+0.3"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "{v0} м к расстоянию кувырка",
+                "values": [
+                  "+0.3"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "ระยะการกลิ้งหลบ {v0} เมตร",
+                "values": [
+                  "+0.3"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "{v0} metros a la distancia de esquivar rodando",
+                "values": [
+                  "+0.3"
+                ]
+              }
+            ]
+          },
+          "bonded": {
+            "en": [
+              {
+                "template": "{v0}% increased Armour if you haven't Dodge Rolled Recently",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "최근 4초 이내 회피 구르기를 사용하지 않은 경우 방어도 {v0}% 증가",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "直近ドッジロールをしていなければアーマーが{v0}%増加する",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "若你近期未閃避翻滾，增加{v0}%護甲值",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "若你近期没有使用闪避翻滚，则护甲提高 {v0}%",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "{v0}% увеличение брони, если недавно вы не совершали кувырок",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "เพิ่มค่าเกราะ {v0}% หากคุณไม่ได้กลิ้งหลบมาเร็วๆ นี้",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "Armadura aumentada un {v0}% si no has esquivado rodando recientemente",
+                "values": [
+                  "30"
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "retrievedAt": "2026-12-15"
     }
   }
 }

@@ -146,9 +146,10 @@ class PriorReleaseAutomaticResultTest {
       assertThat(actual.required(field)).as(field).isEqualTo(expected.required(field));
   }
 
-  /** 동일한 Solar 입력에 귀속 변경 전 두 버전의 규칙과 목표 서명을 적용한다. */
+  /** 동일한 Solar 입력에 이전 세 버전의 규칙과 목표 서명을 적용한다. */
   @ParameterizedTest
   @org.junit.jupiter.params.provider.CsvSource({
+    "reviewed-equipment-1.0-v3-f1d4dbc88e3a85bc84377ec0860512630a1d586c2c254a3033a0098b7cc0d318,hephaistos-goal-v1-98064e12e04a2633cfedad2a79937c1aedc95c79f51a35a3e430bec7c2543761",
     "reviewed-equipment-1.0-v3-95041964ecce6682582f735a4f6ae9d548d76e6c8d4ea4c508904a4659614cf5,hephaistos-goal-v1-1c93ca1d018d30b1f72316c71f171a7ad9919937e1a7b1a17ca96fe7612eed7d",
     "reviewed-equipment-1.0-v3-c320c8dec03e61e3db02e525a6be3413ce6692fbc543b79fbb0580d8456a0e14,hephaistos-goal-v1-05443eb97a784c01a9d77f0ca4acf079d73b238400cadffecea47601fe861ad5"
   })

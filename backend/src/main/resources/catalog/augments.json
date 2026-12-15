@@ -35517,85 +35517,85 @@
   {
     "id": "Rune_of_Acrobatics",
     "names": {
-      "en": "Rune of Acrobatics",
-      "ko": "곡예의 룬",
-      "zh-CN": "杂技符文",
-      "zh-TW": "崇敬巧技符文",
-      "ja": "軽業のルーン",
-      "es": "Runa de acrobacia"
+      "en": "Rune of Liberation",
+      "ko": "해방의 룬",
+      "zh-CN": "解放符文",
+      "zh-TW": "崇敬解放符文",
+      "ja": "解放のルーン",
+      "es": "Runa de liberación"
     },
     "effects": {
       "Bows": {
-        "en": "Flasks gain 0.2 charges per Second",
-        "ko": "플라스크가 1초마다 충전 0.2 획득",
-        "zh-CN": "药剂每秒获得 0.2 次充能",
-        "zh-TW": "藥劑每秒獲得0.2充能",
-        "ja": "フラスコは毎秒0.2のチャージを獲得する",
-        "es": "Los frascos ganan 0.2 cargas por segundo"
+        "en": "+1 Charm Slots",
+        "ko": "호신부 슬롯 +1개",
+        "zh-CN": "咒符栏 +1",
+        "zh-TW": "+1護符欄位",
+        "ja": "チャームスロット +1",
+        "es": "+1 espacios para viales"
       },
       "Crossbows": {
-        "en": "Flasks gain 0.2 charges per Second",
-        "ko": "플라스크가 1초마다 충전 0.2 획득",
-        "zh-CN": "药剂每秒获得 0.2 次充能",
-        "zh-TW": "藥劑每秒獲得0.2充能",
-        "ja": "フラスコは毎秒0.2のチャージを獲得する",
-        "es": "Los frascos ganan 0.2 cargas por segundo"
+        "en": "+1 Charm Slots",
+        "ko": "호신부 슬롯 +1개",
+        "zh-CN": "咒符栏 +1",
+        "zh-TW": "+1護符欄位",
+        "ja": "チャームスロット +1",
+        "es": "+1 espacios para viales"
       },
       "One Hand Maces": {
-        "en": "Flasks gain 0.2 charges per Second",
-        "ko": "플라스크가 1초마다 충전 0.2 획득",
-        "zh-CN": "药剂每秒获得 0.2 次充能",
-        "zh-TW": "藥劑每秒獲得0.2充能",
-        "ja": "フラスコは毎秒0.2のチャージを獲得する",
-        "es": "Los frascos ganan 0.2 cargas por segundo"
+        "en": "+1 Charm Slots",
+        "ko": "호신부 슬롯 +1개",
+        "zh-CN": "咒符栏 +1",
+        "zh-TW": "+1護符欄位",
+        "ja": "チャームスロット +1",
+        "es": "+1 espacios para viales"
       },
       "Two Hand Maces": {
-        "en": "Flasks gain 0.2 charges per Second",
-        "ko": "플라스크가 1초마다 충전 0.2 획득",
-        "zh-CN": "药剂每秒获得 0.2 次充能",
-        "zh-TW": "藥劑每秒獲得0.2充能",
-        "ja": "フラスコは毎秒0.2のチャージを獲得する",
-        "es": "Los frascos ganan 0.2 cargas por segundo"
+        "en": "+1 Charm Slots",
+        "ko": "호신부 슬롯 +1개",
+        "zh-CN": "咒符栏 +1",
+        "zh-TW": "+1護符欄位",
+        "ja": "チャームスロット +1",
+        "es": "+1 espacios para viales"
       },
       "Quarterstaves": {
-        "en": "Flasks gain 0.2 charges per Second",
-        "ko": "플라스크가 1초마다 충전 0.2 획득",
-        "zh-CN": "药剂每秒获得 0.2 次充能",
-        "zh-TW": "藥劑每秒獲得0.2充能",
-        "ja": "フラスコは毎秒0.2のチャージを獲得する",
-        "es": "Los frascos ganan 0.2 cargas por segundo"
+        "en": "+1 Charm Slots",
+        "ko": "호신부 슬롯 +1개",
+        "zh-CN": "咒符栏 +1",
+        "zh-TW": "+1護符欄位",
+        "ja": "チャームスロット +1",
+        "es": "+1 espacios para viales"
       },
       "Spears": {
-        "en": "Flasks gain 0.2 charges per Second",
-        "ko": "플라스크가 1초마다 충전 0.2 획득",
-        "zh-CN": "药剂每秒获得 0.2 次充能",
-        "zh-TW": "藥劑每秒獲得0.2充能",
-        "ja": "フラスコは毎秒0.2のチャージを獲得する",
-        "es": "Los frascos ganan 0.2 cargas por segundo"
+        "en": "+1 Charm Slots",
+        "ko": "호신부 슬롯 +1개",
+        "zh-CN": "咒符栏 +1",
+        "zh-TW": "+1護符欄位",
+        "ja": "チャームスロット +1",
+        "es": "+1 espacios para viales"
       },
       "Talismans": {
-        "en": "Flasks gain 0.2 charges per Second",
-        "ko": "플라스크가 1초마다 충전 0.2 획득",
-        "zh-CN": "药剂每秒获得 0.2 次充能",
-        "zh-TW": "藥劑每秒獲得0.2充能",
-        "ja": "フラスコは毎秒0.2のチャージを獲得する",
-        "es": "Los frascos ganan 0.2 cargas por segundo"
+        "en": "+1 Charm Slots",
+        "ko": "호신부 슬롯 +1개",
+        "zh-CN": "咒符栏 +1",
+        "zh-TW": "+1護符欄位",
+        "ja": "チャームスロット +1",
+        "es": "+1 espacios para viales"
       },
       "Wands": {
-        "en": "Flasks gain 0.2 charges per Second",
-        "ko": "플라스크가 1초마다 충전 0.2 획득",
-        "zh-CN": "药剂每秒获得 0.2 次充能",
-        "zh-TW": "藥劑每秒獲得0.2充能",
-        "ja": "フラスコは毎秒0.2のチャージを獲得する",
-        "es": "Los frascos ganan 0.2 cargas por segundo"
+        "en": "+1 Charm Slots",
+        "ko": "호신부 슬롯 +1개",
+        "zh-CN": "咒符栏 +1",
+        "zh-TW": "+1護符欄位",
+        "ja": "チャームスロット +1",
+        "es": "+1 espacios para viales"
       },
       "Staves": {
-        "en": "Flasks gain 0.2 charges per Second",
-        "ko": "플라스크가 1초마다 충전 0.2 획득",
-        "zh-CN": "药剂每秒获得 0.2 次充能",
-        "zh-TW": "藥劑每秒獲得0.2充能",
-        "ja": "フラスコは毎秒0.2のチャージを獲得する",
-        "es": "Los frascos ganan 0.2 cargas por segundo"
+        "en": "+1 Charm Slots",
+        "ko": "호신부 슬롯 +1개",
+        "zh-CN": "咒符栏 +1",
+        "zh-TW": "+1護符欄位",
+        "ja": "チャームスロット +1",
+        "es": "+1 espacios para viales"
       },
       "Boots": {
         "en": "+0.3 metres to Dodge Roll distance",
@@ -35608,88 +35608,88 @@
     },
     "sources": {
       "Bows": {
-        "en": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.us.html",
-        "ko": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.kr.html",
-        "zh-CN": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.cn.html",
-        "zh-TW": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.tw.html",
-        "ja": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.jp.html",
-        "es": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.sp.html"
+        "en": "https://poe2db.tw/us/Rune_of_Liberation",
+        "ko": "https://poe2db.tw/us/Rune_of_Liberation",
+        "zh-CN": "https://poe2db.tw/us/Rune_of_Liberation",
+        "zh-TW": "https://poe2db.tw/us/Rune_of_Liberation",
+        "ja": "https://poe2db.tw/us/Rune_of_Liberation",
+        "es": "https://poe2db.tw/us/Rune_of_Liberation"
       },
       "Crossbows": {
-        "en": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.us.html",
-        "ko": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.kr.html",
-        "zh-CN": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.cn.html",
-        "zh-TW": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.tw.html",
-        "ja": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.jp.html",
-        "es": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.sp.html"
+        "en": "https://poe2db.tw/us/Rune_of_Liberation",
+        "ko": "https://poe2db.tw/us/Rune_of_Liberation",
+        "zh-CN": "https://poe2db.tw/us/Rune_of_Liberation",
+        "zh-TW": "https://poe2db.tw/us/Rune_of_Liberation",
+        "ja": "https://poe2db.tw/us/Rune_of_Liberation",
+        "es": "https://poe2db.tw/us/Rune_of_Liberation"
       },
       "One Hand Maces": {
-        "en": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.us.html",
-        "ko": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.kr.html",
-        "zh-CN": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.cn.html",
-        "zh-TW": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.tw.html",
-        "ja": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.jp.html",
-        "es": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.sp.html"
+        "en": "https://poe2db.tw/us/Rune_of_Liberation",
+        "ko": "https://poe2db.tw/us/Rune_of_Liberation",
+        "zh-CN": "https://poe2db.tw/us/Rune_of_Liberation",
+        "zh-TW": "https://poe2db.tw/us/Rune_of_Liberation",
+        "ja": "https://poe2db.tw/us/Rune_of_Liberation",
+        "es": "https://poe2db.tw/us/Rune_of_Liberation"
       },
       "Two Hand Maces": {
-        "en": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.us.html",
-        "ko": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.kr.html",
-        "zh-CN": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.cn.html",
-        "zh-TW": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.tw.html",
-        "ja": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.jp.html",
-        "es": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.sp.html"
+        "en": "https://poe2db.tw/us/Rune_of_Liberation",
+        "ko": "https://poe2db.tw/us/Rune_of_Liberation",
+        "zh-CN": "https://poe2db.tw/us/Rune_of_Liberation",
+        "zh-TW": "https://poe2db.tw/us/Rune_of_Liberation",
+        "ja": "https://poe2db.tw/us/Rune_of_Liberation",
+        "es": "https://poe2db.tw/us/Rune_of_Liberation"
       },
       "Quarterstaves": {
-        "en": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.us.html",
-        "ko": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.kr.html",
-        "zh-CN": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.cn.html",
-        "zh-TW": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.tw.html",
-        "ja": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.jp.html",
-        "es": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.sp.html"
+        "en": "https://poe2db.tw/us/Rune_of_Liberation",
+        "ko": "https://poe2db.tw/us/Rune_of_Liberation",
+        "zh-CN": "https://poe2db.tw/us/Rune_of_Liberation",
+        "zh-TW": "https://poe2db.tw/us/Rune_of_Liberation",
+        "ja": "https://poe2db.tw/us/Rune_of_Liberation",
+        "es": "https://poe2db.tw/us/Rune_of_Liberation"
       },
       "Spears": {
-        "en": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.us.html",
-        "ko": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.kr.html",
-        "zh-CN": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.cn.html",
-        "zh-TW": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.tw.html",
-        "ja": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.jp.html",
-        "es": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.sp.html"
+        "en": "https://poe2db.tw/us/Rune_of_Liberation",
+        "ko": "https://poe2db.tw/us/Rune_of_Liberation",
+        "zh-CN": "https://poe2db.tw/us/Rune_of_Liberation",
+        "zh-TW": "https://poe2db.tw/us/Rune_of_Liberation",
+        "ja": "https://poe2db.tw/us/Rune_of_Liberation",
+        "es": "https://poe2db.tw/us/Rune_of_Liberation"
       },
       "Talismans": {
-        "en": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.us.html",
-        "ko": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.kr.html",
-        "zh-CN": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.cn.html",
-        "zh-TW": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.tw.html",
-        "ja": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.jp.html",
-        "es": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.sp.html"
+        "en": "https://poe2db.tw/us/Rune_of_Liberation",
+        "ko": "https://poe2db.tw/us/Rune_of_Liberation",
+        "zh-CN": "https://poe2db.tw/us/Rune_of_Liberation",
+        "zh-TW": "https://poe2db.tw/us/Rune_of_Liberation",
+        "ja": "https://poe2db.tw/us/Rune_of_Liberation",
+        "es": "https://poe2db.tw/us/Rune_of_Liberation"
       },
       "Wands": {
-        "en": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.us.html",
-        "ko": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.kr.html",
-        "zh-CN": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.cn.html",
-        "zh-TW": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.tw.html",
-        "ja": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.jp.html",
-        "es": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.sp.html"
+        "en": "https://poe2db.tw/us/Rune_of_Liberation",
+        "ko": "https://poe2db.tw/us/Rune_of_Liberation",
+        "zh-CN": "https://poe2db.tw/us/Rune_of_Liberation",
+        "zh-TW": "https://poe2db.tw/us/Rune_of_Liberation",
+        "ja": "https://poe2db.tw/us/Rune_of_Liberation",
+        "es": "https://poe2db.tw/us/Rune_of_Liberation"
       },
       "Staves": {
-        "en": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.us.html",
-        "ko": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.kr.html",
-        "zh-CN": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.cn.html",
-        "zh-TW": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.tw.html",
-        "ja": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.jp.html",
-        "es": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.sp.html"
+        "en": "https://poe2db.tw/us/Rune_of_Liberation",
+        "ko": "https://poe2db.tw/us/Rune_of_Liberation",
+        "zh-CN": "https://poe2db.tw/us/Rune_of_Liberation",
+        "zh-TW": "https://poe2db.tw/us/Rune_of_Liberation",
+        "ja": "https://poe2db.tw/us/Rune_of_Liberation",
+        "es": "https://poe2db.tw/us/Rune_of_Liberation"
       },
       "Boots": {
-        "en": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.us.html",
-        "ko": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.kr.html",
-        "zh-CN": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.cn.html",
-        "zh-TW": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.tw.html",
-        "ja": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.jp.html",
-        "es": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.sp.html"
+        "en": "https://poe2db.tw/us/Rune_of_Liberation",
+        "ko": "https://poe2db.tw/us/Rune_of_Liberation",
+        "zh-CN": "https://poe2db.tw/us/Rune_of_Liberation",
+        "zh-TW": "https://poe2db.tw/us/Rune_of_Liberation",
+        "ja": "https://poe2db.tw/us/Rune_of_Liberation",
+        "es": "https://poe2db.tw/us/Rune_of_Liberation"
       }
     },
     "image": "/assets/augments/Rune_of_Acrobatics.webp",
-    "selectionEnabled": false,
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": [
@@ -35723,7 +35723,7 @@
         "Requiere:  Nivel 15"
       ]
     },
-    "sourceUrl": "https://poe2db.tw/us/Rune_of_Acrobatics",
+    "sourceUrl": "https://poe2db.tw/us/Rune_of_Liberation",
     "limit": {
       "count": 1,
       "group": "Rune_of_Acrobatics"
@@ -41283,26 +41283,42 @@
     },
     "effects": {
       "Body Armours": {
-        "en": "Idols socketed in this item gain the benefits of their Bonded modifiers, display additional socketable mods for idols [1]",
-        "ko": "이 아이템에 장착한 우상이 결속된 속성의 효과를 받음, display additional socketable mods for idols [1]",
-        "zh-CN": "镶嵌在该物品上的雕像获得其自身的绑定词缀的强化效果, display additional socketable mods for idols [1]",
-        "zh-TW": "鑲嵌在此物品中的魔偶獲得其命定詞綴的加成效果, display additional socketable mods for idols [1]",
-        "ja": "このアイテムにソケットされたアイドルはその絆モッドの恩恵を獲得する, display additional socketable mods for idols [1]",
-        "es": "Los ídolos engarzados en este objeto ganan los beneficios de sus modificadores chamánicos, display additional socketable mods for idols [1]"
+        "en": "Other Idols socketed in this item gain the benefits of their Bonded modifiers",
+        "ko": "이 아이템에 장착한 다른 우상이 결속된 속성의 혜택을 받음",
+        "zh-CN": "镶嵌在该物品上的其他雕像获得其自身的绑定词缀的强化效果",
+        "zh-TW": "鑲嵌在此物品中的其他魔偶會獲得其命定詞綴的加成",
+        "ja": "このアイテムにソケットされた他のアイドルはその絆モッドの恩恵を獲得する",
+        "es": "Los otros ídolos engarzados en este objeto ganan los beneficios de sus modificadores chamánicos"
+      },
+      "Sceptres": {
+        "en": "50% increased Presence Area of Effect",
+        "ko": "접근 효과 범위 50% 증가",
+        "zh-CN": "在场范围提高 50%",
+        "zh-TW": "增加50%存在範圍的範圍效果",
+        "ja": "存在下の効果範囲が50%増加する",
+        "es": "Área de efecto de la presencia aumentada un 50%"
       }
     },
     "sources": {
       "Body Armours": {
         "en": "https://poe2db.tw/us/Fox_Idol",
-        "ko": "https://poe2db.tw/kr/Fox_Idol",
-        "zh-CN": "https://poe2db.tw/cn/Fox_Idol",
-        "zh-TW": "https://poe2db.tw/tw/Fox_Idol",
-        "ja": "https://poe2db.tw/jp/Fox_Idol",
-        "es": "https://poe2db.tw/sp/Fox_Idol"
+        "ko": "https://poe2db.tw/us/Fox_Idol",
+        "zh-CN": "https://poe2db.tw/us/Fox_Idol",
+        "zh-TW": "https://poe2db.tw/us/Fox_Idol",
+        "ja": "https://poe2db.tw/us/Fox_Idol",
+        "es": "https://poe2db.tw/us/Fox_Idol"
+      },
+      "Sceptres": {
+        "en": "https://poe2db.tw/us/Fox_Idol",
+        "ko": "https://poe2db.tw/us/Fox_Idol",
+        "zh-CN": "https://poe2db.tw/us/Fox_Idol",
+        "zh-TW": "https://poe2db.tw/us/Fox_Idol",
+        "ja": "https://poe2db.tw/us/Fox_Idol",
+        "es": "https://poe2db.tw/us/Fox_Idol"
       }
     },
     "image": "/assets/augments/Fox_Idol.webp",
-    "selectionEnabled": false,
+    "selectionEnabled": true,
     "kind": "Idol",
     "properties": {
       "en": [

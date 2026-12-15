@@ -152,7 +152,14 @@ export function installedAugmentEffects(
         : 0
     const multiplier = (genericPercent + peerRuneEffect) / 100
     const activeBonded =
-      bonded || (entry.kind === 'Idol' && hasIdolBonded(state))
+      bonded ||
+      (entry.kind === 'Idol' &&
+        itemClass === 'Body Armours' &&
+        hasIdolBonded(
+          state,
+          installed.slotIndex,
+          previousTemplates === priorTemplates,
+        ))
     return (
       activeBonded ? (['ordinary', 'bonded'] as const) : (['ordinary'] as const)
     ).flatMap((group) => {

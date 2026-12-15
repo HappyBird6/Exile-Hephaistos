@@ -43,7 +43,7 @@ class EquipmentCurrencyCoverageTest {
   void everySourcedEquipmentOutcomeIsExecutableWithoutChangingOrdinaryWeights() {
     var service = service();
     int checked = 0;
-    int manual = 0;
+    int verifiedAlloys = 0;
     for (var catalog : service.reviewedCatalogs()) {
       var targets = EquipmentCurrencyCatalog.targets(catalog.base().id());
       if (targets.isEmpty()) continue;
@@ -84,12 +84,20 @@ class EquipmentCurrencyCoverageTest {
                   + new ItemStateValidator(catalog).validate(state),
               error);
         }
-        if (action == WorkbenchCurrency.CELESTIAL_ALLOY
-            && com.poe2craft.shared.item.CatalogReleaseAvailability.materialProbabilityPending(
-                state.baseItemId(), action.name())) {
-          assertThat(simulator.recipePlan(state, action, Set.of()).reason())
-              .contains("Manual use available");
-          manual++;
+        if (action == WorkbenchCurrency.CELESTIAL_ALLOY) {
+          assertThat(
+                  com.poe2craft.shared.item.CatalogReleaseAvailability.materialProbabilityPending(
+                      state.baseItemId(), action.name()))
+              .isFalse();
+          var plan = simulator.recipePlan(state, action, Set.of());
+          assertThat(plan.branches())
+              .singleElement()
+              .satisfies(
+                  branch ->
+                      assertThat(branch.candidates())
+                          .extracting(m -> m.id())
+                          .containsExactly(result.state().explicits().getFirst().modifierId()));
+          verifiedAlloys++;
         }
         assertThat(result.applied())
             .as(catalog.base().name() + " " + action + ": " + result.reason())
@@ -113,7 +121,7 @@ class EquipmentCurrencyCoverageTest {
         checked++;
       }
     }
-    assertThat(manual).isEqualTo(176);
+    assertThat(verifiedAlloys).isEqualTo(176);
     assertThat(checked).isGreaterThan(600);
   }
 

@@ -79,6 +79,81 @@ class StrictExaltedScenarioTest {
   }
 
   @Test
+  void greaterExaltationUsesTwoConditionalDrawsAndKeepsTheReservedSuffix() {
+    var cold =
+        new ModifierInstance(
+            "amulet:suffix:of-the-penguin", Map.of("base_cold_damage_resistance_%", 12L));
+    var start =
+        f.item(ItemState.Rarity.RARE, 82, List.of(fracture, projectile, cold))
+            .withDesecrated(
+                List.of(
+                    new ItemState.DesecratedSlot(
+                        "reserved", ModifierDefinition.AffixType.SUFFIX, null)));
+    var goal = f.goal(start, Map.of(SPIRIT, 47L, PROJECTILE, 3L, DEFENCE, 20L, CHAOS, 1L));
+    var kernel = f.kernel(start, goal);
+    var action =
+        exalt(
+            AutomaticCurrencyPolicy.Purpose.TEMPORARY_AFFIX_FOR_REMOVAL,
+            WorkbenchOmen.GREATER_EXALTATION);
+    assertThat(kernel.plan(root(), action).status())
+        .isEqualTo(AutomaticCraftingPlan.Status.UNAVAILABLE);
+    assertThat(
+            kernel
+                .plan(
+                    start,
+                    exalt(
+                        AutomaticCurrencyPolicy.Purpose.GOAL_ACQUISITION,
+                        WorkbenchOmen.GREATER_EXALTATION))
+                .status())
+        .isEqualTo(AutomaticCraftingPlan.Status.UNAVAILABLE);
+    var before = kernel.plan(start, action);
+    assertThat(before.status()).as(before.reason()).isEqualTo(AutomaticCraftingPlan.Status.READY);
+    var law = kernel.expand(start, action, 100000);
+    assertThat(law.status()).as(law.reason()).isEqualTo(AutomaticCraftingKernel.Status.COMPLETE);
+    assertThat(law.outcomes()).isNotEmpty();
+    var first = before.branches().getFirst().candidates();
+    var target = first.getFirst();
+    long weight = first.stream().mapToLong(ModifierDefinition::weight).sum();
+    var expected = Fraction.of(target.weight(), weight);
+    for (var other : first) {
+      if (!Collections.disjoint(other.familyIds(), target.familyIds())) continue;
+      long remaining =
+          first.stream()
+              .filter(m -> Collections.disjoint(m.familyIds(), other.familyIds()))
+              .mapToLong(ModifierDefinition::weight)
+              .sum();
+      expected =
+          expected.add(
+              Fraction.of(other.weight(), weight)
+                  .multiply(Fraction.of(target.weight(), remaining)));
+    }
+    var observed = Fraction.ZERO;
+    var total = Fraction.ZERO;
+    for (var o : law.outcomes()) {
+      assertThat(o.item().desecrated()).isEqualTo(start.desecrated());
+      assertThat(o.item().explicits()).hasSize(5);
+      var added =
+          o.item().explicits().stream().filter(m -> !start.explicits().contains(m)).toList();
+      assertThat(added).hasSize(2);
+      var left =
+          GoalDirectedPlannerScenariosTest.catalog
+              .find(added.getFirst().modifierId())
+              .orElseThrow();
+      var right =
+          GoalDirectedPlannerScenariosTest.catalog.find(added.getLast().modifierId()).orElseThrow();
+      assertThat(Collections.disjoint(left.familyIds(), right.familyIds())).isTrue();
+      if (left.equals(target) || right.equals(target)) observed = observed.add(o.probability());
+      total = total.add(o.probability());
+    }
+    assertThat(total).isEqualTo(Fraction.ONE);
+    assertThat(observed).isEqualTo(expected);
+    assertThat(kernel.expand(start, action, 1).status())
+        .isEqualTo(AutomaticCraftingKernel.Status.PARTIAL);
+    assertThat(kernel.plan(law.outcomes().getFirst().item(), action).status())
+        .isEqualTo(AutomaticCraftingPlan.Status.UNAVAILABLE);
+  }
+
+  @Test
   void occupiedMutableSlotRejectsFinishingExaltBeforeAnyProbabilityExpansion() {
     var source = f.item(ItemState.Rarity.RARE, 82, List.of(f.life()));
     var goal = f.goal(source, Map.of(CHAOS, 1L));

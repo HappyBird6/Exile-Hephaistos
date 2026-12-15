@@ -1,3 +1,4 @@
+import priorNames from '../priorAugmentNames.json'
 import { acquisitionTierRangeText } from '../method-search/acquisitionTierText'
 import { layoutMessages } from '../goal-filter/layoutMessages'
 import { itemCardMessages } from '../itemCardMessages'
@@ -40,6 +41,12 @@ export function HistoryCard({
   const frameIndex = film.frames.indexOf(frame)
   const plannedQuality = hasUnspecifiedQuality(film, frameIndex)
   const { base, initial } = useHistoryInitial(state)
+  const historical =
+    initial.data &&
+    filmRulesetStatus(film, initial.data.rulesetIdentity) === 'current'
+      ? false
+      : (frame.rulesetIdentity ?? film.rulesetIdentity ?? true)
+  const names: Record<string, Record<string, string>> = priorNames
   const supported = supportsConcreteStateShape(state)
   const valid =
     supported &&
@@ -142,14 +149,10 @@ export function HistoryCard({
               locale,
               bondedDisplay,
               definitions,
-              initial.data &&
-                filmRulesetStatus(film, initial.data.rulesetIdentity) ===
-                  'current'
-                ? false
-                : (frame.rulesetIdentity ?? film.rulesetIdentity ?? true),
+              historical,
             ).map((a) => ({
               id: `augment-${a.slot}-${a.bonded ? 'bonded' : 'ordinary'}`,
-              text: `${a.bonded ? bondedLabel[locale] : augmentName(a.id)}: ${a.text}`,
+              text: `${a.bonded ? bondedLabel[locale] : historical && names[a.id] ? (names[a.id]?.[locale] ?? names[a.id]?.en) : augmentName(a.id)}: ${a.text}`,
               kind: 'rune' as const,
             })),
           ],
