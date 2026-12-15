@@ -103,6 +103,19 @@ export function collect(resources) {
 
 // The start picker accepts the generated modifier ranges as-is. The goal evaluator
 // requires an explicit unit mapping for shared stats, except modifier-specific goal rows.
+// Slot changes are already projected into the base and consumed by ItemStateValidator.
+// Counting them again as additive goal stats would double-apply the implicit.
+export function projectedSlotStat(document, modifier, stat) {
+  const side = stat.id === 'local_maximum_prefixes_allowed_+' ? 'Prefixes'
+    : stat.id === 'local_maximum_suffixes_allowed_+' ? 'Suffixes' : null
+  if (!side || document.base?.implicitModifierId !== modifier.id) return false
+  assert.equal(stat.min, stat.max, 'Variable affix limit: ' + modifier.id)
+  for (const [rarity, normal] of [['magic', 1], ['rare', 3]])
+    assert.equal(document.base[rarity + side], Math.max(0, normal + stat.min),
+      'Affix limit mismatch: ' + modifier.id + '/' + rarity + side)
+  return true
+}
+
 function unreviewedGoalStats(resources) {
   const goal = resources.get('game-data/crafting/goalfilter/definitions-v1.json')
   if (!goal) return []
@@ -113,7 +126,8 @@ function unreviewedGoalStats(resources) {
     for (const modifier of document.modifiers ?? []) {
       if (modifier.tags.includes('reveal_only') ||
         modifier.stats.some(stat => stat.id === 'display_source_value' || stat.id === 'display_condition_present')) continue
-      for (const stat of modifier.stats) if (!direct.has(stat.id)) missing.add(stat.id)
+      for (const stat of modifier.stats)
+        if (!projectedSlotStat(document, modifier, stat) && !direct.has(stat.id)) missing.add(stat.id)
     }
   }
   return [...missing].sort()
@@ -179,6 +193,16 @@ export function validateReleaseBindings(generated, emptyReviews) {
   assert.deepEqual(ui('manualRevealDefinitions'), { definitions, bases: reveal.bases }, 'Reveal projection mismatch')
   const release = server('release-availability')
   assert.deepEqual(ui('releaseAvailability'), release, 'Availability projection mismatch')
+  for (const { value } of generated.values()) {
+    if (!value?.metadata?.weightPolicy || !Array.isArray(value.modifiers)) continue
+    const id = value.base.id
+    const pending = release.pendingPoolBaseIds.includes(id)
+    assert.equal(pending, value.metadata.weightPolicy === 'PENDING_1_0_POOL',
+      'Pool status mismatch: ' + id)
+    if (!pending) assert(value.modifiers.some(modifier =>
+      modifier.layer === 'EXPLICIT' && modifier.weight > 0 &&
+      !modifier.tags.includes('retired_1_0')), 'Empty ordinary pool: ' + id)
+  }
   const templates = server('augment-effect-templates')
   const augments = server('augments')
   assert.equal(Object.keys(templates).length, augments.length, 'Augment count mismatch')
@@ -195,6 +219,12 @@ export function validateReleaseBindings(generated, emptyReviews) {
         assert(lines.length && lines.every(line => line.template.trim()), 'Empty augment translation: ' + id)
     }
   }
+}
+
+export function validatePriorIds(prior, current) {
+  const keys = new Map(current.entries.map(({ id, sourceKey }) => [id, sourceKey]))
+  for (const { id, sourceKey } of prior.entries)
+    assert.equal(keys.get(id), sourceKey, 'Missing or reassigned prior ID: ' + prior.domain + '/' + id)
 }
 
 export function synchronize(root, write = false) {
@@ -252,6 +282,11 @@ export function synchronize(root, write = false) {
     assert(fs.existsSync(file) || !manifest.mappings?.some(row => row.path === relative), `Published mapping is missing: ${relative}; restore it, never reassign IDs`)
     const previous = fs.existsSync(file) ? file : path.join(source, relative)
     const value = allocate(fs.existsSync(previous) ? read(previous) : null, keys[domain], domain)
+    const baseline = path.join(root, 'docs/v0.5.5', relative)
+    if (release) {
+      assert(fs.existsSync(baseline), 'Missing historical mapping: ' + relative)
+      validatePriorIds(read(baseline), value)
+    }
     const contents = json(value)
     outputs.push([file, contents])
     mappings.push({ path: relative, domain, count: value.entries.length, sha256: digest(contents) })
@@ -265,6 +300,7 @@ export function synchronize(root, write = false) {
   const { rules, resources: previousResources, generated: previousGenerated, ...metadata } = manifest
   emit(target, json({ ...metadata, schemaVersion: 2, resources: entries, generated: [...generated].map(([runtimePath, { bytes }]) => ({ runtimePath, sha256: digest(bytes) })).sort((a, b) => a.runtimePath.localeCompare(b.runtimePath, 'en')), mappings }))
   console.log(`Versioned data verified: ${entries.length} resources, ${mappings.reduce((n, row) => n + row.count, 0)} IDs`)
+  return unreviewed
 }
 
 export function synchronizeAll(root, write = false) {

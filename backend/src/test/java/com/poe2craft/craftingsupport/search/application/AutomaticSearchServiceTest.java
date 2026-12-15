@@ -459,13 +459,18 @@ class AutomaticSearchServiceTest {
   void resumingAnAlreadyFinishedCancelledJobRestoresItsResultWithoutMoreWork() {
     var repository = new Repository();
     try (var service = service(repository)) {
-      var started = service.create("owner", request("finished-before-cancel"));
-      var completed =
-          service.control(
-              "owner",
-              started.id(),
-              new AutomaticSearchService.Control(
-                  "advance", started.revision(), started.generation(), "ADVANCE"));
+      var completed = service.create("owner", request("finished-before-cancel"));
+      // ADVANCE는 시간 단위로 양보한다. 완료된 작업만 취소하고 이후 연산 수가 보존되는지 검증한다.
+      for (int i = 0; i < 20 && completed.status().equals("READY"); i++) {
+        var previous = completed;
+        completed =
+            service.control(
+                "owner",
+                previous.id(),
+                new AutomaticSearchService.Control(
+                    "advance-" + i, previous.revision(), previous.generation(), "ADVANCE"));
+        assertThat(completed.revision()).isEqualTo(previous.revision() + 1);
+      }
       assertThat(completed.status()).isEqualTo("COMPLETE");
       assertThat(completed.reason()).isEqualTo("NO_PLAN_IN_SUPPORTED_SCOPE");
       assertThat(completed.nodes()).anyMatch(n -> !n.item().desecrated().isEmpty());

@@ -116,7 +116,16 @@ public final class Fraction {
 
   @Override
   public boolean equals(Object other) {
-    return this == other || other instanceof Fraction f && canonical().equals(f.canonical());
+    if (this == other) return true;
+    if (!(other instanceof Fraction f)) return false;
+    var a = value;
+    var b = f.value;
+    if (a.denominator().equals(b.denominator())) return a.numerator().equals(b.numerator());
+    if (a.numerator().signum() == 0 || b.numerator().signum() == 0)
+      return a.numerator().signum() == b.numerator().signum();
+    if (a.numerator().equals(a.denominator())) return b.numerator().equals(b.denominator());
+    if (b.numerator().equals(b.denominator())) return false;
+    return canonical().equals(f.canonical());
   }
 
   @Override
@@ -161,13 +170,28 @@ public final class Fraction {
 
   public Fraction multiply(Fraction other) {
     Objects.requireNonNull(other);
+    // 긴 반복 경로에서 합계를 재료 사용량 1 및 미해결 확률 0과 곱할 때 약분하지 않는다.
+    if (value.numerator().signum() == 0 || other.value.numerator().signum() == 0) return ZERO;
+    if (equals(ONE)) return other;
+    if (other.equals(ONE)) return this;
+    var sum = value;
+    var factor = other.value;
+    // 누적 질량에 작은 전이 확률을 곱할 때는 다음 합계까지 공통 분모를 보존한다.
+    // 두 큰 수의 반복 곱은 기존 교차 약분 경로로 보낸다.
+    if (!sum.reduced()
+        && factor.reduced()
+        && factor.denominator().bitLength() <= 31
+        && factor.numerator().bitLength() <= 31
+        && sum.denominator().bitLength() <= 16384)
+      return new Fraction(
+          new Value(
+              sum.numerator().multiply(factor.numerator()),
+              sum.denominator().multiply(factor.denominator()),
+              false));
     var a = canonical();
     var b = other.canonical();
     var numerator = a.numerator();
     var denominator = a.denominator();
-    if (numerator.signum() == 0 || b.numerator().signum() == 0) return ZERO;
-    if (equals(ONE)) return other;
-    if (other.equals(ONE)) return this;
     var left = numerator.gcd(b.denominator());
     var right = b.numerator().gcd(denominator);
     return new Fraction(

@@ -2815,7 +2815,17 @@ public final class RecipeRoutePlanner {
             var draw = moves.exaltFinishDraw(item, option);
             if (draw != null) drawsByTarget.put(option.number(), draw);
           }
-          if (drawsByTarget.size() != missing.size()) {
+          // 미공개 슬롯에 배정된 한 목표는 엑잘로 뽑을 필요가 없다.
+          // 나머지 추첨은 한 단계씩 확장해 실제 공개 가능 여부를 다시 검증한다.
+          var undrawn = new HashSet<>(missing);
+          undrawn.removeAll(drawsByTarget.keySet());
+          boolean reservedReveal =
+              undrawn.size() == 1
+                  && item.desecrated().stream().anyMatch(slot -> slot.modifierId() == null)
+                  && !Collections.disjoint(
+                      allowed.get(undrawn.iterator().next()),
+                      moves.reservedHiddenTiers(item, card, before));
+          if (!undrawn.isEmpty() && !reservedReveal) {
             choices.removeIf(RecipeRoutePlanner::targetExalt);
           } else if (!needsQuality
               && !needsEquipmentQuality

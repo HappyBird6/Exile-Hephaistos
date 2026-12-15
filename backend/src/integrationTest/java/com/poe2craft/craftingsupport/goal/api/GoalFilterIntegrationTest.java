@@ -427,11 +427,14 @@ class GoalFilterIntegrationTest {
                             "activeOmens",
                             List.of(),
                             "limits",
-                            Map.of("maxStates", 100, "maxEdges", 100, "maxMillis", 100)))))
+                            // 첫 요청의 클래스 로딩이 계산 예산을 소진하지 않도록 상태·간선 한도만 작게 유지한다.
+                            Map.of("maxStates", 100, "maxEdges", 100, "maxMillis", 2000)))))
         .andExpect(status().isOk())
         .andExpect(jsonPath("$.evaluation").value("MATCH"))
         .andExpect(jsonPath("$.probability.modelVersion").value("solar-numeric-addition-v1"))
-        .andExpect(jsonPath("$.comparisons").isNotEmpty());
+        .andExpect(jsonPath("$.comparisons").isNotEmpty())
+        .andExpect(jsonPath("$.comparisons[0].successLower").value(1.0))
+        .andExpect(jsonPath("$.comparisons[0].unresolvedProbability").value(0.0));
     mvc.perform(get("/api/v1/crafting/support/families"))
         .andExpect(status().isOk())
         .andExpect(jsonPath("$[0].id").exists());

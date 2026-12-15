@@ -3806,9 +3806,9 @@
               ]
             }
           ],
-          "zh-CN": [
+          "ja": [
             {
-              "template": "咒符栏 {v0}",
+              "template": "チャームスロット {v0}",
               "values": [
                 "+1"
               ]
@@ -3822,17 +3822,9 @@
               ]
             }
           ],
-          "ja": [
+          "zh-CN": [
             {
-              "template": "チャームスロット {v0}",
-              "values": [
-                "+1"
-              ]
-            }
-          ],
-          "es": [
-            {
-              "template": "{v0} espacios para viales",
+              "template": "咒符栏 {v0}",
               "values": [
                 "+1"
               ]
@@ -3851,6 +3843,85 @@
               "template": "ช่องของขลัง {v0} ช่อง",
               "values": [
                 "+1"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} espacios para viales",
+              "values": [
+                "+1"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Sceptres"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Flasks gain {v0} charges per Second",
+              "values": [
+                "0.3"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "플라스크가 1초마다 충전 {v0} 획득",
+              "values": [
+                "0.3"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "フラスコは毎秒{v0}のチャージを獲得する",
+              "values": [
+                "0.3"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "藥劑每秒獲得{v0}充能",
+              "values": [
+                "0.3"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "药剂每秒获得 {v0} 次充能",
+              "values": [
+                "0.3"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "Флаконы получают зарядов в секунду: {v0}",
+              "values": [
+                "0.3"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "ขวดยา ได้รับ {v0} ชาร์จต่อวินาที",
+              "values": [
+                "0.3"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Los frascos ganan {v0} cargas por segundo",
+              "values": [
+                "0.3"
               ]
             }
           ]
@@ -3879,9 +3950,9 @@
               ]
             }
           ],
-          "zh-CN": [
+          "ja": [
             {
-              "template": "风暴技能的上限 +{v0}",
+              "template": "ストームスキルの上限 +{v0}",
               "values": [
                 "1"
               ]
@@ -3895,17 +3966,9 @@
               ]
             }
           ],
-          "ja": [
+          "zh-CN": [
             {
-              "template": "スキルの上限 +{v0}",
-              "values": [
-                "1"
-              ]
-            }
-          ],
-          "es": [
-            {
-              "template": "Las habilidades tienen +{v0} al límite",
+              "template": "风暴技能的上限 +{v0}",
               "values": [
                 "1"
               ]
@@ -3921,9 +3984,88 @@
           ],
           "th": [
             {
-              "template": "สกิล มีจำนวนจำกัด +{v0}",
+              "template": "สกิลพายุ มีจำนวนจำกัด +{v0}",
               "values": [
                 "1"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Las habilidades tienen +{v0} al límite",
+              "values": [
+                "1"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Sceptres"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased Life and Mana Recovery from Flasks",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "플라스크로 얻는 생명력과 마나 회복 {v0}% 증가",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "フラスコによるライフおよびマナの回復量が{v0}%増加する",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "增加{v0}%藥劑的生命和魔力恢復",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "药剂的生命和魔力回复提高 {v0}%",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% увеличение восстановления здоровья и маны от флаконов",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มการเติม พลังชีวิตและมานา จากขวดยา {v0}%",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Recuperación de vida y maná de los frascos aumentada un {v0}%",
+              "values": [
+                "20"
               ]
             }
           ]
@@ -4217,78 +4359,161 @@
           "Two Hand Maces",
           "Quarterstaves",
           "Spears",
-          "Talismans"
+          "Talismans",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
             {
-              "template": "{v0}% reduced Poison Duration, Targets can be affected by {v1} of your Poisons at the same time",
+              "template": "Poisons you inflict deal Damage {v0}% slower, Targets can be affected by {v1} of your Poisons at the same time",
               "values": [
-                "25",
+                "10",
                 "+1"
               ]
             }
           ],
           "ko": [
             {
-              "template": "중독 지속시간 {v0}% 감소, 대상이 동시에 영향을 받을 수 있는 플레이어의 중독 효과 개수 {v1}",
+              "template": "플레이어가 유발한 중독이 피해 {v0}% 감속, 대상이 동시에 영향을 받을 수 있는 플레이어의 중독 효과 개수 {v1}",
               "values": [
-                "25",
-                "+1"
-              ]
-            }
-          ],
-          "zh-CN": [
-            {
-              "template": "中毒持续时间降低 {v0}%, 目标可以同时受到你造成的 {v1} 个中毒效果影响",
-              "values": [
-                "25",
-                "+1"
-              ]
-            }
-          ],
-          "zh-TW": [
-            {
-              "template": "減少{v0}%中毒持續時間, 目標可同時受到你的{v1}個中毒影響",
-              "values": [
-                "25",
+                "10",
                 "+1"
               ]
             }
           ],
           "ja": [
             {
-              "template": "毒持続時間が{v0}%減少する, 一度に対象に付与できる毒のスタック数 {v1}",
+              "template": "付与した毒がダメージを与える速度が{v0}%遅くなる, 一度に対象に付与できる毒のスタック数 {v1}",
               "values": [
-                "25",
+                "10",
                 "+1"
               ]
             }
           ],
-          "es": [
+          "zh-TW": [
             {
-              "template": "Duración del veneno reducida un {v0}%, Los objetivos pueden estar afectados por {v1} de tus venenos a la vez",
+              "template": "你造成的中毒傷害減慢{v0}%, 目標可同時受到你的{v1}個中毒影響",
               "values": [
-                "25",
+                "10",
+                "+1"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "你施加的中毒造成的伤害速度减慢 {v0}%, 目标可以同时受到你造成的 {v1} 个中毒效果影响",
+              "values": [
+                "10",
                 "+1"
               ]
             }
           ],
           "ru": [
             {
-              "template": "{v0}% уменьшение длительности яда, На цели одновременно может действовать {v1} ваших ядов",
+              "template": "Наложенные вами яды наносят урон на {v0}% медленнее, На цели одновременно может действовать {v1} ваших ядов",
               "values": [
-                "25",
+                "10",
                 "+1"
               ]
             }
           ],
           "th": [
             {
-              "template": "ลดระยะเวลาของสถานะ พิษ {v0}%, เป้าหมาย ได้รับผลจากสถานะ พิษ ของคุณได้พร้อมกัน {v1} ระดับ",
+              "template": "สถานะ พิษ ที่คุณสร้าง สร้างความเสียหาย ช้าลง {v0}%, เป้าหมาย ได้รับผลจากสถานะ พิษ ของคุณได้พร้อมกัน {v1} ระดับ",
               "values": [
-                "25",
+                "10",
                 "+1"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Los venenos que aplicas infligen su daño un {v0}% más despacio, Los objetivos pueden estar afectados por {v1} de tus venenos a la vez",
+              "values": [
+                "10",
+                "+1"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Sceptres"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Allies in your Presence deal {v0} to {v1} added Attack Chaos Damage",
+              "values": [
+                "13",
+                "27"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "접근해 있는 동료들이 주는 카오스 공격 피해 {v0}~{v1} 추가",
+              "values": [
+                "13",
+                "27"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "プレイヤーの存在下にいる味方は{v0}から{v1}の追加アタック混沌ダメージを与える",
+              "values": [
+                "13",
+                "27"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "處於你存在範圍中的友方造成{v0}至{v1}附加攻擊混沌傷害",
+              "values": [
+                "13",
+                "27"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "在场的友军附加 {v0} - {v1} 攻击混沌伤害",
+              "values": [
+                "13",
+                "27"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "Союзники в вашем присутствии наносят от {v0} до {v1} дополнительного урона хаосом атаками",
+              "values": [
+                "13",
+                "27"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพื่อนในระยะปรากฏกายของคุณ สร้างความเสียหาย โจมตี เคออส เพิ่มเติม {v0} ถึง {v1}",
+              "values": [
+                "13",
+                "27"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Los aliados que están en tu presencia infligen de {v0} a {v1} de daño de caos agregado con los ataques",
+              "values": [
+                "13",
+                "27"
               ]
             }
           ]
@@ -4304,7 +4529,11 @@
           "Two Hand Maces",
           "Quarterstaves",
           "Spears",
-          "Talismans"
+          "Talismans",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -4323,9 +4552,9 @@
               ]
             }
           ],
-          "zh-CN": [
+          "ja": [
             {
-              "template": "获得额外混沌伤害，其数值等同于物理伤害的 {v0}%",
+              "template": "物理ダメージの{v0}%を追加混沌ダメージとして獲得する",
               "values": [
                 "13"
               ]
@@ -4339,17 +4568,9 @@
               ]
             }
           ],
-          "ja": [
+          "zh-CN": [
             {
-              "template": "物理ダメージの{v0}%を追加混沌ダメージとして獲得する",
-              "values": [
-                "13"
-              ]
-            }
-          ],
-          "es": [
-            {
-              "template": "Ganas el {v0}% del daño físico como daño de caos extra",
+              "template": "获得等同于{v0}%物理伤害的额外混沌伤害",
               "values": [
                 "13"
               ]
@@ -4368,6 +4589,85 @@
               "template": "นำความเสียหาย กายภาพ {v0}% ไปเสริมเป็น เคออส",
               "values": [
                 "13"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Ganas el {v0}% del daño físico como daño de caos extra",
+              "values": [
+                "13"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Sceptres"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased Withered Magnitude",
+              "values": [
+                "15"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "위축 강도 {v0}% 증가",
+              "values": [
+                "15"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "衰弱の強度が{v0}%増加する",
+              "values": [
+                "15"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "增加{v0}%凋零幅度",
+              "values": [
+                "15"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "死亡凋零强度提高 {v0}%",
+              "values": [
+                "15"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% увеличение силы истощения",
+              "values": [
+                "15"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มจำนวนค่าของสถานะ เหี่ยวเฉา {v0}%",
+              "values": [
+                "15"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Magnitud de marchito aumentada un {v0}%",
+              "values": [
+                "15"
               ]
             }
           ]
@@ -4958,9 +5258,9 @@
               ]
             }
           ],
-          "zh-CN": [
+          "ja": [
             {
-              "template": "造成的晕眩积蓄值提高 {v0}%",
+              "template": "引き起こすスタン蓄積が{v0}%増加する",
               "values": [
                 "30"
               ]
@@ -4974,17 +5274,9 @@
               ]
             }
           ],
-          "ja": [
+          "zh-CN": [
             {
-              "template": "引き起こすスタン蓄積が{v0}%増加する",
-              "values": [
-                "30"
-              ]
-            }
-          ],
-          "es": [
-            {
-              "template": "Acumulación de aturdimiento aumentada un {v0}%",
+              "template": "造成的晕眩积蓄值提高 {v0}%",
               "values": [
                 "30"
               ]
@@ -5005,6 +5297,14 @@
                 "30"
               ]
             }
+          ],
+          "es": [
+            {
+              "template": "Acumulación de aturdimiento aumentada un {v0}%",
+              "values": [
+                "30"
+              ]
+            }
           ]
         }
       },
@@ -5016,7 +5316,7 @@
         "locales": {
           "en": [
             {
-              "template": "Gain additional Stun Threshold equal to {v0}% of maximum Energy Shield",
+              "template": "Add {v0}% of maximum Energy Shield to your Stun Threshold",
               "values": [
                 "12"
               ]
@@ -5024,23 +5324,7 @@
           ],
           "ko": [
             {
-              "template": "최대 에너지 보호막의 {v0}%와 동일한 추가 기절 한계치 획득",
-              "values": [
-                "12"
-              ]
-            }
-          ],
-          "zh-CN": [
-            {
-              "template": "获得相当于能量护盾上限 {v0}% 的晕眩阈值",
-              "values": [
-                "12"
-              ]
-            }
-          ],
-          "zh-TW": [
-            {
-              "template": "獲得等同於最大能量護盾{v0}%的額外暈眩門檻",
+              "template": "에너지 보호막 최대치의 {v0}%를 기절 한계치에 추가",
               "values": [
                 "12"
               ]
@@ -5048,15 +5332,23 @@
           ],
           "ja": [
             {
-              "template": "最大エナジーシールドの{v0}%と同量の追加スタン閾値を獲得する",
+              "template": "最大エナジーシールドの{v0}%をスタン閾値に追加する",
               "values": [
                 "12"
               ]
             }
           ],
-          "es": [
+          "zh-TW": [
             {
-              "template": "Ganas umbral de aturdimiento adicional equivalente al {v0}% de tu escudo de energía máximo",
+              "template": "增加等同於你{v0}%最大能量護盾的暈眩門檻",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "最大能量护盾的 {v0}% 加入你的晕眩阈值",
               "values": [
                 "12"
               ]
@@ -5064,7 +5356,7 @@
           ],
           "ru": [
             {
-              "template": "Дарует дополнительный порог оглушения в размере {v0}% от максимума энергетического щита",
+              "template": "Добавляет {v0}% от максимума энергетического щита к вашему порогу оглушения",
               "values": [
                 "12"
               ]
@@ -5072,7 +5364,15 @@
           ],
           "th": [
             {
-              "template": "ได้รับความยากในการติดสถานะ สตัน เพิ่มเติม เท่ากับ {v0}% ของ โล่พลังงานสูงสุด",
+              "template": "นำโล่พลังงานสูงสุด {v0}% ไปเสริมเป็นความยากในการติดสถานะ สตัน ของคุณ",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Agrega el {v0}% de tu escudo de energía máximo a tu umbral de aturdimiento",
               "values": [
                 "12"
               ]
@@ -5092,65 +5392,65 @@
         "locales": {
           "en": [
             {
-              "template": "{v0} to Stun Threshold",
+              "template": "{v0} to Stun and Ailment Threshold",
               "values": [
-                "+75"
+                "+80"
               ]
             }
           ],
           "ko": [
             {
-              "template": "기절 한계치 {v0}",
+              "template": "기절 및 상태 이상 한계치 {v0}",
               "values": [
-                "+75"
-              ]
-            }
-          ],
-          "zh-CN": [
-            {
-              "template": "{v0} 晕眩阈值",
-              "values": [
-                "+75"
-              ]
-            }
-          ],
-          "zh-TW": [
-            {
-              "template": "暈眩門檻{v0}",
-              "values": [
-                "+75"
+                "+80"
               ]
             }
           ],
           "ja": [
             {
-              "template": "スタン閾値 {v0}",
+              "template": "スタンおよび状態異常閾値 {v0}",
               "values": [
-                "+75"
+                "+80"
               ]
             }
           ],
-          "es": [
+          "zh-TW": [
             {
-              "template": "{v0} al umbral de aturdimiento",
+              "template": "{v0}暈眩和異常狀態門檻",
               "values": [
-                "+75"
+                "+80"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 晕眩和异常状态阈值",
+              "values": [
+                "+80"
               ]
             }
           ],
           "ru": [
             {
-              "template": "{v0} к порогу оглушения",
+              "template": "{v0} к порогу оглушения и состояний",
               "values": [
-                "+75"
+                "+80"
               ]
             }
           ],
           "th": [
             {
-              "template": "ความยากในการติดสถานะ สตัน {v0}",
+              "template": "ความยากในการติดสถานะ สตันและสถานะเจ็บป่วย {v0}",
               "values": [
-                "+75"
+                "+80"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} al umbral de aturdimiento y de estados alterados",
+              "values": [
+                "+80"
               ]
             }
           ]
@@ -5189,9 +5489,9 @@
               ]
             }
           ],
-          "zh-CN": [
+          "ja": [
             {
-              "template": "对不可移动敌人的伤害提高 {v0}%",
+              "template": "移動不可状態の敵に対するダメージが{v0}%増加する",
               "values": [
                 "40"
               ]
@@ -5205,17 +5505,9 @@
               ]
             }
           ],
-          "ja": [
+          "zh-CN": [
             {
-              "template": "移動不可状態の敵に対するダメージが{v0}%増加する",
-              "values": [
-                "40"
-              ]
-            }
-          ],
-          "es": [
-            {
-              "template": "Daño aumentado un {v0}% contra los enemigos inmovilizados",
+              "template": "对不可移动敌人的伤害提高 {v0}%",
               "values": [
                 "40"
               ]
@@ -5236,6 +5528,14 @@
                 "40"
               ]
             }
+          ],
+          "es": [
+            {
+              "template": "Daño aumentado un {v0}% contra los enemigos inmovilizados",
+              "values": [
+                "40"
+              ]
+            }
           ]
         }
       },
@@ -5247,7 +5547,7 @@
         "locales": {
           "en": [
             {
-              "template": "{v0}% increased Immobilisation buildup",
+              "template": "{v0}% increased Immobilisation Buildup",
               "values": [
                 "30"
               ]
@@ -5261,9 +5561,9 @@
               ]
             }
           ],
-          "zh-CN": [
+          "ja": [
             {
-              "template": "不可移动积蓄提高 {v0}%",
+              "template": "移動不可蓄積が{v0}%増加する",
               "values": [
                 "30"
               ]
@@ -5277,17 +5577,9 @@
               ]
             }
           ],
-          "ja": [
+          "zh-CN": [
             {
-              "template": "移動不可蓄積が{v0}%増加する",
-              "values": [
-                "30"
-              ]
-            }
-          ],
-          "es": [
-            {
-              "template": "Acumulación de inmovilización aumentada un {v0}%",
+              "template": "不可移动积蓄提高 {v0}%",
               "values": [
                 "30"
               ]
@@ -5304,6 +5596,14 @@
           "th": [
             {
               "template": "เพิ่มการสะสมค่าขยับไม่ได้ {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Acumulación de inmovilización aumentada un {v0}%",
               "values": [
                 "30"
               ]
@@ -5339,9 +5639,9 @@
               ]
             }
           ],
-          "zh-CN": [
+          "ja": [
             {
-              "template": "{v0} 生命上限, {v1} 魔力上限",
+              "template": "最大ライフ {v0}, 最大マナ {v1}",
               "values": [
                 "+20",
                 "+20"
@@ -5357,18 +5657,9 @@
               ]
             }
           ],
-          "ja": [
+          "zh-CN": [
             {
-              "template": "最大ライフ {v0}, 最大マナ {v1}",
-              "values": [
-                "+20",
-                "+20"
-              ]
-            }
-          ],
-          "es": [
-            {
-              "template": "{v0} a la vida máxima, {v1} al maná máximo",
+              "template": "{v0} 生命上限, {v1} 魔力上限",
               "values": [
                 "+20",
                 "+20"
@@ -5387,6 +5678,15 @@
           "th": [
             {
               "template": "พลังชีวิตสูงสุด {v0}, มานาสูงสุด {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} a la vida máxima, {v1} al maná máximo",
               "values": [
                 "+20",
                 "+20"
@@ -11124,9 +11424,9 @@
               ]
             }
           ],
-          "zh-CN": [
+          "ja": [
             {
-              "template": "造成的晕眩积蓄值提高 {v0}%",
+              "template": "引き起こすスタン蓄積が{v0}%増加する",
               "values": [
                 "20"
               ]
@@ -11140,17 +11440,9 @@
               ]
             }
           ],
-          "ja": [
+          "zh-CN": [
             {
-              "template": "引き起こすスタン蓄積が{v0}%増加する",
-              "values": [
-                "20"
-              ]
-            }
-          ],
-          "es": [
-            {
-              "template": "Acumulación de aturdimiento aumentada un {v0}%",
+              "template": "造成的晕眩积蓄值提高 {v0}%",
               "values": [
                 "20"
               ]
@@ -11171,6 +11463,14 @@
                 "20"
               ]
             }
+          ],
+          "es": [
+            {
+              "template": "Acumulación de aturdimiento aumentada un {v0}%",
+              "values": [
+                "20"
+              ]
+            }
           ]
         }
       },
@@ -11182,7 +11482,7 @@
         "locales": {
           "en": [
             {
-              "template": "Gain additional Stun Threshold equal to {v0}% of maximum Energy Shield",
+              "template": "Add {v0}% of maximum Energy Shield to your Stun Threshold",
               "values": [
                 "10"
               ]
@@ -11190,23 +11490,7 @@
           ],
           "ko": [
             {
-              "template": "최대 에너지 보호막의 {v0}%와 동일한 추가 기절 한계치 획득",
-              "values": [
-                "10"
-              ]
-            }
-          ],
-          "zh-CN": [
-            {
-              "template": "获得相当于能量护盾上限 {v0}% 的晕眩阈值",
-              "values": [
-                "10"
-              ]
-            }
-          ],
-          "zh-TW": [
-            {
-              "template": "獲得等同於最大能量護盾{v0}%的額外暈眩門檻",
+              "template": "에너지 보호막 최대치의 {v0}%를 기절 한계치에 추가",
               "values": [
                 "10"
               ]
@@ -11214,15 +11498,23 @@
           ],
           "ja": [
             {
-              "template": "最大エナジーシールドの{v0}%と同量の追加スタン閾値を獲得する",
+              "template": "最大エナジーシールドの{v0}%をスタン閾値に追加する",
               "values": [
                 "10"
               ]
             }
           ],
-          "es": [
+          "zh-TW": [
             {
-              "template": "Ganas umbral de aturdimiento adicional equivalente al {v0}% de tu escudo de energía máximo",
+              "template": "增加等同於你{v0}%最大能量護盾的暈眩門檻",
+              "values": [
+                "10"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "最大能量护盾的 {v0}% 加入你的晕眩阈值",
               "values": [
                 "10"
               ]
@@ -11230,7 +11522,7 @@
           ],
           "ru": [
             {
-              "template": "Дарует дополнительный порог оглушения в размере {v0}% от максимума энергетического щита",
+              "template": "Добавляет {v0}% от максимума энергетического щита к вашему порогу оглушения",
               "values": [
                 "10"
               ]
@@ -11238,7 +11530,15 @@
           ],
           "th": [
             {
-              "template": "ได้รับความยากในการติดสถานะ สตัน เพิ่มเติม เท่ากับ {v0}% ของ โล่พลังงานสูงสุด",
+              "template": "นำโล่พลังงานสูงสุด {v0}% ไปเสริมเป็นความยากในการติดสถานะ สตัน ของคุณ",
+              "values": [
+                "10"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Agrega el {v0}% de tu escudo de energía máximo a tu umbral de aturdimiento",
               "values": [
                 "10"
               ]
@@ -11258,7 +11558,7 @@
         "locales": {
           "en": [
             {
-              "template": "{v0} to Stun Threshold",
+              "template": "{v0} to Stun and Ailment Threshold",
               "values": [
                 "+50"
               ]
@@ -11266,23 +11566,7 @@
           ],
           "ko": [
             {
-              "template": "기절 한계치 {v0}",
-              "values": [
-                "+50"
-              ]
-            }
-          ],
-          "zh-CN": [
-            {
-              "template": "{v0} 晕眩阈值",
-              "values": [
-                "+50"
-              ]
-            }
-          ],
-          "zh-TW": [
-            {
-              "template": "暈眩門檻{v0}",
+              "template": "기절 및 상태 이상 한계치 {v0}",
               "values": [
                 "+50"
               ]
@@ -11290,15 +11574,23 @@
           ],
           "ja": [
             {
-              "template": "スタン閾値 {v0}",
+              "template": "スタンおよび状態異常閾値 {v0}",
               "values": [
                 "+50"
               ]
             }
           ],
-          "es": [
+          "zh-TW": [
             {
-              "template": "{v0} al umbral de aturdimiento",
+              "template": "{v0}暈眩和異常狀態門檻",
+              "values": [
+                "+50"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 晕眩和异常状态阈值",
               "values": [
                 "+50"
               ]
@@ -11306,7 +11598,7 @@
           ],
           "ru": [
             {
-              "template": "{v0} к порогу оглушения",
+              "template": "{v0} к порогу оглушения и состояний",
               "values": [
                 "+50"
               ]
@@ -11314,7 +11606,15 @@
           ],
           "th": [
             {
-              "template": "ความยากในการติดสถานะ สตัน {v0}",
+              "template": "ความยากในการติดสถานะ สตันและสถานะเจ็บป่วย {v0}",
+              "values": [
+                "+50"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} al umbral de aturdimiento y de estados alterados",
               "values": [
                 "+50"
               ]
@@ -11355,9 +11655,9 @@
               ]
             }
           ],
-          "zh-CN": [
+          "ja": [
             {
-              "template": "对不可移动敌人的伤害提高 {v0}%",
+              "template": "移動不可状態の敵に対するダメージが{v0}%増加する",
               "values": [
                 "40"
               ]
@@ -11371,17 +11671,9 @@
               ]
             }
           ],
-          "ja": [
+          "zh-CN": [
             {
-              "template": "移動不可状態の敵に対するダメージが{v0}%増加する",
-              "values": [
-                "40"
-              ]
-            }
-          ],
-          "es": [
-            {
-              "template": "Daño aumentado un {v0}% contra los enemigos inmovilizados",
+              "template": "对不可移动敌人的伤害提高 {v0}%",
               "values": [
                 "40"
               ]
@@ -11402,6 +11694,14 @@
                 "40"
               ]
             }
+          ],
+          "es": [
+            {
+              "template": "Daño aumentado un {v0}% contra los enemigos inmovilizados",
+              "values": [
+                "40"
+              ]
+            }
           ]
         }
       },
@@ -11413,7 +11713,7 @@
         "locales": {
           "en": [
             {
-              "template": "{v0}% increased Immobilisation buildup",
+              "template": "{v0}% increased Immobilisation Buildup",
               "values": [
                 "30"
               ]
@@ -11427,9 +11727,9 @@
               ]
             }
           ],
-          "zh-CN": [
+          "ja": [
             {
-              "template": "不可移动积蓄提高 {v0}%",
+              "template": "移動不可蓄積が{v0}%増加する",
               "values": [
                 "30"
               ]
@@ -11443,17 +11743,9 @@
               ]
             }
           ],
-          "ja": [
+          "zh-CN": [
             {
-              "template": "移動不可蓄積が{v0}%増加する",
-              "values": [
-                "30"
-              ]
-            }
-          ],
-          "es": [
-            {
-              "template": "Acumulación de inmovilización aumentada un {v0}%",
+              "template": "不可移动积蓄提高 {v0}%",
               "values": [
                 "30"
               ]
@@ -11470,6 +11762,14 @@
           "th": [
             {
               "template": "เพิ่มการสะสมค่าขยับไม่ได้ {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Acumulación de inmovilización aumentada un {v0}%",
               "values": [
                 "30"
               ]
@@ -11505,9 +11805,9 @@
               ]
             }
           ],
-          "zh-CN": [
+          "ja": [
             {
-              "template": "{v0} 生命上限, {v1} 魔力上限",
+              "template": "最大ライフ {v0}, 最大マナ {v1}",
               "values": [
                 "+20",
                 "+20"
@@ -11523,18 +11823,9 @@
               ]
             }
           ],
-          "ja": [
+          "zh-CN": [
             {
-              "template": "最大ライフ {v0}, 最大マナ {v1}",
-              "values": [
-                "+20",
-                "+20"
-              ]
-            }
-          ],
-          "es": [
-            {
-              "template": "{v0} a la vida máxima, {v1} al maná máximo",
+              "template": "{v0} 生命上限, {v1} 魔力上限",
               "values": [
                 "+20",
                 "+20"
@@ -11553,6 +11844,15 @@
           "th": [
             {
               "template": "พลังชีวิตสูงสุด {v0}, มานาสูงสุด {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} a la vida máxima, {v1} al maná máximo",
               "values": [
                 "+20",
                 "+20"
@@ -14822,9 +15122,9 @@
               ]
             }
           ],
-          "zh-CN": [
+          "ja": [
             {
-              "template": "造成的晕眩积蓄值提高 {v0}%",
+              "template": "引き起こすスタン蓄積が{v0}%増加する",
               "values": [
                 "40"
               ]
@@ -14838,17 +15138,9 @@
               ]
             }
           ],
-          "ja": [
+          "zh-CN": [
             {
-              "template": "引き起こすスタン蓄積が{v0}%増加する",
-              "values": [
-                "40"
-              ]
-            }
-          ],
-          "es": [
-            {
-              "template": "Acumulación de aturdimiento aumentada un {v0}%",
+              "template": "造成的晕眩积蓄值提高 {v0}%",
               "values": [
                 "40"
               ]
@@ -14869,6 +15161,14 @@
                 "40"
               ]
             }
+          ],
+          "es": [
+            {
+              "template": "Acumulación de aturdimiento aumentada un {v0}%",
+              "values": [
+                "40"
+              ]
+            }
           ]
         }
       },
@@ -14880,7 +15180,7 @@
         "locales": {
           "en": [
             {
-              "template": "Gain additional Stun Threshold equal to {v0}% of maximum Energy Shield",
+              "template": "Add {v0}% of maximum Energy Shield to your Stun Threshold",
               "values": [
                 "14"
               ]
@@ -14888,23 +15188,7 @@
           ],
           "ko": [
             {
-              "template": "최대 에너지 보호막의 {v0}%와 동일한 추가 기절 한계치 획득",
-              "values": [
-                "14"
-              ]
-            }
-          ],
-          "zh-CN": [
-            {
-              "template": "获得相当于能量护盾上限 {v0}% 的晕眩阈值",
-              "values": [
-                "14"
-              ]
-            }
-          ],
-          "zh-TW": [
-            {
-              "template": "獲得等同於最大能量護盾{v0}%的額外暈眩門檻",
+              "template": "에너지 보호막 최대치의 {v0}%를 기절 한계치에 추가",
               "values": [
                 "14"
               ]
@@ -14912,15 +15196,23 @@
           ],
           "ja": [
             {
-              "template": "最大エナジーシールドの{v0}%と同量の追加スタン閾値を獲得する",
+              "template": "最大エナジーシールドの{v0}%をスタン閾値に追加する",
               "values": [
                 "14"
               ]
             }
           ],
-          "es": [
+          "zh-TW": [
             {
-              "template": "Ganas umbral de aturdimiento adicional equivalente al {v0}% de tu escudo de energía máximo",
+              "template": "增加等同於你{v0}%最大能量護盾的暈眩門檻",
+              "values": [
+                "14"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "最大能量护盾的 {v0}% 加入你的晕眩阈值",
               "values": [
                 "14"
               ]
@@ -14928,7 +15220,7 @@
           ],
           "ru": [
             {
-              "template": "Дарует дополнительный порог оглушения в размере {v0}% от максимума энергетического щита",
+              "template": "Добавляет {v0}% от максимума энергетического щита к вашему порогу оглушения",
               "values": [
                 "14"
               ]
@@ -14936,7 +15228,15 @@
           ],
           "th": [
             {
-              "template": "ได้รับความยากในการติดสถานะ สตัน เพิ่มเติม เท่ากับ {v0}% ของ โล่พลังงานสูงสุด",
+              "template": "นำโล่พลังงานสูงสุด {v0}% ไปเสริมเป็นความยากในการติดสถานะ สตัน ของคุณ",
+              "values": [
+                "14"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Agrega el {v0}% de tu escudo de energía máximo a tu umbral de aturdimiento",
               "values": [
                 "14"
               ]
@@ -14956,65 +15256,65 @@
         "locales": {
           "en": [
             {
-              "template": "{v0} to Stun Threshold",
+              "template": "{v0} to Stun and Ailment Threshold",
               "values": [
-                "+100"
+                "+110"
               ]
             }
           ],
           "ko": [
             {
-              "template": "기절 한계치 {v0}",
+              "template": "기절 및 상태 이상 한계치 {v0}",
               "values": [
-                "+100"
-              ]
-            }
-          ],
-          "zh-CN": [
-            {
-              "template": "{v0} 晕眩阈值",
-              "values": [
-                "+100"
-              ]
-            }
-          ],
-          "zh-TW": [
-            {
-              "template": "暈眩門檻{v0}",
-              "values": [
-                "+100"
+                "+110"
               ]
             }
           ],
           "ja": [
             {
-              "template": "スタン閾値 {v0}",
+              "template": "スタンおよび状態異常閾値 {v0}",
               "values": [
-                "+100"
+                "+110"
               ]
             }
           ],
-          "es": [
+          "zh-TW": [
             {
-              "template": "{v0} al umbral de aturdimiento",
+              "template": "{v0}暈眩和異常狀態門檻",
               "values": [
-                "+100"
+                "+110"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 晕眩和异常状态阈值",
+              "values": [
+                "+110"
               ]
             }
           ],
           "ru": [
             {
-              "template": "{v0} к порогу оглушения",
+              "template": "{v0} к порогу оглушения и состояний",
               "values": [
-                "+100"
+                "+110"
               ]
             }
           ],
           "th": [
             {
-              "template": "ความยากในการติดสถานะ สตัน {v0}",
+              "template": "ความยากในการติดสถานะ สตันและสถานะเจ็บป่วย {v0}",
               "values": [
-                "+100"
+                "+110"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} al umbral de aturdimiento y de estados alterados",
+              "values": [
+                "+110"
               ]
             }
           ]
@@ -15053,9 +15353,9 @@
               ]
             }
           ],
-          "zh-CN": [
+          "ja": [
             {
-              "template": "对不可移动敌人的伤害提高 {v0}%",
+              "template": "移動不可状態の敵に対するダメージが{v0}%増加する",
               "values": [
                 "40"
               ]
@@ -15069,17 +15369,9 @@
               ]
             }
           ],
-          "ja": [
+          "zh-CN": [
             {
-              "template": "移動不可状態の敵に対するダメージが{v0}%増加する",
-              "values": [
-                "40"
-              ]
-            }
-          ],
-          "es": [
-            {
-              "template": "Daño aumentado un {v0}% contra los enemigos inmovilizados",
+              "template": "对不可移动敌人的伤害提高 {v0}%",
               "values": [
                 "40"
               ]
@@ -15100,6 +15392,14 @@
                 "40"
               ]
             }
+          ],
+          "es": [
+            {
+              "template": "Daño aumentado un {v0}% contra los enemigos inmovilizados",
+              "values": [
+                "40"
+              ]
+            }
           ]
         }
       },
@@ -15111,7 +15411,7 @@
         "locales": {
           "en": [
             {
-              "template": "{v0}% increased Immobilisation buildup",
+              "template": "{v0}% increased Immobilisation Buildup",
               "values": [
                 "30"
               ]
@@ -15125,9 +15425,9 @@
               ]
             }
           ],
-          "zh-CN": [
+          "ja": [
             {
-              "template": "不可移动积蓄提高 {v0}%",
+              "template": "移動不可蓄積が{v0}%増加する",
               "values": [
                 "30"
               ]
@@ -15141,17 +15441,9 @@
               ]
             }
           ],
-          "ja": [
+          "zh-CN": [
             {
-              "template": "移動不可蓄積が{v0}%増加する",
-              "values": [
-                "30"
-              ]
-            }
-          ],
-          "es": [
-            {
-              "template": "Acumulación de inmovilización aumentada un {v0}%",
+              "template": "不可移动积蓄提高 {v0}%",
               "values": [
                 "30"
               ]
@@ -15168,6 +15460,14 @@
           "th": [
             {
               "template": "เพิ่มการสะสมค่าขยับไม่ได้ {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Acumulación de inmovilización aumentada un {v0}%",
               "values": [
                 "30"
               ]
@@ -15203,9 +15503,9 @@
               ]
             }
           ],
-          "zh-CN": [
+          "ja": [
             {
-              "template": "{v0} 生命上限, {v1} 魔力上限",
+              "template": "最大ライフ {v0}, 最大マナ {v1}",
               "values": [
                 "+20",
                 "+20"
@@ -15221,18 +15521,9 @@
               ]
             }
           ],
-          "ja": [
+          "zh-CN": [
             {
-              "template": "最大ライフ {v0}, 最大マナ {v1}",
-              "values": [
-                "+20",
-                "+20"
-              ]
-            }
-          ],
-          "es": [
-            {
-              "template": "{v0} a la vida máxima, {v1} al maná máximo",
+              "template": "{v0} 生命上限, {v1} 魔力上限",
               "values": [
                 "+20",
                 "+20"
@@ -15251,6 +15542,15 @@
           "th": [
             {
               "template": "พลังชีวิตสูงสุด {v0}, มานาสูงสุด {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} a la vida máxima, {v1} al maná máximo",
               "values": [
                 "+20",
                 "+20"
@@ -17051,73 +17351,73 @@
         "locales": {
           "en": [
             {
-              "template": "Adds {v0} to {v1} Physical Damage, Causes Bleeding on Hit",
+              "template": "Adds {v0} to {v1} Physical Damage",
               "values": [
-                "4",
-                "8"
+                "10",
+                "17"
               ]
             }
           ],
           "ko": [
             {
-              "template": "물리 피해 {v0}~{v1} 추가, 명중 시 출혈 유발",
+              "template": "물리 피해 {v0}~{v1} 추가",
               "values": [
-                "4",
-                "8"
-              ]
-            }
-          ],
-          "zh-CN": [
-            {
-              "template": "附加 {v0} - {v1} 物理伤害, 击中造成流血",
-              "values": [
-                "4",
-                "8"
-              ]
-            }
-          ],
-          "zh-TW": [
-            {
-              "template": "附加{v0}至{v1}物理傷害, 擊中時會造成流血",
-              "values": [
-                "4",
-                "8"
+                "10",
+                "17"
               ]
             }
           ],
           "ja": [
             {
-              "template": "{v0}から{v1}の物理ダメージを追加する, ヒット時に出血を付与する",
+              "template": "{v0}から{v1}の物理ダメージを追加する",
               "values": [
-                "4",
-                "8"
+                "10",
+                "17"
               ]
             }
           ],
-          "es": [
+          "zh-TW": [
             {
-              "template": "Agrega de {v0} a {v1} de daño físico, Aplica sangrado al impactar",
+              "template": "附加{v0}至{v1}物理傷害",
               "values": [
-                "4",
-                "8"
+                "10",
+                "17"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "附加 {v0} - {v1} 物理伤害",
+              "values": [
+                "10",
+                "17"
               ]
             }
           ],
           "ru": [
             {
-              "template": "Добавляет от {v0} до {v1} физического урона, Накладывает кровотечение при нанесении удара",
+              "template": "Добавляет от {v0} до {v1} физического урона",
               "values": [
-                "4",
-                "8"
+                "10",
+                "17"
               ]
             }
           ],
           "th": [
             {
-              "template": "เสริมความเสียหาย กายภาพ {v0} ถึง {v1}, สร้างสถานะ เลือดไหล เมื่อปะทะ",
+              "template": "เสริมความเสียหาย กายภาพ {v0} ถึง {v1}",
               "values": [
-                "4",
-                "8"
+                "10",
+                "17"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Agrega de {v0} a {v1} de daño físico",
+              "values": [
+                "10",
+                "17"
               ]
             }
           ]
@@ -17132,65 +17432,65 @@
         "locales": {
           "en": [
             {
-              "template": "{v0}% increased Magnitude of Bleeding you inflict",
+              "template": "{v0}% to Thorns Critical Hit Chance",
               "values": [
-                "10"
+                "+5"
               ]
             }
           ],
           "ko": [
             {
-              "template": "플레이어가 유발하는 출혈의 강도 {v0}% 증가",
+              "template": "가시 치명타 명중 확률 {v0}%",
               "values": [
-                "10"
-              ]
-            }
-          ],
-          "zh-CN": [
-            {
-              "template": "你造成的流血强度提高 {v0}%",
-              "values": [
-                "10"
-              ]
-            }
-          ],
-          "zh-TW": [
-            {
-              "template": "增加{v0}%你所施加之流血的幅度",
-              "values": [
-                "10"
+                "+5"
               ]
             }
           ],
           "ja": [
             {
-              "template": "プレイヤーが付与した出血の強度が{v0}%増加する",
+              "template": "棘クリティカルヒット率 {v0}%",
               "values": [
-                "10"
+                "+5"
               ]
             }
           ],
-          "es": [
+          "zh-TW": [
             {
-              "template": "Magnitud del sangrado que aplicas aumentada un {v0}%",
+              "template": "{v0}%荊棘的暴擊率",
               "values": [
-                "10"
+                "+5"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "荆棘暴击几率 {v0}%",
+              "values": [
+                "+5"
               ]
             }
           ],
           "ru": [
             {
-              "template": "{v0}% увеличение силы накладываемого вами кровотечения",
+              "template": "{v0}% к шансу критического удара шипами",
               "values": [
-                "10"
+                "+5"
               ]
             }
           ],
           "th": [
             {
-              "template": "เพิ่มจำนวนค่าของสถานะ เลือดไหล ที่คุณสร้าง {v0}%",
+              "template": "ผิวหนาม มีโอกาสปะทะคริติคอล {v0}%",
               "values": [
-                "10"
+                "+5"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0}% a la probabilidad de impacto crítico de las espinas",
+              "values": [
+                "+5"
               ]
             }
           ]
@@ -21382,9 +21682,9 @@
               ]
             }
           ],
-          "zh-CN": [
+          "ja": [
             {
-              "template": "造成的晕眩积蓄值提高 {v0}%",
+              "template": "引き起こすスタン蓄積が{v0}%増加する",
               "values": [
                 "50"
               ]
@@ -21398,17 +21698,9 @@
               ]
             }
           ],
-          "ja": [
+          "zh-CN": [
             {
-              "template": "引き起こすスタン蓄積が{v0}%増加する",
-              "values": [
-                "50"
-              ]
-            }
-          ],
-          "es": [
-            {
-              "template": "Acumulación de aturdimiento aumentada un {v0}%",
+              "template": "造成的晕眩积蓄值提高 {v0}%",
               "values": [
                 "50"
               ]
@@ -21429,6 +21721,14 @@
                 "50"
               ]
             }
+          ],
+          "es": [
+            {
+              "template": "Acumulación de aturdimiento aumentada un {v0}%",
+              "values": [
+                "50"
+              ]
+            }
           ]
         }
       },
@@ -21440,7 +21740,7 @@
         "locales": {
           "en": [
             {
-              "template": "Gain additional Stun Threshold equal to {v0}% of maximum Energy Shield",
+              "template": "Add {v0}% of maximum Energy Shield to your Stun Threshold",
               "values": [
                 "16"
               ]
@@ -21448,23 +21748,7 @@
           ],
           "ko": [
             {
-              "template": "최대 에너지 보호막의 {v0}%와 동일한 추가 기절 한계치 획득",
-              "values": [
-                "16"
-              ]
-            }
-          ],
-          "zh-CN": [
-            {
-              "template": "获得相当于能量护盾上限 {v0}% 的晕眩阈值",
-              "values": [
-                "16"
-              ]
-            }
-          ],
-          "zh-TW": [
-            {
-              "template": "獲得等同於最大能量護盾{v0}%的額外暈眩門檻",
+              "template": "에너지 보호막 최대치의 {v0}%를 기절 한계치에 추가",
               "values": [
                 "16"
               ]
@@ -21472,15 +21756,23 @@
           ],
           "ja": [
             {
-              "template": "最大エナジーシールドの{v0}%と同量の追加スタン閾値を獲得する",
+              "template": "最大エナジーシールドの{v0}%をスタン閾値に追加する",
               "values": [
                 "16"
               ]
             }
           ],
-          "es": [
+          "zh-TW": [
             {
-              "template": "Ganas umbral de aturdimiento adicional equivalente al {v0}% de tu escudo de energía máximo",
+              "template": "增加等同於你{v0}%最大能量護盾的暈眩門檻",
+              "values": [
+                "16"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "最大能量护盾的 {v0}% 加入你的晕眩阈值",
               "values": [
                 "16"
               ]
@@ -21488,7 +21780,7 @@
           ],
           "ru": [
             {
-              "template": "Дарует дополнительный порог оглушения в размере {v0}% от максимума энергетического щита",
+              "template": "Добавляет {v0}% от максимума энергетического щита к вашему порогу оглушения",
               "values": [
                 "16"
               ]
@@ -21496,7 +21788,15 @@
           ],
           "th": [
             {
-              "template": "ได้รับความยากในการติดสถานะ สตัน เพิ่มเติม เท่ากับ {v0}% ของ โล่พลังงานสูงสุด",
+              "template": "นำโล่พลังงานสูงสุด {v0}% ไปเสริมเป็นความยากในการติดสถานะ สตัน ของคุณ",
+              "values": [
+                "16"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Agrega el {v0}% de tu escudo de energía máximo a tu umbral de aturdimiento",
               "values": [
                 "16"
               ]
@@ -21516,65 +21816,65 @@
         "locales": {
           "en": [
             {
-              "template": "{v0} to Stun Threshold",
+              "template": "{v0} to Stun and Ailment Threshold",
               "values": [
-                "+125"
+                "+140"
               ]
             }
           ],
           "ko": [
             {
-              "template": "기절 한계치 {v0}",
+              "template": "기절 및 상태 이상 한계치 {v0}",
               "values": [
-                "+125"
-              ]
-            }
-          ],
-          "zh-CN": [
-            {
-              "template": "{v0} 晕眩阈值",
-              "values": [
-                "+125"
-              ]
-            }
-          ],
-          "zh-TW": [
-            {
-              "template": "暈眩門檻{v0}",
-              "values": [
-                "+125"
+                "+140"
               ]
             }
           ],
           "ja": [
             {
-              "template": "スタン閾値 {v0}",
+              "template": "スタンおよび状態異常閾値 {v0}",
               "values": [
-                "+125"
+                "+140"
               ]
             }
           ],
-          "es": [
+          "zh-TW": [
             {
-              "template": "{v0} al umbral de aturdimiento",
+              "template": "{v0}暈眩和異常狀態門檻",
               "values": [
-                "+125"
+                "+140"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 晕眩和异常状态阈值",
+              "values": [
+                "+140"
               ]
             }
           ],
           "ru": [
             {
-              "template": "{v0} к порогу оглушения",
+              "template": "{v0} к порогу оглушения и состояний",
               "values": [
-                "+125"
+                "+140"
               ]
             }
           ],
           "th": [
             {
-              "template": "ความยากในการติดสถานะ สตัน {v0}",
+              "template": "ความยากในการติดสถานะ สตันและสถานะเจ็บป่วย {v0}",
               "values": [
-                "+125"
+                "+140"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} al umbral de aturdimiento y de estados alterados",
+              "values": [
+                "+140"
               ]
             }
           ]
@@ -21613,9 +21913,9 @@
               ]
             }
           ],
-          "zh-CN": [
+          "ja": [
             {
-              "template": "对不可移动敌人的伤害提高 {v0}%",
+              "template": "移動不可状態の敵に対するダメージが{v0}%増加する",
               "values": [
                 "40"
               ]
@@ -21629,17 +21929,9 @@
               ]
             }
           ],
-          "ja": [
+          "zh-CN": [
             {
-              "template": "移動不可状態の敵に対するダメージが{v0}%増加する",
-              "values": [
-                "40"
-              ]
-            }
-          ],
-          "es": [
-            {
-              "template": "Daño aumentado un {v0}% contra los enemigos inmovilizados",
+              "template": "对不可移动敌人的伤害提高 {v0}%",
               "values": [
                 "40"
               ]
@@ -21660,6 +21952,14 @@
                 "40"
               ]
             }
+          ],
+          "es": [
+            {
+              "template": "Daño aumentado un {v0}% contra los enemigos inmovilizados",
+              "values": [
+                "40"
+              ]
+            }
           ]
         }
       },
@@ -21671,7 +21971,7 @@
         "locales": {
           "en": [
             {
-              "template": "{v0}% increased Immobilisation buildup",
+              "template": "{v0}% increased Immobilisation Buildup",
               "values": [
                 "30"
               ]
@@ -21685,9 +21985,9 @@
               ]
             }
           ],
-          "zh-CN": [
+          "ja": [
             {
-              "template": "不可移动积蓄提高 {v0}%",
+              "template": "移動不可蓄積が{v0}%増加する",
               "values": [
                 "30"
               ]
@@ -21701,17 +22001,9 @@
               ]
             }
           ],
-          "ja": [
+          "zh-CN": [
             {
-              "template": "移動不可蓄積が{v0}%増加する",
-              "values": [
-                "30"
-              ]
-            }
-          ],
-          "es": [
-            {
-              "template": "Acumulación de inmovilización aumentada un {v0}%",
+              "template": "不可移动积蓄提高 {v0}%",
               "values": [
                 "30"
               ]
@@ -21728,6 +22020,14 @@
           "th": [
             {
               "template": "เพิ่มการสะสมค่าขยับไม่ได้ {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Acumulación de inmovilización aumentada un {v0}%",
               "values": [
                 "30"
               ]
@@ -21763,9 +22063,9 @@
               ]
             }
           ],
-          "zh-CN": [
+          "ja": [
             {
-              "template": "{v0} 生命上限, {v1} 魔力上限",
+              "template": "最大ライフ {v0}, 最大マナ {v1}",
               "values": [
                 "+20",
                 "+20"
@@ -21781,18 +22081,9 @@
               ]
             }
           ],
-          "ja": [
+          "zh-CN": [
             {
-              "template": "最大ライフ {v0}, 最大マナ {v1}",
-              "values": [
-                "+20",
-                "+20"
-              ]
-            }
-          ],
-          "es": [
-            {
-              "template": "{v0} a la vida máxima, {v1} al maná máximo",
+              "template": "{v0} 生命上限, {v1} 魔力上限",
               "values": [
                 "+20",
                 "+20"
@@ -21811,6 +22102,15 @@
           "th": [
             {
               "template": "พลังชีวิตสูงสุด {v0}, มานาสูงสุด {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} a la vida máxima, {v1} al maná máximo",
               "values": [
                 "+20",
                 "+20"
@@ -23828,50 +24128,66 @@
         "locales": {
           "en": [
             {
-              "template": "Your speed is unaffected by Slows",
-              "values": []
+              "template": "{v0}% reduced Slowing Potency of Debuffs on You",
+              "values": [
+                "66"
+              ]
             }
           ],
           "ko": [
             {
-              "template": "플레이어의 속도가 감속의 영향을 받지 않음",
-              "values": []
-            }
-          ],
-          "zh-CN": [
-            {
-              "template": "你的速度不受减速效果影响",
-              "values": []
-            }
-          ],
-          "zh-TW": [
-            {
-              "template": "你的速度不受緩速影響",
-              "values": []
+              "template": "디버프의 감속 효력 {v0}% 감소",
+              "values": [
+                "66"
+              ]
             }
           ],
           "ja": [
             {
-              "template": "プレイヤーのスピードは減速の影響を受けない",
-              "values": []
+              "template": "プレイヤーに対する減速のデバフのポテンシャルが{v0}%減少する",
+              "values": [
+                "66"
+              ]
             }
           ],
-          "es": [
+          "zh-TW": [
             {
-              "template": "A tu velocidad no le afectan las ralentizaciones",
-              "values": []
+              "template": "減少{v0}%你身上的減益效果緩速程度",
+              "values": [
+                "66"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "你受到的异常状态的减速强度降低 {v0}%",
+              "values": [
+                "66"
+              ]
             }
           ],
           "ru": [
             {
-              "template": "На вашу скорость не влияют замедления",
-              "values": []
+              "template": "{v0}% ослабление влияния замедления от отрицательных эффектов на вас",
+              "values": [
+                "66"
+              ]
             }
           ],
           "th": [
             {
-              "template": "ความเร็วของคุณ ไม่ได้รับผลจาก ความเชื่องช้า",
-              "values": []
+              "template": "ลดศักยภาพความเชื่องช้าของ ดีบัฟ ต่อตัวคุณ {v0}%",
+              "values": [
+                "66"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "La potencia ralentizadora de los efectos nocivos está reducida un {v0}% sobre ti",
+              "values": [
+                "66"
+              ]
             }
           ]
         }
@@ -23899,9 +24215,9 @@
               ]
             }
           ],
-          "zh-CN": [
+          "ja": [
             {
-              "template": "移动速度提高 {v0}%",
+              "template": "移動スピードが{v0}%増加する",
               "values": [
                 "5"
               ]
@@ -23915,17 +24231,9 @@
               ]
             }
           ],
-          "ja": [
+          "zh-CN": [
             {
-              "template": "移動スピードが{v0}%増加する",
-              "values": [
-                "5"
-              ]
-            }
-          ],
-          "es": [
-            {
-              "template": "Velocidad de movimiento aumentada un {v0}%",
+              "template": "移动速度提高 {v0}%",
               "values": [
                 "5"
               ]
@@ -23942,6 +24250,14 @@
           "th": [
             {
               "template": "เพิ่มความเร็วในการเคลื่อนที่ {v0}%",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Velocidad de movimiento aumentada un {v0}%",
               "values": [
                 "5"
               ]
@@ -27662,74 +27978,50 @@
         "locales": {
           "en": [
             {
-              "template": "Charms gain {v0} charge per Second, {v1} Charm Slots",
-              "values": [
-                "1",
-                "+1"
-              ]
+              "template": "Use a Random Charm when you Deflect a Hit",
+              "values": []
             }
           ],
           "ko": [
             {
-              "template": "호신부가 1초마다 충전 {v0} 획득, 호신부 슬롯 {v1}개",
-              "values": [
-                "1",
-                "+1"
-              ]
-            }
-          ],
-          "zh-CN": [
-            {
-              "template": "咒符每秒获得 {v0} 次充能, 咒符栏 {v1}",
-              "values": [
-                "1",
-                "+1"
-              ]
-            }
-          ],
-          "zh-TW": [
-            {
-              "template": "護符每秒獲得{v0}充能, {v1}護符欄位",
-              "values": [
-                "1",
-                "+1"
-              ]
+              "template": "명중을 튕겨낼 시 무작위 호신부 사용",
+              "values": []
             }
           ],
           "ja": [
             {
-              "template": "チャームは毎秒{v0}のチャージを獲得する, チャームスロット {v1}",
-              "values": [
-                "1",
-                "+1"
-              ]
+              "template": "ヒットを受け流した時にランダムなチャームを1個使用する",
+              "values": []
             }
           ],
-          "es": [
+          "zh-TW": [
             {
-              "template": "Los viales ganan {v0} cargas por segundo, {v1} espacios para viales",
-              "values": [
-                "1",
-                "+1"
-              ]
+              "template": "當你偏斜一次擊中使用一個隨機護符",
+              "values": []
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "偏转击中时随机使用一个咒符",
+              "values": []
             }
           ],
           "ru": [
             {
-              "template": "Обереги получают зарядов в секунду: {v0}, {v1} ячейки для оберегов",
-              "values": [
-                "1",
-                "+1"
-              ]
+              "template": "Использует случайный оберег, когда вы отклоняете удар",
+              "values": []
             }
           ],
           "th": [
             {
-              "template": "ของขลัง ได้รับ {v0} ชาร์จต่อวินาที, ช่องของขลัง {v1} ช่อง",
-              "values": [
-                "1",
-                "+1"
-              ]
+              "template": "ใช้ของขลังแบบสุ่ม 1 ชิ้น เมื่อคุณปัดป้องการปะทะ",
+              "values": []
+            }
+          ],
+          "es": [
+            {
+              "template": "Usas un vial aleatorio cuando desvías un impacto",
+              "values": []
             }
           ]
         }
@@ -27757,9 +28049,9 @@
               ]
             }
           ],
-          "zh-CN": [
+          "ja": [
             {
-              "template": "咒符每秒获得 {v0} 次充能",
+              "template": "チャームは毎秒{v0}のチャージを獲得する",
               "values": [
                 "0.5"
               ]
@@ -27773,17 +28065,9 @@
               ]
             }
           ],
-          "ja": [
+          "zh-CN": [
             {
-              "template": "チャームは毎秒{v0}のチャージを獲得する",
-              "values": [
-                "0.5"
-              ]
-            }
-          ],
-          "es": [
-            {
-              "template": "Los viales ganan {v0} cargas por segundo",
+              "template": "咒符每秒获得 {v0} 次充能",
               "values": [
                 "0.5"
               ]
@@ -27800,6 +28084,14 @@
           "th": [
             {
               "template": "ของขลัง ได้รับ {v0} ชาร์จต่อวินาที",
+              "values": [
+                "0.5"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Los viales ganan {v0} cargas por segundo",
               "values": [
                 "0.5"
               ]
@@ -36499,50 +36791,66 @@
         "locales": {
           "en": [
             {
-              "template": "Aggravate Bleeding on targets you Critically Hit with Attacks",
-              "values": []
+              "template": "{v0}% chance to Aggravate Bleeding on targets you Critically Hit with Attacks",
+              "values": [
+                "50"
+              ]
             }
           ],
           "ko": [
             {
-              "template": "공격 치명타 명중 시 대상의 출혈 가중",
-              "values": []
-            }
-          ],
-          "zh-CN": [
-            {
-              "template": "攻击暴击使目标身上的流血效果变为恶性",
-              "values": []
-            }
-          ],
-          "zh-TW": [
-            {
-              "template": "你的攻擊暴擊時，加劇目標身上的流血",
-              "values": []
+              "template": "공격 치명타 명중 시 {v0}%의 확률로 대상의 출혈 가중",
+              "values": [
+                "50"
+              ]
             }
           ],
           "ja": [
             {
-              "template": "プレイヤーがアタックでクリティカルヒットを与えた対象に付与した出血を悪化させる",
-              "values": []
+              "template": "プレイヤーがアタックでクリティカルヒットを与えた対象に付与した出血を{v0}%の確率で悪化させる",
+              "values": [
+                "50"
+              ]
             }
           ],
-          "es": [
+          "zh-TW": [
             {
-              "template": "Agrava el sangrado de los objetivos a los que impactas críticamente con ataques",
-              "values": []
+              "template": "你的攻擊暴擊時，有{v0}%機率加劇目標身上的流血",
+              "values": [
+                "50"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "攻击暴击有 {v0}% 的几率使目标身上的流血效果变为恶性",
+              "values": [
+                "50"
+              ]
             }
           ],
           "ru": [
             {
-              "template": "Усугубляет кровотечение на врагах, по которым вы наносите критический удар атаками",
-              "values": []
+              "template": "{v0}% шанс усугубить кровотечение на врагах, по которым вы наносите критический удар атаками",
+              "values": [
+                "50"
+              ]
             }
           ],
           "th": [
             {
-              "template": "มีโอกาสทำให้สถานะ เลือดไหล ของเป้าหมายที่คุณปะทะคริติคอลด้วยการโจมตี เลือดไหลรุนแรง",
-              "values": []
+              "template": "มีโอกาสทำให้สถานะ เลือดไหล ของเป้าหมายที่คุณปะทะคริติคอลด้วยการโจมตี เลือดไหลรุนแรง {v0}%",
+              "values": [
+                "50"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0}% de probabilidad de agravar el sangrado de los objetivos a los que impactas críticamente con ataques",
+              "values": [
+                "50"
+              ]
             }
           ]
         }
@@ -36558,7 +36866,7 @@
             {
               "template": "{v0}% increased Critical Hit Chance",
               "values": [
-                "20"
+                "15"
               ]
             }
           ],
@@ -36566,23 +36874,7 @@
             {
               "template": "치명타 확률 {v0}% 증가",
               "values": [
-                "20"
-              ]
-            }
-          ],
-          "zh-CN": [
-            {
-              "template": "暴击率提高 {v0}%",
-              "values": [
-                "20"
-              ]
-            }
-          ],
-          "zh-TW": [
-            {
-              "template": "增加{v0}%暴擊率",
-              "values": [
-                "20"
+                "15"
               ]
             }
           ],
@@ -36590,15 +36882,23 @@
             {
               "template": "クリティカルヒット率が{v0}%増加する",
               "values": [
-                "20"
+                "15"
               ]
             }
           ],
-          "es": [
+          "zh-TW": [
             {
-              "template": "Probabilidad de impacto crítico aumentada un {v0}%",
+              "template": "增加{v0}%暴擊率",
               "values": [
-                "20"
+                "15"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "暴击率提高 {v0}%",
+              "values": [
+                "15"
               ]
             }
           ],
@@ -36606,7 +36906,7 @@
             {
               "template": "{v0}% повышение шанса критического удара",
               "values": [
-                "20"
+                "15"
               ]
             }
           ],
@@ -36614,7 +36914,15 @@
             {
               "template": "เพิ่มโอกาสปะทะคริติคอล {v0}%",
               "values": [
-                "20"
+                "15"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Probabilidad de impacto crítico aumentada un {v0}%",
+              "values": [
+                "15"
               ]
             }
           ]
@@ -49380,72 +49688,72 @@
         "locales": {
           "en": [
             {
-              "template": "Gain {v0} Rage when Critically Hit by an Enemy, Gain {v1} Rage when Hit by an Enemy",
+              "template": "Every Rage also grants {v0} Life Regeneration per second, Gain {v1} Rage when Hit by an Enemy",
               "values": [
-                "10",
+                "1",
                 "5"
               ]
             }
           ],
           "ko": [
             {
-              "template": "적에게 치명타를 받으면 격노 {v0} 획득, 적에게 명중당하면 격노 {v1} 획득",
+              "template": "격노 1당 1초마다 {v0}의 생명력 재생 제공, 적에게 명중당하면 격노 {v1} 획득",
               "values": [
-                "10",
-                "5"
-              ]
-            }
-          ],
-          "zh-CN": [
-            {
-              "template": "被敌人暴击时获得 {v0} 点怒火, 被敌人击中时获得 {v1} 点怒火",
-              "values": [
-                "10",
-                "5"
-              ]
-            }
-          ],
-          "zh-TW": [
-            {
-              "template": "遭敵人暴擊時，獲得{v0}層盛怒, 遭敵人擊中時，獲得{v1}層盛怒",
-              "values": [
-                "10",
+                "1",
                 "5"
               ]
             }
           ],
           "ja": [
             {
-              "template": "敵からクリティカルを受けた時に憤怒を{v0}獲得する, 敵によるヒットを受けた時に憤怒を{v1}獲得する",
+              "template": "憤怒のそれぞれのスタックは毎秒{v0}のライフ自動回復を付与する, 敵によるヒットを受けた時に憤怒を{v1}獲得する",
               "values": [
-                "10",
+                "1",
                 "5"
               ]
             }
           ],
-          "es": [
+          "zh-TW": [
             {
-              "template": "Ganas {v0} de furia cuando recibes un impacto crítico de un enemigo, Ganas {v1} de furia cuando recibes un impacto de un enemigo",
+              "template": "每一盛怒同時會賦予{v0}每秒生命回復, 遭敵人擊中時，獲得{v1}層盛怒",
               "values": [
-                "10",
+                "1",
+                "5"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "每点怒火同样每秒使生命回复 {v0} 点, 被敌人击中时获得 {v1} 点怒火",
+              "values": [
+                "1",
                 "5"
               ]
             }
           ],
           "ru": [
             {
-              "template": "Дарует {v0} свирепости при получении критического удара от врага, Дарует {v1} свирепости при получении удара от врага",
+              "template": "Каждая единица свирепости также дарует регенерацию {v0} здоровья в секунду, Дарует {v1} свирепости при получении удара от врага",
               "values": [
-                "10",
+                "1",
                 "5"
               ]
             }
           ],
           "th": [
             {
-              "template": "ได้รับสถานะ คลั่ง {v0} ระดับ เมื่อได้รับการปะทะคริติคอลจากศัตรู, ได้รับสถานะ คลั่ง {v1} ระดับ เมื่อถูกปะทะจากศัตรู",
+              "template": "สถานะ คลั่ง แต่ละระดับ มอบม็อด: ฟื้นฟูพลังชีวิต {v0} ต่อวินาที เช่นกัน, ได้รับสถานะ คลั่ง {v1} ระดับ เมื่อถูกปะทะจากศัตรู",
               "values": [
-                "10",
+                "1",
+                "5"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Cada acumulación de furia también otorga {v0} de regeneración de vida por segundo, Ganas {v1} de furia cuando recibes un impacto de un enemigo",
+              "values": [
+                "1",
                 "5"
               ]
             }
@@ -49475,9 +49783,9 @@
               ]
             }
           ],
-          "zh-CN": [
+          "ja": [
             {
-              "template": "{v0} 怒火上限",
+              "template": "憤怒の最大数 {v0}",
               "values": [
                 "+3"
               ]
@@ -49491,17 +49799,9 @@
               ]
             }
           ],
-          "ja": [
+          "zh-CN": [
             {
-              "template": "憤怒の最大数 {v0}",
-              "values": [
-                "+3"
-              ]
-            }
-          ],
-          "es": [
-            {
-              "template": "{v0} al máximo de furia",
+              "template": "{v0} 怒火上限",
               "values": [
                 "+3"
               ]
@@ -49518,6 +49818,14 @@
           "th": [
             {
               "template": "จำนวนสูงสุดของสถานะ คลั่ง {v0} ระดับ",
+              "values": [
+                "+3"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} al máximo de furia",
               "values": [
                 "+3"
               ]
@@ -50988,9 +51296,9 @@
               ]
             }
           ],
-          "zh-CN": [
+          "ja": [
             {
-              "template": "每 5 点怒火使所受伤害的 {v0}% 吸纳为生命",
+              "template": "憤怒5ごとにダメージの{v0}%をライフとして回収するも付与する",
               "values": [
                 "5"
               ]
@@ -51004,17 +51312,9 @@
               ]
             }
           ],
-          "ja": [
+          "zh-CN": [
             {
-              "template": "憤怒5ごとにダメージの{v0}%をライフとして回収するも付与する",
-              "values": [
-                "5"
-              ]
-            }
-          ],
-          "es": [
-            {
-              "template": "Cada 5 de furia también otorgan un {v0}% del daño recibido recobrado como vida",
+              "template": "每 5 点怒火使所受伤害的 {v0}% 吸纳为生命",
               "values": [
                 "5"
               ]
@@ -51035,6 +51335,14 @@
                 "5"
               ]
             }
+          ],
+          "es": [
+            {
+              "template": "Cada 5 de furia también otorgan un {v0}% del daño recibido recobrado como vida",
+              "values": [
+                "5"
+              ]
+            }
           ]
         }
       }
@@ -51047,65 +51355,65 @@
         "locales": {
           "en": [
             {
-              "template": "Attacks have {v0}% chance to cause Bleeding",
+              "template": "{v0} to Strength",
               "values": [
-                "20"
+                "+10"
               ]
             }
           ],
           "ko": [
             {
-              "template": "공격 시 {v0}%의 확률로 출혈 유발",
+              "template": "힘 {v0}",
               "values": [
-                "20"
-              ]
-            }
-          ],
-          "zh-CN": [
-            {
-              "template": "攻击有 {v0}% 的几率导致流血",
-              "values": [
-                "20"
-              ]
-            }
-          ],
-          "zh-TW": [
-            {
-              "template": "攻擊有{v0}%機率造成流血",
-              "values": [
-                "20"
+                "+10"
               ]
             }
           ],
           "ja": [
             {
-              "template": "アタックは{v0}%の確率で出血を付与する",
+              "template": "筋力 {v0}",
               "values": [
-                "20"
+                "+10"
               ]
             }
           ],
-          "es": [
+          "zh-TW": [
             {
-              "template": "Los ataques tienen un {v0}% de probabilidad de aplicar sangrado",
+              "template": "{v0}點力量",
               "values": [
-                "20"
+                "+10"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 力量",
+              "values": [
+                "+10"
               ]
             }
           ],
           "ru": [
             {
-              "template": "Атаки имеют {v0}% шанс вызвать кровотечение",
+              "template": "{v0} к силе",
               "values": [
-                "20"
+                "+10"
               ]
             }
           ],
           "th": [
             {
-              "template": "การโจมตี มีโอกาสสร้างสถานะ เลือดไหล {v0}%",
+              "template": "Strength {v0}",
               "values": [
-                "20"
+                "+10"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} a la fuerza",
+              "values": [
+                "+10"
               ]
             }
           ]
@@ -57046,73 +57354,73 @@
         "locales": {
           "en": [
             {
-              "template": "{v0}% chance to inflict Bleeding on Hit, {v1}% reduced Slowing Potency of Debuffs on You",
+              "template": "{v0} to {v1} Physical Thorns damage",
               "values": [
-                "50",
-                "50"
+                "120",
+                "160"
               ]
             }
           ],
           "ko": [
             {
-              "template": "명중 시 {v0}%의 확률로 출혈 유발, 디버프의 감속 효력 {v1}% 감소",
+              "template": "{v0}~{v1} 물리 가시 피해",
               "values": [
-                "50",
-                "50"
-              ]
-            }
-          ],
-          "zh-CN": [
-            {
-              "template": "击中时有 {v0}% 的几率造成流血, 你受到的异常状态的减速强度降低 {v1}%",
-              "values": [
-                "50",
-                "50"
-              ]
-            }
-          ],
-          "zh-TW": [
-            {
-              "template": "擊中時有{v0}%機率造成流血, 減少{v1}%你身上的減益效果緩速程度",
-              "values": [
-                "50",
-                "50"
+                "120",
+                "160"
               ]
             }
           ],
           "ja": [
             {
-              "template": "ヒット時に{v0}%の確率で出血を付与する, プレイヤーに対する減速のデバフのポテンシャルが{v1}%減少する",
+              "template": "{v0}から{v1}の物理棘ダメージ",
               "values": [
-                "50",
-                "50"
+                "120",
+                "160"
               ]
             }
           ],
-          "es": [
+          "zh-TW": [
             {
-              "template": "{v0}% de probabilidad de aplicar sangrado al impactar, La potencia ralentizadora de los efectos nocivos está reducida un {v1}% sobre ti",
+              "template": "{v0}至{v1}點物理荊棘傷害",
               "values": [
-                "50",
-                "50"
+                "120",
+                "160"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} - {v1} 物理荆棘伤害",
+              "values": [
+                "120",
+                "160"
               ]
             }
           ],
           "ru": [
             {
-              "template": "{v0}% шанс наложить кровотечение при нанесении удара, {v1}% ослабление влияния замедления от отрицательных эффектов на вас",
+              "template": "От {v0} до {v1} физического урона шипами",
               "values": [
-                "50",
-                "50"
+                "120",
+                "160"
               ]
             }
           ],
           "th": [
             {
-              "template": "มีโอกาสสร้างสถานะ เลือดไหล {v0}% เมื่อปะทะ, ลดศักยภาพความเชื่องช้าของ ดีบัฟ ต่อตัวคุณ {v1}%",
+              "template": "ความเสียหาย ผิวหนาม กายภาพ {v0} ถึง {v1}",
               "values": [
-                "50",
-                "50"
+                "120",
+                "160"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "De {v0} a {v1} de daño físico de las espinas",
+              "values": [
+                "120",
+                "160"
               ]
             }
           ]
@@ -57141,9 +57449,9 @@
               ]
             }
           ],
-          "zh-CN": [
+          "ja": [
             {
-              "template": "荆棘伤害提高 {v0}%",
+              "template": "棘ダメージが{v0}%増加する",
               "values": [
                 "35"
               ]
@@ -57157,17 +57465,9 @@
               ]
             }
           ],
-          "ja": [
+          "zh-CN": [
             {
-              "template": "棘ダメージが{v0}%増加する",
-              "values": [
-                "35"
-              ]
-            }
-          ],
-          "es": [
-            {
-              "template": "Daño de las espinas aumentado un {v0}%",
+              "template": "荆棘伤害提高 {v0}%",
               "values": [
                 "35"
               ]
@@ -57184,6 +57484,14 @@
           "th": [
             {
               "template": "เพิ่มความเสียหายของ ผิวหนาม {v0}%",
+              "values": [
+                "35"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Daño de las espinas aumentado un {v0}%",
               "values": [
                 "35"
               ]

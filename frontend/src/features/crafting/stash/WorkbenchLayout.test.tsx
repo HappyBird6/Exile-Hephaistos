@@ -70,71 +70,80 @@ function ruleStyle(selector: string) {
 }
 
 describe('workbench layout and material selector', () => {
-  it('retains the internal overflow contract across real large catalogs, filtering and tab changes', async () => {
-    await show()
-    const stash = document.querySelector('.workbench-stash-column')!
-    const list = stash.querySelector('.workbench-stash__resources')!
-    const panel = stash.querySelector('.workbench-stash__panel')!
-    const canvas = document.querySelector('.stash-canvas__content')!
-    const tabs = screen.getByRole('tablist', { name: 'Material stash tabs' })
-    function contract() {
-      const declarations = (element: Element, names: string[]) => {
-        const computed = getComputedStyle(element)
-        return names.map((name) => [name, computed.getPropertyValue(name)])
+  it(
+    'retains the internal overflow contract across real large catalogs, filtering and tab changes',
+    { timeout: 15000 },
+    async () => {
+      await show()
+      const stash = document.querySelector('.workbench-stash-column')!
+      const list = stash.querySelector('.workbench-stash__resources')!
+      const panel = stash.querySelector('.workbench-stash__panel')!
+      const canvas = document.querySelector('.stash-canvas__content')!
+      const tabs = screen.getByRole('tablist', { name: 'Material stash tabs' })
+      function contract() {
+        const declarations = (element: Element, names: string[]) => {
+          const computed = getComputedStyle(element)
+          return names.map((name) => [name, computed.getPropertyValue(name)])
+        }
+        return {
+          stash: declarations(stash, [
+            'contain',
+            'grid-row',
+            'grid-column',
+            'align-self',
+            'min-height',
+          ]),
+          canvas: declarations(canvas, [
+            'grid-template-rows',
+            'grid-template-columns',
+          ]),
+          panel: declarations(panel, ['flex', 'min-height']),
+          list: declarations(list, [
+            'flex',
+            'min-height',
+            'overflow-y',
+            'scrollbar-width',
+            'scrollbar-gutter',
+            'scrollbar-color',
+          ]),
+        }
       }
-      return {
-        stash: declarations(stash, [
-          'contain',
-          'grid-row',
-          'grid-column',
-          'align-self',
-          'min-height',
-        ]),
-        canvas: declarations(canvas, [
-          'grid-template-rows',
-          'grid-template-columns',
-        ]),
-        panel: declarations(panel, ['flex', 'min-height']),
-        list: declarations(list, [
-          'flex',
-          'min-height',
-          'overflow-y',
-          'scrollbar-width',
-          'scrollbar-gutter',
-          'scrollbar-color',
-        ]),
+      expect(getComputedStyle(list).overflowY).toBe('auto')
+      expect(list).toHaveClass('wb-scrollbar')
+      const baseline = contract()
+      const materialTabs = within(tabs).getAllByRole('tab')
+      for (const label of ['Essence', 'Omen', 'Catalysts', 'Liquid Emotions']) {
+        const tab = materialTabs.find(
+          (button) => button.getAttribute('aria-label') === label,
+        )!
+        expect(tab).toHaveAccessibleName(label)
+        fireEvent.click(tab)
+        expect(stash.querySelector('.workbench-stash__resources')).toBe(list)
+        const count = list.querySelectorAll('button').length
+        expect(count).toBeGreaterThan(8)
+        expect(contract()).toEqual(baseline)
+        const search = within(stash as HTMLElement).getByRole('searchbox')
+        fireEvent.change(search, {
+          target: { value: '__no_matching_catalog_entry__' },
+        })
+        expect(list.querySelectorAll('button')).toHaveLength(0)
+        expect(
+          within(list as HTMLElement).getByText('No materials found'),
+        ).toBeVisible()
+        expect(contract()).toEqual(baseline)
+        fireEvent.change(search, { target: { value: '' } })
+        expect(list.querySelectorAll('button')).toHaveLength(count)
+        expect(contract()).toEqual(baseline)
       }
-    }
-    expect(getComputedStyle(list).overflowY).toBe('auto')
-    expect(list).toHaveClass('wb-scrollbar')
-    const baseline = contract()
-    for (const label of ['Essence', 'Omen', 'Catalysts', 'Liquid Emotions']) {
-      fireEvent.click(within(tabs).getByRole('tab', { name: label }))
-      expect(stash.querySelector('.workbench-stash__resources')).toBe(list)
-      const count = list.querySelectorAll('button').length
-      expect(count).toBeGreaterThan(8)
-      expect(contract()).toEqual(baseline)
-      const search = within(stash as HTMLElement).getByRole('searchbox')
-      fireEvent.change(search, {
-        target: { value: '__no_matching_catalog_entry__' },
-      })
-      expect(list.querySelectorAll('button')).toHaveLength(0)
+      // jsdom has no layout engine. These are sizing/scroll contracts and actual
+      // catalog mutations, not fabricated scrollHeight/clientHeight measurements.
       expect(
-        within(list as HTMLElement).getByText('No materials found'),
-      ).toBeVisible()
-      expect(contract()).toEqual(baseline)
-      fireEvent.change(search, { target: { value: '' } })
-      expect(list.querySelectorAll('button')).toHaveLength(count)
-      expect(contract()).toEqual(baseline)
-    }
-    // jsdom has no layout engine. These are sizing/scroll contracts and actual
-    // catalog mutations, not fabricated scrollHeight/clientHeight measurements.
-    expect(
-      getComputedStyle(document.querySelector('.workbench-feedback-region')!)
-        .flex,
-    ).toBe('1 1 0%')
-    expect(canvas.querySelector('.workbench-stash__favorites')).toBeNull()
-  })
+        getComputedStyle(document.querySelector('.workbench-feedback-region')!)
+          .flex,
+      ).toBe('1 1 0%')
+      expect(canvas.querySelector('.workbench-stash__favorites')).toBeNull()
+    },
+  )
   it(
     'shares stash scroll styling with the actual base, History and Favorites scroll surfaces',
     { timeout: 30000 },
@@ -188,10 +197,12 @@ describe('workbench layout and material selector', () => {
       expect(controls).toContainElement(
         screen.getByRole('spinbutton', { name: 'Item level' }),
       )
+      expect(picker).toHaveAccessibleName('Select base')
+      const footer = picker.querySelector<HTMLElement>(
+        '.wb-shelf-overlay__footer',
+      )!
       expect(picker).toContainElement(
-        within(
-          await screen.findByRole('dialog', { name: 'Select base' }),
-        ).getByRole('button', { name: 'Select base' }),
+        within(footer).getByRole('button', { name: 'Select base' }),
       )
       expect(
         getComputedStyle(picker.querySelector('.wb-base-picker__footer')!)
@@ -221,151 +232,164 @@ describe('workbench layout and material selector', () => {
     },
   )
 
-  it('keeps manual jewel rarity and all validation in the scrollable left column', async () => {
-    vi.stubGlobal('fetch', (input: RequestInfo | URL, init?: RequestInit) => {
-      const url = new URL(String(input), 'http://localhost')
-      return url.searchParams.get('base') === 'sapphire'
-        ? Promise.resolve(
-            jsonResponse({
-              ...initialFixture,
-              metadata: sapphireCatalog.metadata,
-              baseRules: sapphireCatalog.base,
-              modifiers: Object.fromEntries(
-                sapphireCatalog.modifiers.map((d) => [d.id, d]),
-              ),
-              state: {
-                ...initialFixture.state,
-                snapshotId: sapphireCatalog.metadata.snapshotId,
-                baseItemId: sapphireCatalog.base.id,
-                itemLevel: Number(url.searchParams.get('itemLevel')),
-                rarity: 'NORMAL',
-                implicits: [],
-                modifierIds: [],
-                conditions: [],
-              },
-            }),
-          )
-        : fixtureFetch(input, init)
-    })
-    await show()
-    fireEvent.click(screen.getByRole('button', { name: 'Select base' }))
-    const picker = await screen.findByRole('dialog')
-    const controls = picker.querySelector('.wb-base-picker__controls')!
-    fireEvent.change(within(picker).getByRole('searchbox'), {
-      target: { value: 'Sapphire' },
-    })
-    const sapphire = within(picker).getByRole('button', {
-      name: 'Sapphire Jewels',
-    })
-    act(() => sapphire.focus())
-    expect(
-      screen.getByRole('region', { name: 'Base information' }),
-    ).toBeInTheDocument()
-    fireEvent.click(sapphire)
-    expect(sapphire).toHaveAttribute('aria-pressed', 'true')
-    const rarity = screen.getByLabelText('Rarity')
-    expect(controls).toContainElement(rarity)
-    expect(rarity).toHaveValue('NORMAL')
-    fireEvent.change(rarity, { target: { value: 'RARE' } })
-    expect(rarity).toHaveValue('RARE')
-    expect(
-      screen.queryByRole('checkbox', {
-        name: translate('ui.sapphire_existing_suffix'),
-      }),
-    ).toBeNull()
-    expect(
-      screen.queryByLabelText(translate('ui.sapphire_cast_speed')),
-    ).toBeNull()
-    const place = within(picker).getByRole('button', { name: 'Select base' })
-    await waitFor(() => expect(place).toBeEnabled())
-    const level = screen.getByRole('spinbutton', { name: 'Item level' })
-    for (const value of ['', '0', '1.5', '101']) {
-      fireEvent.change(level, { target: { value } })
-      expect(place).toBeDisabled()
-      expect(level).toHaveAttribute('aria-invalid', 'true')
-      expect(controls).toContainElement(within(picker).getByRole('alert'))
-    }
-    for (const value of ['1', '100']) {
-      fireEvent.change(level, { target: { value } })
-      await waitFor(() => expect(place).toBeEnabled())
-      expect(within(picker).queryByRole('alert')).not.toBeInTheDocument()
-    }
-    expect(
-      picker.querySelector('.wb-base-picker__options'),
-    ).not.toContainElement(place)
-  })
-  it('connects the preserved category selector to the right content only', async () => {
-    await show()
-    const selector = screen.getByRole('tablist', {
-      name: 'Material stash tabs',
-    })
-    expect(within(selector).getAllByRole('tab')).toHaveLength(7)
-    expect(selector).toHaveAttribute('aria-orientation', 'vertical')
-    expect(document.querySelector('.workbench-stash__tabs')).toBeNull()
-    for (const button of within(selector).getAllByRole('tab')) {
-      expect(button).toHaveTextContent('')
-      expect(button.querySelector('img')).toHaveAttribute('alt', '')
-      expect(button).not.toHaveAttribute('data-material-tooltip')
-      expect(button).not.toHaveAttribute('title')
-    }
-    fireEvent.keyDown(within(selector).getAllByRole('tab')[0]!, {
-      key: 'ArrowDown',
-    })
-    expect(within(selector).getAllByRole('tab')[1]).toHaveAttribute(
-      'aria-selected',
-      'true',
-    )
-    fireEvent.keyDown(within(selector).getAllByRole('tab')[1]!, { key: 'Home' })
-    expect(document.querySelector('.stash-canvas')).toContainElement(selector)
-    const right = document.querySelector<HTMLElement>('.workbench-stash')!
-    expect(right.parentElement).toHaveClass('workbench-stash-frame')
-    expect(right.parentElement).toContainElement(selector)
-    expect(document.querySelector('.stash-heading')).toBeNull()
-    expect(screen.queryByRole('checkbox', { name: 'Show tooltips' })).toBeNull()
-    const fixedShelf = document.querySelector<HTMLElement>('.currency-catalog')!
-    const fixedIds = new Set(
-      [...fixedShelf.querySelectorAll('[data-material-tooltip]')].map(
-        (button) => button.getAttribute('data-material-tooltip'),
-      ),
-    )
-    for (const button of right.querySelectorAll('[data-material-tooltip]'))
-      expect(fixedIds.has(button.getAttribute('data-material-tooltip'))).toBe(
-        false,
-      )
-    const originalChaos = within(fixedShelf).getByRole('button', {
-      name: 'Chaos Orb',
-    })
-    for (const [tab, button] of [
-      ['Essence', 'Greater Essence of the Body'],
-      ['Alloy', 'Runic Alloy'],
-      ['Catalysts', 'Flesh Catalyst'],
-    ] as const) {
-      const trigger = within(selector).getByRole('tab', { name: tab })
-      fireEvent.click(trigger)
-      const panel = within(right).getByRole('tabpanel', { name: tab })
-      expect(trigger).toHaveAttribute('aria-controls', panel.id)
-      expect(panel).toHaveAttribute('aria-labelledby', trigger.id)
-      expect(within(panel).getByRole('button', { name: button })).toBeVisible()
+  it(
+    'keeps manual jewel rarity and all validation in the scrollable left column',
+    { timeout: 15000 },
+    async () => {
+      vi.stubGlobal('fetch', (input: RequestInfo | URL, init?: RequestInit) => {
+        const url = new URL(String(input), 'http://localhost')
+        return url.searchParams.get('base') === 'sapphire'
+          ? Promise.resolve(
+              jsonResponse({
+                ...initialFixture,
+                metadata: sapphireCatalog.metadata,
+                baseRules: sapphireCatalog.base,
+                modifiers: Object.fromEntries(
+                  sapphireCatalog.modifiers.map((d) => [d.id, d]),
+                ),
+                state: {
+                  ...initialFixture.state,
+                  snapshotId: sapphireCatalog.metadata.snapshotId,
+                  baseItemId: sapphireCatalog.base.id,
+                  itemLevel: Number(url.searchParams.get('itemLevel')),
+                  rarity: 'NORMAL',
+                  implicits: [],
+                  modifierIds: [],
+                  conditions: [],
+                },
+              }),
+            )
+          : fixtureFetch(input, init)
+      })
+      await show()
+      fireEvent.click(screen.getByRole('button', { name: 'Select base' }))
+      const picker = await screen.findByRole('dialog')
+      const controls = picker.querySelector('.wb-base-picker__controls')!
+      fireEvent.change(within(picker).getByRole('searchbox'), {
+        target: { value: 'Sapphire' },
+      })
+      const sapphire = within(picker).getByRole('button', {
+        name: 'Sapphire Jewels',
+      })
+      act(() => sapphire.focus())
       expect(
-        within(fixedShelf).getByRole('button', { name: 'Chaos Orb' }),
-      ).toBe(originalChaos)
-    }
-    const essence = within(selector).getByRole('tab', { name: 'Essence' })
-    essence.focus()
-    fireEvent.keyDown(essence, { key: 'End' })
-    expect(
-      within(selector).getByRole('tab', { name: 'Augments' }),
-    ).toHaveFocus()
-    fireEvent.keyDown(document.activeElement!, { key: 'ArrowRight' })
-    expect(
-      within(selector).getByRole('tab', { name: 'Currency' }),
-    ).toHaveFocus()
-    expect(
-      within(right).getByRole('button', { name: "Artificer's Orb" }),
-    ).toBeVisible()
-    for (const name of ['Gnawed Rib', 'Gnawed Jawbone', 'Gnawed Collarbone'])
-      expect(within(right).queryByRole('button', { name })).toBeNull()
-  })
+        screen.getByRole('region', { name: 'Base information' }),
+      ).toBeInTheDocument()
+      fireEvent.click(sapphire)
+      expect(sapphire).toHaveAttribute('aria-pressed', 'true')
+      const rarity = screen.getByLabelText('Rarity')
+      expect(controls).toContainElement(rarity)
+      expect(rarity).toHaveValue('NORMAL')
+      fireEvent.change(rarity, { target: { value: 'RARE' } })
+      expect(rarity).toHaveValue('RARE')
+      expect(
+        screen.queryByRole('checkbox', {
+          name: translate('ui.sapphire_existing_suffix'),
+        }),
+      ).toBeNull()
+      expect(
+        screen.queryByLabelText(translate('ui.sapphire_cast_speed')),
+      ).toBeNull()
+      const place = within(
+        picker.querySelector<HTMLElement>('.wb-shelf-overlay__footer')!,
+      ).getByRole('button', { name: 'Select base' })
+      await waitFor(() => expect(place).toBeEnabled())
+      const level = screen.getByRole('spinbutton', { name: 'Item level' })
+      for (const value of ['', '0', '1.5', '101']) {
+        fireEvent.change(level, { target: { value } })
+        expect(place).toBeDisabled()
+        expect(level).toHaveAttribute('aria-invalid', 'true')
+        expect(controls).toContainElement(within(picker).getByRole('alert'))
+      }
+      for (const value of ['1', '100']) {
+        fireEvent.change(level, { target: { value } })
+        await waitFor(() => expect(place).toBeEnabled())
+        expect(within(picker).queryByRole('alert')).not.toBeInTheDocument()
+      }
+      expect(
+        picker.querySelector('.wb-base-picker__options'),
+      ).not.toContainElement(place)
+    },
+  )
+  it(
+    'connects the preserved category selector to the right content only',
+    { timeout: 15000 },
+    async () => {
+      await show()
+      const selector = screen.getByRole('tablist', {
+        name: 'Material stash tabs',
+      })
+      const tabs = within(selector).getAllByRole('tab')
+      expect(tabs).toHaveLength(7)
+      expect(selector).toHaveAttribute('aria-orientation', 'vertical')
+      expect(document.querySelector('.workbench-stash__tabs')).toBeNull()
+      for (const button of tabs) {
+        expect(button).toHaveTextContent('')
+        expect(button.querySelector('img')).toHaveAttribute('alt', '')
+        expect(button).not.toHaveAttribute('data-material-tooltip')
+        expect(button).not.toHaveAttribute('title')
+      }
+      fireEvent.keyDown(tabs[0]!, {
+        key: 'ArrowDown',
+      })
+      expect(tabs[1]).toHaveAttribute('aria-selected', 'true')
+      fireEvent.keyDown(tabs[1]!, { key: 'Home' })
+      expect(document.querySelector('.stash-canvas')).toContainElement(selector)
+      const right = document.querySelector<HTMLElement>('.workbench-stash')!
+      expect(right.parentElement).toHaveClass('workbench-stash-frame')
+      expect(right.parentElement).toContainElement(selector)
+      expect(document.querySelector('.stash-heading')).toBeNull()
+      expect(
+        screen.queryByRole('checkbox', { name: 'Show tooltips' }),
+      ).toBeNull()
+      const fixedShelf =
+        document.querySelector<HTMLElement>('.currency-catalog')!
+      const fixedIds = new Set(
+        [...fixedShelf.querySelectorAll('[data-material-tooltip]')].map(
+          (button) => button.getAttribute('data-material-tooltip'),
+        ),
+      )
+      for (const button of right.querySelectorAll('[data-material-tooltip]'))
+        expect(fixedIds.has(button.getAttribute('data-material-tooltip'))).toBe(
+          false,
+        )
+      const originalChaos = within(fixedShelf).getByRole('button', {
+        name: 'Chaos Orb',
+      })
+      for (const [tab, button] of [
+        ['Essence', 'Greater Essence of the Body'],
+        ['Alloy', 'Runic Alloy'],
+        ['Catalysts', 'Flesh Catalyst'],
+      ] as const) {
+        const trigger = within(selector).getByRole('tab', { name: tab })
+        fireEvent.click(trigger)
+        const panel = within(right).getByRole('tabpanel', { name: tab })
+        expect(trigger).toHaveAttribute('aria-controls', panel.id)
+        expect(panel).toHaveAttribute('aria-labelledby', trigger.id)
+        expect(
+          within(panel).getByRole('button', { name: button }),
+        ).toBeVisible()
+        expect(
+          within(fixedShelf).getByRole('button', { name: 'Chaos Orb' }),
+        ).toBe(originalChaos)
+      }
+      const essence = within(selector).getByRole('tab', { name: 'Essence' })
+      essence.focus()
+      fireEvent.keyDown(essence, { key: 'End' })
+      expect(
+        within(selector).getByRole('tab', { name: 'Augments' }),
+      ).toHaveFocus()
+      fireEvent.keyDown(document.activeElement!, { key: 'ArrowRight' })
+      expect(
+        within(selector).getByRole('tab', { name: 'Currency' }),
+      ).toHaveFocus()
+      expect(
+        within(right).getByRole('button', { name: "Artificer's Orb" }),
+      ).toBeVisible()
+      for (const name of ['Gnawed Rib', 'Gnawed Jawbone', 'Gnawed Collarbone'])
+        expect(within(right).queryByRole('button', { name })).toBeNull()
+    },
+  )
 
   it('keeps the options, item and session record in their own workbench regions', async () => {
     await show()

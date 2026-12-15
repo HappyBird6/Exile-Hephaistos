@@ -814,8 +814,19 @@ class CatalogReleaseCraftingTest {
                       .isEqualTo(200))
           .andExpect(jsonPath("$.routes").isArray());
 
+    var stone = SocketAugments.install(base, 0, "Lesser_Stone_Rune");
+    assertThat(
+            SocketAugmentEffects.render(
+                stone.baseItemId(), "Lesser_Stone_Rune", stone.installedAugments(), 1, false))
+        .contains("Add 10% of maximum Energy Shield to your Stun Threshold");
+    mvc.perform(
+            post(support)
+                .contentType(MediaType.APPLICATION_JSON)
+                .content(json.writeValueAsString(Map.of("item", stone, "goal", goal))))
+        .andExpect(status().isOk());
+
     var pending =
-        item.withAugments(List.of(new ItemState.InstalledAugment(0, "Lesser_Stone_Rune")));
+        item.withAugments(List.of(new ItemState.InstalledAugment(0, "Rune_of_Acrobatics")));
     mvc.perform(
             post(support)
                 .contentType(MediaType.APPLICATION_JSON)

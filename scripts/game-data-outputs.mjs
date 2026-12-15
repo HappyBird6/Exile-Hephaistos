@@ -3,8 +3,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { isDeepStrictEqual } from 'node:util'
 import { catalogResolver, dataFiles, jsonBytes } from './catalog-data.mjs'
-import { applySocketReview, applyVerifiedOrdinaryPool, catalogRelease, catalogSourceDirectory, releaseAugmentText, releaseBaseDisplay, releaseImplicit, releaseModifiers, releasePoolMetadata, releaseReplacement, replaceRuneNumber, validateReleaseFamilies, verifiedOrdinaryPools } from './catalog-release.mjs'
-import { buildCandidate } from './base-catalog-candidate.mjs'
+import { buildCandidate, applySocketReview, applyVerifiedOrdinaryPool, catalogRelease, catalogSourceDirectory, releaseAugmentText, releaseBaseDisplay, releaseImplicit, releaseModifiers, releasePoolMetadata, releaseReplacement, replaceRuneNumber, validateReleaseFamilies, verifiedOrdinaryPools } from './catalog-release.mjs'
 import { expandModifierData } from './modifier-data.mjs'
 
 const own = (value, key) => Object.hasOwn(value, key)
@@ -14,6 +13,23 @@ const ordered = (value, keys) =>
       .filter((key) => own(value, key))
       .map((key) => [key, value[key]]),
   )
+// Only a proven single outcome can use the existing deterministic alloy planner.
+// Multi-outcome laws need their own weighted implementation.
+export function verifiedDraws(manual, targets, proofs) {
+  const draws = {}
+  for (const { baseId, action, outcome, source } of proofs) {
+    assert(manual?.[baseId]?.includes(action), 'Unbound manual action: ' + action)
+    assert(typeof outcome === 'string' && outcome && source?.url?.startsWith('https://') &&
+      /^[a-f0-9]{64}$/.test(source.sha256) && source.rule === 'deterministic',
+    'Missing deterministic outcome evidence: ' + baseId)
+    assert.deepEqual(targets[baseId]?.[action], [outcome], 'Outcome mismatch: ' + baseId)
+    const actions = draws[baseId] ??= []
+    assert(!actions.includes(action), 'Duplicate draw evidence: ' + baseId)
+    actions.push(action)
+  }
+  return draws
+}
+
 const modifierFields = [
   'id',
   'name',
@@ -667,6 +683,9 @@ export function gameDataOutputs(versionDirectory) {
           const confirmed = (availability.confirmedMaterialByBase ??= {})[base] ??= []
           confirmed.push(action)
         }
+  if (release?.verifiedAlloyDraws?.length)
+    availability.verifiedDrawsByBase = verifiedDraws(
+      availability.confirmedMaterialByBase, equipmentTargets, release.verifiedAlloyDraws)
   backend('catalog/equipment-currencies.json', {
     definitions: [...refs([
       ...new Set([
@@ -1116,6 +1135,12 @@ export function gameDataOutputs(versionDirectory) {
         entry.name = materialText[entry.id].name
       }
     if (relative === 'registry-v2.json' && release) {
+      // The inherited ledger counts a hidden slot, but the current simulator and
+      // the registered Orb both require four visible non-desecrated candidates.
+      const fracture = value.entries.find(entry => entry.id === 'Fracturing_Orb')
+      const assumption = value.assumptionLedger.find(row => row.id === 'uniform-fracture-v1')
+      assert(fracture?.interactionScope && assumption, 'Missing fracture eligibility')
+      assumption.eligibility = fracture.interactionScope
       const { sets } = read('game-data/crafting/supported-base-sets-v1.json')
       for (const entry of value.entries) {
         if (entry.category !== 'ESSENCE' || !entry.action) continue
@@ -1236,7 +1261,7 @@ export function gameDataOutputs(versionDirectory) {
           for (const [target, text] of Object.entries(texts[locale])) {
             const group = augmentTemplates[id].ordinary.find(row => row.classes.includes(target))
             const pair = release.socketReview[id].changes?.[group.classes[0]]
-            if (!row.effects[target]) row.effects[target] = text
+            if (!row.effects[target] || release.socketReview[id].localizedGroups) row.effects[target] = text
             else if (pair) row.effects[target] = replaceRuneNumber(row.effects[target], { previous: pair[0], current: pair[1] })
           }
       for (const [id, changes] of augmentEffectReplacements)

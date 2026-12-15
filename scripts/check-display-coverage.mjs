@@ -402,6 +402,21 @@ for (const entry of JSON.parse(
       }
       const group = socketTemplates[entry.id]?.ordinary.find(row => row.classes.includes(equipment))
       const review = release?.socketReview[entry.id]
+      if (review?.localizedGroups) {
+        const anchors = group.classes.filter(key => review.localizedGroups[key])
+        assert.equal(anchors.length, 1, entry.id)
+        const source = review.localizedGroups[anchors[0]].ordinary
+        for (const lang of ["en", locale]) {
+          assert.match(review.localeHashes[lang], /^[a-f0-9]{64}$/)
+          const expected = source[lang].map(({ template, values }) =>
+            template.replace(/\{v(\d+)\}/g, (_, i) => values[i])).join("\n")
+          assert.equal(lang === "en" ? entry.effects[equipment].en : text, expected,
+            `${lang}:current augment effect:${entry.id}:${equipment}`)
+        }
+        const numbers = lines => lines.flatMap(line => line.values).sort()
+        assert.deepEqual(numbers(source[locale]), numbers(source.en), entry.id)
+        continue
+      }
       const pair = review?.changes?.[group?.classes[0]]
       const patch = pair ? { classes: group.classes, previous: pair[0], current: pair[1] }
         : release?.runeNumbers[entry.id]

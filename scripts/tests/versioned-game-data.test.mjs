@@ -6,9 +6,9 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { spawnSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
-import { releaseBaseDisplay, catalogSourceDirectory } from '../catalog-release.mjs'
-import { gameDataOutputs } from '../game-data-outputs.mjs'
-import { allocate, domains, synchronize, validateJewelDefinitions, validateReleaseBindings, versionRoot } from '../versioned-game-data.mjs'
+import { releaseBaseDisplay, catalogSourceDirectory, verifiedOrdinaryPools } from '../catalog-release.mjs'
+import { gameDataOutputs, verifiedDraws } from '../game-data-outputs.mjs'
+import { projectedSlotStat, validatePriorIds, allocate, domains, synchronize, validateJewelDefinitions, validateReleaseBindings, versionRoot } from '../versioned-game-data.mjs'
 
 test('IDs survive sorting changes, retirement, restoration and JSON round trips', () => {
   const initial = allocate(null, ['zulu', 'middle'], 'bases')
@@ -683,4 +683,84 @@ test('release rejects dropped reveal pools, unknown outcomes and incomplete augm
   rune.classes.push(target)
   delete rune.locales.th
   assert.throws(validate, /Incomplete augment locales/)
+})
+
+test('prior mappings cannot be lost or reassigned even after retirement', () => {
+  const prior = { domain: 'bases', entries: [{ id: 'b0001', sourceKey: 'old' }] }
+  validatePriorIds(prior, { entries: [{ ...prior.entries[0], retired: true }] })
+  for (const entries of [[], [{ id: 'b0001', sourceKey: 'new' }]])
+    assert.throws(() => validatePriorIds(prior, { entries }), /prior ID/)
+})
+
+test('manual alloy availability alone never verifies an automatic draw', () => {
+  const manual = { a: ['alloy'], b: ['alloy'] }
+  const targets = { a: { alloy: ['one'] }, b: { alloy: ['one', 'two'] } }
+  const proof = { baseId: 'a', action: 'alloy', outcome: 'one',
+    source: { url: 'https://example.org/rules', sha256: 'a'.repeat(64), rule: 'deterministic' } }
+  assert.deepEqual(verifiedDraws(manual, targets, []), {})
+  assert.deepEqual(verifiedDraws(manual, targets, [proof]), { a: ['alloy'] })
+  assert.throws(() => verifiedDraws(manual, targets, [{ ...proof, source: null }]), /evidence/)
+  assert.throws(() => verifiedDraws(manual, targets, [{ ...proof, baseId: 'b' }]), /mismatch/)
+})
+
+test('verified ordinary pools require both weight and class evidence', t => {
+  const folder = fs.mkdtempSync(path.join(os.tmpdir(), 'ordinary-proof-'))
+  t.after(() => fs.rmSync(folder, { recursive: true, force: true }))
+  const file = 'verified-ordinary-pools.json'
+  const data = JSON.parse(fs.readFileSync(path.join(repository, versionRoot, file)))
+  const validate = () => {
+    fs.writeFileSync(path.join(folder, file), JSON.stringify(data))
+    verifiedOrdinaryPools(folder)
+  }
+  validate()
+  const weights = data.weights
+  delete data.weights
+  assert.throws(validate, /weight evidence/)
+  data.weights = weights
+  delete Object.values(data.profiles)[0].source
+  assert.throws(validate, /pool evidence/)
+})
+
+test('Legacy updates preserve earlier values and separate ordinary and bonded scaling', () => {
+  const load = name => JSON.parse(fs.readFileSync(path.join(repository,
+    'frontend/src/features/crafting', name + '.json')))
+  const before = load('priorAugmentTemplates')
+  const after = load('augmentEffectTemplates')
+  const id = 'Legacy_of_The_Blood_Thorn'
+  assert.deepEqual(before[id].ordinary[0].locales.en[0].values, ['4', '8'])
+  assert.deepEqual(after[id].ordinary[0].locales.en[0].values, ['10', '17'])
+  assert.deepEqual(after[id].bonded[0].locales.en[0].values, ['+5'])
+  assert(!load('releaseAvailability').pendingRuneIds.includes(id))
+})
+
+test('special affix limits must agree with the implicit before leaving the goal audit', () => {
+  const document = JSON.parse(fs.readFileSync(path.join(repository,
+    'backend/src/main/resources/catalog/penumbra-ring/catalog.json')))
+  const implicit = document.modifiers.find(m => m.id === document.base.implicitModifierId)
+  for (const stat of implicit.stats) assert(projectedSlotStat(document, implicit, stat))
+  document.base.rareSuffixes++
+  assert.throws(() => implicit.stats.forEach(stat => projectedSlotStat(document, implicit, stat)),
+    /Affix limit mismatch/)
+})
+
+test('Stone and Idol targets retain separate effects and localized values', () => {
+  const load = name => JSON.parse(fs.readFileSync(path.join(repository,
+    'backend/src/main/resources/catalog', name + '.json')))
+  const templates = load('augment-effect-templates')
+  const augments = load('augments')
+  for (const [id, caster, armour] of [
+    ['Lesser_Stone_Rune', '10', '+50'], ['Stone_Rune', '12', '+80'],
+    ['Greater_Stone_Rune', '14', '+110'], ['Perfect_Stone_Rune', '16', '+140'],
+  ]) {
+    const stone = augments.find(row => row.id === id)
+    assert(stone.selectionEnabled && !stone.selectionClasses)
+    assert.equal(stone.effects.Wands.en, 'Add ' + caster + '% of maximum Energy Shield to your Stun Threshold')
+    assert.equal(stone.effects.Helmets.en, armour + ' to Stun and Ailment Threshold')
+    assert.deepEqual(templates[id].bonded.find(row => row.classes.includes('Gloves'))
+      .locales.ko[0].values, ['+20', '+20'])
+  }
+  assert.deepEqual(templates.Idol_of_Thruldana.ordinary.find(row => row.classes.includes('Sceptres'))
+    .locales.en[0].values, ['13', '27'])
+  assert.equal(augments.find(row => row.id === 'Idol_of_Maxarius').effects.Sceptres.en,
+    'Flasks gain 0.3 charges per Second')
 })

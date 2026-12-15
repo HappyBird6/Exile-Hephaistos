@@ -18,10 +18,15 @@ export function catalogSourceDirectory(directory, release = catalogRelease(direc
 
 export function verifiedOrdinaryPools(directory) {
   const file = path.join(directory, 'verified-ordinary-pools.json')
-  const source = fs.existsSync(file) ? read(file) : { schemaVersion: 1, definitions: {}, profiles: {} }
+  const source = read(file)
+  assert(source.weights?.url?.startsWith('https://') && /^[a-f0-9]{64}$/.test(source.weights.sha256),
+    'Missing ordinary weight evidence')
+  assert(Object.keys(source.profiles).length, 'Missing ordinary pool profiles')
   assert.equal(source.schemaVersion, 1, file)
   const byBase = new Map()
   for (const [key, profile] of Object.entries(source.profiles)) {
+    assert(profile.source?.url?.startsWith('https://') && /^[a-f0-9]{64}$/.test(profile.source.sha256),
+      'Missing pool evidence: ' + key)
     const weights = new Map()
     const tags = new Map()
     const sourceIds = new Set()
@@ -312,7 +317,29 @@ export function applySocketReview(release, augments, templates) {
       continue
     }
     const data = templates[id]
-    if (evidence.changes) previous[id] = structuredClone(data)
+    if (evidence.changes || evidence.localizedGroups) previous[id] = structuredClone(data)
+    if (evidence.localizedGroups) {
+      assert.equal(evidence.localeHashes.en, evidence.sha256, id)
+      for (const kind of ['ordinary', 'bonded']) {
+        for (const [anchor, effects] of Object.entries(evidence.localizedGroups)) {
+          let group = data[kind].find(row => row.classes.includes(anchor))
+          if (!group) {
+            assert.equal(anchor, 'Sceptres', id)
+            group = { classes: [anchor], locales: {} }
+            data[kind].push(group)
+          }
+          const locales = effects[kind]
+          assert.deepEqual(Object.keys(locales).sort(), Object.keys(evidence.localeHashes).sort(), id)
+          for (const [locale, lines] of Object.entries(locales)) {
+            assert.match(evidence.localeHashes[locale], /^[a-f0-9]{64}$/, id)
+            assert(lines.length && lines.every(line => line.template.trim() &&
+              !render([line]).includes('undefined')), id)
+          }
+          group.locales = structuredClone(locales)
+        }
+        assert.equal(data[kind].length, Object.keys(evidence.localizedGroups).length, id)
+      }
+    }
     if (evidence.changes?.Wands) {
       const shared = data.ordinary.find(row => row.classes.includes('Wands') && row.classes.includes('Bows'))
       if (shared) {
@@ -344,7 +371,7 @@ export function applySocketReview(release, augments, templates) {
       for (const target of row.classes) {
         const original = item.effects[target]
         const pair = evidence.changes?.[row.classes[0]]
-        const locales = Object.keys(original ?? item.effects.Bows)
+        const locales = Object.keys(original ?? Object.values(item.effects)[0])
         item.effects[target] = Object.fromEntries(locales.map(locale => {
           if (!original || id !== 'Warding_Rune_of_Equinox') return [locale, render(row.locales[locale])]
           return [locale, pair ? replaceRuneNumber(original[locale], {
@@ -356,4 +383,63 @@ export function applySocketReview(release, augments, templates) {
     }
   }
   return previous
+}
+
+// Published changes carry their own fields. Baseline names and IDs are for
+// matching and do not assert that their bases still drop in the new release.
+export function buildCandidate(baseline, release) {
+  assert.equal(release.schemaVersion, 1)
+  assert.equal(release.dataVersion, '1.0')
+  const byName = new Map()
+  const byId = new Map()
+  const pending = []
+  for (const [metadataId, { name }] of Object.entries(baseline)) {
+    byName.set(name, [...(byName.get(name) ?? []), metadataId])
+    byId.set(metadataId, { metadataId, name, status: 'baseline' })
+  }
+
+  const claimed = new Set()
+  for (const { previousName, metadataId, ...published } of release.changed) {
+    assert(typeof previousName === 'string' && previousName.trim())
+    assert(Object.keys(published).length > 0, `No changes for ${previousName}`)
+    const matches = metadataId ? [metadataId] : (byName.get(previousName) ?? [])
+    const id = matches.length === 1 ? matches[0] : null
+    if (id) assert.match(id, /^Metadata\/Items\//)
+    const key = id ?? previousName
+    assert(!claimed.has(key), `Duplicate changed base: ${key}`)
+    claimed.add(key)
+    if (!id) {
+      pending.push({ previousName, metadataId: null, status: 'unmatched', ...published })
+      continue
+    }
+    byId.set(id, { metadataId: id, name: previousName, status: 'changed', ...published })
+  }
+
+  const addedKeys = new Set()
+  for (const { key, metadataId, ...published } of release.added) {
+    assert.match(key, /^[a-z0-9]+(?:-[a-z0-9]+)*$/)
+    assert(!addedKeys.has(key), `Duplicate staged base: ${key}`)
+    addedKeys.add(key)
+    assert(published.name && published.itemClass, `Incomplete identity: ${key}`)
+    const entry = { key, metadataId, status: 'added', ...published }
+    if (metadataId === null) {
+      pending.push(entry)
+    } else {
+      assert.match(metadataId, /^Metadata\/Items\//)
+      assert(!byId.has(metadataId), `Duplicate base identity: ${metadataId}`)
+      byId.set(metadataId, entry)
+    }
+  }
+
+  return {
+    schemaVersion: release.schemaVersion,
+    dataVersion: release.dataVersion,
+    patchNotesUrl: release.patchNotesUrl,
+    rosterStatus: release.rosterStatus,
+    announcedMinimumCount: release.announcedMinimumCount,
+    announcedClasses: release.announcedClasses,
+    itemClassChanges: release.itemClassChanges,
+    bases: [...byId.values()],
+    pending,
+  }
 }

@@ -67,6 +67,20 @@ class WorkbenchDefinitionsLoaderTest {
       var active = M.readTree(in);
       old.set("baseTargets", active.path("baseTargets").deepCopy());
       for (var oldCurrency : old.get("currencies")) {
+        // 1.0에서 이 8종은 0.5.5의 고정 옵션 ID를 더 이상 사용하지 않는다.
+        if (Set.of(
+                "LESSER_ESSENCE_SORCERY",
+                "ESSENCE_SORCERY",
+                "GREATER_ESSENCE_SORCERY",
+                "LESSER_ESSENCE_ALACRITY",
+                "ESSENCE_ALACRITY",
+                "GREATER_ESSENCE_ALACRITY",
+                "ESSENCE_BODY",
+                "GREATER_ESSENCE_BODY")
+            .contains(oldCurrency.path("id").asText())) {
+          ((ObjectNode) oldCurrency).putNull("fixedModifierId");
+          ((ObjectNode) oldCurrency).putArray("essenceModifierIds");
+        }
         for (var current : active.get("currencies")) {
           if (oldCurrency.path("id").equals(current.path("id")))
             ((ObjectNode) oldCurrency)

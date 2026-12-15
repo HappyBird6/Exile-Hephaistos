@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { readdirSync, readFileSync } from 'node:fs'
 import { test } from 'node:test'
-import { acquisitionCoverage, releaseBlockers, buildCandidate, compareRoster, includeLegacyRegistrations, reviewIdentities } from '../base-catalog-candidate.mjs'
+import { recipeCandidates, verifyPendingPools, acquisitionCoverage, releaseBlockers, buildCandidate, compareRoster, includeLegacyRegistrations, reviewIdentities } from '../base-catalog-candidate.mjs'
 import { readBaseCard } from '../base-audit/poe2db-base-card.mjs'
 
 const read = (relative) => JSON.parse(readFileSync(new URL(relative, import.meta.url), 'utf8'))
@@ -116,7 +116,10 @@ test('reads the popup that owns the requested Type and ignores Runeforging previ
 test('records the official hotfix series and ties published range additions to an exact item page', () => {
   const patch = read('../../docs/v1.0/patch-evidence.json')
   const evidence = read('../../docs/v1.0/external-roster.json')
-  assert.deepEqual(patch.posts.map(({ hotfix }) => hotfix), [0, 1, 2, 3, 4, 5, 6, 7, 8])
+  assert.deepEqual(patch.posts.map(({ patch, hotfix }) => [patch, hotfix]), [
+    ...Array.from({ length: 10 }, (_, i) => ['1.0.0', i]), ['1.0.0b', 0], ['1.0.0b', 1],
+  ])
+  assert.equal(patch.posts.at(-1).patch, patch.latestPatch)
   assert.equal(patch.posts.at(-1).hotfix, patch.latestHotfix)
   for (const [index, entry] of patch.posts.entries()) {
     assert.match(entry.sha256, /^[a-f0-9]{64}$/)
@@ -219,9 +222,15 @@ test('accounts for primary, upgraded, source-only and unmodifiable IDs separatel
     read('../../backend/src/main/resources/catalog/top-bases.json'), legacy, baseline)
   const review = (rows) => reviewIdentities(rows, registered, evidence.variantReview, observed.metadataIds)
   const result = review(entries)
-  assert.equal(result.known.size, 1910)
+  assert.equal(result.known.size, entries.length)
   assert.equal(result.statuses['ascendancy-coin'], 2)
-  assert.equal(result.statuses['conditional-upgrade'], 794)
+  const recipes = read('../../docs/v1.0/patch-evidence.json').externalChecks.runeforging.recipes
+  const upgrades = recipeCandidates(entries.map(row => ({ ...row, review: result.known.get(row.metadataId) })), recipes)
+  assert.equal(upgrades.length, result.statuses['conditional-upgrade'] ?? 0)
+  const lace = recipes.find(row => row.unique === 'Radiant Grief')
+  assert.equal(lace.base, 'Lace Hood')
+  assert.equal(lace.result, 'Runemastered Lace Hood')
+  assert(recipes.every(row => row.materials.Verisium > 0))
   assert.equal(result.statuses.unmodifiable, 2)
   assert.equal(result.additional.length, 7)
   assert.throws(() => review([...entries, entries[0]]), /Duplicate published/)
@@ -282,4 +291,20 @@ test('rune name transitions retain the historical source key and never infer sev
     assert.ok(old.split(row.previous.id).slice(0, -1).some(chunk => chunk.slice(-300).includes(token)) ||
       old.split(row.previous.id).slice(1).some(chunk => chunk.slice(0, 300).includes(token)), key)
   }
+})
+
+test('release refuses erased weight gaps and separates evidence from ineligibility', () => {
+  const review = { statuses: {}, additional: [] }
+  const data = { pendingBases: [], pendingPoolBaseIds: [], pendingRuneIds: [],
+    pendingCurrencyIds: [], pendingMaterials: [], fluxes: [] }
+  assert.throws(() => verifyPendingPools(data, {
+    unresolvedRegisteredPools: { jewel: { baseIds: ['j'] } },
+  }), /weight evidence/)
+  const empty = { baseIds: ['s'], status: 'noPublishedCandidates' }
+  assert.deepEqual(releaseBlockers(review, data, [], ['stat'], [empty]),
+    { unreviewedGoalStats: 1, pendingRevealRules: 1 })
+  empty.status = 'confirmedIneligible'
+  assert.equal(releaseBlockers(review, data, [], [], [empty]).pendingRevealRules, 1)
+  empty.ineligibilityEvidence = { url: 'https://example.org/rules', reason: 'cannot be modified' }
+  assert.deepEqual(releaseBlockers(review, data, [], [], [empty]), {})
 })

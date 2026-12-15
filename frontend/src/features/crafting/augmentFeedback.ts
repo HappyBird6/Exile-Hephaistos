@@ -37,7 +37,20 @@ export function augmentFeedbackLines(
 ): string[] | undefined {
   const entry = augments.find((a) => a.id === id)
   if (!entry) return undefined
-  const lines = groups.flatMap((classes, index) => {
+  const grouped = new Set<string>(groups.flat())
+  const sections = [
+    ...groups.map((classes, index) => ({
+      classes,
+      label: labels[locale][index],
+    })),
+    ...Object.keys(entry.effects)
+      .filter((itemClass) => !grouped.has(itemClass))
+      .map((itemClass) => ({
+        classes: [itemClass],
+        label: uiText(itemClass, locale),
+      })),
+  ]
+  const lines = sections.flatMap(({ classes, label }) => {
     const effects = new Map<string, string[]>()
     for (const itemClass of classes) {
       const text =
@@ -51,7 +64,7 @@ export function augmentFeedbackLines(
     }
     return [...effects].map(
       ([effect, parts]) =>
-        `${labels[locale][index]}${effects.size > 1 || parts.length < classes.length ? ` (${parts.map((part) => uiText(part, locale)).join(', ')})` : ''}: ${effect}`,
+        `${label}${effects.size > 1 || parts.length < classes.length ? ` (${parts.map((part) => uiText(part, locale)).join(', ')})` : ''}: ${effect}`,
     )
   })
   if (entry.limit) {

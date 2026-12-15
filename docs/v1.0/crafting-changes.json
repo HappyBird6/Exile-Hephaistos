@@ -158,21 +158,8 @@
     }
   },
   "pendingRuneIds": [
-    "Legacy_of_Bristleboar",
-    "Legacy_of_Wanderlust",
-    "Legacy_of_The_Smiling_Knight",
-    "Legacy_of_Edyrns_Tusks",
-    "Legacy_of_The_Blood_Thorn",
-    "Legacy_of_Elevore",
-    "Legacy_of_Spiteful_Floret",
     "Rune_of_Acrobatics",
-    "Lesser_Stone_Rune",
-    "Stone_Rune",
-    "Greater_Stone_Rune",
-    "Perfect_Stone_Rune",
-    "Fox_Idol",
-    "Idol_of_Thruldana",
-    "Idol_of_Maxarius"
+    "Fox_Idol"
   ],
   "retiredAugments": [
     "Legacy_of_Kingsguard",
@@ -1441,7 +1428,163 @@
     "Legacy_of_Bristleboar": {
       "metadataId": "Metadata/Items/SoulCores/RuneOlrothsLegacyBristleboar",
       "url": "https://poe2db.tw/us/Legacy_of_Bristleboar",
-      "sha256": "13d5bd8920c4c0397f01a66160759951854943624bc873868fdbb095e81bcb2e"
+      "sha256": "3fea7a78cd2d236cfdfc7cff92bb60586fc6f3bf026dbc1a9247c59e7c032160",
+      "verified": true,
+      "localeHashes": {
+        "en": "3fea7a78cd2d236cfdfc7cff92bb60586fc6f3bf026dbc1a9247c59e7c032160",
+        "ko": "632bdb133a2334b0dfae0885795f2372bb9495a7a7bf1f14c3ab8e24c9e4b351",
+        "ja": "fcb0bb667649da0448ca85d55769f67b38ab0bbf6c1e60cfaf43643f043186c4",
+        "zh-TW": "a60748b54db07ab06aac3e3f84f23afb28c0f88ffca75f8df1ab8c0ee7ace634",
+        "zh-CN": "090d5009d1efcea717661bb3e07783ff256e187ebba7328294084bf5f0c302d6",
+        "ru": "b82371d9f2f4fa805a7c318be7a4cc4d3c3a3e1caa5c0850e10c53ffbb367e75",
+        "th": "0eeb3af77c7fde3b9bbd8bb65c4992af1d1aff75ff7f74c0d796e2977c99243d",
+        "es": "cd42271d48dab9742728999ac0eb553f76b2d35a83dbde73d283c9f444bf4585"
+      },
+      "retrievedAt": "2026-12-15",
+      "localizedGroups": {
+        "Body Armours": {
+          "ordinary": {
+            "en": [
+              {
+                "template": "Every Rage also grants {v0} Life Regeneration per second, Gain {v1} Rage when Hit by an Enemy",
+                "values": [
+                  "1",
+                  "5"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "격노 1당 1초마다 {v0}의 생명력 재생 제공, 적에게 명중당하면 격노 {v1} 획득",
+                "values": [
+                  "1",
+                  "5"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "憤怒のそれぞれのスタックは毎秒{v0}のライフ自動回復を付与する, 敵によるヒットを受けた時に憤怒を{v1}獲得する",
+                "values": [
+                  "1",
+                  "5"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "每一盛怒同時會賦予{v0}每秒生命回復, 遭敵人擊中時，獲得{v1}層盛怒",
+                "values": [
+                  "1",
+                  "5"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "每点怒火同样每秒使生命回复 {v0} 点, 被敌人击中时获得 {v1} 点怒火",
+                "values": [
+                  "1",
+                  "5"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "Каждая единица свирепости также дарует регенерацию {v0} здоровья в секунду, Дарует {v1} свирепости при получении удара от врага",
+                "values": [
+                  "1",
+                  "5"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "สถานะ คลั่ง แต่ละระดับ มอบม็อด: ฟื้นฟูพลังชีวิต {v0} ต่อวินาที เช่นกัน, ได้รับสถานะ คลั่ง {v1} ระดับ เมื่อถูกปะทะจากศัตรู",
+                "values": [
+                  "1",
+                  "5"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "Cada acumulación de furia también otorga {v0} de regeneración de vida por segundo, Ganas {v1} de furia cuando recibes un impacto de un enemigo",
+                "values": [
+                  "1",
+                  "5"
+                ]
+              }
+            ]
+          },
+          "bonded": {
+            "en": [
+              {
+                "template": "{v0} to Maximum Rage",
+                "values": [
+                  "+3"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "격노 최대치 {v0}",
+                "values": [
+                  "+3"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "憤怒の最大数 {v0}",
+                "values": [
+                  "+3"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "{v0}層最大盛怒",
+                "values": [
+                  "+3"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "{v0} 怒火上限",
+                "values": [
+                  "+3"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "{v0} к максимуму свирепости",
+                "values": [
+                  "+3"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "จำนวนสูงสุดของสถานะ คลั่ง {v0} ระดับ",
+                "values": [
+                  "+3"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "{v0} al máximo de furia",
+                "values": [
+                  "+3"
+                ]
+              }
+            ]
+          }
+        }
+      }
     },
     "Legacy_of_The_Unleashed": {
       "metadataId": "Metadata/Items/SoulCores/RuneOlrothsLegacyTheUnleashed",
@@ -1460,7 +1603,155 @@
     "Legacy_of_Wanderlust": {
       "metadataId": "Metadata/Items/SoulCores/RuneOlrothsLegacyWanderlust",
       "url": "https://poe2db.tw/us/Legacy_of_Wanderlust",
-      "sha256": "8162d613de96da5226db97dcdf44d2b464af5aff5177a00de6c62482b4e2436e"
+      "sha256": "f0f23ed5074a166e2cedd15a2997366788528d0742f4a0f4ce25b9782d7893ec",
+      "verified": true,
+      "localeHashes": {
+        "en": "f0f23ed5074a166e2cedd15a2997366788528d0742f4a0f4ce25b9782d7893ec",
+        "ko": "d746f32a40b5484f5c211178c95f7615aa2d436ebae8457319f9df2adbf40ec8",
+        "ja": "ec80ff6a65a9a4a50a9b51d5f722e212eff6a137b910e3e92cd272769574b8fc",
+        "zh-TW": "c0898c6894a56d9698362d20d6b1c4530a29cdec33cbca8e212ca341cb3a0961",
+        "zh-CN": "69af7c39ebe98a594b7604338e55faa56c34319525a9390c6a1a7d61d1d44e7b",
+        "ru": "2a5507511b55769ad16384ed93999ee7245088ef89fe6798874070a76ea5a564",
+        "th": "fe9ae01e1b4fbf184aaa75aaf4f690fb41e8bb880f74f7f139db824c65bd2349",
+        "es": "bd32d57d4f1c4bb805e8a24fa4a18d0dbc83e551b35cf5905aad70546ef2ff60"
+      },
+      "retrievedAt": "2026-12-15",
+      "localizedGroups": {
+        "Boots": {
+          "ordinary": {
+            "en": [
+              {
+                "template": "{v0}% reduced Slowing Potency of Debuffs on You",
+                "values": [
+                  "66"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "디버프의 감속 효력 {v0}% 감소",
+                "values": [
+                  "66"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "プレイヤーに対する減速のデバフのポテンシャルが{v0}%減少する",
+                "values": [
+                  "66"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "減少{v0}%你身上的減益效果緩速程度",
+                "values": [
+                  "66"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "你受到的异常状态的减速强度降低 {v0}%",
+                "values": [
+                  "66"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "{v0}% ослабление влияния замедления от отрицательных эффектов на вас",
+                "values": [
+                  "66"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "ลดศักยภาพความเชื่องช้าของ ดีบัฟ ต่อตัวคุณ {v0}%",
+                "values": [
+                  "66"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "La potencia ralentizadora de los efectos nocivos está reducida un {v0}% sobre ti",
+                "values": [
+                  "66"
+                ]
+              }
+            ]
+          },
+          "bonded": {
+            "en": [
+              {
+                "template": "{v0}% increased Movement Speed",
+                "values": [
+                  "5"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "이동 속도 {v0}% 증가",
+                "values": [
+                  "5"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "移動スピードが{v0}%増加する",
+                "values": [
+                  "5"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "增加{v0}%移動速度",
+                "values": [
+                  "5"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "移动速度提高 {v0}%",
+                "values": [
+                  "5"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "{v0}% повышение скорости передвижения",
+                "values": [
+                  "5"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "เพิ่มความเร็วในการเคลื่อนที่ {v0}%",
+                "values": [
+                  "5"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "Velocidad de movimiento aumentada un {v0}%",
+                "values": [
+                  "5"
+                ]
+              }
+            ]
+          }
+        }
+      }
     },
     "Legacy_of_Hoghunt": {
       "metadataId": "Metadata/Items/SoulCores/RuneOlrothsLegacyHoghunt",
@@ -1494,27 +1785,767 @@
     "Legacy_of_The_Smiling_Knight": {
       "metadataId": "Metadata/Items/SoulCores/RuneOlrothsLegacyTheSmilingKnight",
       "url": "https://poe2db.tw/us/Legacy_of_The_Smiling_Knight",
-      "sha256": "e5770f84af0f3ef8e6e6bcb5e0bae3d335782fe6bc7ba021d86a8cd162351935"
+      "sha256": "5564054ffda5eba723202aaf234e58303e923a1dbe1c3e3197aafa98181d2818",
+      "verified": true,
+      "localeHashes": {
+        "en": "5564054ffda5eba723202aaf234e58303e923a1dbe1c3e3197aafa98181d2818",
+        "ko": "690f4fa39df2d08e68f74132cd105d47c85ef5b6a646a069dd7853bd9c0311a8",
+        "ja": "5736fad69bb314ac78fee0edfc8b7acddaaa4d3cd72c6bc1dedb1466f52e363c",
+        "zh-TW": "533ebb003472362df3082b14cad5463e777c85e1958f32439b48e08866276c03",
+        "zh-CN": "df711848b0173e779ab8c26b918e0163403bba5e677fde8d42d5428487e54aa2",
+        "ru": "05367659a1dbd4c181a7a3bd6fae7977c221bd310e0798d50a478febcd5da1a5",
+        "th": "8a2ecb4686c5e8a4eb55697e34900ca8946e1c4ee24dfa23d722ca01f4b63841",
+        "es": "8357fe8a2d64112a99ef52e57fbc4d62b8c2716d0d7359e157b4d1e4d15d47a1"
+      },
+      "retrievedAt": "2026-12-15",
+      "localizedGroups": {
+        "Helmets": {
+          "ordinary": {
+            "en": [
+              {
+                "template": "{v0}% chance to Aggravate Bleeding on targets you Critically Hit with Attacks",
+                "values": [
+                  "50"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "공격 치명타 명중 시 {v0}%의 확률로 대상의 출혈 가중",
+                "values": [
+                  "50"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "プレイヤーがアタックでクリティカルヒットを与えた対象に付与した出血を{v0}%の確率で悪化させる",
+                "values": [
+                  "50"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "你的攻擊暴擊時，有{v0}%機率加劇目標身上的流血",
+                "values": [
+                  "50"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "攻击暴击有 {v0}% 的几率使目标身上的流血效果变为恶性",
+                "values": [
+                  "50"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "{v0}% шанс усугубить кровотечение на врагах, по которым вы наносите критический удар атаками",
+                "values": [
+                  "50"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "มีโอกาสทำให้สถานะ เลือดไหล ของเป้าหมายที่คุณปะทะคริติคอลด้วยการโจมตี เลือดไหลรุนแรง {v0}%",
+                "values": [
+                  "50"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "{v0}% de probabilidad de agravar el sangrado de los objetivos a los que impactas críticamente con ataques",
+                "values": [
+                  "50"
+                ]
+              }
+            ]
+          },
+          "bonded": {
+            "en": [
+              {
+                "template": "{v0}% increased Critical Hit Chance",
+                "values": [
+                  "15"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "치명타 확률 {v0}% 증가",
+                "values": [
+                  "15"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "クリティカルヒット率が{v0}%増加する",
+                "values": [
+                  "15"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "增加{v0}%暴擊率",
+                "values": [
+                  "15"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "暴击率提高 {v0}%",
+                "values": [
+                  "15"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "{v0}% повышение шанса критического удара",
+                "values": [
+                  "15"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "เพิ่มโอกาสปะทะคริติคอล {v0}%",
+                "values": [
+                  "15"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "Probabilidad de impacto crítico aumentada un {v0}%",
+                "values": [
+                  "15"
+                ]
+              }
+            ]
+          }
+        }
+      }
     },
     "Legacy_of_Edyrns_Tusks": {
       "metadataId": "Metadata/Items/SoulCores/RuneOlrothsLegacyEdyrnsTusks",
       "url": "https://poe2db.tw/us/Legacy_of_Edyrns_Tusks",
-      "sha256": "fd58814aaf62aa09b298c58c74a623c688f475da6d25e41ee4ef44f6b80d54b5"
+      "sha256": "e75e34505bda6cde04e829a790aef0527550d13cbb01a64af1fd50c0e11afd37",
+      "verified": true,
+      "localeHashes": {
+        "en": "e75e34505bda6cde04e829a790aef0527550d13cbb01a64af1fd50c0e11afd37",
+        "ko": "8627f32c5789ae7509fe366ea43c56417af908821f949a583ba290aa0502a441",
+        "ja": "04a677449ea95472e0b5d46c438bc2cb5345d60f300664ee2dfaed83aa53ee04",
+        "zh-TW": "6bbdc388e76e8bb72407dc64de5e245d32095a05018eaced616c5f23eb8d9339",
+        "zh-CN": "34043fcf2b69ebb571400281f82c2ed6ee3e2de484503d8a66f1fd3b4929470d",
+        "ru": "3b9bec94d4562a0fb305e611281ac40f8d21f3f053f4e8d5aba369de422cfe4b",
+        "th": "c5b6207527a93e34b59fc644d6b1676d7a13311acf61efb7f9edbcb52f2180b1",
+        "es": "b523ce0083684ff2f9febb8dd8cc01e7b58e5ec9488d5f4b6db012fab19a3377"
+      },
+      "retrievedAt": "2026-12-15",
+      "localizedGroups": {
+        "Body Armours": {
+          "ordinary": {
+            "en": [
+              {
+                "template": "{v0} to {v1} Physical Thorns damage",
+                "values": [
+                  "120",
+                  "160"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "{v0}~{v1} 물리 가시 피해",
+                "values": [
+                  "120",
+                  "160"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "{v0}から{v1}の物理棘ダメージ",
+                "values": [
+                  "120",
+                  "160"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "{v0}至{v1}點物理荊棘傷害",
+                "values": [
+                  "120",
+                  "160"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "{v0} - {v1} 物理荆棘伤害",
+                "values": [
+                  "120",
+                  "160"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "От {v0} до {v1} физического урона шипами",
+                "values": [
+                  "120",
+                  "160"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "ความเสียหาย ผิวหนาม กายภาพ {v0} ถึง {v1}",
+                "values": [
+                  "120",
+                  "160"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "De {v0} a {v1} de daño físico de las espinas",
+                "values": [
+                  "120",
+                  "160"
+                ]
+              }
+            ]
+          },
+          "bonded": {
+            "en": [
+              {
+                "template": "{v0}% increased Thorns damage",
+                "values": [
+                  "35"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "가시 피해 {v0}% 증가",
+                "values": [
+                  "35"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "棘ダメージが{v0}%増加する",
+                "values": [
+                  "35"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "增加{v0}%荊棘傷害",
+                "values": [
+                  "35"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "荆棘伤害提高 {v0}%",
+                "values": [
+                  "35"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "{v0}% увеличение урона шипами",
+                "values": [
+                  "35"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "เพิ่มความเสียหายของ ผิวหนาม {v0}%",
+                "values": [
+                  "35"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "Daño de las espinas aumentado un {v0}%",
+                "values": [
+                  "35"
+                ]
+              }
+            ]
+          }
+        }
+      }
     },
     "Legacy_of_The_Blood_Thorn": {
       "metadataId": "Metadata/Items/SoulCores/RuneOlrothsLegacyTheBloodThorn",
       "url": "https://poe2db.tw/us/Legacy_of_The_Blood_Thorn",
-      "sha256": "3a5be4712f3fbe47a7218ef83f7720e8a322487bdc4030b934d8c415d0e77a4f"
+      "sha256": "c8764a92fa7d1f08f21394fb79320d5d0a8468f4d2edbfa4b94ad29ea0857d6f",
+      "verified": true,
+      "localeHashes": {
+        "en": "c8764a92fa7d1f08f21394fb79320d5d0a8468f4d2edbfa4b94ad29ea0857d6f",
+        "ko": "73c4186197ef70cc88e4e2550197229186a6294e67f7f0185dec66f86e05028c",
+        "ja": "818c3bdeb67de6c7fa99ea510475cd27682e15def275f581f523df0a8a812bfa",
+        "zh-TW": "64da1da38da6d2baa5e12e99e4d477d7a686a3e90d391c288d8aeda42a167fe4",
+        "zh-CN": "1b8da508082ddb83f799e496c5d05c4f59587a03b1b13f0946eff4ab55f5002a",
+        "ru": "07dffa92e20d50b49b9c4864444192eccb56f3572823f8edb05d2d87bf65cd1e",
+        "th": "eee39632f5084514a8a2c1f7aca9815d02763ffc6b06a92cb36a5c5939d36d20",
+        "es": "6ae50db3ed9c0b58bfe61403217e425756135bfa11094aef4bcd3326d18dbbd6"
+      },
+      "retrievedAt": "2026-12-15",
+      "localizedGroups": {
+        "Quarterstaves": {
+          "ordinary": {
+            "en": [
+              {
+                "template": "Adds {v0} to {v1} Physical Damage",
+                "values": [
+                  "10",
+                  "17"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "물리 피해 {v0}~{v1} 추가",
+                "values": [
+                  "10",
+                  "17"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "{v0}から{v1}の物理ダメージを追加する",
+                "values": [
+                  "10",
+                  "17"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "附加{v0}至{v1}物理傷害",
+                "values": [
+                  "10",
+                  "17"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "附加 {v0} - {v1} 物理伤害",
+                "values": [
+                  "10",
+                  "17"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "Добавляет от {v0} до {v1} физического урона",
+                "values": [
+                  "10",
+                  "17"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "เสริมความเสียหาย กายภาพ {v0} ถึง {v1}",
+                "values": [
+                  "10",
+                  "17"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "Agrega de {v0} a {v1} de daño físico",
+                "values": [
+                  "10",
+                  "17"
+                ]
+              }
+            ]
+          },
+          "bonded": {
+            "en": [
+              {
+                "template": "{v0}% to Thorns Critical Hit Chance",
+                "values": [
+                  "+5"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "가시 치명타 명중 확률 {v0}%",
+                "values": [
+                  "+5"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "棘クリティカルヒット率 {v0}%",
+                "values": [
+                  "+5"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "{v0}%荊棘的暴擊率",
+                "values": [
+                  "+5"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "荆棘暴击几率 {v0}%",
+                "values": [
+                  "+5"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "{v0}% к шансу критического удара шипами",
+                "values": [
+                  "+5"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "ผิวหนาม มีโอกาสปะทะคริติคอล {v0}%",
+                "values": [
+                  "+5"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "{v0}% a la probabilidad de impacto crítico de las espinas",
+                "values": [
+                  "+5"
+                ]
+              }
+            ]
+          }
+        }
+      }
     },
     "Legacy_of_Elevore": {
       "metadataId": "Metadata/Items/SoulCores/RuneOlrothsLegacyElevore",
       "url": "https://poe2db.tw/us/Legacy_of_Elevore",
-      "sha256": "0173dd711d02d1da42c5cb9acfa955a61f75f588b212d8c5fc2ecc4634810b13"
+      "sha256": "02a8f902cfe0f209c655fda1faf399ed315e28d1dda7edd1af40a7ee53dcc19f",
+      "verified": true,
+      "localeHashes": {
+        "en": "02a8f902cfe0f209c655fda1faf399ed315e28d1dda7edd1af40a7ee53dcc19f",
+        "ko": "e150f68ad8f3b37fdb18b34c956c0961f61dc8e93ad00b422ce503927eb0855b",
+        "ja": "e375f464deefe23113580ade499dce3a467967887ea1c44399bd2924d8b7b5a6",
+        "zh-TW": "021d0e53fcdc7059c22172f8e3dc042783b0f9b1b4ec509f15ab00e93db210cc",
+        "zh-CN": "e2cbf845000e661848d342421c5d21050aca0556c49bd6477b45222d7c29d764",
+        "ru": "5c77bc9bc18ce54a1f432f239cb33be248a692c04c5e781c5aad21643e524c7e",
+        "th": "51c5ec4966b4409ed3a97aab6fe96d682516bc1ce27d93573958426bc350c293",
+        "es": "d010932f3342ac8c28f3b6b7b93ee9075a21758346b370cfb3a527ca433d231f"
+      },
+      "retrievedAt": "2026-12-15",
+      "localizedGroups": {
+        "Helmets": {
+          "ordinary": {
+            "en": [
+              {
+                "template": "Use a Random Charm when you Deflect a Hit",
+                "values": []
+              }
+            ],
+            "ko": [
+              {
+                "template": "명중을 튕겨낼 시 무작위 호신부 사용",
+                "values": []
+              }
+            ],
+            "ja": [
+              {
+                "template": "ヒットを受け流した時にランダムなチャームを1個使用する",
+                "values": []
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "當你偏斜一次擊中使用一個隨機護符",
+                "values": []
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "偏转击中时随机使用一个咒符",
+                "values": []
+              }
+            ],
+            "ru": [
+              {
+                "template": "Использует случайный оберег, когда вы отклоняете удар",
+                "values": []
+              }
+            ],
+            "th": [
+              {
+                "template": "ใช้ของขลังแบบสุ่ม 1 ชิ้น เมื่อคุณปัดป้องการปะทะ",
+                "values": []
+              }
+            ],
+            "es": [
+              {
+                "template": "Usas un vial aleatorio cuando desvías un impacto",
+                "values": []
+              }
+            ]
+          },
+          "bonded": {
+            "en": [
+              {
+                "template": "Charms gain {v0} charges per Second",
+                "values": [
+                  "0.5"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "호신부가 1초마다 충전 {v0} 획득",
+                "values": [
+                  "0.5"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "チャームは毎秒{v0}のチャージを獲得する",
+                "values": [
+                  "0.5"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "護符每秒獲得{v0}充能",
+                "values": [
+                  "0.5"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "咒符每秒获得 {v0} 次充能",
+                "values": [
+                  "0.5"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "Обереги получают зарядов в секунду: {v0}",
+                "values": [
+                  "0.5"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "ของขลัง ได้รับ {v0} ชาร์จต่อวินาที",
+                "values": [
+                  "0.5"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "Los viales ganan {v0} cargas por segundo",
+                "values": [
+                  "0.5"
+                ]
+              }
+            ]
+          }
+        }
+      }
     },
     "Legacy_of_Spiteful_Floret": {
       "metadataId": "Metadata/Items/SoulCores/RuneOlrothsLegacySpitefulFloret",
       "url": "https://poe2db.tw/us/Legacy_of_Spiteful_Floret",
-      "sha256": "b651095d71e0019237b57ed305d8a766d0af2ba7ac49f0fa31b042c1182e3466"
+      "sha256": "b93b414464dbbb489d12af148d620b2d90897d7f428e8e8db429e2a2e15ca813",
+      "verified": true,
+      "localeHashes": {
+        "en": "b93b414464dbbb489d12af148d620b2d90897d7f428e8e8db429e2a2e15ca813",
+        "ko": "231fffc83e2fde2e76929cbea3a64a4bc1d630fe89f6889b0712f9093e797591",
+        "ja": "6d4c63ceb4fd36f9a1bf52c79f8b8a4d80ffe19b9dd1a62644fe4c1c61b63c51",
+        "zh-TW": "b76ce77cf1eeeb78869c774d4aef1c20e4516e83c69e02543c9af5163b871af8",
+        "zh-CN": "7d1503e7a4394a5030e5a8d3beeefcc6cab3cd8541640852640bc4c4bceb228d",
+        "ru": "c61746fab7b8f8f17a45000c7a3998192ee534fee117d19150b2f91d66489c66",
+        "th": "565b082a52e3934264724ec98399d3c5d82c3d0a00ca235b1e139a9a3bfce65e",
+        "es": "7069f114cf5cc1cf1421c547eb84ccdb466cd146ed19b89ad885120232d348f7"
+      },
+      "retrievedAt": "2026-12-15",
+      "localizedGroups": {
+        "Talismans": {
+          "ordinary": {
+            "en": [
+              {
+                "template": "Every 5 Rage also grants {v0}% of Damage taken Recouped as Life",
+                "values": [
+                  "5"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "격노 5당 받는 피해의 {v0}%를 생명력으로 회생하는 효과도 부여",
+                "values": [
+                  "5"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "憤怒5ごとにダメージの{v0}%をライフとして回収するも付与する",
+                "values": [
+                  "5"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "每5盛怒同時賦予承受傷害{v0}%的生命補償",
+                "values": [
+                  "5"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "每 5 点怒火使所受伤害的 {v0}% 吸纳为生命",
+                "values": [
+                  "5"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "Каждые 5 свирепости также даруют восполнение {v0}% полученного урона в виде здоровья",
+                "values": [
+                  "5"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "สถานะ คลั่ง แต่ละ 5 ระดับ มอบม็อด: ความเสียหายที่ได้รับ {v0}% ถูกเยียวยาเป็น พลังชีวิต",
+                "values": [
+                  "5"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "Cada 5 de furia también otorgan un {v0}% del daño recibido recobrado como vida",
+                "values": [
+                  "5"
+                ]
+              }
+            ]
+          },
+          "bonded": {
+            "en": [
+              {
+                "template": "{v0} to Strength",
+                "values": [
+                  "+10"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "힘 {v0}",
+                "values": [
+                  "+10"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "筋力 {v0}",
+                "values": [
+                  "+10"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "{v0}點力量",
+                "values": [
+                  "+10"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "{v0} 力量",
+                "values": [
+                  "+10"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "{v0} к силе",
+                "values": [
+                  "+10"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "Strength {v0}",
+                "values": [
+                  "+10"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "{v0} a la fuerza",
+                "values": [
+                  "+10"
+                ]
+              }
+            ]
+          }
+        }
+      }
     },
     "Thruds_Might": {
       "metadataId": "Metadata/Items/SoulCores/RuneWarpingDestructionInfluence",
@@ -2245,46 +3276,1726 @@
     "Lesser_Stone_Rune": {
       "metadataId": "Metadata/Items/SoulCores/RuneStunLesser",
       "url": "https://poe2db.tw/us/Lesser_Stone_Rune",
-      "sha256": "db3d95235cc2dd2d2b712c6822cb1bda00e05f3eb425d26d9f404d80c4a85c50",
-      "verifiedGroups": [
-        "Bows"
-      ],
+      "sha256": "de3b0d19fbcd3e455a0db6a28b60a65627d7ccb4102e25ff0452d3b100e13916",
       "socketable": "Causes 20% increased Stun Buildup",
       "bonded": "40% increased Damage against Immobilised Enemies",
-      "verified": true
+      "verified": true,
+      "localeHashes": {
+        "en": "de3b0d19fbcd3e455a0db6a28b60a65627d7ccb4102e25ff0452d3b100e13916",
+        "ko": "76df8ed1f68bac4e4b0532e87623e1448a564e76d30d7aa9ca3cf44b145e90f1",
+        "ja": "3a3b087f80688436db937c6b323efe0b65c3eabc492fbe0fc6cdea90c1170605",
+        "zh-TW": "3d5741e33461c875d7f483182bcb92d967f75af801e70341928df054956a7727",
+        "zh-CN": "a7f562f168eedb0e3abc0fdfd1e9a32a6ab451c3c411b5136907224a8e6ff1c3",
+        "ru": "b911095216e70c758f72e3be17430fafcbf35b8dc8718ce0d84d63f23c741d8c",
+        "th": "760a22b012ffbc7cfff25f0a6c3e0190ca50d6a229e0c648acbc83492a071af6",
+        "es": "d1b00ac0461cee3be637e2a49d2dabeb1be9707ddf52516cc16a6d33c7439e94"
+      },
+      "localizedGroups": {
+        "Bows": {
+          "ordinary": {
+            "en": [
+              {
+                "template": "Causes {v0}% increased Stun Buildup",
+                "values": [
+                  "20"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "유발하는 기절 축적 {v0}% 증가",
+                "values": [
+                  "20"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "引き起こすスタン蓄積が{v0}%増加する",
+                "values": [
+                  "20"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "增加{v0}%暈眩累積",
+                "values": [
+                  "20"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "造成的晕眩积蓄值提高 {v0}%",
+                "values": [
+                  "20"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "Вызывает увеличенное на {v0}% накопление оглушения",
+                "values": [
+                  "20"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "เพิ่มการสะสมค่าสตัน {v0}%",
+                "values": [
+                  "20"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "Acumulación de aturdimiento aumentada un {v0}%",
+                "values": [
+                  "20"
+                ]
+              }
+            ]
+          },
+          "bonded": {
+            "en": [
+              {
+                "template": "{v0}% increased Damage against Immobilised Enemies",
+                "values": [
+                  "40"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "이동 불가 상태의 적에게 주는 피해 {v0}% 증가",
+                "values": [
+                  "40"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "移動不可状態の敵に対するダメージが{v0}%増加する",
+                "values": [
+                  "40"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "增加{v0}%對受禁錮敵人的傷害",
+                "values": [
+                  "40"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "对不可移动敌人的伤害提高 {v0}%",
+                "values": [
+                  "40"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "{v0}% увеличение урона по обездвиженным врагам",
+                "values": [
+                  "40"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "เพิ่มความเสียหาย {v0}% ต่อศัตรูที่ ขยับไม่ได้",
+                "values": [
+                  "40"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "Daño aumentado un {v0}% contra los enemigos inmovilizados",
+                "values": [
+                  "40"
+                ]
+              }
+            ]
+          }
+        },
+        "Wands": {
+          "ordinary": {
+            "en": [
+              {
+                "template": "Add {v0}% of maximum Energy Shield to your Stun Threshold",
+                "values": [
+                  "10"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "에너지 보호막 최대치의 {v0}%를 기절 한계치에 추가",
+                "values": [
+                  "10"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "最大エナジーシールドの{v0}%をスタン閾値に追加する",
+                "values": [
+                  "10"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "增加等同於你{v0}%最大能量護盾的暈眩門檻",
+                "values": [
+                  "10"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "最大能量护盾的 {v0}% 加入你的晕眩阈值",
+                "values": [
+                  "10"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "Добавляет {v0}% от максимума энергетического щита к вашему порогу оглушения",
+                "values": [
+                  "10"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "นำโล่พลังงานสูงสุด {v0}% ไปเสริมเป็นความยากในการติดสถานะ สตัน ของคุณ",
+                "values": [
+                  "10"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "Agrega el {v0}% de tu escudo de energía máximo a tu umbral de aturdimiento",
+                "values": [
+                  "10"
+                ]
+              }
+            ]
+          },
+          "bonded": {
+            "en": [
+              {
+                "template": "{v0}% increased Immobilisation Buildup",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "이동 불가 축적 {v0}% 증가",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "移動不可蓄積が{v0}%増加する",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "增加{v0}%禁錮累積",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "不可移动积蓄提高 {v0}%",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "{v0}% увеличение накопления шкалы обездвиживания",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "เพิ่มการสะสมค่าขยับไม่ได้ {v0}%",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "Acumulación de inmovilización aumentada un {v0}%",
+                "values": [
+                  "30"
+                ]
+              }
+            ]
+          }
+        },
+        "Gloves": {
+          "ordinary": {
+            "en": [
+              {
+                "template": "{v0} to Stun and Ailment Threshold",
+                "values": [
+                  "+50"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "기절 및 상태 이상 한계치 {v0}",
+                "values": [
+                  "+50"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "スタンおよび状態異常閾値 {v0}",
+                "values": [
+                  "+50"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "{v0}暈眩和異常狀態門檻",
+                "values": [
+                  "+50"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "{v0} 晕眩和异常状态阈值",
+                "values": [
+                  "+50"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "{v0} к порогу оглушения и состояний",
+                "values": [
+                  "+50"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "ความยากในการติดสถานะ สตันและสถานะเจ็บป่วย {v0}",
+                "values": [
+                  "+50"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "{v0} al umbral de aturdimiento y de estados alterados",
+                "values": [
+                  "+50"
+                ]
+              }
+            ]
+          },
+          "bonded": {
+            "en": [
+              {
+                "template": "{v0} to maximum Life, {v1} to maximum Mana",
+                "values": [
+                  "+20",
+                  "+20"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "생명력 최대치 {v0}, 마나 최대치 {v1}",
+                "values": [
+                  "+20",
+                  "+20"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "最大ライフ {v0}, 最大マナ {v1}",
+                "values": [
+                  "+20",
+                  "+20"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "{v0}最大生命, {v1}最大魔力",
+                "values": [
+                  "+20",
+                  "+20"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "{v0} 生命上限, {v1} 魔力上限",
+                "values": [
+                  "+20",
+                  "+20"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "{v0} к максимуму здоровья, {v1} к максимуму маны",
+                "values": [
+                  "+20",
+                  "+20"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "พลังชีวิตสูงสุด {v0}, มานาสูงสุด {v1}",
+                "values": [
+                  "+20",
+                  "+20"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "{v0} a la vida máxima, {v1} al maná máximo",
+                "values": [
+                  "+20",
+                  "+20"
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "retrievedAt": "2026-12-15"
     },
     "Stone_Rune": {
       "metadataId": "Metadata/Items/SoulCores/RuneStun",
       "url": "https://poe2db.tw/us/Stone_Rune",
-      "sha256": "95479954bbd8988c98f41c9ce6b11e5f5b3167cf6b80c07e651c96b8ee7eca78",
-      "verifiedGroups": [
-        "Bows"
-      ],
+      "sha256": "6947b354aef6ddffe7b477cd6ac1dfefe41ece54251a8020f63210a1f88d942f",
       "socketable": "Causes 30% increased Stun Buildup",
       "bonded": "40% increased Damage against Immobilised Enemies",
-      "verified": true
+      "verified": true,
+      "localeHashes": {
+        "en": "6947b354aef6ddffe7b477cd6ac1dfefe41ece54251a8020f63210a1f88d942f",
+        "ko": "511f0c73693c6a3c8a358a3025a03d2a62e3d37b07e51a389a4ea1c3b3bf2504",
+        "ja": "5fc85060e189efa4958260065f1519f5a15ef138d8cffd8ff760003409f4f6be",
+        "zh-TW": "09c1b2668fd2a3ce5db836d83e757271a362686057c01f092d949aee599e3422",
+        "zh-CN": "73e1d3274fbd08786fe3c2692a4bc9601b1933de5cca17b26cc23de61de1c2fe",
+        "ru": "fecadff5906d516b5d052477dda7beaa7ef80cd3d247ed2c365b86faeb3e79b2",
+        "th": "02d048295b56f6ba7e5f42f6a911e1780e70c58af91fc6bb6a3463a226f9dd97",
+        "es": "179666d1de4c2f04db0144f79b2e766c7d83e4317902b1a84698a566dd3033fa"
+      },
+      "localizedGroups": {
+        "Bows": {
+          "ordinary": {
+            "en": [
+              {
+                "template": "Causes {v0}% increased Stun Buildup",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "유발하는 기절 축적 {v0}% 증가",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "引き起こすスタン蓄積が{v0}%増加する",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "增加{v0}%暈眩累積",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "造成的晕眩积蓄值提高 {v0}%",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "Вызывает увеличенное на {v0}% накопление оглушения",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "เพิ่มการสะสมค่าสตัน {v0}%",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "Acumulación de aturdimiento aumentada un {v0}%",
+                "values": [
+                  "30"
+                ]
+              }
+            ]
+          },
+          "bonded": {
+            "en": [
+              {
+                "template": "{v0}% increased Damage against Immobilised Enemies",
+                "values": [
+                  "40"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "이동 불가 상태의 적에게 주는 피해 {v0}% 증가",
+                "values": [
+                  "40"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "移動不可状態の敵に対するダメージが{v0}%増加する",
+                "values": [
+                  "40"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "增加{v0}%對受禁錮敵人的傷害",
+                "values": [
+                  "40"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "对不可移动敌人的伤害提高 {v0}%",
+                "values": [
+                  "40"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "{v0}% увеличение урона по обездвиженным врагам",
+                "values": [
+                  "40"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "เพิ่มความเสียหาย {v0}% ต่อศัตรูที่ ขยับไม่ได้",
+                "values": [
+                  "40"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "Daño aumentado un {v0}% contra los enemigos inmovilizados",
+                "values": [
+                  "40"
+                ]
+              }
+            ]
+          }
+        },
+        "Wands": {
+          "ordinary": {
+            "en": [
+              {
+                "template": "Add {v0}% of maximum Energy Shield to your Stun Threshold",
+                "values": [
+                  "12"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "에너지 보호막 최대치의 {v0}%를 기절 한계치에 추가",
+                "values": [
+                  "12"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "最大エナジーシールドの{v0}%をスタン閾値に追加する",
+                "values": [
+                  "12"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "增加等同於你{v0}%最大能量護盾的暈眩門檻",
+                "values": [
+                  "12"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "最大能量护盾的 {v0}% 加入你的晕眩阈值",
+                "values": [
+                  "12"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "Добавляет {v0}% от максимума энергетического щита к вашему порогу оглушения",
+                "values": [
+                  "12"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "นำโล่พลังงานสูงสุด {v0}% ไปเสริมเป็นความยากในการติดสถานะ สตัน ของคุณ",
+                "values": [
+                  "12"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "Agrega el {v0}% de tu escudo de energía máximo a tu umbral de aturdimiento",
+                "values": [
+                  "12"
+                ]
+              }
+            ]
+          },
+          "bonded": {
+            "en": [
+              {
+                "template": "{v0}% increased Immobilisation Buildup",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "이동 불가 축적 {v0}% 증가",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "移動不可蓄積が{v0}%増加する",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "增加{v0}%禁錮累積",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "不可移动积蓄提高 {v0}%",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "{v0}% увеличение накопления шкалы обездвиживания",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "เพิ่มการสะสมค่าขยับไม่ได้ {v0}%",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "Acumulación de inmovilización aumentada un {v0}%",
+                "values": [
+                  "30"
+                ]
+              }
+            ]
+          }
+        },
+        "Gloves": {
+          "ordinary": {
+            "en": [
+              {
+                "template": "{v0} to Stun and Ailment Threshold",
+                "values": [
+                  "+80"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "기절 및 상태 이상 한계치 {v0}",
+                "values": [
+                  "+80"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "スタンおよび状態異常閾値 {v0}",
+                "values": [
+                  "+80"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "{v0}暈眩和異常狀態門檻",
+                "values": [
+                  "+80"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "{v0} 晕眩和异常状态阈值",
+                "values": [
+                  "+80"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "{v0} к порогу оглушения и состояний",
+                "values": [
+                  "+80"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "ความยากในการติดสถานะ สตันและสถานะเจ็บป่วย {v0}",
+                "values": [
+                  "+80"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "{v0} al umbral de aturdimiento y de estados alterados",
+                "values": [
+                  "+80"
+                ]
+              }
+            ]
+          },
+          "bonded": {
+            "en": [
+              {
+                "template": "{v0} to maximum Life, {v1} to maximum Mana",
+                "values": [
+                  "+20",
+                  "+20"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "생명력 최대치 {v0}, 마나 최대치 {v1}",
+                "values": [
+                  "+20",
+                  "+20"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "最大ライフ {v0}, 最大マナ {v1}",
+                "values": [
+                  "+20",
+                  "+20"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "{v0}最大生命, {v1}最大魔力",
+                "values": [
+                  "+20",
+                  "+20"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "{v0} 生命上限, {v1} 魔力上限",
+                "values": [
+                  "+20",
+                  "+20"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "{v0} к максимуму здоровья, {v1} к максимуму маны",
+                "values": [
+                  "+20",
+                  "+20"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "พลังชีวิตสูงสุด {v0}, มานาสูงสุด {v1}",
+                "values": [
+                  "+20",
+                  "+20"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "{v0} a la vida máxima, {v1} al maná máximo",
+                "values": [
+                  "+20",
+                  "+20"
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "retrievedAt": "2026-12-15"
     },
     "Greater_Stone_Rune": {
       "metadataId": "Metadata/Items/SoulCores/RuneStunGreater",
       "url": "https://poe2db.tw/us/Greater_Stone_Rune",
-      "sha256": "31a159ebb7f1c8487c78f6239a9a83824a3b8d308e75c868af3536bece2da827",
-      "verifiedGroups": [
-        "Bows"
-      ],
+      "sha256": "944b69fdca14c832612d9b62df73f4d20cfbb8a3aa544a54688a832b39db782b",
       "socketable": "Causes 40% increased Stun Buildup",
       "bonded": "40% increased Damage against Immobilised Enemies",
-      "verified": true
+      "verified": true,
+      "localeHashes": {
+        "en": "944b69fdca14c832612d9b62df73f4d20cfbb8a3aa544a54688a832b39db782b",
+        "ko": "23f9165b2b5acc872b5a690ab6afc7b402d56bc8085bf4ab7e064c1ad8e318aa",
+        "ja": "bfdaf5ddf1a6d0fecefc47e7aeb9bd0b9d929c76f27ef6afe01478ac5d825d71",
+        "zh-TW": "b2a32fd319f723afe0b4db5abbd2fd6bbf26969ed098c762c0c90995af74f369",
+        "zh-CN": "04c7f95e33e85c6d62b606110a14509ac01c22f11f80d55c1a3fdf4c71fdf880",
+        "ru": "678cf7cb774e922bfad197ec9f6457f0a40df312ec636b1230b454843d5a7af0",
+        "th": "d0e3d424a0c2eb18de8f05c0f6b78cf639197d84cb2ca645eb93a2824d095018",
+        "es": "a6bdce2cce4c8266af8801f7534495392713e532e01790efa890cbece01297b5"
+      },
+      "localizedGroups": {
+        "Bows": {
+          "ordinary": {
+            "en": [
+              {
+                "template": "Causes {v0}% increased Stun Buildup",
+                "values": [
+                  "40"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "유발하는 기절 축적 {v0}% 증가",
+                "values": [
+                  "40"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "引き起こすスタン蓄積が{v0}%増加する",
+                "values": [
+                  "40"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "增加{v0}%暈眩累積",
+                "values": [
+                  "40"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "造成的晕眩积蓄值提高 {v0}%",
+                "values": [
+                  "40"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "Вызывает увеличенное на {v0}% накопление оглушения",
+                "values": [
+                  "40"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "เพิ่มการสะสมค่าสตัน {v0}%",
+                "values": [
+                  "40"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "Acumulación de aturdimiento aumentada un {v0}%",
+                "values": [
+                  "40"
+                ]
+              }
+            ]
+          },
+          "bonded": {
+            "en": [
+              {
+                "template": "{v0}% increased Damage against Immobilised Enemies",
+                "values": [
+                  "40"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "이동 불가 상태의 적에게 주는 피해 {v0}% 증가",
+                "values": [
+                  "40"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "移動不可状態の敵に対するダメージが{v0}%増加する",
+                "values": [
+                  "40"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "增加{v0}%對受禁錮敵人的傷害",
+                "values": [
+                  "40"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "对不可移动敌人的伤害提高 {v0}%",
+                "values": [
+                  "40"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "{v0}% увеличение урона по обездвиженным врагам",
+                "values": [
+                  "40"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "เพิ่มความเสียหาย {v0}% ต่อศัตรูที่ ขยับไม่ได้",
+                "values": [
+                  "40"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "Daño aumentado un {v0}% contra los enemigos inmovilizados",
+                "values": [
+                  "40"
+                ]
+              }
+            ]
+          }
+        },
+        "Wands": {
+          "ordinary": {
+            "en": [
+              {
+                "template": "Add {v0}% of maximum Energy Shield to your Stun Threshold",
+                "values": [
+                  "14"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "에너지 보호막 최대치의 {v0}%를 기절 한계치에 추가",
+                "values": [
+                  "14"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "最大エナジーシールドの{v0}%をスタン閾値に追加する",
+                "values": [
+                  "14"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "增加等同於你{v0}%最大能量護盾的暈眩門檻",
+                "values": [
+                  "14"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "最大能量护盾的 {v0}% 加入你的晕眩阈值",
+                "values": [
+                  "14"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "Добавляет {v0}% от максимума энергетического щита к вашему порогу оглушения",
+                "values": [
+                  "14"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "นำโล่พลังงานสูงสุด {v0}% ไปเสริมเป็นความยากในการติดสถานะ สตัน ของคุณ",
+                "values": [
+                  "14"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "Agrega el {v0}% de tu escudo de energía máximo a tu umbral de aturdimiento",
+                "values": [
+                  "14"
+                ]
+              }
+            ]
+          },
+          "bonded": {
+            "en": [
+              {
+                "template": "{v0}% increased Immobilisation Buildup",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "이동 불가 축적 {v0}% 증가",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "移動不可蓄積が{v0}%増加する",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "增加{v0}%禁錮累積",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "不可移动积蓄提高 {v0}%",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "{v0}% увеличение накопления шкалы обездвиживания",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "เพิ่มการสะสมค่าขยับไม่ได้ {v0}%",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "Acumulación de inmovilización aumentada un {v0}%",
+                "values": [
+                  "30"
+                ]
+              }
+            ]
+          }
+        },
+        "Gloves": {
+          "ordinary": {
+            "en": [
+              {
+                "template": "{v0} to Stun and Ailment Threshold",
+                "values": [
+                  "+110"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "기절 및 상태 이상 한계치 {v0}",
+                "values": [
+                  "+110"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "スタンおよび状態異常閾値 {v0}",
+                "values": [
+                  "+110"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "{v0}暈眩和異常狀態門檻",
+                "values": [
+                  "+110"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "{v0} 晕眩和异常状态阈值",
+                "values": [
+                  "+110"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "{v0} к порогу оглушения и состояний",
+                "values": [
+                  "+110"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "ความยากในการติดสถานะ สตันและสถานะเจ็บป่วย {v0}",
+                "values": [
+                  "+110"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "{v0} al umbral de aturdimiento y de estados alterados",
+                "values": [
+                  "+110"
+                ]
+              }
+            ]
+          },
+          "bonded": {
+            "en": [
+              {
+                "template": "{v0} to maximum Life, {v1} to maximum Mana",
+                "values": [
+                  "+20",
+                  "+20"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "생명력 최대치 {v0}, 마나 최대치 {v1}",
+                "values": [
+                  "+20",
+                  "+20"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "最大ライフ {v0}, 最大マナ {v1}",
+                "values": [
+                  "+20",
+                  "+20"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "{v0}最大生命, {v1}最大魔力",
+                "values": [
+                  "+20",
+                  "+20"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "{v0} 生命上限, {v1} 魔力上限",
+                "values": [
+                  "+20",
+                  "+20"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "{v0} к максимуму здоровья, {v1} к максимуму маны",
+                "values": [
+                  "+20",
+                  "+20"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "พลังชีวิตสูงสุด {v0}, มานาสูงสุด {v1}",
+                "values": [
+                  "+20",
+                  "+20"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "{v0} a la vida máxima, {v1} al maná máximo",
+                "values": [
+                  "+20",
+                  "+20"
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "retrievedAt": "2026-12-15"
     },
     "Perfect_Stone_Rune": {
       "metadataId": "Metadata/Items/SoulCores/RuneStunPerfect",
       "url": "https://poe2db.tw/us/Perfect_Stone_Rune",
-      "sha256": "3b939c967b7071a00a7d7447065556c8d164e8afab28508b7240afddadcf61e2",
-      "verifiedGroups": [
-        "Bows"
-      ],
+      "sha256": "70ef3d268905e4cc169d9997461ffd30b50d75438f76e1a99592d509a3f30542",
       "socketable": "Causes 50% increased Stun Buildup",
       "bonded": "40% increased Damage against Immobilised Enemies",
-      "verified": true
+      "verified": true,
+      "localeHashes": {
+        "en": "70ef3d268905e4cc169d9997461ffd30b50d75438f76e1a99592d509a3f30542",
+        "ko": "c06c9f723918c28a5859d6ad15adaabe51163244bed1ce04013c787bee13e94f",
+        "ja": "9deec57c6c772f9750672ebb0675d7e66cdef2e39363f71571b10fb23d1894af",
+        "zh-TW": "3814914af3694f4eeed0e80dc22d99e91a27f5506086c4a92747b49d5b41c147",
+        "zh-CN": "69eecbee48b3915b74bf863b06f3e279b87ef278f80ff1362db940da6ee6bcec",
+        "ru": "b7f9e2a3c82ec829e80e22bb0a998a4dc542a50766e0ef26963b517f21d2fdd5",
+        "th": "f37a76ddf07096297c1866874d47c1bf0d933288163b08dbe16552bcbd53f3ef",
+        "es": "7193fb60031daf62cd06cf5d26aceef98d25791c0b04693725c7f54769f8f431"
+      },
+      "localizedGroups": {
+        "Bows": {
+          "ordinary": {
+            "en": [
+              {
+                "template": "Causes {v0}% increased Stun Buildup",
+                "values": [
+                  "50"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "유발하는 기절 축적 {v0}% 증가",
+                "values": [
+                  "50"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "引き起こすスタン蓄積が{v0}%増加する",
+                "values": [
+                  "50"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "增加{v0}%暈眩累積",
+                "values": [
+                  "50"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "造成的晕眩积蓄值提高 {v0}%",
+                "values": [
+                  "50"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "Вызывает увеличенное на {v0}% накопление оглушения",
+                "values": [
+                  "50"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "เพิ่มการสะสมค่าสตัน {v0}%",
+                "values": [
+                  "50"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "Acumulación de aturdimiento aumentada un {v0}%",
+                "values": [
+                  "50"
+                ]
+              }
+            ]
+          },
+          "bonded": {
+            "en": [
+              {
+                "template": "{v0}% increased Damage against Immobilised Enemies",
+                "values": [
+                  "40"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "이동 불가 상태의 적에게 주는 피해 {v0}% 증가",
+                "values": [
+                  "40"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "移動不可状態の敵に対するダメージが{v0}%増加する",
+                "values": [
+                  "40"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "增加{v0}%對受禁錮敵人的傷害",
+                "values": [
+                  "40"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "对不可移动敌人的伤害提高 {v0}%",
+                "values": [
+                  "40"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "{v0}% увеличение урона по обездвиженным врагам",
+                "values": [
+                  "40"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "เพิ่มความเสียหาย {v0}% ต่อศัตรูที่ ขยับไม่ได้",
+                "values": [
+                  "40"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "Daño aumentado un {v0}% contra los enemigos inmovilizados",
+                "values": [
+                  "40"
+                ]
+              }
+            ]
+          }
+        },
+        "Wands": {
+          "ordinary": {
+            "en": [
+              {
+                "template": "Add {v0}% of maximum Energy Shield to your Stun Threshold",
+                "values": [
+                  "16"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "에너지 보호막 최대치의 {v0}%를 기절 한계치에 추가",
+                "values": [
+                  "16"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "最大エナジーシールドの{v0}%をスタン閾値に追加する",
+                "values": [
+                  "16"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "增加等同於你{v0}%最大能量護盾的暈眩門檻",
+                "values": [
+                  "16"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "最大能量护盾的 {v0}% 加入你的晕眩阈值",
+                "values": [
+                  "16"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "Добавляет {v0}% от максимума энергетического щита к вашему порогу оглушения",
+                "values": [
+                  "16"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "นำโล่พลังงานสูงสุด {v0}% ไปเสริมเป็นความยากในการติดสถานะ สตัน ของคุณ",
+                "values": [
+                  "16"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "Agrega el {v0}% de tu escudo de energía máximo a tu umbral de aturdimiento",
+                "values": [
+                  "16"
+                ]
+              }
+            ]
+          },
+          "bonded": {
+            "en": [
+              {
+                "template": "{v0}% increased Immobilisation Buildup",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "이동 불가 축적 {v0}% 증가",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "移動不可蓄積が{v0}%増加する",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "增加{v0}%禁錮累積",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "不可移动积蓄提高 {v0}%",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "{v0}% увеличение накопления шкалы обездвиживания",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "เพิ่มการสะสมค่าขยับไม่ได้ {v0}%",
+                "values": [
+                  "30"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "Acumulación de inmovilización aumentada un {v0}%",
+                "values": [
+                  "30"
+                ]
+              }
+            ]
+          }
+        },
+        "Gloves": {
+          "ordinary": {
+            "en": [
+              {
+                "template": "{v0} to Stun and Ailment Threshold",
+                "values": [
+                  "+140"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "기절 및 상태 이상 한계치 {v0}",
+                "values": [
+                  "+140"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "スタンおよび状態異常閾値 {v0}",
+                "values": [
+                  "+140"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "{v0}暈眩和異常狀態門檻",
+                "values": [
+                  "+140"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "{v0} 晕眩和异常状态阈值",
+                "values": [
+                  "+140"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "{v0} к порогу оглушения и состояний",
+                "values": [
+                  "+140"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "ความยากในการติดสถานะ สตันและสถานะเจ็บป่วย {v0}",
+                "values": [
+                  "+140"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "{v0} al umbral de aturdimiento y de estados alterados",
+                "values": [
+                  "+140"
+                ]
+              }
+            ]
+          },
+          "bonded": {
+            "en": [
+              {
+                "template": "{v0} to maximum Life, {v1} to maximum Mana",
+                "values": [
+                  "+20",
+                  "+20"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "생명력 최대치 {v0}, 마나 최대치 {v1}",
+                "values": [
+                  "+20",
+                  "+20"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "最大ライフ {v0}, 最大マナ {v1}",
+                "values": [
+                  "+20",
+                  "+20"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "{v0}最大生命, {v1}最大魔力",
+                "values": [
+                  "+20",
+                  "+20"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "{v0} 生命上限, {v1} 魔力上限",
+                "values": [
+                  "+20",
+                  "+20"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "{v0} к максимуму здоровья, {v1} к максимуму маны",
+                "values": [
+                  "+20",
+                  "+20"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "พลังชีวิตสูงสุด {v0}, มานาสูงสุด {v1}",
+                "values": [
+                  "+20",
+                  "+20"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "{v0} a la vida máxima, {v1} al maná máximo",
+                "values": [
+                  "+20",
+                  "+20"
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "retrievedAt": "2026-12-15"
     },
     "Lesser_Storm_Rune": {
       "metadataId": "Metadata/Items/SoulCores/RuneLightningLesser",
@@ -2340,12 +5051,594 @@
     "Idol_of_Thruldana": {
       "metadataId": "Metadata/Items/SoulCores/TalismanSpecial2",
       "url": "https://poe2db.tw/us/Idol_of_Thruldana",
-      "sha256": "13e1a24c45c872208375764a242e5c6ac58e54672152ba562d669042cccc1e14"
+      "sha256": "0d0ae55bce50d643cc750c4d8c31c748f56e14fb5670ae8e1e8e828ceb0431ca",
+      "verified": true,
+      "localeHashes": {
+        "en": "0d0ae55bce50d643cc750c4d8c31c748f56e14fb5670ae8e1e8e828ceb0431ca",
+        "ko": "b9d46fc6bf2b7cfc98066d783cfbd9d603c32a2eacc3ed26600ebe847f6ae99d",
+        "ja": "e08965e1616c4d296df754aef5cf28d61be712c37e00cc72db7676909f66976b",
+        "zh-TW": "a20679bd96d1d9e774b7e13296d9ae75b673f98a51b5f900a9a40e933e7c2412",
+        "zh-CN": "03f9acb8cdcd94ac2d339065a5061a5439eca6bc8387866163e63633d1ab8d8d",
+        "ru": "c75f63c979e621f736a66e7430aef602f8d09586cb8bbf2712da11f479eaff20",
+        "th": "1ac7905f3b530bbe826099191f09cc6870bd55793f7665ec5d4d9742703b4d14",
+        "es": "227f12fb20c638faff9ce305744d13d24f25a0cdde38098f697f0e885d51baad"
+      },
+      "localizedGroups": {
+        "Bows": {
+          "ordinary": {
+            "en": [
+              {
+                "template": "Poisons you inflict deal Damage {v0}% slower, Targets can be affected by {v1} of your Poisons at the same time",
+                "values": [
+                  "10",
+                  "+1"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "플레이어가 유발한 중독이 피해 {v0}% 감속, 대상이 동시에 영향을 받을 수 있는 플레이어의 중독 효과 개수 {v1}",
+                "values": [
+                  "10",
+                  "+1"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "付与した毒がダメージを与える速度が{v0}%遅くなる, 一度に対象に付与できる毒のスタック数 {v1}",
+                "values": [
+                  "10",
+                  "+1"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "你造成的中毒傷害減慢{v0}%, 目標可同時受到你的{v1}個中毒影響",
+                "values": [
+                  "10",
+                  "+1"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "你施加的中毒造成的伤害速度减慢 {v0}%, 目标可以同时受到你造成的 {v1} 个中毒效果影响",
+                "values": [
+                  "10",
+                  "+1"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "Наложенные вами яды наносят урон на {v0}% медленнее, На цели одновременно может действовать {v1} ваших ядов",
+                "values": [
+                  "10",
+                  "+1"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "สถานะ พิษ ที่คุณสร้าง สร้างความเสียหาย ช้าลง {v0}%, เป้าหมาย ได้รับผลจากสถานะ พิษ ของคุณได้พร้อมกัน {v1} ระดับ",
+                "values": [
+                  "10",
+                  "+1"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "Los venenos que aplicas infligen su daño un {v0}% más despacio, Los objetivos pueden estar afectados por {v1} de tus venenos a la vez",
+                "values": [
+                  "10",
+                  "+1"
+                ]
+              }
+            ]
+          },
+          "bonded": {
+            "en": [
+              {
+                "template": "Gain {v0}% of Physical Damage as extra Chaos Damage",
+                "values": [
+                  "13"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "물리 피해의 {v0}%를 카오스 피해로 획득",
+                "values": [
+                  "13"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "物理ダメージの{v0}%を追加混沌ダメージとして獲得する",
+                "values": [
+                  "13"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "獲得等同於{v0}%物理傷害的額外混沌傷害",
+                "values": [
+                  "13"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "获得等同于{v0}%物理伤害的额外混沌伤害",
+                "values": [
+                  "13"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "Дарует {v0}% от физического урона в виде дополнительного урона хаосом",
+                "values": [
+                  "13"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "นำความเสียหาย กายภาพ {v0}% ไปเสริมเป็น เคออส",
+                "values": [
+                  "13"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "Ganas el {v0}% del daño físico como daño de caos extra",
+                "values": [
+                  "13"
+                ]
+              }
+            ]
+          }
+        },
+        "Sceptres": {
+          "ordinary": {
+            "en": [
+              {
+                "template": "Allies in your Presence deal {v0} to {v1} added Attack Chaos Damage",
+                "values": [
+                  "13",
+                  "27"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "접근해 있는 동료들이 주는 카오스 공격 피해 {v0}~{v1} 추가",
+                "values": [
+                  "13",
+                  "27"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "プレイヤーの存在下にいる味方は{v0}から{v1}の追加アタック混沌ダメージを与える",
+                "values": [
+                  "13",
+                  "27"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "處於你存在範圍中的友方造成{v0}至{v1}附加攻擊混沌傷害",
+                "values": [
+                  "13",
+                  "27"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "在场的友军附加 {v0} - {v1} 攻击混沌伤害",
+                "values": [
+                  "13",
+                  "27"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "Союзники в вашем присутствии наносят от {v0} до {v1} дополнительного урона хаосом атаками",
+                "values": [
+                  "13",
+                  "27"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "เพื่อนในระยะปรากฏกายของคุณ สร้างความเสียหาย โจมตี เคออส เพิ่มเติม {v0} ถึง {v1}",
+                "values": [
+                  "13",
+                  "27"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "Los aliados que están en tu presencia infligen de {v0} a {v1} de daño de caos agregado con los ataques",
+                "values": [
+                  "13",
+                  "27"
+                ]
+              }
+            ]
+          },
+          "bonded": {
+            "en": [
+              {
+                "template": "{v0}% increased Withered Magnitude",
+                "values": [
+                  "15"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "위축 강도 {v0}% 증가",
+                "values": [
+                  "15"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "衰弱の強度が{v0}%増加する",
+                "values": [
+                  "15"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "增加{v0}%凋零幅度",
+                "values": [
+                  "15"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "死亡凋零强度提高 {v0}%",
+                "values": [
+                  "15"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "{v0}% увеличение силы истощения",
+                "values": [
+                  "15"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "เพิ่มจำนวนค่าของสถานะ เหี่ยวเฉา {v0}%",
+                "values": [
+                  "15"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "Magnitud de marchito aumentada un {v0}%",
+                "values": [
+                  "15"
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "retrievedAt": "2026-12-15",
+      "socketable": "Poisons you inflict deal Damage 10% slower, Targets can be affected by +1 of your Poisons at the same time",
+      "bonded": "Gain 13% of Physical Damage as extra Chaos Damage"
     },
     "Idol_of_Maxarius": {
       "metadataId": "Metadata/Items/SoulCores/TalismanSpecial6",
       "url": "https://poe2db.tw/us/Idol_of_Maxarius",
-      "sha256": "ca19244decbc8d062cfd0b01e43f05d398f48249993e3a1a1b38c0b9eb645d0e"
+      "sha256": "d12878a049acc6d0a2bcb4e59af5442289e1daef9a80be56b7d2979033127b2d",
+      "verified": true,
+      "localeHashes": {
+        "en": "d12878a049acc6d0a2bcb4e59af5442289e1daef9a80be56b7d2979033127b2d",
+        "ko": "481dcf6655f67fec73cd07d524c7a7e1bf0e24245f82dc2419a78c79beec2b07",
+        "ja": "dd2ef1d5ee5f711534fb59e88a9d49ec88b4cecfa5910909316d1ea624b32394",
+        "zh-TW": "38f2bad8a1ce349135d1752586f5cf981175b46bca583a391ae79fee76544325",
+        "zh-CN": "2047e91779e8b4292e2439d11593d600817f183751ec58be674e83fe17d5c526",
+        "ru": "bf35ec7cedaa652ad9299b6acb5c7f49cc918acfbbcdf4d902f1771aea226b6a",
+        "th": "d83a78754f0cbbfbb451995fa12dca025d796d444cf7bda5359ea0862e6f6b6e",
+        "es": "e4cdf36b5963aec9d95a07f33b889372fc37a77cab606b1e4fbbe6932f68c99e"
+      },
+      "localizedGroups": {
+        "Body Armours": {
+          "ordinary": {
+            "en": [
+              {
+                "template": "{v0} Charm Slots",
+                "values": [
+                  "+1"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "호신부 슬롯 {v0}개",
+                "values": [
+                  "+1"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "チャームスロット {v0}",
+                "values": [
+                  "+1"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "{v0}護符欄位",
+                "values": [
+                  "+1"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "咒符栏 {v0}",
+                "values": [
+                  "+1"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "{v0} ячейки для оберегов",
+                "values": [
+                  "+1"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "ช่องของขลัง {v0} ช่อง",
+                "values": [
+                  "+1"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "{v0} espacios para viales",
+                "values": [
+                  "+1"
+                ]
+              }
+            ]
+          },
+          "bonded": {
+            "en": [
+              {
+                "template": "Storm Skills have +{v0} to Limit",
+                "values": [
+                  "1"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "스킬의 제한 +{v0}",
+                "values": [
+                  "1"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "ストームスキルの上限 +{v0}",
+                "values": [
+                  "1"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "技能上限+{v0}",
+                "values": [
+                  "1"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "风暴技能的上限 +{v0}",
+                "values": [
+                  "1"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "+{v0} к  лимиту зарядов умения",
+                "values": [
+                  "1"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "สกิลพายุ มีจำนวนจำกัด +{v0}",
+                "values": [
+                  "1"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "Las habilidades tienen +{v0} al límite",
+                "values": [
+                  "1"
+                ]
+              }
+            ]
+          }
+        },
+        "Sceptres": {
+          "ordinary": {
+            "en": [
+              {
+                "template": "Flasks gain {v0} charges per Second",
+                "values": [
+                  "0.3"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "플라스크가 1초마다 충전 {v0} 획득",
+                "values": [
+                  "0.3"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "フラスコは毎秒{v0}のチャージを獲得する",
+                "values": [
+                  "0.3"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "藥劑每秒獲得{v0}充能",
+                "values": [
+                  "0.3"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "药剂每秒获得 {v0} 次充能",
+                "values": [
+                  "0.3"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "Флаконы получают зарядов в секунду: {v0}",
+                "values": [
+                  "0.3"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "ขวดยา ได้รับ {v0} ชาร์จต่อวินาที",
+                "values": [
+                  "0.3"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "Los frascos ganan {v0} cargas por segundo",
+                "values": [
+                  "0.3"
+                ]
+              }
+            ]
+          },
+          "bonded": {
+            "en": [
+              {
+                "template": "{v0}% increased Life and Mana Recovery from Flasks",
+                "values": [
+                  "20"
+                ]
+              }
+            ],
+            "ko": [
+              {
+                "template": "플라스크로 얻는 생명력과 마나 회복 {v0}% 증가",
+                "values": [
+                  "20"
+                ]
+              }
+            ],
+            "ja": [
+              {
+                "template": "フラスコによるライフおよびマナの回復量が{v0}%増加する",
+                "values": [
+                  "20"
+                ]
+              }
+            ],
+            "zh-TW": [
+              {
+                "template": "增加{v0}%藥劑的生命和魔力恢復",
+                "values": [
+                  "20"
+                ]
+              }
+            ],
+            "zh-CN": [
+              {
+                "template": "药剂的生命和魔力回复提高 {v0}%",
+                "values": [
+                  "20"
+                ]
+              }
+            ],
+            "ru": [
+              {
+                "template": "{v0}% увеличение восстановления здоровья и маны от флаконов",
+                "values": [
+                  "20"
+                ]
+              }
+            ],
+            "th": [
+              {
+                "template": "เพิ่มการเติม พลังชีวิตและมานา จากขวดยา {v0}%",
+                "values": [
+                  "20"
+                ]
+              }
+            ],
+            "es": [
+              {
+                "template": "Recuperación de vida y maná de los frascos aumentada un {v0}%",
+                "values": [
+                  "20"
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "retrievedAt": "2026-12-15"
     },
     "Soul_Core_of_Vizoma": {
       "metadataId": "Metadata/Items/SoulCores/SoulCoreVision",

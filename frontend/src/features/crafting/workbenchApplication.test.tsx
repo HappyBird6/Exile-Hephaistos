@@ -45,7 +45,11 @@ describe('Workbench application and shared transition validation', () => {
       await openWorkbenchPanel(
         screen.getByRole('button', { name: 'Select base' }),
       )
-      const level = await screen.findByRole('spinbutton', {
+      const picker = within(screen.getByRole('dialog', { name: 'Select base' }))
+      fireEvent.change(picker.getByRole('searchbox'), {
+        target: { value: 'Solar Amulet' },
+      })
+      const level = await picker.findByRole('spinbutton', {
         name: 'Item level',
       })
       await act(async () =>
@@ -57,7 +61,9 @@ describe('Workbench application and shared transition validation', () => {
         ).toBeDefined(),
       )
       const confirm = within(
-        screen.getByRole('dialog', { name: 'Select base' }),
+        screen
+          .getByRole('dialog', { name: 'Select base' })
+          .querySelector<HTMLElement>('.wb-shelf-overlay__footer')!,
       ).getByRole('button', { name: 'Select base' })
       await waitFor(() => expect(confirm).toBeEnabled())
       await act(async () => fireEvent.click(confirm))

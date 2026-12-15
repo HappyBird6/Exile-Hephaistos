@@ -10303,44 +10303,44 @@
     },
     "effects": {
       "Gloves": {
-        "en": "+50 to Stun Threshold",
-        "ko": "기절 한계치 +50",
-        "zh-CN": "+50 晕眩阈值",
-        "zh-TW": "暈眩門檻+50",
-        "ja": "スタン閾値 +50",
-        "es": "+50 al umbral de aturdimiento"
+        "en": "+50 to Stun and Ailment Threshold",
+        "ko": "기절 및 상태 이상 한계치 +50",
+        "zh-CN": "+50 晕眩和异常状态阈值",
+        "zh-TW": "+50暈眩和異常狀態門檻",
+        "ja": "スタンおよび状態異常閾値 +50",
+        "es": "+50 al umbral de aturdimiento y de estados alterados"
       },
       "Boots": {
-        "en": "+50 to Stun Threshold",
-        "ko": "기절 한계치 +50",
-        "zh-CN": "+50 晕眩阈值",
-        "zh-TW": "暈眩門檻+50",
-        "ja": "スタン閾値 +50",
-        "es": "+50 al umbral de aturdimiento"
+        "en": "+50 to Stun and Ailment Threshold",
+        "ko": "기절 및 상태 이상 한계치 +50",
+        "zh-CN": "+50 晕眩和异常状态阈值",
+        "zh-TW": "+50暈眩和異常狀態門檻",
+        "ja": "スタンおよび状態異常閾値 +50",
+        "es": "+50 al umbral de aturdimiento y de estados alterados"
       },
       "Helmets": {
-        "en": "+50 to Stun Threshold",
-        "ko": "기절 한계치 +50",
-        "zh-CN": "+50 晕眩阈值",
-        "zh-TW": "暈眩門檻+50",
-        "ja": "スタン閾値 +50",
-        "es": "+50 al umbral de aturdimiento"
+        "en": "+50 to Stun and Ailment Threshold",
+        "ko": "기절 및 상태 이상 한계치 +50",
+        "zh-CN": "+50 晕眩和异常状态阈值",
+        "zh-TW": "+50暈眩和異常狀態門檻",
+        "ja": "スタンおよび状態異常閾値 +50",
+        "es": "+50 al umbral de aturdimiento y de estados alterados"
       },
       "Body Armours": {
-        "en": "+50 to Stun Threshold",
-        "ko": "기절 한계치 +50",
-        "zh-CN": "+50 晕眩阈值",
-        "zh-TW": "暈眩門檻+50",
-        "ja": "スタン閾値 +50",
-        "es": "+50 al umbral de aturdimiento"
+        "en": "+50 to Stun and Ailment Threshold",
+        "ko": "기절 및 상태 이상 한계치 +50",
+        "zh-CN": "+50 晕眩和异常状态阈值",
+        "zh-TW": "+50暈眩和異常狀態門檻",
+        "ja": "スタンおよび状態異常閾値 +50",
+        "es": "+50 al umbral de aturdimiento y de estados alterados"
       },
       "Wands": {
-        "en": "Gain additional Stun Threshold equal to 10% of maximum Energy Shield",
-        "ko": "최대 에너지 보호막의 10%와 동일한 추가 기절 한계치 획득",
-        "zh-CN": "获得相当于能量护盾上限 10% 的晕眩阈值",
-        "zh-TW": "獲得等同於最大能量護盾10%的額外暈眩門檻",
-        "ja": "最大エナジーシールドの10%と同量の追加スタン閾値を獲得する",
-        "es": "Ganas umbral de aturdimiento adicional equivalente al 10% de tu escudo de energía máximo"
+        "en": "Add 10% of maximum Energy Shield to your Stun Threshold",
+        "ko": "에너지 보호막 최대치의 10%를 기절 한계치에 추가",
+        "zh-CN": "最大能量护盾的 10% 加入你的晕眩阈值",
+        "zh-TW": "增加等同於你10%最大能量護盾的暈眩門檻",
+        "ja": "最大エナジーシールドの10%をスタン閾値に追加する",
+        "es": "Agrega el 10% de tu escudo de energía máximo a tu umbral de aturdimiento"
       },
       "Bows": {
         "en": "Causes 20% increased Stun Buildup",
@@ -10391,11 +10391,11 @@
         "es": "Acumulación de aturdimiento aumentada un 20%"
       },
       "Staves": {
-        "en": "Gain additional Stun Threshold equal to 10% of maximum Energy Shield",
-        "ko": "최대 에너지 보호막의 10%와 동일한 추가 기절 한계치 획득",
-        "zh-CN": "获得相当于能量护盾上限 10% 的晕眩阈值",
-        "zh-TW": "獲得等同於最大能量護盾10%的額外暈眩門檻",
-        "ja": "最大エナジーシールドの10%と同量の追加スタン閾値を獲得する"
+        "en": "Add 10% of maximum Energy Shield to your Stun Threshold",
+        "ko": "에너지 보호막 최대치의 10%를 기절 한계치에 추가",
+        "zh-CN": "最大能量护盾的 10% 加入你的晕眩阈值",
+        "zh-TW": "增加等同於你10%最大能量護盾的暈眩門檻",
+        "ja": "最大エナジーシールドの10%をスタン閾値に追加する"
       },
       "Talismans": {
         "en": "Causes 20% increased Stun Buildup",
@@ -10406,20 +10406,20 @@
         "es": "Acumulación de aturdimiento aumentada un 20%"
       },
       "Shields": {
-        "en": "+50 to Stun Threshold",
-        "ko": "기절 한계치 +50",
-        "zh-CN": "+50 晕眩阈值",
-        "zh-TW": "暈眩門檻+50",
-        "ja": "スタン閾値 +50",
-        "es": "+50 al umbral de aturdimiento"
+        "en": "+50 to Stun and Ailment Threshold",
+        "ko": "기절 및 상태 이상 한계치 +50",
+        "zh-CN": "+50 晕眩和异常状态阈值",
+        "zh-TW": "+50暈眩和異常狀態門檻",
+        "ja": "スタンおよび状態異常閾値 +50",
+        "es": "+50 al umbral de aturdimiento y de estados alterados"
       },
       "Bucklers": {
-        "en": "+50 to Stun Threshold",
-        "ko": "기절 한계치 +50",
-        "zh-CN": "+50 晕眩阈值",
-        "zh-TW": "暈眩門檻+50",
-        "ja": "スタン閾値 +50",
-        "es": "+50 al umbral de aturdimiento"
+        "en": "+50 to Stun and Ailment Threshold",
+        "ko": "기절 및 상태 이상 한계치 +50",
+        "zh-CN": "+50 晕眩和异常状态阈值",
+        "zh-TW": "+50暈眩和異常狀態門檻",
+        "ja": "スタンおよび状態異常閾値 +50",
+        "es": "+50 al umbral de aturdimiento y de estados alterados"
       },
       "One Hand Swords": {
         "en": "Causes 20% increased Stun Buildup",
@@ -10630,20 +10630,7 @@
         "Tamaño de la pila: 1 / 10"
       ]
     },
-    "sourceUrl": "https://poe2db.tw/us/Lesser_Stone_Rune",
-    "selectionClasses": [
-      "Bows",
-      "Crossbows",
-      "One Hand Maces",
-      "Two Hand Maces",
-      "Quarterstaves",
-      "Spears",
-      "Talismans",
-      "One Hand Swords",
-      "Two Hand Swords",
-      "Daggers",
-      "Traps"
-    ]
+    "sourceUrl": "https://poe2db.tw/us/Lesser_Stone_Rune"
   },
   {
     "id": "Stone_Rune",
@@ -10657,44 +10644,44 @@
     },
     "effects": {
       "Gloves": {
-        "en": "+75 to Stun Threshold",
-        "ko": "기절 한계치 +75",
-        "zh-CN": "+75 晕眩阈值",
-        "zh-TW": "暈眩門檻+75",
-        "ja": "スタン閾値 +75",
-        "es": "+75 al umbral de aturdimiento"
+        "en": "+80 to Stun and Ailment Threshold",
+        "ko": "기절 및 상태 이상 한계치 +80",
+        "zh-CN": "+80 晕眩和异常状态阈值",
+        "zh-TW": "+80暈眩和異常狀態門檻",
+        "ja": "スタンおよび状態異常閾値 +80",
+        "es": "+80 al umbral de aturdimiento y de estados alterados"
       },
       "Boots": {
-        "en": "+75 to Stun Threshold",
-        "ko": "기절 한계치 +75",
-        "zh-CN": "+75 晕眩阈值",
-        "zh-TW": "暈眩門檻+75",
-        "ja": "スタン閾値 +75",
-        "es": "+75 al umbral de aturdimiento"
+        "en": "+80 to Stun and Ailment Threshold",
+        "ko": "기절 및 상태 이상 한계치 +80",
+        "zh-CN": "+80 晕眩和异常状态阈值",
+        "zh-TW": "+80暈眩和異常狀態門檻",
+        "ja": "スタンおよび状態異常閾値 +80",
+        "es": "+80 al umbral de aturdimiento y de estados alterados"
       },
       "Helmets": {
-        "en": "+75 to Stun Threshold",
-        "ko": "기절 한계치 +75",
-        "zh-CN": "+75 晕眩阈值",
-        "zh-TW": "暈眩門檻+75",
-        "ja": "スタン閾値 +75",
-        "es": "+75 al umbral de aturdimiento"
+        "en": "+80 to Stun and Ailment Threshold",
+        "ko": "기절 및 상태 이상 한계치 +80",
+        "zh-CN": "+80 晕眩和异常状态阈值",
+        "zh-TW": "+80暈眩和異常狀態門檻",
+        "ja": "スタンおよび状態異常閾値 +80",
+        "es": "+80 al umbral de aturdimiento y de estados alterados"
       },
       "Body Armours": {
-        "en": "+75 to Stun Threshold",
-        "ko": "기절 한계치 +75",
-        "zh-CN": "+75 晕眩阈值",
-        "zh-TW": "暈眩門檻+75",
-        "ja": "スタン閾値 +75",
-        "es": "+75 al umbral de aturdimiento"
+        "en": "+80 to Stun and Ailment Threshold",
+        "ko": "기절 및 상태 이상 한계치 +80",
+        "zh-CN": "+80 晕眩和异常状态阈值",
+        "zh-TW": "+80暈眩和異常狀態門檻",
+        "ja": "スタンおよび状態異常閾値 +80",
+        "es": "+80 al umbral de aturdimiento y de estados alterados"
       },
       "Wands": {
-        "en": "Gain additional Stun Threshold equal to 12% of maximum Energy Shield",
-        "ko": "최대 에너지 보호막의 12%와 동일한 추가 기절 한계치 획득",
-        "zh-CN": "获得相当于能量护盾上限 12% 的晕眩阈值",
-        "zh-TW": "獲得等同於最大能量護盾12%的額外暈眩門檻",
-        "ja": "最大エナジーシールドの12%と同量の追加スタン閾値を獲得する",
-        "es": "Ganas umbral de aturdimiento adicional equivalente al 12% de tu escudo de energía máximo"
+        "en": "Add 12% of maximum Energy Shield to your Stun Threshold",
+        "ko": "에너지 보호막 최대치의 12%를 기절 한계치에 추가",
+        "zh-CN": "最大能量护盾的 12% 加入你的晕眩阈值",
+        "zh-TW": "增加等同於你12%最大能量護盾的暈眩門檻",
+        "ja": "最大エナジーシールドの12%をスタン閾値に追加する",
+        "es": "Agrega el 12% de tu escudo de energía máximo a tu umbral de aturdimiento"
       },
       "Bows": {
         "en": "Causes 30% increased Stun Buildup",
@@ -10745,11 +10732,11 @@
         "es": "Acumulación de aturdimiento aumentada un 30%"
       },
       "Staves": {
-        "en": "Gain additional Stun Threshold equal to 12% of maximum Energy Shield",
-        "ko": "최대 에너지 보호막의 12%와 동일한 추가 기절 한계치 획득",
-        "zh-CN": "获得相当于能量护盾上限 12% 的晕眩阈值",
-        "zh-TW": "獲得等同於最大能量護盾12%的額外暈眩門檻",
-        "ja": "最大エナジーシールドの12%と同量の追加スタン閾値を獲得する"
+        "en": "Add 12% of maximum Energy Shield to your Stun Threshold",
+        "ko": "에너지 보호막 최대치의 12%를 기절 한계치에 추가",
+        "zh-CN": "最大能量护盾的 12% 加入你的晕眩阈值",
+        "zh-TW": "增加等同於你12%最大能量護盾的暈眩門檻",
+        "ja": "最大エナジーシールドの12%をスタン閾値に追加する"
       },
       "Talismans": {
         "en": "Causes 30% increased Stun Buildup",
@@ -10760,20 +10747,20 @@
         "es": "Acumulación de aturdimiento aumentada un 30%"
       },
       "Shields": {
-        "en": "+75 to Stun Threshold",
-        "ko": "기절 한계치 +75",
-        "zh-CN": "+75 晕眩阈值",
-        "zh-TW": "暈眩門檻+75",
-        "ja": "スタン閾値 +75",
-        "es": "+75 al umbral de aturdimiento"
+        "en": "+80 to Stun and Ailment Threshold",
+        "ko": "기절 및 상태 이상 한계치 +80",
+        "zh-CN": "+80 晕眩和异常状态阈值",
+        "zh-TW": "+80暈眩和異常狀態門檻",
+        "ja": "スタンおよび状態異常閾値 +80",
+        "es": "+80 al umbral de aturdimiento y de estados alterados"
       },
       "Bucklers": {
-        "en": "+75 to Stun Threshold",
-        "ko": "기절 한계치 +75",
-        "zh-CN": "+75 晕眩阈值",
-        "zh-TW": "暈眩門檻+75",
-        "ja": "スタン閾値 +75",
-        "es": "+75 al umbral de aturdimiento"
+        "en": "+80 to Stun and Ailment Threshold",
+        "ko": "기절 및 상태 이상 한계치 +80",
+        "zh-CN": "+80 晕眩和异常状态阈值",
+        "zh-TW": "+80暈眩和異常狀態門檻",
+        "ja": "スタンおよび状態異常閾値 +80",
+        "es": "+80 al umbral de aturdimiento y de estados alterados"
       },
       "One Hand Swords": {
         "en": "Causes 30% increased Stun Buildup",
@@ -10990,20 +10977,7 @@
         "Requiere:  Nivel 15"
       ]
     },
-    "sourceUrl": "https://poe2db.tw/us/Stone_Rune",
-    "selectionClasses": [
-      "Bows",
-      "Crossbows",
-      "One Hand Maces",
-      "Two Hand Maces",
-      "Quarterstaves",
-      "Spears",
-      "Talismans",
-      "One Hand Swords",
-      "Two Hand Swords",
-      "Daggers",
-      "Traps"
-    ]
+    "sourceUrl": "https://poe2db.tw/us/Stone_Rune"
   },
   {
     "id": "Greater_Stone_Rune",
@@ -11017,44 +10991,44 @@
     },
     "effects": {
       "Gloves": {
-        "en": "+100 to Stun Threshold",
-        "ko": "기절 한계치 +100",
-        "zh-CN": "+100 晕眩阈值",
-        "zh-TW": "暈眩門檻+100",
-        "ja": "スタン閾値 +100",
-        "es": "+100 al umbral de aturdimiento"
+        "en": "+110 to Stun and Ailment Threshold",
+        "ko": "기절 및 상태 이상 한계치 +110",
+        "zh-CN": "+110 晕眩和异常状态阈值",
+        "zh-TW": "+110暈眩和異常狀態門檻",
+        "ja": "スタンおよび状態異常閾値 +110",
+        "es": "+110 al umbral de aturdimiento y de estados alterados"
       },
       "Boots": {
-        "en": "+100 to Stun Threshold",
-        "ko": "기절 한계치 +100",
-        "zh-CN": "+100 晕眩阈值",
-        "zh-TW": "暈眩門檻+100",
-        "ja": "スタン閾値 +100",
-        "es": "+100 al umbral de aturdimiento"
+        "en": "+110 to Stun and Ailment Threshold",
+        "ko": "기절 및 상태 이상 한계치 +110",
+        "zh-CN": "+110 晕眩和异常状态阈值",
+        "zh-TW": "+110暈眩和異常狀態門檻",
+        "ja": "スタンおよび状態異常閾値 +110",
+        "es": "+110 al umbral de aturdimiento y de estados alterados"
       },
       "Helmets": {
-        "en": "+100 to Stun Threshold",
-        "ko": "기절 한계치 +100",
-        "zh-CN": "+100 晕眩阈值",
-        "zh-TW": "暈眩門檻+100",
-        "ja": "スタン閾値 +100",
-        "es": "+100 al umbral de aturdimiento"
+        "en": "+110 to Stun and Ailment Threshold",
+        "ko": "기절 및 상태 이상 한계치 +110",
+        "zh-CN": "+110 晕眩和异常状态阈值",
+        "zh-TW": "+110暈眩和異常狀態門檻",
+        "ja": "スタンおよび状態異常閾値 +110",
+        "es": "+110 al umbral de aturdimiento y de estados alterados"
       },
       "Body Armours": {
-        "en": "+100 to Stun Threshold",
-        "ko": "기절 한계치 +100",
-        "zh-CN": "+100 晕眩阈值",
-        "zh-TW": "暈眩門檻+100",
-        "ja": "スタン閾値 +100",
-        "es": "+100 al umbral de aturdimiento"
+        "en": "+110 to Stun and Ailment Threshold",
+        "ko": "기절 및 상태 이상 한계치 +110",
+        "zh-CN": "+110 晕眩和异常状态阈值",
+        "zh-TW": "+110暈眩和異常狀態門檻",
+        "ja": "スタンおよび状態異常閾値 +110",
+        "es": "+110 al umbral de aturdimiento y de estados alterados"
       },
       "Wands": {
-        "en": "Gain additional Stun Threshold equal to 14% of maximum Energy Shield",
-        "ko": "최대 에너지 보호막의 14%와 동일한 추가 기절 한계치 획득",
-        "zh-CN": "获得相当于能量护盾上限 14% 的晕眩阈值",
-        "zh-TW": "獲得等同於最大能量護盾14%的額外暈眩門檻",
-        "ja": "最大エナジーシールドの14%と同量の追加スタン閾値を獲得する",
-        "es": "Ganas umbral de aturdimiento adicional equivalente al 14% de tu escudo de energía máximo"
+        "en": "Add 14% of maximum Energy Shield to your Stun Threshold",
+        "ko": "에너지 보호막 최대치의 14%를 기절 한계치에 추가",
+        "zh-CN": "最大能量护盾的 14% 加入你的晕眩阈值",
+        "zh-TW": "增加等同於你14%最大能量護盾的暈眩門檻",
+        "ja": "最大エナジーシールドの14%をスタン閾値に追加する",
+        "es": "Agrega el 14% de tu escudo de energía máximo a tu umbral de aturdimiento"
       },
       "Bows": {
         "en": "Causes 40% increased Stun Buildup",
@@ -11105,11 +11079,11 @@
         "es": "Acumulación de aturdimiento aumentada un 40%"
       },
       "Staves": {
-        "en": "Gain additional Stun Threshold equal to 14% of maximum Energy Shield",
-        "ko": "최대 에너지 보호막의 14%와 동일한 추가 기절 한계치 획득",
-        "zh-CN": "获得相当于能量护盾上限 14% 的晕眩阈值",
-        "zh-TW": "獲得等同於最大能量護盾14%的額外暈眩門檻",
-        "ja": "最大エナジーシールドの14%と同量の追加スタン閾値を獲得する"
+        "en": "Add 14% of maximum Energy Shield to your Stun Threshold",
+        "ko": "에너지 보호막 최대치의 14%를 기절 한계치에 추가",
+        "zh-CN": "最大能量护盾的 14% 加入你的晕眩阈值",
+        "zh-TW": "增加等同於你14%最大能量護盾的暈眩門檻",
+        "ja": "最大エナジーシールドの14%をスタン閾値に追加する"
       },
       "Talismans": {
         "en": "Causes 40% increased Stun Buildup",
@@ -11120,20 +11094,20 @@
         "es": "Acumulación de aturdimiento aumentada un 40%"
       },
       "Shields": {
-        "en": "+100 to Stun Threshold",
-        "ko": "기절 한계치 +100",
-        "zh-CN": "+100 晕眩阈值",
-        "zh-TW": "暈眩門檻+100",
-        "ja": "スタン閾値 +100",
-        "es": "+100 al umbral de aturdimiento"
+        "en": "+110 to Stun and Ailment Threshold",
+        "ko": "기절 및 상태 이상 한계치 +110",
+        "zh-CN": "+110 晕眩和异常状态阈值",
+        "zh-TW": "+110暈眩和異常狀態門檻",
+        "ja": "スタンおよび状態異常閾値 +110",
+        "es": "+110 al umbral de aturdimiento y de estados alterados"
       },
       "Bucklers": {
-        "en": "+100 to Stun Threshold",
-        "ko": "기절 한계치 +100",
-        "zh-CN": "+100 晕眩阈值",
-        "zh-TW": "暈眩門檻+100",
-        "ja": "スタン閾値 +100",
-        "es": "+100 al umbral de aturdimiento"
+        "en": "+110 to Stun and Ailment Threshold",
+        "ko": "기절 및 상태 이상 한계치 +110",
+        "zh-CN": "+110 晕眩和异常状态阈值",
+        "zh-TW": "+110暈眩和異常狀態門檻",
+        "ja": "スタンおよび状態異常閾値 +110",
+        "es": "+110 al umbral de aturdimiento y de estados alterados"
       },
       "One Hand Swords": {
         "en": "Causes 40% increased Stun Buildup",
@@ -11350,20 +11324,7 @@
         "Requiere:  Nivel 30"
       ]
     },
-    "sourceUrl": "https://poe2db.tw/us/Greater_Stone_Rune",
-    "selectionClasses": [
-      "Bows",
-      "Crossbows",
-      "One Hand Maces",
-      "Two Hand Maces",
-      "Quarterstaves",
-      "Spears",
-      "Talismans",
-      "One Hand Swords",
-      "Two Hand Swords",
-      "Daggers",
-      "Traps"
-    ]
+    "sourceUrl": "https://poe2db.tw/us/Greater_Stone_Rune"
   },
   {
     "id": "Perfect_Stone_Rune",
@@ -11377,44 +11338,44 @@
     },
     "effects": {
       "Gloves": {
-        "en": "+125 to Stun Threshold",
-        "ko": "기절 한계치 +125",
-        "zh-CN": "+125 晕眩阈值",
-        "zh-TW": "暈眩門檻+125",
-        "ja": "スタン閾値 +125",
-        "es": "+125 al umbral de aturdimiento"
+        "en": "+140 to Stun and Ailment Threshold",
+        "ko": "기절 및 상태 이상 한계치 +140",
+        "zh-CN": "+140 晕眩和异常状态阈值",
+        "zh-TW": "+140暈眩和異常狀態門檻",
+        "ja": "スタンおよび状態異常閾値 +140",
+        "es": "+140 al umbral de aturdimiento y de estados alterados"
       },
       "Boots": {
-        "en": "+125 to Stun Threshold",
-        "ko": "기절 한계치 +125",
-        "zh-CN": "+125 晕眩阈值",
-        "zh-TW": "暈眩門檻+125",
-        "ja": "スタン閾値 +125",
-        "es": "+125 al umbral de aturdimiento"
+        "en": "+140 to Stun and Ailment Threshold",
+        "ko": "기절 및 상태 이상 한계치 +140",
+        "zh-CN": "+140 晕眩和异常状态阈值",
+        "zh-TW": "+140暈眩和異常狀態門檻",
+        "ja": "スタンおよび状態異常閾値 +140",
+        "es": "+140 al umbral de aturdimiento y de estados alterados"
       },
       "Helmets": {
-        "en": "+125 to Stun Threshold",
-        "ko": "기절 한계치 +125",
-        "zh-CN": "+125 晕眩阈值",
-        "zh-TW": "暈眩門檻+125",
-        "ja": "スタン閾値 +125",
-        "es": "+125 al umbral de aturdimiento"
+        "en": "+140 to Stun and Ailment Threshold",
+        "ko": "기절 및 상태 이상 한계치 +140",
+        "zh-CN": "+140 晕眩和异常状态阈值",
+        "zh-TW": "+140暈眩和異常狀態門檻",
+        "ja": "スタンおよび状態異常閾値 +140",
+        "es": "+140 al umbral de aturdimiento y de estados alterados"
       },
       "Body Armours": {
-        "en": "+125 to Stun Threshold",
-        "ko": "기절 한계치 +125",
-        "zh-CN": "+125 晕眩阈值",
-        "zh-TW": "暈眩門檻+125",
-        "ja": "スタン閾値 +125",
-        "es": "+125 al umbral de aturdimiento"
+        "en": "+140 to Stun and Ailment Threshold",
+        "ko": "기절 및 상태 이상 한계치 +140",
+        "zh-CN": "+140 晕眩和异常状态阈值",
+        "zh-TW": "+140暈眩和異常狀態門檻",
+        "ja": "スタンおよび状態異常閾値 +140",
+        "es": "+140 al umbral de aturdimiento y de estados alterados"
       },
       "Wands": {
-        "en": "Gain additional Stun Threshold equal to 16% of maximum Energy Shield",
-        "ko": "최대 에너지 보호막의 16%와 동일한 추가 기절 한계치 획득",
-        "zh-CN": "获得相当于能量护盾上限 16% 的晕眩阈值",
-        "zh-TW": "獲得等同於最大能量護盾16%的額外暈眩門檻",
-        "ja": "最大エナジーシールドの16%と同量の追加スタン閾値を獲得する",
-        "es": "Ganas umbral de aturdimiento adicional equivalente al 16% de tu escudo de energía máximo"
+        "en": "Add 16% of maximum Energy Shield to your Stun Threshold",
+        "ko": "에너지 보호막 최대치의 16%를 기절 한계치에 추가",
+        "zh-CN": "最大能量护盾的 16% 加入你的晕眩阈值",
+        "zh-TW": "增加等同於你16%最大能量護盾的暈眩門檻",
+        "ja": "最大エナジーシールドの16%をスタン閾値に追加する",
+        "es": "Agrega el 16% de tu escudo de energía máximo a tu umbral de aturdimiento"
       },
       "Bows": {
         "en": "Causes 50% increased Stun Buildup",
@@ -11465,11 +11426,11 @@
         "es": "Acumulación de aturdimiento aumentada un 50%"
       },
       "Staves": {
-        "en": "Gain additional Stun Threshold equal to 16% of maximum Energy Shield",
-        "ko": "최대 에너지 보호막의 16%와 동일한 추가 기절 한계치 획득",
-        "zh-CN": "获得相当于能量护盾上限 16% 的晕眩阈值",
-        "zh-TW": "獲得等同於最大能量護盾16%的額外暈眩門檻",
-        "ja": "最大エナジーシールドの16%と同量の追加スタン閾値を獲得する"
+        "en": "Add 16% of maximum Energy Shield to your Stun Threshold",
+        "ko": "에너지 보호막 최대치의 16%를 기절 한계치에 추가",
+        "zh-CN": "最大能量护盾的 16% 加入你的晕眩阈值",
+        "zh-TW": "增加等同於你16%最大能量護盾的暈眩門檻",
+        "ja": "最大エナジーシールドの16%をスタン閾値に追加する"
       },
       "Talismans": {
         "en": "Causes 50% increased Stun Buildup",
@@ -11480,20 +11441,20 @@
         "es": "Acumulación de aturdimiento aumentada un 50%"
       },
       "Shields": {
-        "en": "+125 to Stun Threshold",
-        "ko": "기절 한계치 +125",
-        "zh-CN": "+125 晕眩阈值",
-        "zh-TW": "暈眩門檻+125",
-        "ja": "スタン閾値 +125",
-        "es": "+125 al umbral de aturdimiento"
+        "en": "+140 to Stun and Ailment Threshold",
+        "ko": "기절 및 상태 이상 한계치 +140",
+        "zh-CN": "+140 晕眩和异常状态阈值",
+        "zh-TW": "+140暈眩和異常狀態門檻",
+        "ja": "スタンおよび状態異常閾値 +140",
+        "es": "+140 al umbral de aturdimiento y de estados alterados"
       },
       "Bucklers": {
-        "en": "+125 to Stun Threshold",
-        "ko": "기절 한계치 +125",
-        "zh-CN": "+125 晕眩阈值",
-        "zh-TW": "暈眩門檻+125",
-        "ja": "スタン閾値 +125",
-        "es": "+125 al umbral de aturdimiento"
+        "en": "+140 to Stun and Ailment Threshold",
+        "ko": "기절 및 상태 이상 한계치 +140",
+        "zh-CN": "+140 晕眩和异常状态阈值",
+        "zh-TW": "+140暈眩和異常狀態門檻",
+        "ja": "スタンおよび状態異常閾値 +140",
+        "es": "+140 al umbral de aturdimiento y de estados alterados"
       },
       "One Hand Swords": {
         "en": "Causes 50% increased Stun Buildup",
@@ -11710,20 +11671,7 @@
         "Requiere:  Nivel 50"
       ]
     },
-    "sourceUrl": "https://poe2db.tw/us/Perfect_Stone_Rune",
-    "selectionClasses": [
-      "Bows",
-      "Crossbows",
-      "One Hand Maces",
-      "Two Hand Maces",
-      "Quarterstaves",
-      "Spears",
-      "Talismans",
-      "One Hand Swords",
-      "Two Hand Swords",
-      "Daggers",
-      "Traps"
-    ]
+    "sourceUrl": "https://poe2db.tw/us/Perfect_Stone_Rune"
   },
   {
     "id": "Lesser_Vision_Rune",
@@ -26621,20 +26569,36 @@
         "zh-TW": "+1護符欄位",
         "ja": "チャームスロット +1",
         "es": "+1 espacios para viales"
+      },
+      "Sceptres": {
+        "en": "Flasks gain 0.3 charges per Second",
+        "ko": "플라스크가 1초마다 충전 0.3 획득",
+        "zh-CN": "药剂每秒获得 0.3 次充能",
+        "zh-TW": "藥劑每秒獲得0.3充能",
+        "ja": "フラスコは毎秒0.3のチャージを獲得する",
+        "es": "Los frascos ganan 0.3 cargas por segundo"
       }
     },
     "sources": {
       "Body Armours": {
-        "en": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.us.html",
-        "ko": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.kr.html",
-        "zh-CN": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.cn.html",
-        "zh-TW": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.tw.html",
-        "ja": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.jp.html",
-        "es": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.sp.html"
+        "en": "https://poe2db.tw/us/Idol_of_Maxarius",
+        "ko": "https://poe2db.tw/us/Idol_of_Maxarius",
+        "zh-CN": "https://poe2db.tw/us/Idol_of_Maxarius",
+        "zh-TW": "https://poe2db.tw/us/Idol_of_Maxarius",
+        "ja": "https://poe2db.tw/us/Idol_of_Maxarius",
+        "es": "https://poe2db.tw/us/Idol_of_Maxarius"
+      },
+      "Sceptres": {
+        "en": "https://poe2db.tw/us/Idol_of_Maxarius",
+        "ko": "https://poe2db.tw/us/Idol_of_Maxarius",
+        "zh-CN": "https://poe2db.tw/us/Idol_of_Maxarius",
+        "zh-TW": "https://poe2db.tw/us/Idol_of_Maxarius",
+        "ja": "https://poe2db.tw/us/Idol_of_Maxarius",
+        "es": "https://poe2db.tw/us/Idol_of_Maxarius"
       }
     },
     "image": "/assets/augments/Idol_of_Maxarius.webp",
-    "selectionEnabled": false,
+    "selectionEnabled": true,
     "kind": "Idol",
     "properties": {
       "en": [
@@ -26986,122 +26950,202 @@
     },
     "effects": {
       "Bows": {
-        "en": "25% reduced Poison Duration, Targets can be affected by +1 of your Poisons at the same time",
-        "ko": "중독 지속시간 25% 감소, 대상이 동시에 영향을 받을 수 있는 플레이어의 중독 효과 개수 +1",
-        "zh-CN": "中毒持续时间降低 25%, 目标可以同时受到你造成的 +1 个中毒效果影响",
-        "zh-TW": "減少25%中毒持續時間, 目標可同時受到你的+1個中毒影響",
-        "ja": "毒持続時間が25%減少する, 一度に対象に付与できる毒のスタック数 +1",
-        "es": "Duración del veneno reducida un 25%, Los objetivos pueden estar afectados por +1 de tus venenos a la vez"
+        "en": "Poisons you inflict deal Damage 10% slower, Targets can be affected by +1 of your Poisons at the same time",
+        "ko": "플레이어가 유발한 중독이 피해 10% 감속, 대상이 동시에 영향을 받을 수 있는 플레이어의 중독 효과 개수 +1",
+        "zh-CN": "你施加的中毒造成的伤害速度减慢 10%, 目标可以同时受到你造成的 +1 个中毒效果影响",
+        "zh-TW": "你造成的中毒傷害減慢10%, 目標可同時受到你的+1個中毒影響",
+        "ja": "付与した毒がダメージを与える速度が10%遅くなる, 一度に対象に付与できる毒のスタック数 +1",
+        "es": "Los venenos que aplicas infligen su daño un 10% más despacio, Los objetivos pueden estar afectados por +1 de tus venenos a la vez"
       },
       "Crossbows": {
-        "en": "25% reduced Poison Duration, Targets can be affected by +1 of your Poisons at the same time",
-        "ko": "중독 지속시간 25% 감소, 대상이 동시에 영향을 받을 수 있는 플레이어의 중독 효과 개수 +1",
-        "zh-CN": "中毒持续时间降低 25%, 目标可以同时受到你造成的 +1 个中毒效果影响",
-        "zh-TW": "減少25%中毒持續時間, 目標可同時受到你的+1個中毒影響",
-        "ja": "毒持続時間が25%減少する, 一度に対象に付与できる毒のスタック数 +1",
-        "es": "Duración del veneno reducida un 25%, Los objetivos pueden estar afectados por +1 de tus venenos a la vez"
+        "en": "Poisons you inflict deal Damage 10% slower, Targets can be affected by +1 of your Poisons at the same time",
+        "ko": "플레이어가 유발한 중독이 피해 10% 감속, 대상이 동시에 영향을 받을 수 있는 플레이어의 중독 효과 개수 +1",
+        "zh-CN": "你施加的中毒造成的伤害速度减慢 10%, 目标可以同时受到你造成的 +1 个中毒效果影响",
+        "zh-TW": "你造成的中毒傷害減慢10%, 目標可同時受到你的+1個中毒影響",
+        "ja": "付与した毒がダメージを与える速度が10%遅くなる, 一度に対象に付与できる毒のスタック数 +1",
+        "es": "Los venenos que aplicas infligen su daño un 10% más despacio, Los objetivos pueden estar afectados por +1 de tus venenos a la vez"
       },
       "One Hand Maces": {
-        "en": "25% reduced Poison Duration, Targets can be affected by +1 of your Poisons at the same time",
-        "ko": "중독 지속시간 25% 감소, 대상이 동시에 영향을 받을 수 있는 플레이어의 중독 효과 개수 +1",
-        "zh-CN": "中毒持续时间降低 25%, 目标可以同时受到你造成的 +1 个中毒效果影响",
-        "zh-TW": "減少25%中毒持續時間, 目標可同時受到你的+1個中毒影響",
-        "ja": "毒持続時間が25%減少する, 一度に対象に付与できる毒のスタック数 +1",
-        "es": "Duración del veneno reducida un 25%, Los objetivos pueden estar afectados por +1 de tus venenos a la vez"
+        "en": "Poisons you inflict deal Damage 10% slower, Targets can be affected by +1 of your Poisons at the same time",
+        "ko": "플레이어가 유발한 중독이 피해 10% 감속, 대상이 동시에 영향을 받을 수 있는 플레이어의 중독 효과 개수 +1",
+        "zh-CN": "你施加的中毒造成的伤害速度减慢 10%, 目标可以同时受到你造成的 +1 个中毒效果影响",
+        "zh-TW": "你造成的中毒傷害減慢10%, 目標可同時受到你的+1個中毒影響",
+        "ja": "付与した毒がダメージを与える速度が10%遅くなる, 一度に対象に付与できる毒のスタック数 +1",
+        "es": "Los venenos que aplicas infligen su daño un 10% más despacio, Los objetivos pueden estar afectados por +1 de tus venenos a la vez"
       },
       "Two Hand Maces": {
-        "en": "25% reduced Poison Duration, Targets can be affected by +1 of your Poisons at the same time",
-        "ko": "중독 지속시간 25% 감소, 대상이 동시에 영향을 받을 수 있는 플레이어의 중독 효과 개수 +1",
-        "zh-CN": "中毒持续时间降低 25%, 目标可以同时受到你造成的 +1 个中毒效果影响",
-        "zh-TW": "減少25%中毒持續時間, 目標可同時受到你的+1個中毒影響",
-        "ja": "毒持続時間が25%減少する, 一度に対象に付与できる毒のスタック数 +1",
-        "es": "Duración del veneno reducida un 25%, Los objetivos pueden estar afectados por +1 de tus venenos a la vez"
+        "en": "Poisons you inflict deal Damage 10% slower, Targets can be affected by +1 of your Poisons at the same time",
+        "ko": "플레이어가 유발한 중독이 피해 10% 감속, 대상이 동시에 영향을 받을 수 있는 플레이어의 중독 효과 개수 +1",
+        "zh-CN": "你施加的中毒造成的伤害速度减慢 10%, 目标可以同时受到你造成的 +1 个中毒效果影响",
+        "zh-TW": "你造成的中毒傷害減慢10%, 目標可同時受到你的+1個中毒影響",
+        "ja": "付与した毒がダメージを与える速度が10%遅くなる, 一度に対象に付与できる毒のスタック数 +1",
+        "es": "Los venenos que aplicas infligen su daño un 10% más despacio, Los objetivos pueden estar afectados por +1 de tus venenos a la vez"
       },
       "Quarterstaves": {
-        "en": "25% reduced Poison Duration, Targets can be affected by +1 of your Poisons at the same time",
-        "ko": "중독 지속시간 25% 감소, 대상이 동시에 영향을 받을 수 있는 플레이어의 중독 효과 개수 +1",
-        "zh-CN": "中毒持续时间降低 25%, 目标可以同时受到你造成的 +1 个中毒效果影响",
-        "zh-TW": "減少25%中毒持續時間, 目標可同時受到你的+1個中毒影響",
-        "ja": "毒持続時間が25%減少する, 一度に対象に付与できる毒のスタック数 +1",
-        "es": "Duración del veneno reducida un 25%, Los objetivos pueden estar afectados por +1 de tus venenos a la vez"
+        "en": "Poisons you inflict deal Damage 10% slower, Targets can be affected by +1 of your Poisons at the same time",
+        "ko": "플레이어가 유발한 중독이 피해 10% 감속, 대상이 동시에 영향을 받을 수 있는 플레이어의 중독 효과 개수 +1",
+        "zh-CN": "你施加的中毒造成的伤害速度减慢 10%, 目标可以同时受到你造成的 +1 个中毒效果影响",
+        "zh-TW": "你造成的中毒傷害減慢10%, 目標可同時受到你的+1個中毒影響",
+        "ja": "付与した毒がダメージを与える速度が10%遅くなる, 一度に対象に付与できる毒のスタック数 +1",
+        "es": "Los venenos que aplicas infligen su daño un 10% más despacio, Los objetivos pueden estar afectados por +1 de tus venenos a la vez"
       },
       "Spears": {
-        "en": "25% reduced Poison Duration, Targets can be affected by +1 of your Poisons at the same time",
-        "ko": "중독 지속시간 25% 감소, 대상이 동시에 영향을 받을 수 있는 플레이어의 중독 효과 개수 +1",
-        "zh-CN": "中毒持续时间降低 25%, 目标可以同时受到你造成的 +1 个中毒效果影响",
-        "zh-TW": "減少25%中毒持續時間, 目標可同時受到你的+1個中毒影響",
-        "ja": "毒持続時間が25%減少する, 一度に対象に付与できる毒のスタック数 +1",
-        "es": "Duración del veneno reducida un 25%, Los objetivos pueden estar afectados por +1 de tus venenos a la vez"
+        "en": "Poisons you inflict deal Damage 10% slower, Targets can be affected by +1 of your Poisons at the same time",
+        "ko": "플레이어가 유발한 중독이 피해 10% 감속, 대상이 동시에 영향을 받을 수 있는 플레이어의 중독 효과 개수 +1",
+        "zh-CN": "你施加的中毒造成的伤害速度减慢 10%, 目标可以同时受到你造成的 +1 个中毒效果影响",
+        "zh-TW": "你造成的中毒傷害減慢10%, 目標可同時受到你的+1個中毒影響",
+        "ja": "付与した毒がダメージを与える速度が10%遅くなる, 一度に対象に付与できる毒のスタック数 +1",
+        "es": "Los venenos que aplicas infligen su daño un 10% más despacio, Los objetivos pueden estar afectados por +1 de tus venenos a la vez"
       },
       "Talismans": {
-        "en": "25% reduced Poison Duration, Targets can be affected by +1 of your Poisons at the same time",
-        "ko": "중독 지속시간 25% 감소, 대상이 동시에 영향을 받을 수 있는 플레이어의 중독 효과 개수 +1",
-        "zh-CN": "中毒持续时间降低 25%, 目标可以同时受到你造成的 +1 个中毒效果影响",
-        "zh-TW": "減少25%中毒持續時間, 目標可同時受到你的+1個中毒影響",
-        "ja": "毒持続時間が25%減少する, 一度に対象に付与できる毒のスタック数 +1",
-        "es": "Duración del veneno reducida un 25%, Los objetivos pueden estar afectados por +1 de tus venenos a la vez"
+        "en": "Poisons you inflict deal Damage 10% slower, Targets can be affected by +1 of your Poisons at the same time",
+        "ko": "플레이어가 유발한 중독이 피해 10% 감속, 대상이 동시에 영향을 받을 수 있는 플레이어의 중독 효과 개수 +1",
+        "zh-CN": "你施加的中毒造成的伤害速度减慢 10%, 目标可以同时受到你造成的 +1 个中毒效果影响",
+        "zh-TW": "你造成的中毒傷害減慢10%, 目標可同時受到你的+1個中毒影響",
+        "ja": "付与した毒がダメージを与える速度が10%遅くなる, 一度に対象に付与できる毒のスタック数 +1",
+        "es": "Los venenos que aplicas infligen su daño un 10% más despacio, Los objetivos pueden estar afectados por +1 de tus venenos a la vez"
+      },
+      "One Hand Swords": {
+        "en": "Poisons you inflict deal Damage 10% slower, Targets can be affected by +1 of your Poisons at the same time",
+        "ko": "플레이어가 유발한 중독이 피해 10% 감속, 대상이 동시에 영향을 받을 수 있는 플레이어의 중독 효과 개수 +1",
+        "zh-CN": "你施加的中毒造成的伤害速度减慢 10%, 目标可以同时受到你造成的 +1 个中毒效果影响",
+        "zh-TW": "你造成的中毒傷害減慢10%, 目標可同時受到你的+1個中毒影響",
+        "ja": "付与した毒がダメージを与える速度が10%遅くなる, 一度に対象に付与できる毒のスタック数 +1",
+        "es": "Los venenos que aplicas infligen su daño un 10% más despacio, Los objetivos pueden estar afectados por +1 de tus venenos a la vez"
+      },
+      "Two Hand Swords": {
+        "en": "Poisons you inflict deal Damage 10% slower, Targets can be affected by +1 of your Poisons at the same time",
+        "ko": "플레이어가 유발한 중독이 피해 10% 감속, 대상이 동시에 영향을 받을 수 있는 플레이어의 중독 효과 개수 +1",
+        "zh-CN": "你施加的中毒造成的伤害速度减慢 10%, 目标可以同时受到你造成的 +1 个中毒效果影响",
+        "zh-TW": "你造成的中毒傷害減慢10%, 目標可同時受到你的+1個中毒影響",
+        "ja": "付与した毒がダメージを与える速度が10%遅くなる, 一度に対象に付与できる毒のスタック数 +1",
+        "es": "Los venenos que aplicas infligen su daño un 10% más despacio, Los objetivos pueden estar afectados por +1 de tus venenos a la vez"
+      },
+      "Daggers": {
+        "en": "Poisons you inflict deal Damage 10% slower, Targets can be affected by +1 of your Poisons at the same time",
+        "ko": "플레이어가 유발한 중독이 피해 10% 감속, 대상이 동시에 영향을 받을 수 있는 플레이어의 중독 효과 개수 +1",
+        "zh-CN": "你施加的中毒造成的伤害速度减慢 10%, 目标可以同时受到你造成的 +1 个中毒效果影响",
+        "zh-TW": "你造成的中毒傷害減慢10%, 目標可同時受到你的+1個中毒影響",
+        "ja": "付与した毒がダメージを与える速度が10%遅くなる, 一度に対象に付与できる毒のスタック数 +1",
+        "es": "Los venenos que aplicas infligen su daño un 10% más despacio, Los objetivos pueden estar afectados por +1 de tus venenos a la vez"
+      },
+      "Traps": {
+        "en": "Poisons you inflict deal Damage 10% slower, Targets can be affected by +1 of your Poisons at the same time",
+        "ko": "플레이어가 유발한 중독이 피해 10% 감속, 대상이 동시에 영향을 받을 수 있는 플레이어의 중독 효과 개수 +1",
+        "zh-CN": "你施加的中毒造成的伤害速度减慢 10%, 目标可以同时受到你造成的 +1 个中毒效果影响",
+        "zh-TW": "你造成的中毒傷害減慢10%, 目標可同時受到你的+1個中毒影響",
+        "ja": "付与した毒がダメージを与える速度が10%遅くなる, 一度に対象に付与できる毒のスタック数 +1",
+        "es": "Los venenos que aplicas infligen su daño un 10% más despacio, Los objetivos pueden estar afectados por +1 de tus venenos a la vez"
+      },
+      "Sceptres": {
+        "en": "Allies in your Presence deal 13 to 27 added Attack Chaos Damage",
+        "ko": "접근해 있는 동료들이 주는 카오스 공격 피해 13~27 추가",
+        "zh-CN": "在场的友军附加 13 - 27 攻击混沌伤害",
+        "zh-TW": "處於你存在範圍中的友方造成13至27附加攻擊混沌傷害",
+        "ja": "プレイヤーの存在下にいる味方は13から27の追加アタック混沌ダメージを与える",
+        "es": "Los aliados que están en tu presencia infligen de 13 a 27 de daño de caos agregado con los ataques"
       }
     },
     "sources": {
       "Bows": {
-        "en": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.us.html",
-        "ko": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.kr.html",
-        "zh-CN": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.cn.html",
-        "zh-TW": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.tw.html",
-        "ja": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.jp.html",
-        "es": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.sp.html"
+        "en": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "ko": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "zh-CN": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "zh-TW": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "ja": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "es": "https://poe2db.tw/us/Idol_of_Thruldana"
       },
       "Crossbows": {
-        "en": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.us.html",
-        "ko": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.kr.html",
-        "zh-CN": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.cn.html",
-        "zh-TW": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.tw.html",
-        "ja": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.jp.html",
-        "es": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.sp.html"
+        "en": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "ko": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "zh-CN": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "zh-TW": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "ja": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "es": "https://poe2db.tw/us/Idol_of_Thruldana"
       },
       "One Hand Maces": {
-        "en": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.us.html",
-        "ko": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.kr.html",
-        "zh-CN": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.cn.html",
-        "zh-TW": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.tw.html",
-        "ja": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.jp.html",
-        "es": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.sp.html"
+        "en": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "ko": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "zh-CN": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "zh-TW": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "ja": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "es": "https://poe2db.tw/us/Idol_of_Thruldana"
       },
       "Two Hand Maces": {
-        "en": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.us.html",
-        "ko": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.kr.html",
-        "zh-CN": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.cn.html",
-        "zh-TW": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.tw.html",
-        "ja": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.jp.html",
-        "es": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.sp.html"
+        "en": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "ko": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "zh-CN": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "zh-TW": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "ja": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "es": "https://poe2db.tw/us/Idol_of_Thruldana"
       },
       "Quarterstaves": {
-        "en": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.us.html",
-        "ko": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.kr.html",
-        "zh-CN": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.cn.html",
-        "zh-TW": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.tw.html",
-        "ja": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.jp.html",
-        "es": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.sp.html"
+        "en": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "ko": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "zh-CN": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "zh-TW": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "ja": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "es": "https://poe2db.tw/us/Idol_of_Thruldana"
       },
       "Spears": {
-        "en": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.us.html",
-        "ko": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.kr.html",
-        "zh-CN": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.cn.html",
-        "zh-TW": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.tw.html",
-        "ja": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.jp.html",
-        "es": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.sp.html"
+        "en": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "ko": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "zh-CN": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "zh-TW": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "ja": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "es": "https://poe2db.tw/us/Idol_of_Thruldana"
       },
       "Talismans": {
-        "en": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.us.html",
-        "ko": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.kr.html",
-        "zh-CN": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.cn.html",
-        "zh-TW": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.tw.html",
-        "ja": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.jp.html",
-        "es": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.sp.html"
+        "en": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "ko": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "zh-CN": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "zh-TW": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "ja": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "es": "https://poe2db.tw/us/Idol_of_Thruldana"
+      },
+      "One Hand Swords": {
+        "en": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "ko": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "zh-CN": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "zh-TW": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "ja": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "es": "https://poe2db.tw/us/Idol_of_Thruldana"
+      },
+      "Two Hand Swords": {
+        "en": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "ko": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "zh-CN": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "zh-TW": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "ja": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "es": "https://poe2db.tw/us/Idol_of_Thruldana"
+      },
+      "Daggers": {
+        "en": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "ko": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "zh-CN": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "zh-TW": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "ja": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "es": "https://poe2db.tw/us/Idol_of_Thruldana"
+      },
+      "Traps": {
+        "en": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "ko": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "zh-CN": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "zh-TW": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "ja": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "es": "https://poe2db.tw/us/Idol_of_Thruldana"
+      },
+      "Sceptres": {
+        "en": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "ko": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "zh-CN": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "zh-TW": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "ja": "https://poe2db.tw/us/Idol_of_Thruldana",
+        "es": "https://poe2db.tw/us/Idol_of_Thruldana"
       }
     },
     "image": "/assets/augments/Idol_of_Thruldana.webp",
-    "selectionEnabled": false,
+    "selectionEnabled": true,
     "kind": "Idol",
     "properties": {
       "en": [
@@ -31419,26 +31463,26 @@
     },
     "effects": {
       "Body Armours": {
-        "en": "Gain 10 Rage when Critically Hit by an Enemy, Gain 5 Rage when Hit by an Enemy",
-        "ko": "적에게 치명타를 받으면 격노 10 획득, 적에게 명중당하면 격노 5 획득",
-        "zh-CN": "被敌人暴击时获得 10 点怒火, 被敌人击中时获得 5 点怒火",
-        "zh-TW": "遭敵人暴擊時，獲得10層盛怒, 遭敵人擊中時，獲得5層盛怒",
-        "ja": "敵からクリティカルを受けた時に憤怒を10獲得する, 敵によるヒットを受けた時に憤怒を5獲得する",
-        "es": "Ganas 10 de furia cuando recibes un impacto crítico de un enemigo, Ganas 5 de furia cuando recibes un impacto de un enemigo"
+        "en": "Every Rage also grants 1 Life Regeneration per second, Gain 5 Rage when Hit by an Enemy",
+        "ko": "격노 1당 1초마다 1의 생명력 재생 제공, 적에게 명중당하면 격노 5 획득",
+        "zh-CN": "每点怒火同样每秒使生命回复 1 点, 被敌人击中时获得 5 点怒火",
+        "zh-TW": "每一盛怒同時會賦予1每秒生命回復, 遭敵人擊中時，獲得5層盛怒",
+        "ja": "憤怒のそれぞれのスタックは毎秒1のライフ自動回復を付与する, 敵によるヒットを受けた時に憤怒を5獲得する",
+        "es": "Cada acumulación de furia también otorga 1 de regeneración de vida por segundo, Ganas 5 de furia cuando recibes un impacto de un enemigo"
       }
     },
     "sources": {
       "Body Armours": {
-        "en": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.us.html",
-        "ko": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.kr.html",
-        "zh-CN": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.cn.html",
-        "zh-TW": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.tw.html",
-        "ja": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.jp.html",
-        "es": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.sp.html"
+        "en": "https://poe2db.tw/us/Legacy_of_Bristleboar",
+        "ko": "https://poe2db.tw/us/Legacy_of_Bristleboar",
+        "zh-CN": "https://poe2db.tw/us/Legacy_of_Bristleboar",
+        "zh-TW": "https://poe2db.tw/us/Legacy_of_Bristleboar",
+        "ja": "https://poe2db.tw/us/Legacy_of_Bristleboar",
+        "es": "https://poe2db.tw/us/Legacy_of_Bristleboar"
       }
     },
     "image": "/assets/augments/Legacy_of_Bristleboar.webp",
-    "selectionEnabled": false,
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": [
@@ -32264,26 +32308,26 @@
     },
     "effects": {
       "Body Armours": {
-        "en": "50% chance to inflict Bleeding on Hit, 50% reduced Slowing Potency of Debuffs on You",
-        "ko": "명중 시 50%의 확률로 출혈 유발, 디버프의 감속 효력 50% 감소",
-        "zh-CN": "击中时有 50% 的几率造成流血, 你受到的异常状态的减速强度降低 50%",
-        "zh-TW": "擊中時有50%機率造成流血, 減少50%你身上的減益效果緩速程度",
-        "ja": "ヒット時に50%の確率で出血を付与する, プレイヤーに対する減速のデバフのポテンシャルが50%減少する",
-        "es": "50% de probabilidad de aplicar sangrado al impactar, La potencia ralentizadora de los efectos nocivos está reducida un 50% sobre ti"
+        "en": "120 to 160 Physical Thorns damage",
+        "ko": "120~160 물리 가시 피해",
+        "zh-CN": "120 - 160 物理荆棘伤害",
+        "zh-TW": "120至160點物理荊棘傷害",
+        "ja": "120から160の物理棘ダメージ",
+        "es": "De 120 a 160 de daño físico de las espinas"
       }
     },
     "sources": {
       "Body Armours": {
-        "en": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.us.html",
-        "ko": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.kr.html",
-        "zh-CN": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.cn.html",
-        "zh-TW": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.tw.html",
-        "ja": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.jp.html",
-        "es": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.sp.html"
+        "en": "https://poe2db.tw/us/Legacy_of_Edyrns_Tusks",
+        "ko": "https://poe2db.tw/us/Legacy_of_Edyrns_Tusks",
+        "zh-CN": "https://poe2db.tw/us/Legacy_of_Edyrns_Tusks",
+        "zh-TW": "https://poe2db.tw/us/Legacy_of_Edyrns_Tusks",
+        "ja": "https://poe2db.tw/us/Legacy_of_Edyrns_Tusks",
+        "es": "https://poe2db.tw/us/Legacy_of_Edyrns_Tusks"
       }
     },
     "image": "/assets/augments/Legacy_of_Edyrns_Tusks.webp",
-    "selectionEnabled": false,
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": [
@@ -32329,26 +32373,26 @@
     },
     "effects": {
       "Helmets": {
-        "en": "Charms gain 1 charge per Second, +1 Charm Slots",
-        "ko": "호신부가 1초마다 충전 1 획득, 호신부 슬롯 +1개",
-        "zh-CN": "咒符每秒获得 1 次充能, 咒符栏 +1",
-        "zh-TW": "護符每秒獲得1充能, +1護符欄位",
-        "ja": "チャームは毎秒1のチャージを獲得する, チャームスロット +1",
-        "es": "Los viales ganan 1 cargas por segundo, +1 espacios para viales"
+        "en": "Use a Random Charm when you Deflect a Hit",
+        "ko": "명중을 튕겨낼 시 무작위 호신부 사용",
+        "zh-CN": "偏转击中时随机使用一个咒符",
+        "zh-TW": "當你偏斜一次擊中使用一個隨機護符",
+        "ja": "ヒットを受け流した時にランダムなチャームを1個使用する",
+        "es": "Usas un vial aleatorio cuando desvías un impacto"
       }
     },
     "sources": {
       "Helmets": {
-        "en": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.us.html",
-        "ko": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.kr.html",
-        "zh-CN": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.cn.html",
-        "zh-TW": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.tw.html",
-        "ja": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.jp.html",
-        "es": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.sp.html"
+        "en": "https://poe2db.tw/us/Legacy_of_Elevore",
+        "ko": "https://poe2db.tw/us/Legacy_of_Elevore",
+        "zh-CN": "https://poe2db.tw/us/Legacy_of_Elevore",
+        "zh-TW": "https://poe2db.tw/us/Legacy_of_Elevore",
+        "ja": "https://poe2db.tw/us/Legacy_of_Elevore",
+        "es": "https://poe2db.tw/us/Legacy_of_Elevore"
       }
     },
     "image": "/assets/augments/Legacy_of_Elevore.webp",
-    "selectionEnabled": false,
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": [
@@ -33704,16 +33748,16 @@
     },
     "sources": {
       "Talismans": {
-        "en": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.us.html",
-        "ko": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.kr.html",
-        "zh-CN": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.cn.html",
-        "zh-TW": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.tw.html",
-        "ja": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.jp.html",
-        "es": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.sp.html"
+        "en": "https://poe2db.tw/us/Legacy_of_Spiteful_Floret",
+        "ko": "https://poe2db.tw/us/Legacy_of_Spiteful_Floret",
+        "zh-CN": "https://poe2db.tw/us/Legacy_of_Spiteful_Floret",
+        "zh-TW": "https://poe2db.tw/us/Legacy_of_Spiteful_Floret",
+        "ja": "https://poe2db.tw/us/Legacy_of_Spiteful_Floret",
+        "es": "https://poe2db.tw/us/Legacy_of_Spiteful_Floret"
       }
     },
     "image": "/assets/augments/Legacy_of_Spiteful_Floret.webp",
-    "selectionEnabled": false,
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": [
@@ -33889,26 +33933,26 @@
     },
     "effects": {
       "Quarterstaves": {
-        "en": "Adds 4 to 8 Physical Damage, Causes Bleeding on Hit",
-        "ko": "물리 피해 4~8 추가, 명중 시 출혈 유발",
-        "zh-CN": "附加 4 - 8 物理伤害, 击中造成流血",
-        "zh-TW": "附加4至8物理傷害, 擊中時會造成流血",
-        "ja": "4から8の物理ダメージを追加する, ヒット時に出血を付与する",
-        "es": "Agrega de 4 a 8 de daño físico, Aplica sangrado al impactar"
+        "en": "Adds 10 to 17 Physical Damage",
+        "ko": "물리 피해 10~17 추가",
+        "zh-CN": "附加 10 - 17 物理伤害",
+        "zh-TW": "附加10至17物理傷害",
+        "ja": "10から17の物理ダメージを追加する",
+        "es": "Agrega de 10 a 17 de daño físico"
       }
     },
     "sources": {
       "Quarterstaves": {
-        "en": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.us.html",
-        "ko": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.kr.html",
-        "zh-CN": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.cn.html",
-        "zh-TW": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.tw.html",
-        "ja": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.jp.html",
-        "es": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.sp.html"
+        "en": "https://poe2db.tw/us/Legacy_of_The_Blood_Thorn",
+        "ko": "https://poe2db.tw/us/Legacy_of_The_Blood_Thorn",
+        "zh-CN": "https://poe2db.tw/us/Legacy_of_The_Blood_Thorn",
+        "zh-TW": "https://poe2db.tw/us/Legacy_of_The_Blood_Thorn",
+        "ja": "https://poe2db.tw/us/Legacy_of_The_Blood_Thorn",
+        "es": "https://poe2db.tw/us/Legacy_of_The_Blood_Thorn"
       }
     },
     "image": "/assets/augments/Legacy_of_The_Blood_Thorn.webp",
-    "selectionEnabled": false,
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": [
@@ -34084,26 +34128,26 @@
     },
     "effects": {
       "Helmets": {
-        "en": "Aggravate Bleeding on targets you Critically Hit with Attacks",
-        "ko": "공격 치명타 명중 시 대상의 출혈 가중",
-        "zh-CN": "攻击暴击使目标身上的流血效果变为恶性",
-        "zh-TW": "你的攻擊暴擊時，加劇目標身上的流血",
-        "ja": "プレイヤーがアタックでクリティカルヒットを与えた対象に付与した出血を悪化させる",
-        "es": "Agrava el sangrado de los objetivos a los que impactas críticamente con ataques"
+        "en": "50% chance to Aggravate Bleeding on targets you Critically Hit with Attacks",
+        "ko": "공격 치명타 명중 시 50%의 확률로 대상의 출혈 가중",
+        "zh-CN": "攻击暴击有 50% 的几率使目标身上的流血效果变为恶性",
+        "zh-TW": "你的攻擊暴擊時，有50%機率加劇目標身上的流血",
+        "ja": "プレイヤーがアタックでクリティカルヒットを与えた対象に付与した出血を50%の確率で悪化させる",
+        "es": "50% de probabilidad de agravar el sangrado de los objetivos a los que impactas críticamente con ataques"
       }
     },
     "sources": {
       "Helmets": {
-        "en": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.us.html",
-        "ko": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.kr.html",
-        "zh-CN": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.cn.html",
-        "zh-TW": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.tw.html",
-        "ja": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.jp.html",
-        "es": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.sp.html"
+        "en": "https://poe2db.tw/us/Legacy_of_The_Smiling_Knight",
+        "ko": "https://poe2db.tw/us/Legacy_of_The_Smiling_Knight",
+        "zh-CN": "https://poe2db.tw/us/Legacy_of_The_Smiling_Knight",
+        "zh-TW": "https://poe2db.tw/us/Legacy_of_The_Smiling_Knight",
+        "ja": "https://poe2db.tw/us/Legacy_of_The_Smiling_Knight",
+        "es": "https://poe2db.tw/us/Legacy_of_The_Smiling_Knight"
       }
     },
     "image": "/assets/augments/Legacy_of_The_Smiling_Knight.webp",
-    "selectionEnabled": false,
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": [
@@ -34539,26 +34583,26 @@
     },
     "effects": {
       "Boots": {
-        "en": "Your speed is unaffected by Slows",
-        "ko": "플레이어의 속도가 감속의 영향을 받지 않음",
-        "zh-CN": "你的速度不受减速效果影响",
-        "zh-TW": "你的速度不受緩速影響",
-        "ja": "プレイヤーのスピードは減速の影響を受けない",
-        "es": "A tu velocidad no le afectan las ralentizaciones"
+        "en": "66% reduced Slowing Potency of Debuffs on You",
+        "ko": "디버프의 감속 효력 66% 감소",
+        "zh-CN": "你受到的异常状态的减速强度降低 66%",
+        "zh-TW": "減少66%你身上的減益效果緩速程度",
+        "ja": "プレイヤーに対する減速のデバフのポテンシャルが66%減少する",
+        "es": "La potencia ralentizadora de los efectos nocivos está reducida un 66% sobre ti"
       }
     },
     "sources": {
       "Boots": {
-        "en": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.us.html",
-        "ko": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.kr.html",
-        "zh-CN": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.cn.html",
-        "zh-TW": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.tw.html",
-        "ja": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.jp.html",
-        "es": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.sp.html"
+        "en": "https://poe2db.tw/us/Legacy_of_Wanderlust",
+        "ko": "https://poe2db.tw/us/Legacy_of_Wanderlust",
+        "zh-CN": "https://poe2db.tw/us/Legacy_of_Wanderlust",
+        "zh-TW": "https://poe2db.tw/us/Legacy_of_Wanderlust",
+        "ja": "https://poe2db.tw/us/Legacy_of_Wanderlust",
+        "es": "https://poe2db.tw/us/Legacy_of_Wanderlust"
       }
     },
     "image": "/assets/augments/Legacy_of_Wanderlust.webp",
-    "selectionEnabled": false,
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": [

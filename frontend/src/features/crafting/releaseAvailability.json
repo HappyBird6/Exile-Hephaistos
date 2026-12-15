@@ -3,21 +3,8 @@
   "baseVersion": "0.5.5",
   "source": "https://pathofexile2.com/community/post/683",
   "pendingRuneIds": [
-    "Legacy_of_Bristleboar",
-    "Legacy_of_Wanderlust",
-    "Legacy_of_The_Smiling_Knight",
-    "Legacy_of_Edyrns_Tusks",
-    "Legacy_of_The_Blood_Thorn",
-    "Legacy_of_Elevore",
-    "Legacy_of_Spiteful_Floret",
     "Rune_of_Acrobatics",
-    "Lesser_Stone_Rune",
-    "Stone_Rune",
-    "Greater_Stone_Rune",
-    "Perfect_Stone_Rune",
-    "Fox_Idol",
-    "Idol_of_Thruldana",
-    "Idol_of_Maxarius"
+    "Fox_Idol"
   ],
   "pendingCurrencyIds": [
     "CELESTIAL_ALLOY",
@@ -48,60 +35,7 @@
       "element": "chaos"
     }
   ],
-  "confirmedRuneClasses": {
-    "Lesser_Stone_Rune": [
-      "Bows",
-      "Crossbows",
-      "One Hand Maces",
-      "Two Hand Maces",
-      "Quarterstaves",
-      "Spears",
-      "Talismans",
-      "One Hand Swords",
-      "Two Hand Swords",
-      "Daggers",
-      "Traps"
-    ],
-    "Stone_Rune": [
-      "Bows",
-      "Crossbows",
-      "One Hand Maces",
-      "Two Hand Maces",
-      "Quarterstaves",
-      "Spears",
-      "Talismans",
-      "One Hand Swords",
-      "Two Hand Swords",
-      "Daggers",
-      "Traps"
-    ],
-    "Greater_Stone_Rune": [
-      "Bows",
-      "Crossbows",
-      "One Hand Maces",
-      "Two Hand Maces",
-      "Quarterstaves",
-      "Spears",
-      "Talismans",
-      "One Hand Swords",
-      "Two Hand Swords",
-      "Daggers",
-      "Traps"
-    ],
-    "Perfect_Stone_Rune": [
-      "Bows",
-      "Crossbows",
-      "One Hand Maces",
-      "Two Hand Maces",
-      "Quarterstaves",
-      "Spears",
-      "Talismans",
-      "One Hand Swords",
-      "Two Hand Swords",
-      "Daggers",
-      "Traps"
-    ]
-  },
+  "confirmedRuneClasses": {},
   "pendingJewelModifiers": {
     "ordinary": 16,
     "timeLost": 14

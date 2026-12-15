@@ -5032,21 +5032,21 @@
     "Lesser_Stone_Rune": {
       "name": "Lesser Stone Rune",
       "lines": [
-        "Gloves: +50 to Stun Threshold",
-        "Boots: +50 to Stun Threshold",
-        "Helmets: +50 to Stun Threshold",
-        "Body Armours: +50 to Stun Threshold",
-        "Wands: Gain additional Stun Threshold equal to 10% of maximum Energy Shield",
+        "Gloves: +50 to Stun and Ailment Threshold",
+        "Boots: +50 to Stun and Ailment Threshold",
+        "Helmets: +50 to Stun and Ailment Threshold",
+        "Body Armours: +50 to Stun and Ailment Threshold",
+        "Wands: Add 10% of maximum Energy Shield to your Stun Threshold",
         "Bows: Causes 20% increased Stun Buildup",
         "Crossbows: Causes 20% increased Stun Buildup",
         "One Hand Maces: Causes 20% increased Stun Buildup",
         "Two Hand Maces: Causes 20% increased Stun Buildup",
         "Quarterstaves: Causes 20% increased Stun Buildup",
         "Spears: Causes 20% increased Stun Buildup",
-        "Staves: Gain additional Stun Threshold equal to 10% of maximum Energy Shield",
+        "Staves: Add 10% of maximum Energy Shield to your Stun Threshold",
         "Talismans: Causes 20% increased Stun Buildup",
-        "Shields: +50 to Stun Threshold",
-        "Bucklers: +50 to Stun Threshold",
+        "Shields: +50 to Stun and Ailment Threshold",
+        "Bucklers: +50 to Stun and Ailment Threshold",
         "One Hand Swords: Causes 20% increased Stun Buildup",
         "Two Hand Swords: Causes 20% increased Stun Buildup",
         "Daggers: Causes 20% increased Stun Buildup",
@@ -5058,21 +5058,21 @@
     "Stone_Rune": {
       "name": "Stone Rune",
       "lines": [
-        "Gloves: +75 to Stun Threshold",
-        "Boots: +75 to Stun Threshold",
-        "Helmets: +75 to Stun Threshold",
-        "Body Armours: +75 to Stun Threshold",
-        "Wands: Gain additional Stun Threshold equal to 12% of maximum Energy Shield",
+        "Gloves: +80 to Stun and Ailment Threshold",
+        "Boots: +80 to Stun and Ailment Threshold",
+        "Helmets: +80 to Stun and Ailment Threshold",
+        "Body Armours: +80 to Stun and Ailment Threshold",
+        "Wands: Add 12% of maximum Energy Shield to your Stun Threshold",
         "Bows: Causes 30% increased Stun Buildup",
         "Crossbows: Causes 30% increased Stun Buildup",
         "One Hand Maces: Causes 30% increased Stun Buildup",
         "Two Hand Maces: Causes 30% increased Stun Buildup",
         "Quarterstaves: Causes 30% increased Stun Buildup",
         "Spears: Causes 30% increased Stun Buildup",
-        "Staves: Gain additional Stun Threshold equal to 12% of maximum Energy Shield",
+        "Staves: Add 12% of maximum Energy Shield to your Stun Threshold",
         "Talismans: Causes 30% increased Stun Buildup",
-        "Shields: +75 to Stun Threshold",
-        "Bucklers: +75 to Stun Threshold",
+        "Shields: +80 to Stun and Ailment Threshold",
+        "Bucklers: +80 to Stun and Ailment Threshold",
         "One Hand Swords: Causes 30% increased Stun Buildup",
         "Two Hand Swords: Causes 30% increased Stun Buildup",
         "Daggers: Causes 30% increased Stun Buildup",
@@ -5084,21 +5084,21 @@
     "Greater_Stone_Rune": {
       "name": "Greater Stone Rune",
       "lines": [
-        "Gloves: +100 to Stun Threshold",
-        "Boots: +100 to Stun Threshold",
-        "Helmets: +100 to Stun Threshold",
-        "Body Armours: +100 to Stun Threshold",
-        "Wands: Gain additional Stun Threshold equal to 14% of maximum Energy Shield",
+        "Gloves: +110 to Stun and Ailment Threshold",
+        "Boots: +110 to Stun and Ailment Threshold",
+        "Helmets: +110 to Stun and Ailment Threshold",
+        "Body Armours: +110 to Stun and Ailment Threshold",
+        "Wands: Add 14% of maximum Energy Shield to your Stun Threshold",
         "Bows: Causes 40% increased Stun Buildup",
         "Crossbows: Causes 40% increased Stun Buildup",
         "One Hand Maces: Causes 40% increased Stun Buildup",
         "Two Hand Maces: Causes 40% increased Stun Buildup",
         "Quarterstaves: Causes 40% increased Stun Buildup",
         "Spears: Causes 40% increased Stun Buildup",
-        "Staves: Gain additional Stun Threshold equal to 14% of maximum Energy Shield",
+        "Staves: Add 14% of maximum Energy Shield to your Stun Threshold",
         "Talismans: Causes 40% increased Stun Buildup",
-        "Shields: +100 to Stun Threshold",
-        "Bucklers: +100 to Stun Threshold",
+        "Shields: +110 to Stun and Ailment Threshold",
+        "Bucklers: +110 to Stun and Ailment Threshold",
         "One Hand Swords: Causes 40% increased Stun Buildup",
         "Two Hand Swords: Causes 40% increased Stun Buildup",
         "Daggers: Causes 40% increased Stun Buildup",
@@ -5110,21 +5110,21 @@
     "Perfect_Stone_Rune": {
       "name": "Perfect Stone Rune",
       "lines": [
-        "Gloves: +125 to Stun Threshold",
-        "Boots: +125 to Stun Threshold",
-        "Helmets: +125 to Stun Threshold",
-        "Body Armours: +125 to Stun Threshold",
-        "Wands: Gain additional Stun Threshold equal to 16% of maximum Energy Shield",
+        "Gloves: +140 to Stun and Ailment Threshold",
+        "Boots: +140 to Stun and Ailment Threshold",
+        "Helmets: +140 to Stun and Ailment Threshold",
+        "Body Armours: +140 to Stun and Ailment Threshold",
+        "Wands: Add 16% of maximum Energy Shield to your Stun Threshold",
         "Bows: Causes 50% increased Stun Buildup",
         "Crossbows: Causes 50% increased Stun Buildup",
         "One Hand Maces: Causes 50% increased Stun Buildup",
         "Two Hand Maces: Causes 50% increased Stun Buildup",
         "Quarterstaves: Causes 50% increased Stun Buildup",
         "Spears: Causes 50% increased Stun Buildup",
-        "Staves: Gain additional Stun Threshold equal to 16% of maximum Energy Shield",
+        "Staves: Add 16% of maximum Energy Shield to your Stun Threshold",
         "Talismans: Causes 50% increased Stun Buildup",
-        "Shields: +125 to Stun Threshold",
-        "Bucklers: +125 to Stun Threshold",
+        "Shields: +140 to Stun and Ailment Threshold",
+        "Bucklers: +140 to Stun and Ailment Threshold",
         "One Hand Swords: Causes 50% increased Stun Buildup",
         "Two Hand Swords: Causes 50% increased Stun Buildup",
         "Daggers: Causes 50% increased Stun Buildup",
@@ -6367,7 +6367,7 @@
       "name": "Idol of Maxarius",
       "lines": [
         "Body Armours: +1 Charm Slots",
-        "Sceptres: Flasks gain 0.2 charges per Second"
+        "Sceptres: Flasks gain 0.3 charges per Second"
       ],
       "sourceUrl": "https://poe2db.tw/us/Idol_of_Maxarius",
       "itemKey": "Idol_of_Maxarius"
@@ -6413,7 +6413,18 @@
       "name": "Idol of Thruldana",
       "lines": [
         "Martial Weapon: 25% reduced Poison Duration, Targets can be affected by +1 of your Poisons at the same time",
-        "Sceptres: Allies in your Presence deal 13 to 27 added Attack Chaos Damage"
+        "Sceptres: Allies in your Presence deal 13 to 27 added Attack Chaos Damage",
+        "Bows: Poisons you inflict deal Damage 10% slower, Targets can be affected by +1 of your Poisons at the same time",
+        "Crossbows: Poisons you inflict deal Damage 10% slower, Targets can be affected by +1 of your Poisons at the same time",
+        "One Hand Maces: Poisons you inflict deal Damage 10% slower, Targets can be affected by +1 of your Poisons at the same time",
+        "Two Hand Maces: Poisons you inflict deal Damage 10% slower, Targets can be affected by +1 of your Poisons at the same time",
+        "Quarterstaves: Poisons you inflict deal Damage 10% slower, Targets can be affected by +1 of your Poisons at the same time",
+        "Spears: Poisons you inflict deal Damage 10% slower, Targets can be affected by +1 of your Poisons at the same time",
+        "Talismans: Poisons you inflict deal Damage 10% slower, Targets can be affected by +1 of your Poisons at the same time",
+        "One Hand Swords: Poisons you inflict deal Damage 10% slower, Targets can be affected by +1 of your Poisons at the same time",
+        "Two Hand Swords: Poisons you inflict deal Damage 10% slower, Targets can be affected by +1 of your Poisons at the same time",
+        "Daggers: Poisons you inflict deal Damage 10% slower, Targets can be affected by +1 of your Poisons at the same time",
+        "Traps: Poisons you inflict deal Damage 10% slower, Targets can be affected by +1 of your Poisons at the same time"
       ],
       "sourceUrl": "https://poe2db.tw/us/Idol_of_Thruldana",
       "itemKey": "Idol_of_Thruldana"
@@ -6635,7 +6646,7 @@
     "Legacy_of_Bristleboar": {
       "name": "Legacy of Bristleboar",
       "lines": [
-        "Body Armours: Gain 10 Rage when Critically Hit by an Enemy, Gain 5 Rage when Hit by an Enemy"
+        "Body Armours: Every Rage also grants 1 Life Regeneration per second, Gain 5 Rage when Hit by an Enemy"
       ],
       "sourceUrl": "https://poe2db.tw/us/Legacy_of_Bristleboar",
       "itemKey": "Legacy_of_Bristleboar"
@@ -6723,14 +6734,16 @@
     "Legacy_of_Edyrns_Tusks": {
       "name": "Legacy of Edyrn's Tusks",
       "lines": [
-        "Body Armours: 50% chance to inflict Bleeding on Hit, 50% reduced Slowing Potency of Debuffs on You"
+        "Body Armours: 120 to 160 Physical Thorns damage"
       ],
       "sourceUrl": "https://poe2db.tw/us/Legacy_of_Edyrns_Tusks",
       "itemKey": "Legacy_of_Edyrns_Tusks"
     },
     "Legacy_of_Elevore": {
       "name": "Legacy of Elevore",
-      "lines": ["Helmets: Charms gain 1 charge per Second, +1 Charm Slots"],
+      "lines": [
+        "Helmets: Use a Random Charm when you Deflect a Hit"
+      ],
       "sourceUrl": "https://poe2db.tw/us/Legacy_of_Elevore",
       "itemKey": "Legacy_of_Elevore"
     },
@@ -6903,7 +6916,7 @@
     "Legacy_of_The_Blood_Thorn": {
       "name": "Legacy of The Blood Thorn",
       "lines": [
-        "Quarterstaves: Adds 4 to 8 Physical Damage, Causes Bleeding on Hit"
+        "Quarterstaves: Adds 10 to 17 Physical Damage"
       ],
       "sourceUrl": "https://poe2db.tw/us/Legacy_of_The_Blood_Thorn",
       "itemKey": "Legacy_of_The_Blood_Thorn"
@@ -6925,7 +6938,7 @@
     "Legacy_of_The_Smiling_Knight": {
       "name": "Legacy of The Smiling Knight",
       "lines": [
-        "Helmets: Aggravate Bleeding on targets you Critically Hit with Attacks"
+        "Helmets: 50% chance to Aggravate Bleeding on targets you Critically Hit with Attacks"
       ],
       "sourceUrl": "https://poe2db.tw/us/Legacy_of_The_Smiling_Knight",
       "itemKey": "Legacy_of_The_Smiling_Knight"
@@ -6978,7 +6991,9 @@
     },
     "Legacy_of_Wanderlust": {
       "name": "Legacy of Wanderlust",
-      "lines": ["Boots: Your speed is unaffected by Slows"],
+      "lines": [
+        "Boots: 66% reduced Slowing Potency of Debuffs on You"
+      ],
       "sourceUrl": "https://poe2db.tw/us/Legacy_of_Wanderlust",
       "itemKey": "Legacy_of_Wanderlust"
     },
@@ -15899,21 +15914,21 @@
     "Lesser_Stone_Rune": {
       "name": "하위 돌 룬",
       "lines": [
-        "Gloves: 기절 한계치 +50",
-        "Boots: 기절 한계치 +50",
-        "Helmets: 기절 한계치 +50",
-        "Body Armours: 기절 한계치 +50",
-        "Wands: 최대 에너지 보호막의 10%와 동일한 추가 기절 한계치 획득",
+        "Gloves: 기절 및 상태 이상 한계치 +50",
+        "Boots: 기절 및 상태 이상 한계치 +50",
+        "Helmets: 기절 및 상태 이상 한계치 +50",
+        "Body Armours: 기절 및 상태 이상 한계치 +50",
+        "Wands: 에너지 보호막 최대치의 10%를 기절 한계치에 추가",
         "Bows: 유발하는 기절 축적 20% 증가",
         "Crossbows: 유발하는 기절 축적 20% 증가",
         "One Hand Maces: 유발하는 기절 축적 20% 증가",
         "Two Hand Maces: 유발하는 기절 축적 20% 증가",
         "Quarterstaves: 유발하는 기절 축적 20% 증가",
         "Spears: 유발하는 기절 축적 20% 증가",
-        "Staves: 최대 에너지 보호막의 10%와 동일한 추가 기절 한계치 획득",
+        "Staves: 에너지 보호막 최대치의 10%를 기절 한계치에 추가",
         "Talismans: 유발하는 기절 축적 20% 증가",
-        "Shields: 기절 한계치 +50",
-        "Bucklers: 기절 한계치 +50",
+        "Shields: 기절 및 상태 이상 한계치 +50",
+        "Bucklers: 기절 및 상태 이상 한계치 +50",
         "One Hand Swords: 유발하는 기절 축적 20% 증가",
         "Two Hand Swords: 유발하는 기절 축적 20% 증가",
         "Daggers: 유발하는 기절 축적 20% 증가",
@@ -15925,21 +15940,21 @@
     "Stone_Rune": {
       "name": "돌 룬",
       "lines": [
-        "Gloves: 기절 한계치 +75",
-        "Boots: 기절 한계치 +75",
-        "Helmets: 기절 한계치 +75",
-        "Body Armours: 기절 한계치 +75",
-        "Wands: 최대 에너지 보호막의 12%와 동일한 추가 기절 한계치 획득",
+        "Gloves: 기절 및 상태 이상 한계치 +80",
+        "Boots: 기절 및 상태 이상 한계치 +80",
+        "Helmets: 기절 및 상태 이상 한계치 +80",
+        "Body Armours: 기절 및 상태 이상 한계치 +80",
+        "Wands: 에너지 보호막 최대치의 12%를 기절 한계치에 추가",
         "Bows: 유발하는 기절 축적 30% 증가",
         "Crossbows: 유발하는 기절 축적 30% 증가",
         "One Hand Maces: 유발하는 기절 축적 30% 증가",
         "Two Hand Maces: 유발하는 기절 축적 30% 증가",
         "Quarterstaves: 유발하는 기절 축적 30% 증가",
         "Spears: 유발하는 기절 축적 30% 증가",
-        "Staves: 최대 에너지 보호막의 12%와 동일한 추가 기절 한계치 획득",
+        "Staves: 에너지 보호막 최대치의 12%를 기절 한계치에 추가",
         "Talismans: 유발하는 기절 축적 30% 증가",
-        "Shields: 기절 한계치 +75",
-        "Bucklers: 기절 한계치 +75",
+        "Shields: 기절 및 상태 이상 한계치 +80",
+        "Bucklers: 기절 및 상태 이상 한계치 +80",
         "One Hand Swords: 유발하는 기절 축적 30% 증가",
         "Two Hand Swords: 유발하는 기절 축적 30% 증가",
         "Daggers: 유발하는 기절 축적 30% 증가",
@@ -15951,21 +15966,21 @@
     "Greater_Stone_Rune": {
       "name": "상위 돌 룬",
       "lines": [
-        "Gloves: 기절 한계치 +100",
-        "Boots: 기절 한계치 +100",
-        "Helmets: 기절 한계치 +100",
-        "Body Armours: 기절 한계치 +100",
-        "Wands: 최대 에너지 보호막의 14%와 동일한 추가 기절 한계치 획득",
+        "Gloves: 기절 및 상태 이상 한계치 +110",
+        "Boots: 기절 및 상태 이상 한계치 +110",
+        "Helmets: 기절 및 상태 이상 한계치 +110",
+        "Body Armours: 기절 및 상태 이상 한계치 +110",
+        "Wands: 에너지 보호막 최대치의 14%를 기절 한계치에 추가",
         "Bows: 유발하는 기절 축적 40% 증가",
         "Crossbows: 유발하는 기절 축적 40% 증가",
         "One Hand Maces: 유발하는 기절 축적 40% 증가",
         "Two Hand Maces: 유발하는 기절 축적 40% 증가",
         "Quarterstaves: 유발하는 기절 축적 40% 증가",
         "Spears: 유발하는 기절 축적 40% 증가",
-        "Staves: 최대 에너지 보호막의 14%와 동일한 추가 기절 한계치 획득",
+        "Staves: 에너지 보호막 최대치의 14%를 기절 한계치에 추가",
         "Talismans: 유발하는 기절 축적 40% 증가",
-        "Shields: 기절 한계치 +100",
-        "Bucklers: 기절 한계치 +100",
+        "Shields: 기절 및 상태 이상 한계치 +110",
+        "Bucklers: 기절 및 상태 이상 한계치 +110",
         "One Hand Swords: 유발하는 기절 축적 40% 증가",
         "Two Hand Swords: 유발하는 기절 축적 40% 증가",
         "Daggers: 유발하는 기절 축적 40% 증가",
@@ -15977,21 +15992,21 @@
     "Perfect_Stone_Rune": {
       "name": "완벽한 돌 룬",
       "lines": [
-        "Gloves: 기절 한계치 +125",
-        "Boots: 기절 한계치 +125",
-        "Helmets: 기절 한계치 +125",
-        "Body Armours: 기절 한계치 +125",
-        "Wands: 최대 에너지 보호막의 16%와 동일한 추가 기절 한계치 획득",
+        "Gloves: 기절 및 상태 이상 한계치 +140",
+        "Boots: 기절 및 상태 이상 한계치 +140",
+        "Helmets: 기절 및 상태 이상 한계치 +140",
+        "Body Armours: 기절 및 상태 이상 한계치 +140",
+        "Wands: 에너지 보호막 최대치의 16%를 기절 한계치에 추가",
         "Bows: 유발하는 기절 축적 50% 증가",
         "Crossbows: 유발하는 기절 축적 50% 증가",
         "One Hand Maces: 유발하는 기절 축적 50% 증가",
         "Two Hand Maces: 유발하는 기절 축적 50% 증가",
         "Quarterstaves: 유발하는 기절 축적 50% 증가",
         "Spears: 유발하는 기절 축적 50% 증가",
-        "Staves: 최대 에너지 보호막의 16%와 동일한 추가 기절 한계치 획득",
+        "Staves: 에너지 보호막 최대치의 16%를 기절 한계치에 추가",
         "Talismans: 유발하는 기절 축적 50% 증가",
-        "Shields: 기절 한계치 +125",
-        "Bucklers: 기절 한계치 +125",
+        "Shields: 기절 및 상태 이상 한계치 +140",
+        "Bucklers: 기절 및 상태 이상 한계치 +140",
         "One Hand Swords: 유발하는 기절 축적 50% 증가",
         "Two Hand Swords: 유발하는 기절 축적 50% 증가",
         "Daggers: 유발하는 기절 축적 50% 증가",
@@ -17222,7 +17237,9 @@
       "name": "막사리우스의 우상",
       "lines": [
         "갑옷: 호신부 슬롯 +1개",
-        "셉터: 플라스크가 1초마다 충전 0.2 획득"
+        "셉터: 플라스크가 1초마다 충전 0.2 획득",
+        "Body Armours: 호신부 슬롯 +1개",
+        "Sceptres: 플라스크가 1초마다 충전 0.3 획득"
       ],
       "sourceUrl": "https://poe2db.tw/kr/Idol_of_Maxarius",
       "itemKey": "Idol_of_Maxarius"
@@ -17268,7 +17285,19 @@
       "name": "스룰다나의 우상",
       "lines": [
         "무도 무기: 중독 지속시간 25% 감소, 대상이 동시에 영향을 받을 수 있는 플레이어의 중독 효과 개수 +1",
-        "셉터: 접근해 있는 동료들이 주는 카오스 공격 피해 13~27 추가"
+        "셉터: 접근해 있는 동료들이 주는 카오스 공격 피해 13~27 추가",
+        "Bows: 플레이어가 유발한 중독이 피해 10% 감속, 대상이 동시에 영향을 받을 수 있는 플레이어의 중독 효과 개수 +1",
+        "Crossbows: 플레이어가 유발한 중독이 피해 10% 감속, 대상이 동시에 영향을 받을 수 있는 플레이어의 중독 효과 개수 +1",
+        "One Hand Maces: 플레이어가 유발한 중독이 피해 10% 감속, 대상이 동시에 영향을 받을 수 있는 플레이어의 중독 효과 개수 +1",
+        "Two Hand Maces: 플레이어가 유발한 중독이 피해 10% 감속, 대상이 동시에 영향을 받을 수 있는 플레이어의 중독 효과 개수 +1",
+        "Quarterstaves: 플레이어가 유발한 중독이 피해 10% 감속, 대상이 동시에 영향을 받을 수 있는 플레이어의 중독 효과 개수 +1",
+        "Spears: 플레이어가 유발한 중독이 피해 10% 감속, 대상이 동시에 영향을 받을 수 있는 플레이어의 중독 효과 개수 +1",
+        "Talismans: 플레이어가 유발한 중독이 피해 10% 감속, 대상이 동시에 영향을 받을 수 있는 플레이어의 중독 효과 개수 +1",
+        "One Hand Swords: 플레이어가 유발한 중독이 피해 10% 감속, 대상이 동시에 영향을 받을 수 있는 플레이어의 중독 효과 개수 +1",
+        "Two Hand Swords: 플레이어가 유발한 중독이 피해 10% 감속, 대상이 동시에 영향을 받을 수 있는 플레이어의 중독 효과 개수 +1",
+        "Daggers: 플레이어가 유발한 중독이 피해 10% 감속, 대상이 동시에 영향을 받을 수 있는 플레이어의 중독 효과 개수 +1",
+        "Traps: 플레이어가 유발한 중독이 피해 10% 감속, 대상이 동시에 영향을 받을 수 있는 플레이어의 중독 효과 개수 +1",
+        "Sceptres: 접근해 있는 동료들이 주는 카오스 공격 피해 13~27 추가"
       ],
       "sourceUrl": "https://poe2db.tw/kr/Idol_of_Thruldana",
       "itemKey": "Idol_of_Thruldana"
@@ -17476,7 +17505,8 @@
     "Legacy_of_Bristleboar": {
       "name": "가시털멧돼지의 유산",
       "lines": [
-        "갑옷: 적에게 치명타를 받으면 격노 10 획득, 적에게 명중당하면 격노 5 획득"
+        "갑옷: 적에게 치명타를 받으면 격노 10 획득, 적에게 명중당하면 격노 5 획득",
+        "Body Armours: 격노 1당 1초마다 1의 생명력 재생 제공, 적에게 명중당하면 격노 5 획득"
       ],
       "sourceUrl": "https://poe2db.tw/kr/Legacy_of_Bristleboar",
       "itemKey": "Legacy_of_Bristleboar"
@@ -17560,14 +17590,18 @@
     "Legacy_of_Edyrns_Tusks": {
       "name": "에디른의 엄니의 유산",
       "lines": [
-        "갑옷: 명중 시 50%의 확률로 출혈 유발, 디버프의 감속 효력 50% 감소"
+        "갑옷: 명중 시 50%의 확률로 출혈 유발, 디버프의 감속 효력 50% 감소",
+        "Body Armours: 120~160 물리 가시 피해"
       ],
       "sourceUrl": "https://poe2db.tw/kr/Legacy_of_Edyrns_Tusks",
       "itemKey": "Legacy_of_Edyrns_Tusks"
     },
     "Legacy_of_Elevore": {
       "name": "원소포식의 유산",
-      "lines": ["투구: 호신부가 1초마다 충전 1 획득, 호신부 슬롯 +1개"],
+      "lines": [
+        "투구: 호신부가 1초마다 충전 1 획득, 호신부 슬롯 +1개",
+        "Helmets: 명중을 튕겨낼 시 무작위 호신부 사용"
+      ],
       "sourceUrl": "https://poe2db.tw/kr/Legacy_of_Elevore",
       "itemKey": "Legacy_of_Elevore"
     },
@@ -17707,7 +17741,8 @@
     "Legacy_of_Spiteful_Floret": {
       "name": "악의에 찬 소화의 유산",
       "lines": [
-        "부적: 격노 5당 받는 피해의 5%를 생명력으로 회생하는 효과도 부여"
+        "부적: 격노 5당 받는 피해의 5%를 생명력으로 회생하는 효과도 부여",
+        "Talismans: 격노 5당 받는 피해의 5%를 생명력으로 회생하는 효과도 부여"
       ],
       "sourceUrl": "https://poe2db.tw/kr/Legacy_of_Spiteful_Floret",
       "itemKey": "Legacy_of_Spiteful_Floret"
@@ -17730,7 +17765,10 @@
     },
     "Legacy_of_The_Blood_Thorn": {
       "name": "피의 가시의 유산",
-      "lines": ["육척봉: 물리 피해 4~8 추가, 명중 시 출혈 유발"],
+      "lines": [
+        "육척봉: 물리 피해 4~8 추가, 명중 시 출혈 유발",
+        "Quarterstaves: 물리 피해 10~17 추가"
+      ],
       "sourceUrl": "https://poe2db.tw/kr/Legacy_of_The_Blood_Thorn",
       "itemKey": "Legacy_of_The_Blood_Thorn"
     },
@@ -17748,7 +17786,10 @@
     },
     "Legacy_of_The_Smiling_Knight": {
       "name": "미소 짓는 기사의 유산",
-      "lines": ["투구: 공격 치명타 명중 시 대상의 출혈 가중"],
+      "lines": [
+        "투구: 공격 치명타 명중 시 대상의 출혈 가중",
+        "Helmets: 공격 치명타 명중 시 50%의 확률로 대상의 출혈 가중"
+      ],
       "sourceUrl": "https://poe2db.tw/kr/Legacy_of_The_Smiling_Knight",
       "itemKey": "Legacy_of_The_Smiling_Knight"
     },
@@ -17801,7 +17842,10 @@
     },
     "Legacy_of_Wanderlust": {
       "name": "방랑벽의 유산",
-      "lines": ["장화: 플레이어의 속도가 감속의 영향을 받지 않음"],
+      "lines": [
+        "장화: 플레이어의 속도가 감속의 영향을 받지 않음",
+        "Boots: 디버프의 감속 효력 66% 감소"
+      ],
       "sourceUrl": "https://poe2db.tw/kr/Legacy_of_Wanderlust",
       "itemKey": "Legacy_of_Wanderlust"
     },
@@ -26580,21 +26624,21 @@
     "Lesser_Stone_Rune": {
       "name": "次级磐石符文",
       "lines": [
-        "Gloves: +50 晕眩阈值",
-        "Boots: +50 晕眩阈值",
-        "Helmets: +50 晕眩阈值",
-        "Body Armours: +50 晕眩阈值",
-        "Wands: 获得相当于能量护盾上限 10% 的晕眩阈值",
+        "Gloves: +50 晕眩和异常状态阈值",
+        "Boots: +50 晕眩和异常状态阈值",
+        "Helmets: +50 晕眩和异常状态阈值",
+        "Body Armours: +50 晕眩和异常状态阈值",
+        "Wands: 最大能量护盾的 10% 加入你的晕眩阈值",
         "Bows: 造成的晕眩积蓄值提高 20%",
         "Crossbows: 造成的晕眩积蓄值提高 20%",
         "One Hand Maces: 造成的晕眩积蓄值提高 20%",
         "Two Hand Maces: 造成的晕眩积蓄值提高 20%",
         "Quarterstaves: 造成的晕眩积蓄值提高 20%",
         "Spears: 造成的晕眩积蓄值提高 20%",
-        "Staves: 获得相当于能量护盾上限 10% 的晕眩阈值",
+        "Staves: 最大能量护盾的 10% 加入你的晕眩阈值",
         "Talismans: 造成的晕眩积蓄值提高 20%",
-        "Shields: +50 晕眩阈值",
-        "Bucklers: +50 晕眩阈值",
+        "Shields: +50 晕眩和异常状态阈值",
+        "Bucklers: +50 晕眩和异常状态阈值",
         "One Hand Swords: 造成的晕眩积蓄值提高 20%",
         "Two Hand Swords: 造成的晕眩积蓄值提高 20%",
         "Daggers: 造成的晕眩积蓄值提高 20%",
@@ -26606,21 +26650,21 @@
     "Stone_Rune": {
       "name": "磐石符文",
       "lines": [
-        "Gloves: +75 晕眩阈值",
-        "Boots: +75 晕眩阈值",
-        "Helmets: +75 晕眩阈值",
-        "Body Armours: +75 晕眩阈值",
-        "Wands: 获得相当于能量护盾上限 12% 的晕眩阈值",
+        "Gloves: +80 晕眩和异常状态阈值",
+        "Boots: +80 晕眩和异常状态阈值",
+        "Helmets: +80 晕眩和异常状态阈值",
+        "Body Armours: +80 晕眩和异常状态阈值",
+        "Wands: 最大能量护盾的 12% 加入你的晕眩阈值",
         "Bows: 造成的晕眩积蓄值提高 30%",
         "Crossbows: 造成的晕眩积蓄值提高 30%",
         "One Hand Maces: 造成的晕眩积蓄值提高 30%",
         "Two Hand Maces: 造成的晕眩积蓄值提高 30%",
         "Quarterstaves: 造成的晕眩积蓄值提高 30%",
         "Spears: 造成的晕眩积蓄值提高 30%",
-        "Staves: 获得相当于能量护盾上限 12% 的晕眩阈值",
+        "Staves: 最大能量护盾的 12% 加入你的晕眩阈值",
         "Talismans: 造成的晕眩积蓄值提高 30%",
-        "Shields: +75 晕眩阈值",
-        "Bucklers: +75 晕眩阈值",
+        "Shields: +80 晕眩和异常状态阈值",
+        "Bucklers: +80 晕眩和异常状态阈值",
         "One Hand Swords: 造成的晕眩积蓄值提高 30%",
         "Two Hand Swords: 造成的晕眩积蓄值提高 30%",
         "Daggers: 造成的晕眩积蓄值提高 30%",
@@ -26632,21 +26676,21 @@
     "Greater_Stone_Rune": {
       "name": "高级磐石符文",
       "lines": [
-        "Gloves: +100 晕眩阈值",
-        "Boots: +100 晕眩阈值",
-        "Helmets: +100 晕眩阈值",
-        "Body Armours: +100 晕眩阈值",
-        "Wands: 获得相当于能量护盾上限 14% 的晕眩阈值",
+        "Gloves: +110 晕眩和异常状态阈值",
+        "Boots: +110 晕眩和异常状态阈值",
+        "Helmets: +110 晕眩和异常状态阈值",
+        "Body Armours: +110 晕眩和异常状态阈值",
+        "Wands: 最大能量护盾的 14% 加入你的晕眩阈值",
         "Bows: 造成的晕眩积蓄值提高 40%",
         "Crossbows: 造成的晕眩积蓄值提高 40%",
         "One Hand Maces: 造成的晕眩积蓄值提高 40%",
         "Two Hand Maces: 造成的晕眩积蓄值提高 40%",
         "Quarterstaves: 造成的晕眩积蓄值提高 40%",
         "Spears: 造成的晕眩积蓄值提高 40%",
-        "Staves: 获得相当于能量护盾上限 14% 的晕眩阈值",
+        "Staves: 最大能量护盾的 14% 加入你的晕眩阈值",
         "Talismans: 造成的晕眩积蓄值提高 40%",
-        "Shields: +100 晕眩阈值",
-        "Bucklers: +100 晕眩阈值",
+        "Shields: +110 晕眩和异常状态阈值",
+        "Bucklers: +110 晕眩和异常状态阈值",
         "One Hand Swords: 造成的晕眩积蓄值提高 40%",
         "Two Hand Swords: 造成的晕眩积蓄值提高 40%",
         "Daggers: 造成的晕眩积蓄值提高 40%",
@@ -26658,21 +26702,21 @@
     "Perfect_Stone_Rune": {
       "name": "完美磐石符文",
       "lines": [
-        "Gloves: +125 晕眩阈值",
-        "Boots: +125 晕眩阈值",
-        "Helmets: +125 晕眩阈值",
-        "Body Armours: +125 晕眩阈值",
-        "Wands: 获得相当于能量护盾上限 16% 的晕眩阈值",
+        "Gloves: +140 晕眩和异常状态阈值",
+        "Boots: +140 晕眩和异常状态阈值",
+        "Helmets: +140 晕眩和异常状态阈值",
+        "Body Armours: +140 晕眩和异常状态阈值",
+        "Wands: 最大能量护盾的 16% 加入你的晕眩阈值",
         "Bows: 造成的晕眩积蓄值提高 50%",
         "Crossbows: 造成的晕眩积蓄值提高 50%",
         "One Hand Maces: 造成的晕眩积蓄值提高 50%",
         "Two Hand Maces: 造成的晕眩积蓄值提高 50%",
         "Quarterstaves: 造成的晕眩积蓄值提高 50%",
         "Spears: 造成的晕眩积蓄值提高 50%",
-        "Staves: 获得相当于能量护盾上限 16% 的晕眩阈值",
+        "Staves: 最大能量护盾的 16% 加入你的晕眩阈值",
         "Talismans: 造成的晕眩积蓄值提高 50%",
-        "Shields: +125 晕眩阈值",
-        "Bucklers: +125 晕眩阈值",
+        "Shields: +140 晕眩和异常状态阈值",
+        "Bucklers: +140 晕眩和异常状态阈值",
         "One Hand Swords: 造成的晕眩积蓄值提高 50%",
         "Two Hand Swords: 造成的晕眩积蓄值提高 50%",
         "Daggers: 造成的晕眩积蓄值提高 50%",
@@ -27893,7 +27937,12 @@
     },
     "Idol_of_Maxarius": {
       "name": "玛萨留斯之雕像",
-      "lines": ["护甲: 咒符栏 +1", "权杖: 药剂每秒获得 0.2 次充能"],
+      "lines": [
+        "护甲: 咒符栏 +1",
+        "权杖: 药剂每秒获得 0.2 次充能",
+        "Body Armours: 咒符栏 +1",
+        "Sceptres: 药剂每秒获得 0.3 次充能"
+      ],
       "sourceUrl": "https://poe2db.tw/cn/Idol_of_Maxarius",
       "itemKey": "Idol_of_Maxarius"
     },
@@ -27938,7 +27987,19 @@
       "name": "舒尔达纳之雕像",
       "lines": [
         "战斗武器: 中毒持续时间降低 25%, 目标可以同时受到你造成的 +1 个中毒效果影响",
-        "权杖: 在场的友军附加 13 - 27 攻击混沌伤害"
+        "权杖: 在场的友军附加 13 - 27 攻击混沌伤害",
+        "Bows: 你施加的中毒造成的伤害速度减慢 10%, 目标可以同时受到你造成的 +1 个中毒效果影响",
+        "Crossbows: 你施加的中毒造成的伤害速度减慢 10%, 目标可以同时受到你造成的 +1 个中毒效果影响",
+        "One Hand Maces: 你施加的中毒造成的伤害速度减慢 10%, 目标可以同时受到你造成的 +1 个中毒效果影响",
+        "Two Hand Maces: 你施加的中毒造成的伤害速度减慢 10%, 目标可以同时受到你造成的 +1 个中毒效果影响",
+        "Quarterstaves: 你施加的中毒造成的伤害速度减慢 10%, 目标可以同时受到你造成的 +1 个中毒效果影响",
+        "Spears: 你施加的中毒造成的伤害速度减慢 10%, 目标可以同时受到你造成的 +1 个中毒效果影响",
+        "Talismans: 你施加的中毒造成的伤害速度减慢 10%, 目标可以同时受到你造成的 +1 个中毒效果影响",
+        "One Hand Swords: 你施加的中毒造成的伤害速度减慢 10%, 目标可以同时受到你造成的 +1 个中毒效果影响",
+        "Two Hand Swords: 你施加的中毒造成的伤害速度减慢 10%, 目标可以同时受到你造成的 +1 个中毒效果影响",
+        "Daggers: 你施加的中毒造成的伤害速度减慢 10%, 目标可以同时受到你造成的 +1 个中毒效果影响",
+        "Traps: 你施加的中毒造成的伤害速度减慢 10%, 目标可以同时受到你造成的 +1 个中毒效果影响",
+        "Sceptres: 在场的友军附加 13 - 27 攻击混沌伤害"
       ],
       "sourceUrl": "https://poe2db.tw/cn/Idol_of_Thruldana",
       "itemKey": "Idol_of_Thruldana"
@@ -28145,7 +28206,10 @@
     },
     "Legacy_of_Bristleboar": {
       "name": "棘体猪肤之遗产",
-      "lines": ["护甲: 被敌人暴击时获得 10 点怒火, 被敌人击中时获得 5 点怒火"],
+      "lines": [
+        "护甲: 被敌人暴击时获得 10 点怒火, 被敌人击中时获得 5 点怒火",
+        "Body Armours: 每点怒火同样每秒使生命回复 1 点, 被敌人击中时获得 5 点怒火"
+      ],
       "sourceUrl": "https://poe2db.tw/cn/Legacy_of_Bristleboar",
       "itemKey": "Legacy_of_Bristleboar"
     },
@@ -28226,14 +28290,18 @@
     "Legacy_of_Edyrns_Tusks": {
       "name": "艾丁的獠牙之遗产",
       "lines": [
-        "护甲: 击中时有 50% 的几率造成流血, 你受到的异常状态的减速强度降低 50%"
+        "护甲: 击中时有 50% 的几率造成流血, 你受到的异常状态的减速强度降低 50%",
+        "Body Armours: 120 - 160 物理荆棘伤害"
       ],
       "sourceUrl": "https://poe2db.tw/cn/Legacy_of_Edyrns_Tusks",
       "itemKey": "Legacy_of_Edyrns_Tusks"
     },
     "Legacy_of_Elevore": {
       "name": "艾尔弗雷之遗产",
-      "lines": ["头盔: 咒符每秒获得 1 次充能, 咒符栏 +1"],
+      "lines": [
+        "头盔: 咒符每秒获得 1 次充能, 咒符栏 +1",
+        "Helmets: 偏转击中时随机使用一个咒符"
+      ],
       "sourceUrl": "https://poe2db.tw/cn/Legacy_of_Elevore",
       "itemKey": "Legacy_of_Elevore"
     },
@@ -28370,7 +28438,10 @@
     },
     "Legacy_of_Spiteful_Floret": {
       "name": "怨毒之花之遗产",
-      "lines": ["魔符: 每 5 点怒火使所受伤害的 5% 吸纳为生命"],
+      "lines": [
+        "魔符: 每 5 点怒火使所受伤害的 5% 吸纳为生命",
+        "Talismans: 每 5 点怒火使所受伤害的 5% 吸纳为生命"
+      ],
       "sourceUrl": "https://poe2db.tw/cn/Legacy_of_Spiteful_Floret",
       "itemKey": "Legacy_of_Spiteful_Floret"
     },
@@ -28390,7 +28461,10 @@
     },
     "Legacy_of_The_Blood_Thorn": {
       "name": "血棘之遗产",
-      "lines": ["节杖: 附加 4 - 8 物理伤害, 击中造成流血"],
+      "lines": [
+        "节杖: 附加 4 - 8 物理伤害, 击中造成流血",
+        "Quarterstaves: 附加 10 - 17 物理伤害"
+      ],
       "sourceUrl": "https://poe2db.tw/cn/Legacy_of_The_Blood_Thorn",
       "itemKey": "Legacy_of_The_Blood_Thorn"
     },
@@ -28408,7 +28482,10 @@
     },
     "Legacy_of_The_Smiling_Knight": {
       "name": "笑面骑士之遗产",
-      "lines": ["头盔: 攻击暴击使目标身上的流血效果变为恶性"],
+      "lines": [
+        "头盔: 攻击暴击使目标身上的流血效果变为恶性",
+        "Helmets: 攻击暴击有 50% 的几率使目标身上的流血效果变为恶性"
+      ],
       "sourceUrl": "https://poe2db.tw/cn/Legacy_of_The_Smiling_Knight",
       "itemKey": "Legacy_of_The_Smiling_Knight"
     },
@@ -28459,7 +28536,10 @@
     },
     "Legacy_of_Wanderlust": {
       "name": "苦行之履之遗产",
-      "lines": ["鞋子: 你的速度不受减速效果影响"],
+      "lines": [
+        "鞋子: 你的速度不受减速效果影响",
+        "Boots: 你受到的异常状态的减速强度降低 66%"
+      ],
       "sourceUrl": "https://poe2db.tw/cn/Legacy_of_Wanderlust",
       "itemKey": "Legacy_of_Wanderlust"
     },
@@ -37201,21 +37281,21 @@
     "Lesser_Stone_Rune": {
       "name": "低階岩石符文",
       "lines": [
-        "Gloves: 暈眩門檻+50",
-        "Boots: 暈眩門檻+50",
-        "Helmets: 暈眩門檻+50",
-        "Body Armours: 暈眩門檻+50",
-        "Wands: 獲得等同於最大能量護盾10%的額外暈眩門檻",
+        "Gloves: +50暈眩和異常狀態門檻",
+        "Boots: +50暈眩和異常狀態門檻",
+        "Helmets: +50暈眩和異常狀態門檻",
+        "Body Armours: +50暈眩和異常狀態門檻",
+        "Wands: 增加等同於你10%最大能量護盾的暈眩門檻",
         "Bows: 增加20%暈眩累積",
         "Crossbows: 增加20%暈眩累積",
         "One Hand Maces: 增加20%暈眩累積",
         "Two Hand Maces: 增加20%暈眩累積",
         "Quarterstaves: 增加20%暈眩累積",
         "Spears: 增加20%暈眩累積",
-        "Staves: 獲得等同於最大能量護盾10%的額外暈眩門檻",
+        "Staves: 增加等同於你10%最大能量護盾的暈眩門檻",
         "Talismans: 增加20%暈眩累積",
-        "Shields: 暈眩門檻+50",
-        "Bucklers: 暈眩門檻+50",
+        "Shields: +50暈眩和異常狀態門檻",
+        "Bucklers: +50暈眩和異常狀態門檻",
         "One Hand Swords: 增加20%暈眩累積",
         "Two Hand Swords: 增加20%暈眩累積",
         "Daggers: 增加20%暈眩累積",
@@ -37227,21 +37307,21 @@
     "Stone_Rune": {
       "name": "岩石符文",
       "lines": [
-        "Gloves: 暈眩門檻+75",
-        "Boots: 暈眩門檻+75",
-        "Helmets: 暈眩門檻+75",
-        "Body Armours: 暈眩門檻+75",
-        "Wands: 獲得等同於最大能量護盾12%的額外暈眩門檻",
+        "Gloves: +80暈眩和異常狀態門檻",
+        "Boots: +80暈眩和異常狀態門檻",
+        "Helmets: +80暈眩和異常狀態門檻",
+        "Body Armours: +80暈眩和異常狀態門檻",
+        "Wands: 增加等同於你12%最大能量護盾的暈眩門檻",
         "Bows: 增加30%暈眩累積",
         "Crossbows: 增加30%暈眩累積",
         "One Hand Maces: 增加30%暈眩累積",
         "Two Hand Maces: 增加30%暈眩累積",
         "Quarterstaves: 增加30%暈眩累積",
         "Spears: 增加30%暈眩累積",
-        "Staves: 獲得等同於最大能量護盾12%的額外暈眩門檻",
+        "Staves: 增加等同於你12%最大能量護盾的暈眩門檻",
         "Talismans: 增加30%暈眩累積",
-        "Shields: 暈眩門檻+75",
-        "Bucklers: 暈眩門檻+75",
+        "Shields: +80暈眩和異常狀態門檻",
+        "Bucklers: +80暈眩和異常狀態門檻",
         "One Hand Swords: 增加30%暈眩累積",
         "Two Hand Swords: 增加30%暈眩累積",
         "Daggers: 增加30%暈眩累積",
@@ -37253,21 +37333,21 @@
     "Greater_Stone_Rune": {
       "name": "高階岩石符文",
       "lines": [
-        "Gloves: 暈眩門檻+100",
-        "Boots: 暈眩門檻+100",
-        "Helmets: 暈眩門檻+100",
-        "Body Armours: 暈眩門檻+100",
-        "Wands: 獲得等同於最大能量護盾14%的額外暈眩門檻",
+        "Gloves: +110暈眩和異常狀態門檻",
+        "Boots: +110暈眩和異常狀態門檻",
+        "Helmets: +110暈眩和異常狀態門檻",
+        "Body Armours: +110暈眩和異常狀態門檻",
+        "Wands: 增加等同於你14%最大能量護盾的暈眩門檻",
         "Bows: 增加40%暈眩累積",
         "Crossbows: 增加40%暈眩累積",
         "One Hand Maces: 增加40%暈眩累積",
         "Two Hand Maces: 增加40%暈眩累積",
         "Quarterstaves: 增加40%暈眩累積",
         "Spears: 增加40%暈眩累積",
-        "Staves: 獲得等同於最大能量護盾14%的額外暈眩門檻",
+        "Staves: 增加等同於你14%最大能量護盾的暈眩門檻",
         "Talismans: 增加40%暈眩累積",
-        "Shields: 暈眩門檻+100",
-        "Bucklers: 暈眩門檻+100",
+        "Shields: +110暈眩和異常狀態門檻",
+        "Bucklers: +110暈眩和異常狀態門檻",
         "One Hand Swords: 增加40%暈眩累積",
         "Two Hand Swords: 增加40%暈眩累積",
         "Daggers: 增加40%暈眩累積",
@@ -37279,21 +37359,21 @@
     "Perfect_Stone_Rune": {
       "name": "完美岩石符文",
       "lines": [
-        "Gloves: 暈眩門檻+125",
-        "Boots: 暈眩門檻+125",
-        "Helmets: 暈眩門檻+125",
-        "Body Armours: 暈眩門檻+125",
-        "Wands: 獲得等同於最大能量護盾16%的額外暈眩門檻",
+        "Gloves: +140暈眩和異常狀態門檻",
+        "Boots: +140暈眩和異常狀態門檻",
+        "Helmets: +140暈眩和異常狀態門檻",
+        "Body Armours: +140暈眩和異常狀態門檻",
+        "Wands: 增加等同於你16%最大能量護盾的暈眩門檻",
         "Bows: 增加50%暈眩累積",
         "Crossbows: 增加50%暈眩累積",
         "One Hand Maces: 增加50%暈眩累積",
         "Two Hand Maces: 增加50%暈眩累積",
         "Quarterstaves: 增加50%暈眩累積",
         "Spears: 增加50%暈眩累積",
-        "Staves: 獲得等同於最大能量護盾16%的額外暈眩門檻",
+        "Staves: 增加等同於你16%最大能量護盾的暈眩門檻",
         "Talismans: 增加50%暈眩累積",
-        "Shields: 暈眩門檻+125",
-        "Bucklers: 暈眩門檻+125",
+        "Shields: +140暈眩和異常狀態門檻",
+        "Bucklers: +140暈眩和異常狀態門檻",
         "One Hand Swords: 增加50%暈眩累積",
         "Two Hand Swords: 增加50%暈眩累積",
         "Daggers: 增加50%暈眩累積",
@@ -38509,7 +38589,12 @@
     },
     "Idol_of_Maxarius": {
       "name": "瑪薩里歐斯魔偶",
-      "lines": ["胸甲: +1護符欄位", "權杖: 藥劑每秒獲得0.2充能"],
+      "lines": [
+        "胸甲: +1護符欄位",
+        "權杖: 藥劑每秒獲得0.2充能",
+        "Body Armours: +1護符欄位",
+        "Sceptres: 藥劑每秒獲得0.3充能"
+      ],
       "sourceUrl": "https://poe2db.tw/tw/Idol_of_Maxarius",
       "itemKey": "Idol_of_Maxarius"
     },
@@ -38554,7 +38639,19 @@
       "name": "特盧達納魔偶",
       "lines": [
         "軍用武器: 減少25%中毒持續時間, 目標可同時受到你的+1個中毒影響",
-        "權杖: 處於你存在範圍中的友方造成13至27附加攻擊混沌傷害"
+        "權杖: 處於你存在範圍中的友方造成13至27附加攻擊混沌傷害",
+        "Bows: 你造成的中毒傷害減慢10%, 目標可同時受到你的+1個中毒影響",
+        "Crossbows: 你造成的中毒傷害減慢10%, 目標可同時受到你的+1個中毒影響",
+        "One Hand Maces: 你造成的中毒傷害減慢10%, 目標可同時受到你的+1個中毒影響",
+        "Two Hand Maces: 你造成的中毒傷害減慢10%, 目標可同時受到你的+1個中毒影響",
+        "Quarterstaves: 你造成的中毒傷害減慢10%, 目標可同時受到你的+1個中毒影響",
+        "Spears: 你造成的中毒傷害減慢10%, 目標可同時受到你的+1個中毒影響",
+        "Talismans: 你造成的中毒傷害減慢10%, 目標可同時受到你的+1個中毒影響",
+        "One Hand Swords: 你造成的中毒傷害減慢10%, 目標可同時受到你的+1個中毒影響",
+        "Two Hand Swords: 你造成的中毒傷害減慢10%, 目標可同時受到你的+1個中毒影響",
+        "Daggers: 你造成的中毒傷害減慢10%, 目標可同時受到你的+1個中毒影響",
+        "Traps: 你造成的中毒傷害減慢10%, 目標可同時受到你的+1個中毒影響",
+        "Sceptres: 處於你存在範圍中的友方造成13至27附加攻擊混沌傷害"
       ],
       "sourceUrl": "https://poe2db.tw/tw/Idol_of_Thruldana",
       "itemKey": "Idol_of_Thruldana"
@@ -38761,7 +38858,10 @@
     },
     "Legacy_of_Bristleboar": {
       "name": "傳承．鬃豬",
-      "lines": ["胸甲: 遭敵人暴擊時，獲得10層盛怒, 遭敵人擊中時，獲得5層盛怒"],
+      "lines": [
+        "胸甲: 遭敵人暴擊時，獲得10層盛怒, 遭敵人擊中時，獲得5層盛怒",
+        "Body Armours: 每一盛怒同時會賦予1每秒生命回復, 遭敵人擊中時，獲得5層盛怒"
+      ],
       "sourceUrl": "https://poe2db.tw/tw/Legacy_of_Bristleboar",
       "itemKey": "Legacy_of_Bristleboar"
     },
@@ -38840,14 +38940,18 @@
     "Legacy_of_Edyrns_Tusks": {
       "name": "傳承．埃狄恩的曲牙",
       "lines": [
-        "胸甲: 擊中時有50%機率造成流血, 減少50%你身上的減益效果緩速程度"
+        "胸甲: 擊中時有50%機率造成流血, 減少50%你身上的減益效果緩速程度",
+        "Body Armours: 120至160點物理荊棘傷害"
       ],
       "sourceUrl": "https://poe2db.tw/tw/Legacy_of_Edyrns_Tusks",
       "itemKey": "Legacy_of_Edyrns_Tusks"
     },
     "Legacy_of_Elevore": {
       "name": "傳承．愛勒弗",
-      "lines": ["頭部: 護符每秒獲得1充能, +1護符欄位"],
+      "lines": [
+        "頭部: 護符每秒獲得1充能, +1護符欄位",
+        "Helmets: 當你偏斜一次擊中使用一個隨機護符"
+      ],
       "sourceUrl": "https://poe2db.tw/tw/Legacy_of_Elevore",
       "itemKey": "Legacy_of_Elevore"
     },
@@ -38982,7 +39086,10 @@
     },
     "Legacy_of_Spiteful_Floret": {
       "name": "傳承．怨毒花蕊",
-      "lines": ["魔符: 每5盛怒同時賦予承受傷害5%的生命補償"],
+      "lines": [
+        "魔符: 每5盛怒同時賦予承受傷害5%的生命補償",
+        "Talismans: 每5盛怒同時賦予承受傷害5%的生命補償"
+      ],
       "sourceUrl": "https://poe2db.tw/tw/Legacy_of_Spiteful_Floret",
       "itemKey": "Legacy_of_Spiteful_Floret"
     },
@@ -39002,7 +39109,10 @@
     },
     "Legacy_of_The_Blood_Thorn": {
       "name": "傳承．血棘",
-      "lines": ["細杖: 附加4至8物理傷害, 擊中時會造成流血"],
+      "lines": [
+        "細杖: 附加4至8物理傷害, 擊中時會造成流血",
+        "Quarterstaves: 附加10至17物理傷害"
+      ],
       "sourceUrl": "https://poe2db.tw/tw/Legacy_of_The_Blood_Thorn",
       "itemKey": "Legacy_of_The_Blood_Thorn"
     },
@@ -39020,7 +39130,10 @@
     },
     "Legacy_of_The_Smiling_Knight": {
       "name": "傳承．微笑騎士",
-      "lines": ["頭部: 你的攻擊暴擊時，加劇目標身上的流血"],
+      "lines": [
+        "頭部: 你的攻擊暴擊時，加劇目標身上的流血",
+        "Helmets: 你的攻擊暴擊時，有50%機率加劇目標身上的流血"
+      ],
       "sourceUrl": "https://poe2db.tw/tw/Legacy_of_The_Smiling_Knight",
       "itemKey": "Legacy_of_The_Smiling_Knight"
     },
@@ -39067,7 +39180,10 @@
     },
     "Legacy_of_Wanderlust": {
       "name": "傳承．苦行之履",
-      "lines": ["鞋子: 你的速度不受緩速影響"],
+      "lines": [
+        "鞋子: 你的速度不受緩速影響",
+        "Boots: 減少66%你身上的減益效果緩速程度"
+      ],
       "sourceUrl": "https://poe2db.tw/tw/Legacy_of_Wanderlust",
       "itemKey": "Legacy_of_Wanderlust"
     },
@@ -47935,21 +48051,21 @@
     "Lesser_Stone_Rune": {
       "name": "石のレッサールーン",
       "lines": [
-        "Gloves: スタン閾値 +50",
-        "Boots: スタン閾値 +50",
-        "Helmets: スタン閾値 +50",
-        "Body Armours: スタン閾値 +50",
-        "Wands: 最大エナジーシールドの10%と同量の追加スタン閾値を獲得する",
+        "Gloves: スタンおよび状態異常閾値 +50",
+        "Boots: スタンおよび状態異常閾値 +50",
+        "Helmets: スタンおよび状態異常閾値 +50",
+        "Body Armours: スタンおよび状態異常閾値 +50",
+        "Wands: 最大エナジーシールドの10%をスタン閾値に追加する",
         "Bows: 引き起こすスタン蓄積が20%増加する",
         "Crossbows: 引き起こすスタン蓄積が20%増加する",
         "One Hand Maces: 引き起こすスタン蓄積が20%増加する",
         "Two Hand Maces: 引き起こすスタン蓄積が20%増加する",
         "Quarterstaves: 引き起こすスタン蓄積が20%増加する",
         "Spears: 引き起こすスタン蓄積が20%増加する",
-        "Staves: 最大エナジーシールドの10%と同量の追加スタン閾値を獲得する",
+        "Staves: 最大エナジーシールドの10%をスタン閾値に追加する",
         "Talismans: 引き起こすスタン蓄積が20%増加する",
-        "Shields: スタン閾値 +50",
-        "Bucklers: スタン閾値 +50",
+        "Shields: スタンおよび状態異常閾値 +50",
+        "Bucklers: スタンおよび状態異常閾値 +50",
         "One Hand Swords: 引き起こすスタン蓄積が20%増加する",
         "Two Hand Swords: 引き起こすスタン蓄積が20%増加する",
         "Daggers: 引き起こすスタン蓄積が20%増加する",
@@ -47961,21 +48077,21 @@
     "Stone_Rune": {
       "name": "石のルーン",
       "lines": [
-        "Gloves: スタン閾値 +75",
-        "Boots: スタン閾値 +75",
-        "Helmets: スタン閾値 +75",
-        "Body Armours: スタン閾値 +75",
-        "Wands: 最大エナジーシールドの12%と同量の追加スタン閾値を獲得する",
+        "Gloves: スタンおよび状態異常閾値 +80",
+        "Boots: スタンおよび状態異常閾値 +80",
+        "Helmets: スタンおよび状態異常閾値 +80",
+        "Body Armours: スタンおよび状態異常閾値 +80",
+        "Wands: 最大エナジーシールドの12%をスタン閾値に追加する",
         "Bows: 引き起こすスタン蓄積が30%増加する",
         "Crossbows: 引き起こすスタン蓄積が30%増加する",
         "One Hand Maces: 引き起こすスタン蓄積が30%増加する",
         "Two Hand Maces: 引き起こすスタン蓄積が30%増加する",
         "Quarterstaves: 引き起こすスタン蓄積が30%増加する",
         "Spears: 引き起こすスタン蓄積が30%増加する",
-        "Staves: 最大エナジーシールドの12%と同量の追加スタン閾値を獲得する",
+        "Staves: 最大エナジーシールドの12%をスタン閾値に追加する",
         "Talismans: 引き起こすスタン蓄積が30%増加する",
-        "Shields: スタン閾値 +75",
-        "Bucklers: スタン閾値 +75",
+        "Shields: スタンおよび状態異常閾値 +80",
+        "Bucklers: スタンおよび状態異常閾値 +80",
         "One Hand Swords: 引き起こすスタン蓄積が30%増加する",
         "Two Hand Swords: 引き起こすスタン蓄積が30%増加する",
         "Daggers: 引き起こすスタン蓄積が30%増加する",
@@ -47987,21 +48103,21 @@
     "Greater_Stone_Rune": {
       "name": "石のグレータールーン",
       "lines": [
-        "Gloves: スタン閾値 +100",
-        "Boots: スタン閾値 +100",
-        "Helmets: スタン閾値 +100",
-        "Body Armours: スタン閾値 +100",
-        "Wands: 最大エナジーシールドの14%と同量の追加スタン閾値を獲得する",
+        "Gloves: スタンおよび状態異常閾値 +110",
+        "Boots: スタンおよび状態異常閾値 +110",
+        "Helmets: スタンおよび状態異常閾値 +110",
+        "Body Armours: スタンおよび状態異常閾値 +110",
+        "Wands: 最大エナジーシールドの14%をスタン閾値に追加する",
         "Bows: 引き起こすスタン蓄積が40%増加する",
         "Crossbows: 引き起こすスタン蓄積が40%増加する",
         "One Hand Maces: 引き起こすスタン蓄積が40%増加する",
         "Two Hand Maces: 引き起こすスタン蓄積が40%増加する",
         "Quarterstaves: 引き起こすスタン蓄積が40%増加する",
         "Spears: 引き起こすスタン蓄積が40%増加する",
-        "Staves: 最大エナジーシールドの14%と同量の追加スタン閾値を獲得する",
+        "Staves: 最大エナジーシールドの14%をスタン閾値に追加する",
         "Talismans: 引き起こすスタン蓄積が40%増加する",
-        "Shields: スタン閾値 +100",
-        "Bucklers: スタン閾値 +100",
+        "Shields: スタンおよび状態異常閾値 +110",
+        "Bucklers: スタンおよび状態異常閾値 +110",
         "One Hand Swords: 引き起こすスタン蓄積が40%増加する",
         "Two Hand Swords: 引き起こすスタン蓄積が40%増加する",
         "Daggers: 引き起こすスタン蓄積が40%増加する",
@@ -48013,21 +48129,21 @@
     "Perfect_Stone_Rune": {
       "name": "石のパーフェクトルーン",
       "lines": [
-        "Gloves: スタン閾値 +125",
-        "Boots: スタン閾値 +125",
-        "Helmets: スタン閾値 +125",
-        "Body Armours: スタン閾値 +125",
-        "Wands: 最大エナジーシールドの16%と同量の追加スタン閾値を獲得する",
+        "Gloves: スタンおよび状態異常閾値 +140",
+        "Boots: スタンおよび状態異常閾値 +140",
+        "Helmets: スタンおよび状態異常閾値 +140",
+        "Body Armours: スタンおよび状態異常閾値 +140",
+        "Wands: 最大エナジーシールドの16%をスタン閾値に追加する",
         "Bows: 引き起こすスタン蓄積が50%増加する",
         "Crossbows: 引き起こすスタン蓄積が50%増加する",
         "One Hand Maces: 引き起こすスタン蓄積が50%増加する",
         "Two Hand Maces: 引き起こすスタン蓄積が50%増加する",
         "Quarterstaves: 引き起こすスタン蓄積が50%増加する",
         "Spears: 引き起こすスタン蓄積が50%増加する",
-        "Staves: 最大エナジーシールドの16%と同量の追加スタン閾値を獲得する",
+        "Staves: 最大エナジーシールドの16%をスタン閾値に追加する",
         "Talismans: 引き起こすスタン蓄積が50%増加する",
-        "Shields: スタン閾値 +125",
-        "Bucklers: スタン閾値 +125",
+        "Shields: スタンおよび状態異常閾値 +140",
+        "Bucklers: スタンおよび状態異常閾値 +140",
         "One Hand Swords: 引き起こすスタン蓄積が50%増加する",
         "Two Hand Swords: 引き起こすスタン蓄積が50%増加する",
         "Daggers: 引き起こすスタン蓄積が50%増加する",
@@ -49266,7 +49382,9 @@
       "name": "マクサリウスのアイドル",
       "lines": [
         "鎧: チャームスロット +1",
-        "セプター: フラスコは毎秒0.2のチャージを獲得する"
+        "セプター: フラスコは毎秒0.2のチャージを獲得する",
+        "Body Armours: チャームスロット +1",
+        "Sceptres: フラスコは毎秒0.3のチャージを獲得する"
       ],
       "sourceUrl": "https://poe2db.tw/jp/Idol_of_Maxarius",
       "itemKey": "Idol_of_Maxarius"
@@ -49312,7 +49430,19 @@
       "name": "スルルダーナのアイドル",
       "lines": [
         "マーシャル武器: 毒持続時間が25%減少する, 一度に対象に付与できる毒のスタック数 +1",
-        "セプター: プレイヤーの存在下にいる味方は13から27の追加アタック混沌ダメージを与える"
+        "セプター: プレイヤーの存在下にいる味方は13から27の追加アタック混沌ダメージを与える",
+        "Bows: 付与した毒がダメージを与える速度が10%遅くなる, 一度に対象に付与できる毒のスタック数 +1",
+        "Crossbows: 付与した毒がダメージを与える速度が10%遅くなる, 一度に対象に付与できる毒のスタック数 +1",
+        "One Hand Maces: 付与した毒がダメージを与える速度が10%遅くなる, 一度に対象に付与できる毒のスタック数 +1",
+        "Two Hand Maces: 付与した毒がダメージを与える速度が10%遅くなる, 一度に対象に付与できる毒のスタック数 +1",
+        "Quarterstaves: 付与した毒がダメージを与える速度が10%遅くなる, 一度に対象に付与できる毒のスタック数 +1",
+        "Spears: 付与した毒がダメージを与える速度が10%遅くなる, 一度に対象に付与できる毒のスタック数 +1",
+        "Talismans: 付与した毒がダメージを与える速度が10%遅くなる, 一度に対象に付与できる毒のスタック数 +1",
+        "One Hand Swords: 付与した毒がダメージを与える速度が10%遅くなる, 一度に対象に付与できる毒のスタック数 +1",
+        "Two Hand Swords: 付与した毒がダメージを与える速度が10%遅くなる, 一度に対象に付与できる毒のスタック数 +1",
+        "Daggers: 付与した毒がダメージを与える速度が10%遅くなる, 一度に対象に付与できる毒のスタック数 +1",
+        "Traps: 付与した毒がダメージを与える速度が10%遅くなる, 一度に対象に付与できる毒のスタック数 +1",
+        "Sceptres: プレイヤーの存在下にいる味方は13から27の追加アタック混沌ダメージを与える"
       ],
       "sourceUrl": "https://poe2db.tw/jp/Idol_of_Thruldana",
       "itemKey": "Idol_of_Thruldana"
@@ -49528,7 +49658,8 @@
     "Legacy_of_Bristleboar": {
       "name": "毛深い猪の遺産",
       "lines": [
-        "鎧: 敵からクリティカルを受けた時に憤怒を10獲得する, 敵によるヒットを受けた時に憤怒を5獲得する"
+        "鎧: 敵からクリティカルを受けた時に憤怒を10獲得する, 敵によるヒットを受けた時に憤怒を5獲得する",
+        "Body Armours: 憤怒のそれぞれのスタックは毎秒1のライフ自動回復を付与する, 敵によるヒットを受けた時に憤怒を5獲得する"
       ],
       "sourceUrl": "https://poe2db.tw/jp/Legacy_of_Bristleboar",
       "itemKey": "Legacy_of_Bristleboar"
@@ -49612,14 +49743,18 @@
     "Legacy_of_Edyrns_Tusks": {
       "name": "エディルンの牙の遺産",
       "lines": [
-        "鎧: ヒット時に50%の確率で出血を付与する, プレイヤーに対する減速のデバフのポテンシャルが50%減少する"
+        "鎧: ヒット時に50%の確率で出血を付与する, プレイヤーに対する減速のデバフのポテンシャルが50%減少する",
+        "Body Armours: 120から160の物理棘ダメージ"
       ],
       "sourceUrl": "https://poe2db.tw/jp/Legacy_of_Edyrns_Tusks",
       "itemKey": "Legacy_of_Edyrns_Tusks"
     },
     "Legacy_of_Elevore": {
       "name": "エレボアーの遺産",
-      "lines": ["兜: チャームは毎秒1のチャージを獲得する, チャームスロット +1"],
+      "lines": [
+        "兜: チャームは毎秒1のチャージを獲得する, チャームスロット +1",
+        "Helmets: ヒットを受け流した時にランダムなチャームを1個使用する"
+      ],
       "sourceUrl": "https://poe2db.tw/jp/Legacy_of_Elevore",
       "itemKey": "Legacy_of_Elevore"
     },
@@ -49767,7 +49902,8 @@
     "Legacy_of_Spiteful_Floret": {
       "name": "悪意の小花の遺産",
       "lines": [
-        "タリスマン: 憤怒5ごとにダメージの5%をライフとして回収するも付与する"
+        "タリスマン: 憤怒5ごとにダメージの5%をライフとして回収するも付与する",
+        "Talismans: 憤怒5ごとにダメージの5%をライフとして回収するも付与する"
       ],
       "sourceUrl": "https://poe2db.tw/jp/Legacy_of_Spiteful_Floret",
       "itemKey": "Legacy_of_Spiteful_Floret"
@@ -49791,7 +49927,8 @@
     "Legacy_of_The_Blood_Thorn": {
       "name": "血の棘の遺産",
       "lines": [
-        "クォータースタッフ: 4から8の物理ダメージを追加する, ヒット時に出血を付与する"
+        "クォータースタッフ: 4から8の物理ダメージを追加する, ヒット時に出血を付与する",
+        "Quarterstaves: 10から17の物理ダメージを追加する"
       ],
       "sourceUrl": "https://poe2db.tw/jp/Legacy_of_The_Blood_Thorn",
       "itemKey": "Legacy_of_The_Blood_Thorn"
@@ -49813,7 +49950,8 @@
     "Legacy_of_The_Smiling_Knight": {
       "name": "微笑む騎士の遺産",
       "lines": [
-        "兜: プレイヤーがアタックでクリティカルヒットを与えた対象に付与した出血を悪化させる"
+        "兜: プレイヤーがアタックでクリティカルヒットを与えた対象に付与した出血を悪化させる",
+        "Helmets: プレイヤーがアタックでクリティカルヒットを与えた対象に付与した出血を50%の確率で悪化させる"
       ],
       "sourceUrl": "https://poe2db.tw/jp/Legacy_of_The_Smiling_Knight",
       "itemKey": "Legacy_of_The_Smiling_Knight"
@@ -49865,7 +50003,10 @@
     },
     "Legacy_of_Wanderlust": {
       "name": "ワンダーラストの遺産",
-      "lines": ["靴: プレイヤーのスピードは減速の影響を受けない"],
+      "lines": [
+        "靴: プレイヤーのスピードは減速の影響を受けない",
+        "Boots: プレイヤーに対する減速のデバフのポテンシャルが66%減少する"
+      ],
       "sourceUrl": "https://poe2db.tw/jp/Legacy_of_Wanderlust",
       "itemKey": "Legacy_of_Wanderlust"
     },
@@ -58705,21 +58846,21 @@
     "Lesser_Stone_Rune": {
       "name": "Runa de piedra menor",
       "lines": [
-        "Gloves: +50 al umbral de aturdimiento",
-        "Boots: +50 al umbral de aturdimiento",
-        "Helmets: +50 al umbral de aturdimiento",
-        "Body Armours: +50 al umbral de aturdimiento",
-        "Wands: Ganas umbral de aturdimiento adicional equivalente al 10% de tu escudo de energía máximo",
+        "Gloves: +50 al umbral de aturdimiento y de estados alterados",
+        "Boots: +50 al umbral de aturdimiento y de estados alterados",
+        "Helmets: +50 al umbral de aturdimiento y de estados alterados",
+        "Body Armours: +50 al umbral de aturdimiento y de estados alterados",
+        "Wands: Agrega el 10% de tu escudo de energía máximo a tu umbral de aturdimiento",
         "Bows: Acumulación de aturdimiento aumentada un 20%",
         "Crossbows: Acumulación de aturdimiento aumentada un 20%",
         "One Hand Maces: Acumulación de aturdimiento aumentada un 20%",
         "Two Hand Maces: Acumulación de aturdimiento aumentada un 20%",
         "Quarterstaves: Acumulación de aturdimiento aumentada un 20%",
         "Spears: Acumulación de aturdimiento aumentada un 20%",
-        "Staves: Ganas umbral de aturdimiento adicional equivalente al 10% de tu escudo de energía máximo",
+        "Staves: Agrega el 10% de tu escudo de energía máximo a tu umbral de aturdimiento",
         "Talismans: Acumulación de aturdimiento aumentada un 20%",
-        "Shields: +50 al umbral de aturdimiento",
-        "Bucklers: +50 al umbral de aturdimiento",
+        "Shields: +50 al umbral de aturdimiento y de estados alterados",
+        "Bucklers: +50 al umbral de aturdimiento y de estados alterados",
         "One Hand Swords: Acumulación de aturdimiento aumentada un 20%",
         "Two Hand Swords: Acumulación de aturdimiento aumentada un 20%",
         "Daggers: Acumulación de aturdimiento aumentada un 20%",
@@ -58731,21 +58872,21 @@
     "Stone_Rune": {
       "name": "Runa de piedra",
       "lines": [
-        "Gloves: +75 al umbral de aturdimiento",
-        "Boots: +75 al umbral de aturdimiento",
-        "Helmets: +75 al umbral de aturdimiento",
-        "Body Armours: +75 al umbral de aturdimiento",
-        "Wands: Ganas umbral de aturdimiento adicional equivalente al 12% de tu escudo de energía máximo",
+        "Gloves: +80 al umbral de aturdimiento y de estados alterados",
+        "Boots: +80 al umbral de aturdimiento y de estados alterados",
+        "Helmets: +80 al umbral de aturdimiento y de estados alterados",
+        "Body Armours: +80 al umbral de aturdimiento y de estados alterados",
+        "Wands: Agrega el 12% de tu escudo de energía máximo a tu umbral de aturdimiento",
         "Bows: Acumulación de aturdimiento aumentada un 30%",
         "Crossbows: Acumulación de aturdimiento aumentada un 30%",
         "One Hand Maces: Acumulación de aturdimiento aumentada un 30%",
         "Two Hand Maces: Acumulación de aturdimiento aumentada un 30%",
         "Quarterstaves: Acumulación de aturdimiento aumentada un 30%",
         "Spears: Acumulación de aturdimiento aumentada un 30%",
-        "Staves: Ganas umbral de aturdimiento adicional equivalente al 12% de tu escudo de energía máximo",
+        "Staves: Agrega el 12% de tu escudo de energía máximo a tu umbral de aturdimiento",
         "Talismans: Acumulación de aturdimiento aumentada un 30%",
-        "Shields: +75 al umbral de aturdimiento",
-        "Bucklers: +75 al umbral de aturdimiento",
+        "Shields: +80 al umbral de aturdimiento y de estados alterados",
+        "Bucklers: +80 al umbral de aturdimiento y de estados alterados",
         "One Hand Swords: Acumulación de aturdimiento aumentada un 30%",
         "Two Hand Swords: Acumulación de aturdimiento aumentada un 30%",
         "Daggers: Acumulación de aturdimiento aumentada un 30%",
@@ -58757,21 +58898,21 @@
     "Greater_Stone_Rune": {
       "name": "Runa de piedra mayor",
       "lines": [
-        "Gloves: +100 al umbral de aturdimiento",
-        "Boots: +100 al umbral de aturdimiento",
-        "Helmets: +100 al umbral de aturdimiento",
-        "Body Armours: +100 al umbral de aturdimiento",
-        "Wands: Ganas umbral de aturdimiento adicional equivalente al 14% de tu escudo de energía máximo",
+        "Gloves: +110 al umbral de aturdimiento y de estados alterados",
+        "Boots: +110 al umbral de aturdimiento y de estados alterados",
+        "Helmets: +110 al umbral de aturdimiento y de estados alterados",
+        "Body Armours: +110 al umbral de aturdimiento y de estados alterados",
+        "Wands: Agrega el 14% de tu escudo de energía máximo a tu umbral de aturdimiento",
         "Bows: Acumulación de aturdimiento aumentada un 40%",
         "Crossbows: Acumulación de aturdimiento aumentada un 40%",
         "One Hand Maces: Acumulación de aturdimiento aumentada un 40%",
         "Two Hand Maces: Acumulación de aturdimiento aumentada un 40%",
         "Quarterstaves: Acumulación de aturdimiento aumentada un 40%",
         "Spears: Acumulación de aturdimiento aumentada un 40%",
-        "Staves: Ganas umbral de aturdimiento adicional equivalente al 14% de tu escudo de energía máximo",
+        "Staves: Agrega el 14% de tu escudo de energía máximo a tu umbral de aturdimiento",
         "Talismans: Acumulación de aturdimiento aumentada un 40%",
-        "Shields: +100 al umbral de aturdimiento",
-        "Bucklers: +100 al umbral de aturdimiento",
+        "Shields: +110 al umbral de aturdimiento y de estados alterados",
+        "Bucklers: +110 al umbral de aturdimiento y de estados alterados",
         "One Hand Swords: Acumulación de aturdimiento aumentada un 40%",
         "Two Hand Swords: Acumulación de aturdimiento aumentada un 40%",
         "Daggers: Acumulación de aturdimiento aumentada un 40%",
@@ -58783,21 +58924,21 @@
     "Perfect_Stone_Rune": {
       "name": "Runa de piedra perfecta",
       "lines": [
-        "Gloves: +125 al umbral de aturdimiento",
-        "Boots: +125 al umbral de aturdimiento",
-        "Helmets: +125 al umbral de aturdimiento",
-        "Body Armours: +125 al umbral de aturdimiento",
-        "Wands: Ganas umbral de aturdimiento adicional equivalente al 16% de tu escudo de energía máximo",
+        "Gloves: +140 al umbral de aturdimiento y de estados alterados",
+        "Boots: +140 al umbral de aturdimiento y de estados alterados",
+        "Helmets: +140 al umbral de aturdimiento y de estados alterados",
+        "Body Armours: +140 al umbral de aturdimiento y de estados alterados",
+        "Wands: Agrega el 16% de tu escudo de energía máximo a tu umbral de aturdimiento",
         "Bows: Acumulación de aturdimiento aumentada un 50%",
         "Crossbows: Acumulación de aturdimiento aumentada un 50%",
         "One Hand Maces: Acumulación de aturdimiento aumentada un 50%",
         "Two Hand Maces: Acumulación de aturdimiento aumentada un 50%",
         "Quarterstaves: Acumulación de aturdimiento aumentada un 50%",
         "Spears: Acumulación de aturdimiento aumentada un 50%",
-        "Staves: Ganas umbral de aturdimiento adicional equivalente al 16% de tu escudo de energía máximo",
+        "Staves: Agrega el 16% de tu escudo de energía máximo a tu umbral de aturdimiento",
         "Talismans: Acumulación de aturdimiento aumentada un 50%",
-        "Shields: +125 al umbral de aturdimiento",
-        "Bucklers: +125 al umbral de aturdimiento",
+        "Shields: +140 al umbral de aturdimiento y de estados alterados",
+        "Bucklers: +140 al umbral de aturdimiento y de estados alterados",
         "One Hand Swords: Acumulación de aturdimiento aumentada un 50%",
         "Two Hand Swords: Acumulación de aturdimiento aumentada un 50%",
         "Daggers: Acumulación de aturdimiento aumentada un 50%",
@@ -60058,7 +60199,9 @@
       "name": "Ídolo de Maxarius",
       "lines": [
         "Armaduras corporales: +1 espacios para viales",
-        "Cetros: Los frascos ganan 0.2 cargas por segundo"
+        "Cetros: Los frascos ganan 0.2 cargas por segundo",
+        "Body Armours: +1 espacios para viales",
+        "Sceptres: Los frascos ganan 0.3 cargas por segundo"
       ],
       "sourceUrl": "https://poe2db.tw/sp/Idol_of_Maxarius",
       "itemKey": "Idol_of_Maxarius"
@@ -60104,7 +60247,19 @@
       "name": "Ídolo de Thruldana",
       "lines": [
         "Arma marcial: Duración del veneno reducida un 25%, Los objetivos pueden estar afectados por +1 de tus venenos a la vez",
-        "Cetros: Los aliados que están en tu presencia infligen de 13 a 27 de daño de caos agregado con los ataques"
+        "Cetros: Los aliados que están en tu presencia infligen de 13 a 27 de daño de caos agregado con los ataques",
+        "Bows: Los venenos que aplicas infligen su daño un 10% más despacio, Los objetivos pueden estar afectados por +1 de tus venenos a la vez",
+        "Crossbows: Los venenos que aplicas infligen su daño un 10% más despacio, Los objetivos pueden estar afectados por +1 de tus venenos a la vez",
+        "One Hand Maces: Los venenos que aplicas infligen su daño un 10% más despacio, Los objetivos pueden estar afectados por +1 de tus venenos a la vez",
+        "Two Hand Maces: Los venenos que aplicas infligen su daño un 10% más despacio, Los objetivos pueden estar afectados por +1 de tus venenos a la vez",
+        "Quarterstaves: Los venenos que aplicas infligen su daño un 10% más despacio, Los objetivos pueden estar afectados por +1 de tus venenos a la vez",
+        "Spears: Los venenos que aplicas infligen su daño un 10% más despacio, Los objetivos pueden estar afectados por +1 de tus venenos a la vez",
+        "Talismans: Los venenos que aplicas infligen su daño un 10% más despacio, Los objetivos pueden estar afectados por +1 de tus venenos a la vez",
+        "One Hand Swords: Los venenos que aplicas infligen su daño un 10% más despacio, Los objetivos pueden estar afectados por +1 de tus venenos a la vez",
+        "Two Hand Swords: Los venenos que aplicas infligen su daño un 10% más despacio, Los objetivos pueden estar afectados por +1 de tus venenos a la vez",
+        "Daggers: Los venenos que aplicas infligen su daño un 10% más despacio, Los objetivos pueden estar afectados por +1 de tus venenos a la vez",
+        "Traps: Los venenos que aplicas infligen su daño un 10% más despacio, Los objetivos pueden estar afectados por +1 de tus venenos a la vez",
+        "Sceptres: Los aliados que están en tu presencia infligen de 13 a 27 de daño de caos agregado con los ataques"
       ],
       "sourceUrl": "https://poe2db.tw/sp/Idol_of_Thruldana",
       "itemKey": "Idol_of_Thruldana"
@@ -60334,7 +60489,8 @@
     "Legacy_of_Bristleboar": {
       "name": "Legado de Cuero de jabalí",
       "lines": [
-        "Armaduras corporales: Ganas 10 de furia cuando recibes un impacto crítico de un enemigo, Ganas 5 de furia cuando recibes un impacto de un enemigo"
+        "Armaduras corporales: Ganas 10 de furia cuando recibes un impacto crítico de un enemigo, Ganas 5 de furia cuando recibes un impacto de un enemigo",
+        "Body Armours: Cada acumulación de furia también otorga 1 de regeneración de vida por segundo, Ganas 5 de furia cuando recibes un impacto de un enemigo"
       ],
       "sourceUrl": "https://poe2db.tw/sp/Legacy_of_Bristleboar",
       "itemKey": "Legacy_of_Bristleboar"
@@ -60428,7 +60584,8 @@
     "Legacy_of_Edyrns_Tusks": {
       "name": "Legado de Colmillos de Edyrn",
       "lines": [
-        "Armaduras corporales: 50% de probabilidad de aplicar sangrado al impactar, La potencia ralentizadora de los efectos nocivos está reducida un 50% sobre ti"
+        "Armaduras corporales: 50% de probabilidad de aplicar sangrado al impactar, La potencia ralentizadora de los efectos nocivos está reducida un 50% sobre ti",
+        "Body Armours: De 120 a 160 de daño físico de las espinas"
       ],
       "sourceUrl": "https://poe2db.tw/sp/Legacy_of_Edyrns_Tusks",
       "itemKey": "Legacy_of_Edyrns_Tusks"
@@ -60436,7 +60593,8 @@
     "Legacy_of_Elevore": {
       "name": "Legado de Elevore",
       "lines": [
-        "Cascos: Los viales ganan 1 cargas por segundo, +1 espacios para viales"
+        "Cascos: Los viales ganan 1 cargas por segundo, +1 espacios para viales",
+        "Helmets: Usas un vial aleatorio cuando desvías un impacto"
       ],
       "sourceUrl": "https://poe2db.tw/sp/Legacy_of_Elevore",
       "itemKey": "Legacy_of_Elevore"
@@ -60593,7 +60751,8 @@
     "Legacy_of_Spiteful_Floret": {
       "name": "Legado de Brote malicioso",
       "lines": [
-        "Gemas de habilidad sin tallar: Cada 5 de furia también otorgan un 5% del daño recibido recobrado como vida"
+        "Gemas de habilidad sin tallar: Cada 5 de furia también otorgan un 5% del daño recibido recobrado como vida",
+        "Talismans: Cada 5 de furia también otorgan un 5% del daño recibido recobrado como vida"
       ],
       "sourceUrl": "https://poe2db.tw/sp/Legacy_of_Spiteful_Floret",
       "itemKey": "Legacy_of_Spiteful_Floret"
@@ -60617,7 +60776,8 @@
     "Legacy_of_The_Blood_Thorn": {
       "name": "Legado de La espina de sangre",
       "lines": [
-        "Objetos monetarios apilables y engarzables de Delve: Agrega de 4 a 8 de daño físico, Aplica sangrado al impactar"
+        "Objetos monetarios apilables y engarzables de Delve: Agrega de 4 a 8 de daño físico, Aplica sangrado al impactar",
+        "Quarterstaves: Agrega de 10 a 17 de daño físico"
       ],
       "sourceUrl": "https://poe2db.tw/sp/Legacy_of_The_Blood_Thorn",
       "itemKey": "Legacy_of_The_Blood_Thorn"
@@ -60639,7 +60799,8 @@
     "Legacy_of_The_Smiling_Knight": {
       "name": "Legado de El caballero sonriente",
       "lines": [
-        "Cascos: Agrava el sangrado de los objetivos a los que impactas críticamente con ataques"
+        "Cascos: Agrava el sangrado de los objetivos a los que impactas críticamente con ataques",
+        "Helmets: 50% de probabilidad de agravar el sangrado de los objetivos a los que impactas críticamente con ataques"
       ],
       "sourceUrl": "https://poe2db.tw/sp/Legacy_of_The_Smiling_Knight",
       "itemKey": "Legacy_of_The_Smiling_Knight"
@@ -60693,7 +60854,10 @@
     },
     "Legacy_of_Wanderlust": {
       "name": "Legado de Deseos del viajero",
-      "lines": ["Botas: A tu velocidad no le afectan las ralentizaciones"],
+      "lines": [
+        "Botas: A tu velocidad no le afectan las ralentizaciones",
+        "Boots: La potencia ralentizadora de los efectos nocivos está reducida un 66% sobre ti"
+      ],
       "sourceUrl": "https://poe2db.tw/sp/Legacy_of_Wanderlust",
       "itemKey": "Legacy_of_Wanderlust"
     },
@@ -69560,14 +69724,14 @@
         "Two Hand Swords: Вызывает увеличенное на 20% накопление оглушения",
         "Daggers: Вызывает увеличенное на 20% накопление оглушения",
         "Traps: Вызывает увеличенное на 20% накопление оглушения",
-        "Wands: Дарует дополнительный порог оглушения в размере 10% от максимума энергетического щита",
-        "Staves: Дарует дополнительный порог оглушения в размере 10% от максимума энергетического щита",
-        "Gloves: +50 к порогу оглушения",
-        "Boots: +50 к порогу оглушения",
-        "Helmets: +50 к порогу оглушения",
-        "Body Armours: +50 к порогу оглушения",
-        "Shields: +50 к порогу оглушения",
-        "Bucklers: +50 к порогу оглушения"
+        "Wands: Добавляет 10% от максимума энергетического щита к вашему порогу оглушения",
+        "Staves: Добавляет 10% от максимума энергетического щита к вашему порогу оглушения",
+        "Gloves: +50 к порогу оглушения и состояний",
+        "Boots: +50 к порогу оглушения и состояний",
+        "Helmets: +50 к порогу оглушения и состояний",
+        "Body Armours: +50 к порогу оглушения и состояний",
+        "Shields: +50 к порогу оглушения и состояний",
+        "Bucklers: +50 к порогу оглушения и состояний"
       ],
       "itemKey": "Lesser_Stone_Rune",
       "sourceUrl": "https://poe2db.tw/ru/Lesser_Stone_Rune"
@@ -69589,14 +69753,14 @@
         "Two Hand Swords: Вызывает увеличенное на 30% накопление оглушения",
         "Daggers: Вызывает увеличенное на 30% накопление оглушения",
         "Traps: Вызывает увеличенное на 30% накопление оглушения",
-        "Wands: Дарует дополнительный порог оглушения в размере 12% от максимума энергетического щита",
-        "Staves: Дарует дополнительный порог оглушения в размере 12% от максимума энергетического щита",
-        "Gloves: +75 к порогу оглушения",
-        "Boots: +75 к порогу оглушения",
-        "Helmets: +75 к порогу оглушения",
-        "Body Armours: +75 к порогу оглушения",
-        "Shields: +75 к порогу оглушения",
-        "Bucklers: +75 к порогу оглушения"
+        "Wands: Добавляет 12% от максимума энергетического щита к вашему порогу оглушения",
+        "Staves: Добавляет 12% от максимума энергетического щита к вашему порогу оглушения",
+        "Gloves: +80 к порогу оглушения и состояний",
+        "Boots: +80 к порогу оглушения и состояний",
+        "Helmets: +80 к порогу оглушения и состояний",
+        "Body Armours: +80 к порогу оглушения и состояний",
+        "Shields: +80 к порогу оглушения и состояний",
+        "Bucklers: +80 к порогу оглушения и состояний"
       ],
       "itemKey": "Stone_Rune",
       "sourceUrl": "https://poe2db.tw/ru/Stone_Rune"
@@ -69618,14 +69782,14 @@
         "Two Hand Swords: Вызывает увеличенное на 40% накопление оглушения",
         "Daggers: Вызывает увеличенное на 40% накопление оглушения",
         "Traps: Вызывает увеличенное на 40% накопление оглушения",
-        "Wands: Дарует дополнительный порог оглушения в размере 14% от максимума энергетического щита",
-        "Staves: Дарует дополнительный порог оглушения в размере 14% от максимума энергетического щита",
-        "Gloves: +100 к порогу оглушения",
-        "Boots: +100 к порогу оглушения",
-        "Helmets: +100 к порогу оглушения",
-        "Body Armours: +100 к порогу оглушения",
-        "Shields: +100 к порогу оглушения",
-        "Bucklers: +100 к порогу оглушения"
+        "Wands: Добавляет 14% от максимума энергетического щита к вашему порогу оглушения",
+        "Staves: Добавляет 14% от максимума энергетического щита к вашему порогу оглушения",
+        "Gloves: +110 к порогу оглушения и состояний",
+        "Boots: +110 к порогу оглушения и состояний",
+        "Helmets: +110 к порогу оглушения и состояний",
+        "Body Armours: +110 к порогу оглушения и состояний",
+        "Shields: +110 к порогу оглушения и состояний",
+        "Bucklers: +110 к порогу оглушения и состояний"
       ],
       "itemKey": "Greater_Stone_Rune",
       "sourceUrl": "https://poe2db.tw/ru/Greater_Stone_Rune"
@@ -69647,14 +69811,14 @@
         "Two Hand Swords: Вызывает увеличенное на 50% накопление оглушения",
         "Daggers: Вызывает увеличенное на 50% накопление оглушения",
         "Traps: Вызывает увеличенное на 50% накопление оглушения",
-        "Wands: Дарует дополнительный порог оглушения в размере 16% от максимума энергетического щита",
-        "Staves: Дарует дополнительный порог оглушения в размере 16% от максимума энергетического щита",
-        "Gloves: +125 к порогу оглушения",
-        "Boots: +125 к порогу оглушения",
-        "Helmets: +125 к порогу оглушения",
-        "Body Armours: +125 к порогу оглушения",
-        "Shields: +125 к порогу оглушения",
-        "Bucklers: +125 к порогу оглушения"
+        "Wands: Добавляет 16% от максимума энергетического щита к вашему порогу оглушения",
+        "Staves: Добавляет 16% от максимума энергетического щита к вашему порогу оглушения",
+        "Gloves: +140 к порогу оглушения и состояний",
+        "Boots: +140 к порогу оглушения и состояний",
+        "Helmets: +140 к порогу оглушения и состояний",
+        "Body Armours: +140 к порогу оглушения и состояний",
+        "Shields: +140 к порогу оглушения и состояний",
+        "Bucklers: +140 к порогу оглушения и состояний"
       ],
       "itemKey": "Perfect_Stone_Rune",
       "sourceUrl": "https://poe2db.tw/ru/Perfect_Stone_Rune"
@@ -70470,7 +70634,9 @@
       "name": "Идол Макерия",
       "lines": [
         "Нательные доспехи: +1 ячейки для оберегов",
-        "Скипетры: Флаконы получают зарядов в секунду: 0.2"
+        "Скипетры: Флаконы получают зарядов в секунду: 0.2",
+        "Body Armours: +1 ячейки для оберегов",
+        "Sceptres: Флаконы получают зарядов в секунду: 0.3"
       ],
       "itemKey": "Idol_of_Maxarius",
       "sourceUrl": "https://poe2db.tw/ru/Idol_of_Maxarius"
@@ -70516,7 +70682,19 @@
       "name": "Идол Трулданы",
       "lines": [
         "Боевое оружие: 25% уменьшение длительности яда, На цели одновременно может действовать +1 ваших ядов",
-        "Скипетры: Союзники в вашем присутствии наносят от 13 до 27 дополнительного урона хаосом атаками"
+        "Скипетры: Союзники в вашем присутствии наносят от 13 до 27 дополнительного урона хаосом атаками",
+        "Bows: Наложенные вами яды наносят урон на 10% медленнее, На цели одновременно может действовать +1 ваших ядов",
+        "Crossbows: Наложенные вами яды наносят урон на 10% медленнее, На цели одновременно может действовать +1 ваших ядов",
+        "One Hand Maces: Наложенные вами яды наносят урон на 10% медленнее, На цели одновременно может действовать +1 ваших ядов",
+        "Two Hand Maces: Наложенные вами яды наносят урон на 10% медленнее, На цели одновременно может действовать +1 ваших ядов",
+        "Quarterstaves: Наложенные вами яды наносят урон на 10% медленнее, На цели одновременно может действовать +1 ваших ядов",
+        "Spears: Наложенные вами яды наносят урон на 10% медленнее, На цели одновременно может действовать +1 ваших ядов",
+        "Talismans: Наложенные вами яды наносят урон на 10% медленнее, На цели одновременно может действовать +1 ваших ядов",
+        "One Hand Swords: Наложенные вами яды наносят урон на 10% медленнее, На цели одновременно может действовать +1 ваших ядов",
+        "Two Hand Swords: Наложенные вами яды наносят урон на 10% медленнее, На цели одновременно может действовать +1 ваших ядов",
+        "Daggers: Наложенные вами яды наносят урон на 10% медленнее, На цели одновременно может действовать +1 ваших ядов",
+        "Traps: Наложенные вами яды наносят урон на 10% медленнее, На цели одновременно может действовать +1 ваших ядов",
+        "Sceptres: Союзники в вашем присутствии наносят от 13 до 27 дополнительного урона хаосом атаками"
       ],
       "itemKey": "Idol_of_Thruldana",
       "sourceUrl": "https://poe2db.tw/ru/Idol_of_Thruldana"
@@ -70738,7 +70916,8 @@
     "Legacy_of_Bristleboar": {
       "name": "Наследие Ощетинившегося вепря",
       "lines": [
-        "Нательные доспехи: Дарует 10 свирепости при получении критического удара от врага, Дарует 5 свирепости при получении удара от врага"
+        "Нательные доспехи: Дарует 10 свирепости при получении критического удара от врага, Дарует 5 свирепости при получении удара от врага",
+        "Body Armours: Каждая единица свирепости также дарует регенерацию 1 здоровья в секунду, Дарует 5 свирепости при получении удара от врага"
       ],
       "itemKey": "Legacy_of_Bristleboar",
       "sourceUrl": "https://poe2db.tw/ru/Legacy_of_Bristleboar"
@@ -70830,7 +71009,8 @@
     "Legacy_of_Edyrns_Tusks": {
       "name": "Наследие Бивней Эдирна",
       "lines": [
-        "Нательные доспехи: 50% шанс наложить кровотечение при нанесении удара, 50% ослабление влияния замедления от отрицательных эффектов на вас"
+        "Нательные доспехи: 50% шанс наложить кровотечение при нанесении удара, 50% ослабление влияния замедления от отрицательных эффектов на вас",
+        "Body Armours: От 120 до 160 физического урона шипами"
       ],
       "itemKey": "Legacy_of_Edyrns_Tusks",
       "sourceUrl": "https://poe2db.tw/ru/Legacy_of_Edyrns_Tusks"
@@ -70838,7 +71018,8 @@
     "Legacy_of_Elevore": {
       "name": "Наследие Поедателя стихий",
       "lines": [
-        "Шлемы: Обереги получают зарядов в секунду: 1, +1 ячейки для оберегов"
+        "Шлемы: Обереги получают зарядов в секунду: 1, +1 ячейки для оберегов",
+        "Helmets: Использует случайный оберег, когда вы отклоняете удар"
       ],
       "itemKey": "Legacy_of_Elevore",
       "sourceUrl": "https://poe2db.tw/ru/Legacy_of_Elevore"
@@ -70993,7 +71174,8 @@
     "Legacy_of_Spiteful_Floret": {
       "name": "Наследие Злобного соцветия",
       "lines": [
-        "Талисманы: Каждые 5 свирепости также даруют восполнение 5% полученного урона в виде здоровья"
+        "Талисманы: Каждые 5 свирепости также даруют восполнение 5% полученного урона в виде здоровья",
+        "Talismans: Каждые 5 свирепости также даруют восполнение 5% полученного урона в виде здоровья"
       ],
       "itemKey": "Legacy_of_Spiteful_Floret",
       "sourceUrl": "https://poe2db.tw/ru/Legacy_of_Spiteful_Floret"
@@ -71017,7 +71199,8 @@
     "Legacy_of_The_Blood_Thorn": {
       "name": "Наследие Кровавого шипа",
       "lines": [
-        "Боевые посохи: Добавляет от 4 до 8 физического урона, Накладывает кровотечение при нанесении удара"
+        "Боевые посохи: Добавляет от 4 до 8 физического урона, Накладывает кровотечение при нанесении удара",
+        "Quarterstaves: Добавляет от 10 до 17 физического урона"
       ],
       "itemKey": "Legacy_of_The_Blood_Thorn",
       "sourceUrl": "https://poe2db.tw/ru/Legacy_of_The_Blood_Thorn"
@@ -71039,7 +71222,8 @@
     "Legacy_of_The_Smiling_Knight": {
       "name": "Наследие Улыбающегося рыцаря",
       "lines": [
-        "Шлемы: Усугубляет кровотечение на врагах, по которым вы наносите критический удар атаками"
+        "Шлемы: Усугубляет кровотечение на врагах, по которым вы наносите критический удар атаками",
+        "Helmets: 50% шанс усугубить кровотечение на врагах, по которым вы наносите критический удар атаками"
       ],
       "itemKey": "Legacy_of_The_Smiling_Knight",
       "sourceUrl": "https://poe2db.tw/ru/Legacy_of_The_Smiling_Knight"
@@ -71093,7 +71277,10 @@
     },
     "Legacy_of_Wanderlust": {
       "name": "Наследие Странников",
-      "lines": ["Обувь: На вашу скорость не влияют замедления"],
+      "lines": [
+        "Обувь: На вашу скорость не влияют замедления",
+        "Boots: 66% ослабление влияния замедления от отрицательных эффектов на вас"
+      ],
       "itemKey": "Legacy_of_Wanderlust",
       "sourceUrl": "https://poe2db.tw/ru/Legacy_of_Wanderlust"
     },
@@ -79922,14 +80109,14 @@
         "Two Hand Swords: เพิ่มการสะสมค่าสตัน 20%",
         "Daggers: เพิ่มการสะสมค่าสตัน 20%",
         "Traps: เพิ่มการสะสมค่าสตัน 20%",
-        "Wands: ได้รับความยากในการติดสถานะ สตัน เพิ่มเติม เท่ากับ 10% ของ โล่พลังงานสูงสุด",
-        "Staves: ได้รับความยากในการติดสถานะ สตัน เพิ่มเติม เท่ากับ 10% ของ โล่พลังงานสูงสุด",
-        "Gloves: ความยากในการติดสถานะ สตัน +50",
-        "Boots: ความยากในการติดสถานะ สตัน +50",
-        "Helmets: ความยากในการติดสถานะ สตัน +50",
-        "Body Armours: ความยากในการติดสถานะ สตัน +50",
-        "Shields: ความยากในการติดสถานะ สตัน +50",
-        "Bucklers: ความยากในการติดสถานะ สตัน +50"
+        "Wands: นำโล่พลังงานสูงสุด 10% ไปเสริมเป็นความยากในการติดสถานะ สตัน ของคุณ",
+        "Staves: นำโล่พลังงานสูงสุด 10% ไปเสริมเป็นความยากในการติดสถานะ สตัน ของคุณ",
+        "Gloves: ความยากในการติดสถานะ สตันและสถานะเจ็บป่วย +50",
+        "Boots: ความยากในการติดสถานะ สตันและสถานะเจ็บป่วย +50",
+        "Helmets: ความยากในการติดสถานะ สตันและสถานะเจ็บป่วย +50",
+        "Body Armours: ความยากในการติดสถานะ สตันและสถานะเจ็บป่วย +50",
+        "Shields: ความยากในการติดสถานะ สตันและสถานะเจ็บป่วย +50",
+        "Bucklers: ความยากในการติดสถานะ สตันและสถานะเจ็บป่วย +50"
       ],
       "itemKey": "Lesser_Stone_Rune",
       "sourceUrl": "https://poe2db.tw/th/Lesser_Stone_Rune"
@@ -79951,14 +80138,14 @@
         "Two Hand Swords: เพิ่มการสะสมค่าสตัน 30%",
         "Daggers: เพิ่มการสะสมค่าสตัน 30%",
         "Traps: เพิ่มการสะสมค่าสตัน 30%",
-        "Wands: ได้รับความยากในการติดสถานะ สตัน เพิ่มเติม เท่ากับ 12% ของ โล่พลังงานสูงสุด",
-        "Staves: ได้รับความยากในการติดสถานะ สตัน เพิ่มเติม เท่ากับ 12% ของ โล่พลังงานสูงสุด",
-        "Gloves: ความยากในการติดสถานะ สตัน +75",
-        "Boots: ความยากในการติดสถานะ สตัน +75",
-        "Helmets: ความยากในการติดสถานะ สตัน +75",
-        "Body Armours: ความยากในการติดสถานะ สตัน +75",
-        "Shields: ความยากในการติดสถานะ สตัน +75",
-        "Bucklers: ความยากในการติดสถานะ สตัน +75"
+        "Wands: นำโล่พลังงานสูงสุด 12% ไปเสริมเป็นความยากในการติดสถานะ สตัน ของคุณ",
+        "Staves: นำโล่พลังงานสูงสุด 12% ไปเสริมเป็นความยากในการติดสถานะ สตัน ของคุณ",
+        "Gloves: ความยากในการติดสถานะ สตันและสถานะเจ็บป่วย +80",
+        "Boots: ความยากในการติดสถานะ สตันและสถานะเจ็บป่วย +80",
+        "Helmets: ความยากในการติดสถานะ สตันและสถานะเจ็บป่วย +80",
+        "Body Armours: ความยากในการติดสถานะ สตันและสถานะเจ็บป่วย +80",
+        "Shields: ความยากในการติดสถานะ สตันและสถานะเจ็บป่วย +80",
+        "Bucklers: ความยากในการติดสถานะ สตันและสถานะเจ็บป่วย +80"
       ],
       "itemKey": "Stone_Rune",
       "sourceUrl": "https://poe2db.tw/th/Stone_Rune"
@@ -79980,14 +80167,14 @@
         "Two Hand Swords: เพิ่มการสะสมค่าสตัน 40%",
         "Daggers: เพิ่มการสะสมค่าสตัน 40%",
         "Traps: เพิ่มการสะสมค่าสตัน 40%",
-        "Wands: ได้รับความยากในการติดสถานะ สตัน เพิ่มเติม เท่ากับ 14% ของ โล่พลังงานสูงสุด",
-        "Staves: ได้รับความยากในการติดสถานะ สตัน เพิ่มเติม เท่ากับ 14% ของ โล่พลังงานสูงสุด",
-        "Gloves: ความยากในการติดสถานะ สตัน +100",
-        "Boots: ความยากในการติดสถานะ สตัน +100",
-        "Helmets: ความยากในการติดสถานะ สตัน +100",
-        "Body Armours: ความยากในการติดสถานะ สตัน +100",
-        "Shields: ความยากในการติดสถานะ สตัน +100",
-        "Bucklers: ความยากในการติดสถานะ สตัน +100"
+        "Wands: นำโล่พลังงานสูงสุด 14% ไปเสริมเป็นความยากในการติดสถานะ สตัน ของคุณ",
+        "Staves: นำโล่พลังงานสูงสุด 14% ไปเสริมเป็นความยากในการติดสถานะ สตัน ของคุณ",
+        "Gloves: ความยากในการติดสถานะ สตันและสถานะเจ็บป่วย +110",
+        "Boots: ความยากในการติดสถานะ สตันและสถานะเจ็บป่วย +110",
+        "Helmets: ความยากในการติดสถานะ สตันและสถานะเจ็บป่วย +110",
+        "Body Armours: ความยากในการติดสถานะ สตันและสถานะเจ็บป่วย +110",
+        "Shields: ความยากในการติดสถานะ สตันและสถานะเจ็บป่วย +110",
+        "Bucklers: ความยากในการติดสถานะ สตันและสถานะเจ็บป่วย +110"
       ],
       "itemKey": "Greater_Stone_Rune",
       "sourceUrl": "https://poe2db.tw/th/Greater_Stone_Rune"
@@ -80009,14 +80196,14 @@
         "Two Hand Swords: เพิ่มการสะสมค่าสตัน 50%",
         "Daggers: เพิ่มการสะสมค่าสตัน 50%",
         "Traps: เพิ่มการสะสมค่าสตัน 50%",
-        "Wands: ได้รับความยากในการติดสถานะ สตัน เพิ่มเติม เท่ากับ 16% ของ โล่พลังงานสูงสุด",
-        "Staves: ได้รับความยากในการติดสถานะ สตัน เพิ่มเติม เท่ากับ 16% ของ โล่พลังงานสูงสุด",
-        "Gloves: ความยากในการติดสถานะ สตัน +125",
-        "Boots: ความยากในการติดสถานะ สตัน +125",
-        "Helmets: ความยากในการติดสถานะ สตัน +125",
-        "Body Armours: ความยากในการติดสถานะ สตัน +125",
-        "Shields: ความยากในการติดสถานะ สตัน +125",
-        "Bucklers: ความยากในการติดสถานะ สตัน +125"
+        "Wands: นำโล่พลังงานสูงสุด 16% ไปเสริมเป็นความยากในการติดสถานะ สตัน ของคุณ",
+        "Staves: นำโล่พลังงานสูงสุด 16% ไปเสริมเป็นความยากในการติดสถานะ สตัน ของคุณ",
+        "Gloves: ความยากในการติดสถานะ สตันและสถานะเจ็บป่วย +140",
+        "Boots: ความยากในการติดสถานะ สตันและสถานะเจ็บป่วย +140",
+        "Helmets: ความยากในการติดสถานะ สตันและสถานะเจ็บป่วย +140",
+        "Body Armours: ความยากในการติดสถานะ สตันและสถานะเจ็บป่วย +140",
+        "Shields: ความยากในการติดสถานะ สตันและสถานะเจ็บป่วย +140",
+        "Bucklers: ความยากในการติดสถานะ สตันและสถานะเจ็บป่วย +140"
       ],
       "itemKey": "Perfect_Stone_Rune",
       "sourceUrl": "https://poe2db.tw/th/Perfect_Stone_Rune"
@@ -80812,7 +80999,9 @@
       "name": "เทวรูปแม็กซาเรียส",
       "lines": [
         "เสื้อเกราะ: ช่องของขลัง +1 ช่อง",
-        "คทา: ขวดยา ได้รับ 0.2 ชาร์จต่อวินาที"
+        "คทา: ขวดยา ได้รับ 0.2 ชาร์จต่อวินาที",
+        "Body Armours: ช่องของขลัง +1 ช่อง",
+        "Sceptres: ขวดยา ได้รับ 0.3 ชาร์จต่อวินาที"
       ],
       "itemKey": "Idol_of_Maxarius",
       "sourceUrl": "https://poe2db.tw/th/Idol_of_Maxarius"
@@ -80858,7 +81047,19 @@
       "name": "เทวรูปธรุลดานา",
       "lines": [
         "อาวุธจู่โจม: ลดระยะเวลาของสถานะ พิษ 25%, เป้าหมาย ได้รับผลจากสถานะ พิษ ของคุณได้พร้อมกัน +1 ระดับ",
-        "คทา: เพื่อนในระยะปรากฏกายของคุณ สร้างความเสียหาย โจมตี เคออส เพิ่มเติม 13 ถึง 27"
+        "คทา: เพื่อนในระยะปรากฏกายของคุณ สร้างความเสียหาย โจมตี เคออส เพิ่มเติม 13 ถึง 27",
+        "Bows: สถานะ พิษ ที่คุณสร้าง สร้างความเสียหาย ช้าลง 10%, เป้าหมาย ได้รับผลจากสถานะ พิษ ของคุณได้พร้อมกัน +1 ระดับ",
+        "Crossbows: สถานะ พิษ ที่คุณสร้าง สร้างความเสียหาย ช้าลง 10%, เป้าหมาย ได้รับผลจากสถานะ พิษ ของคุณได้พร้อมกัน +1 ระดับ",
+        "One Hand Maces: สถานะ พิษ ที่คุณสร้าง สร้างความเสียหาย ช้าลง 10%, เป้าหมาย ได้รับผลจากสถานะ พิษ ของคุณได้พร้อมกัน +1 ระดับ",
+        "Two Hand Maces: สถานะ พิษ ที่คุณสร้าง สร้างความเสียหาย ช้าลง 10%, เป้าหมาย ได้รับผลจากสถานะ พิษ ของคุณได้พร้อมกัน +1 ระดับ",
+        "Quarterstaves: สถานะ พิษ ที่คุณสร้าง สร้างความเสียหาย ช้าลง 10%, เป้าหมาย ได้รับผลจากสถานะ พิษ ของคุณได้พร้อมกัน +1 ระดับ",
+        "Spears: สถานะ พิษ ที่คุณสร้าง สร้างความเสียหาย ช้าลง 10%, เป้าหมาย ได้รับผลจากสถานะ พิษ ของคุณได้พร้อมกัน +1 ระดับ",
+        "Talismans: สถานะ พิษ ที่คุณสร้าง สร้างความเสียหาย ช้าลง 10%, เป้าหมาย ได้รับผลจากสถานะ พิษ ของคุณได้พร้อมกัน +1 ระดับ",
+        "One Hand Swords: สถานะ พิษ ที่คุณสร้าง สร้างความเสียหาย ช้าลง 10%, เป้าหมาย ได้รับผลจากสถานะ พิษ ของคุณได้พร้อมกัน +1 ระดับ",
+        "Two Hand Swords: สถานะ พิษ ที่คุณสร้าง สร้างความเสียหาย ช้าลง 10%, เป้าหมาย ได้รับผลจากสถานะ พิษ ของคุณได้พร้อมกัน +1 ระดับ",
+        "Daggers: สถานะ พิษ ที่คุณสร้าง สร้างความเสียหาย ช้าลง 10%, เป้าหมาย ได้รับผลจากสถานะ พิษ ของคุณได้พร้อมกัน +1 ระดับ",
+        "Traps: สถานะ พิษ ที่คุณสร้าง สร้างความเสียหาย ช้าลง 10%, เป้าหมาย ได้รับผลจากสถานะ พิษ ของคุณได้พร้อมกัน +1 ระดับ",
+        "Sceptres: เพื่อนในระยะปรากฏกายของคุณ สร้างความเสียหาย โจมตี เคออส เพิ่มเติม 13 ถึง 27"
       ],
       "itemKey": "Idol_of_Thruldana",
       "sourceUrl": "https://poe2db.tw/th/Idol_of_Thruldana"
@@ -81080,7 +81281,8 @@
     "Legacy_of_Bristleboar": {
       "name": "มรดกแห่ง Bristleboar",
       "lines": [
-        "เสื้อเกราะ: ได้รับสถานะ คลั่ง 10 ระดับ เมื่อได้รับการปะทะคริติคอลจากศัตรู, ได้รับสถานะ คลั่ง 5 ระดับ เมื่อถูกปะทะจากศัตรู"
+        "เสื้อเกราะ: ได้รับสถานะ คลั่ง 10 ระดับ เมื่อได้รับการปะทะคริติคอลจากศัตรู, ได้รับสถานะ คลั่ง 5 ระดับ เมื่อถูกปะทะจากศัตรู",
+        "Body Armours: สถานะ คลั่ง แต่ละระดับ มอบม็อด: ฟื้นฟูพลังชีวิต 1 ต่อวินาที เช่นกัน, ได้รับสถานะ คลั่ง 5 ระดับ เมื่อถูกปะทะจากศัตรู"
       ],
       "itemKey": "Legacy_of_Bristleboar",
       "sourceUrl": "https://poe2db.tw/th/Legacy_of_Bristleboar"
@@ -81166,14 +81368,18 @@
     "Legacy_of_Edyrns_Tusks": {
       "name": "มรดกแห่ง Edyrn's Tusks",
       "lines": [
-        "เสื้อเกราะ: มีโอกาสสร้างสถานะ เลือดไหล 50% เมื่อปะทะ, ลดศักยภาพความเชื่องช้าของ ดีบัฟ ต่อตัวคุณ 50%"
+        "เสื้อเกราะ: มีโอกาสสร้างสถานะ เลือดไหล 50% เมื่อปะทะ, ลดศักยภาพความเชื่องช้าของ ดีบัฟ ต่อตัวคุณ 50%",
+        "Body Armours: ความเสียหาย ผิวหนาม กายภาพ 120 ถึง 160"
       ],
       "itemKey": "Legacy_of_Edyrns_Tusks",
       "sourceUrl": "https://poe2db.tw/th/Legacy_of_Edyrns_Tusks"
     },
     "Legacy_of_Elevore": {
       "name": "มรดกแห่ง Elevore",
-      "lines": ["หมวก: ของขลัง ได้รับ 1 ชาร์จต่อวินาที, ช่องของขลัง +1 ช่อง"],
+      "lines": [
+        "หมวก: ของขลัง ได้รับ 1 ชาร์จต่อวินาที, ช่องของขลัง +1 ช่อง",
+        "Helmets: ใช้ของขลังแบบสุ่ม 1 ชิ้น เมื่อคุณปัดป้องการปะทะ"
+      ],
       "itemKey": "Legacy_of_Elevore",
       "sourceUrl": "https://poe2db.tw/th/Legacy_of_Elevore"
     },
@@ -81325,7 +81531,8 @@
     "Legacy_of_Spiteful_Floret": {
       "name": "มรดกแห่ง Spiteful Floret",
       "lines": [
-        "เครื่องราง: สถานะ คลั่ง แต่ละ 5 ระดับ มอบม็อด: ความเสียหายที่ได้รับ 5% ถูกเยียวยาเป็น พลังชีวิต"
+        "เครื่องราง: สถานะ คลั่ง แต่ละ 5 ระดับ มอบม็อด: ความเสียหายที่ได้รับ 5% ถูกเยียวยาเป็น พลังชีวิต",
+        "Talismans: สถานะ คลั่ง แต่ละ 5 ระดับ มอบม็อด: ความเสียหายที่ได้รับ 5% ถูกเยียวยาเป็น พลังชีวิต"
       ],
       "itemKey": "Legacy_of_Spiteful_Floret",
       "sourceUrl": "https://poe2db.tw/th/Legacy_of_Spiteful_Floret"
@@ -81349,7 +81556,8 @@
     "Legacy_of_The_Blood_Thorn": {
       "name": "มรดกแห่ง The Blood Thorn",
       "lines": [
-        "ไม้พลองวรยุทธ์: เสริมความเสียหาย กายภาพ 4 ถึง 8, สร้างสถานะ เลือดไหล เมื่อปะทะ"
+        "ไม้พลองวรยุทธ์: เสริมความเสียหาย กายภาพ 4 ถึง 8, สร้างสถานะ เลือดไหล เมื่อปะทะ",
+        "Quarterstaves: เสริมความเสียหาย กายภาพ 10 ถึง 17"
       ],
       "itemKey": "Legacy_of_The_Blood_Thorn",
       "sourceUrl": "https://poe2db.tw/th/Legacy_of_The_Blood_Thorn"
@@ -81371,7 +81579,8 @@
     "Legacy_of_The_Smiling_Knight": {
       "name": "มรดกแห่ง The Smiling Knight",
       "lines": [
-        "หมวก: มีโอกาสทำให้สถานะ เลือดไหล ของเป้าหมายที่คุณปะทะคริติคอลด้วยการโจมตี เลือดไหลรุนแรง"
+        "หมวก: มีโอกาสทำให้สถานะ เลือดไหล ของเป้าหมายที่คุณปะทะคริติคอลด้วยการโจมตี เลือดไหลรุนแรง",
+        "Helmets: มีโอกาสทำให้สถานะ เลือดไหล ของเป้าหมายที่คุณปะทะคริติคอลด้วยการโจมตี เลือดไหลรุนแรง 50%"
       ],
       "itemKey": "Legacy_of_The_Smiling_Knight",
       "sourceUrl": "https://poe2db.tw/th/Legacy_of_The_Smiling_Knight"
@@ -81425,7 +81634,10 @@
     },
     "Legacy_of_Wanderlust": {
       "name": "มรดกแห่ง Wanderlust",
-      "lines": ["รองเท้า: ความเร็วของคุณ ไม่ได้รับผลจาก ความเชื่องช้า"],
+      "lines": [
+        "รองเท้า: ความเร็วของคุณ ไม่ได้รับผลจาก ความเชื่องช้า",
+        "Boots: ลดศักยภาพความเชื่องช้าของ ดีบัฟ ต่อตัวคุณ 66%"
+      ],
       "itemKey": "Legacy_of_Wanderlust",
       "sourceUrl": "https://poe2db.tw/th/Legacy_of_Wanderlust"
     },

@@ -12,7 +12,7 @@ import org.junit.jupiter.api.Test;
 /**
  * 기본·작업대·동일성 동작을 고정 입력·기대 결과로 검증한다. 각 테스트가 공유하는 준비 값과 시나리오는 아래와 같다.
  *
- * <p>기존 계약: Captured against 891999d before sharing the no-omen basic currency plan.
+ * <p>기존 계약: 1.0 기준 커밋 98edb8c9에서 수집한 기본 화폐의 시드별 실행 결과다.
  *
  * <p>생성자·메서드:
  *
@@ -82,6 +82,6 @@ class BasicWorkbenchParityTest {
                 MessageDigest.getInstance("SHA-256")
                     .digest(text.toString().getBytes(StandardCharsets.UTF_8)));
     assertThat(digest)
-        .isEqualTo("616d3ea4f16d4f44627d59389da2a221eea28bdf1d9cf809678bde5b24a3b776");
+        .isEqualTo("2a12705b50ddf7d7adce42170589a66b10e558a6b8325658cc1c1c60b0ae2426");
   }
 }

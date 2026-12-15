@@ -146,20 +146,29 @@ describe('base material policy', () => {
     expect(
       supportsBaseMaterial(resource('Perfect_Desert_Rune'), gloves, []),
     ).toBe(true)
-    for (const base of Object.values(bases))
+    // Check every pair, but avoid constructing an assertion for each of 200k+ matches.
+    const mismatches = []
+    for (const base of Object.values(bases)) {
+      const policy = basePolicy(base.id)
+      const target = policy?.augmentItemClass ?? policy?.itemClass ?? ''
       for (const augment of augments) {
-        const policy = basePolicy(base.id)
         const expected =
-          (policy?.socketExecutionMaximum ?? 0) > 0 &&
-          !!augment.effects[policy?.augmentItemClass ?? policy?.itemClass ?? '']
-        expect(
-          supportsBaseMaterial(
-            { id: augment.id, category: 'Augments' },
-            base.id,
-            [],
-          ),
-        ).toBe(expected)
+          (policy?.socketExecutionMaximum ?? 0) > 0 && !!augment.effects[target]
+        const actual = supportsBaseMaterial(
+          { id: augment.id, category: 'Augments' },
+          base.id,
+          [],
+        )
+        if (actual !== expected)
+          mismatches.push({
+            base: base.id,
+            augment: augment.id,
+            expected,
+            actual,
+          })
       }
+    }
+    expect(mismatches).toEqual([])
   })
   it('includes Armour-targeting Essence on Body Armour independently of action availability', () => {
     const body = Object.values(bases).find(

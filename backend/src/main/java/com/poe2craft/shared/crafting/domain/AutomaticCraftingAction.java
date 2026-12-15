@@ -108,6 +108,11 @@ public record AutomaticCraftingAction(
             new AutomaticCraftingAction(
                 currency, Set.of(), AutomaticCurrencyPolicy.Purpose.GOAL_ACQUISITION));
       }
+      // 두 칸을 채우는 징조는 임시 옵션을 준비할 때만 정책 검사를 통과한다.
+      if (currency == WorkbenchCurrency.EXALTED)
+        result.add(
+            new AutomaticCraftingAction(
+                currency, Set.of(WorkbenchOmen.GREATER_EXALTATION), purpose));
       if (currency == WorkbenchCurrency.CHAOS) {
         result.add(
             new AutomaticCraftingAction(

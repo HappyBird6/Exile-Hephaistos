@@ -1,3 +1,5 @@
+import { buildCandidate } from './catalog-release.mjs'
+import { synchronize } from './versioned-game-data.mjs'
 import assert from 'node:assert/strict'
 import { readFileSync, writeFileSync } from 'node:fs'
 import { resolve } from 'node:path'
@@ -5,64 +7,7 @@ import { fileURLToPath } from 'node:url'
 
 const read = (path) => JSON.parse(readFileSync(path, 'utf8'))
 
-// Published changes carry their own fields. Baseline names and IDs are for
-// matching and do not assert that their bases still drop in the new release.
-export function buildCandidate(baseline, release) {
-  assert.equal(release.schemaVersion, 1)
-  assert.equal(release.dataVersion, '1.0')
-  const byName = new Map()
-  const byId = new Map()
-  const pending = []
-  for (const [metadataId, { name }] of Object.entries(baseline)) {
-    byName.set(name, [...(byName.get(name) ?? []), metadataId])
-    byId.set(metadataId, { metadataId, name, status: 'baseline' })
-  }
-
-  const claimed = new Set()
-  for (const { previousName, metadataId, ...published } of release.changed) {
-    assert(typeof previousName === 'string' && previousName.trim())
-    assert(Object.keys(published).length > 0, `No changes for ${previousName}`)
-    const matches = metadataId ? [metadataId] : (byName.get(previousName) ?? [])
-    const id = matches.length === 1 ? matches[0] : null
-    if (id) assert.match(id, /^Metadata\/Items\//)
-    const key = id ?? previousName
-    assert(!claimed.has(key), `Duplicate changed base: ${key}`)
-    claimed.add(key)
-    if (!id) {
-      pending.push({ previousName, metadataId: null, status: 'unmatched', ...published })
-      continue
-    }
-    byId.set(id, { metadataId: id, name: previousName, status: 'changed', ...published })
-  }
-
-  const addedKeys = new Set()
-  for (const { key, metadataId, ...published } of release.added) {
-    assert.match(key, /^[a-z0-9]+(?:-[a-z0-9]+)*$/)
-    assert(!addedKeys.has(key), `Duplicate staged base: ${key}`)
-    addedKeys.add(key)
-    assert(published.name && published.itemClass, `Incomplete identity: ${key}`)
-    const entry = { key, metadataId, status: 'added', ...published }
-    if (metadataId === null) {
-      pending.push(entry)
-    } else {
-      assert.match(metadataId, /^Metadata\/Items\//)
-      assert(!byId.has(metadataId), `Duplicate base identity: ${metadataId}`)
-      byId.set(metadataId, entry)
-    }
-  }
-
-  return {
-    schemaVersion: release.schemaVersion,
-    dataVersion: release.dataVersion,
-    patchNotesUrl: release.patchNotesUrl,
-    rosterStatus: release.rosterStatus,
-    announcedMinimumCount: release.announcedMinimumCount,
-    announcedClasses: release.announcedClasses,
-    itemClassChanges: release.itemClassChanges,
-    bases: [...byId.values()],
-    pending,
-  }
-}
+export { buildCandidate }
 
 // A name or page slug does not establish identity when the source groups variants.
 export function compareRoster(external, registrations, individualEvidence, classEvidence = {}) {
@@ -182,7 +127,27 @@ export function acquisitionCoverage(registrations, material, reveal, augments, a
   return rows
 }
 
-export function releaseBlockers(review, availability, coinGaps) {
+// A name can identify multiple result IDs and several unique-only recipes.
+// Keep every candidate for review without authorizing any conversion.
+export function recipeCandidates(published, recipes) {
+  const byName = Map.groupBy(published, row => row.name)
+  const ids = name => (byName.get(name) ?? []).map(row => row.metadataId)
+  const recipesByName = Map.groupBy(recipes, row => row.result)
+  return published.filter(row => row.review.status === 'conditional-upgrade').map(row => ({
+    resultId: row.metadataId,
+    sameNameIds: ids(row.name),
+    candidates: (recipesByName.get(row.name) ?? []).map(recipe => ({
+      ...recipe, sourceIds: ids(recipe.base),
+    })),
+  }))
+}
+
+export function verifyPendingPools(availability, ordinary) {
+  const pending = Object.values(ordinary.unresolvedRegisteredPools).flatMap(row => row.baseIds)
+  assert.deepEqual([...availability.pendingPoolBaseIds].sort(), pending.sort(), 'Unresolved weight evidence mismatch')
+}
+
+export function releaseBlockers(review, availability, coinGaps, unreviewed = [], emptyReviews = []) {
   const counts = {
     acquisitionUnverified: (review.statuses['acquisition-unverified'] ?? 0) + review.additional.length,
     indexOnly: review.statuses['index-only'] ?? 0,
@@ -193,7 +158,16 @@ export function releaseBlockers(review, availability, coinGaps) {
     pendingCurrencyRules: availability.pendingCurrencyIds.length,
     pendingMaterials: availability.pendingMaterials.length,
     pendingFluxRules: availability.fluxes.length,
-    pendingCoinRules: coinGaps.length,
+    pendingCoinRules: coinGaps.length ? review.statuses['ascendancy-coin'] ?? coinGaps.length : 0,
+    unreviewedGoalStats: unreviewed.length,
+    pendingRevealRules: emptyReviews.filter(row => row.status !== 'confirmedIneligible' ||
+      !row.ineligibilityEvidence?.url || !row.ineligibilityEvidence?.reason?.trim())
+      .reduce((n, row) => n + row.baseIds.length, 0),
+    pendingManualProbabilities: Object.entries(availability.confirmedMaterialByBase ?? {})
+      .reduce((n, [id, actions]) => n + actions.filter(action =>
+        !availability.verifiedDrawsByBase?.[id]?.includes(action)).length, 0),
+    pendingModifierTiers: availability.pendingModifierTiers?.rows.flat().length ?? 0,
+    pendingJewelModifiers: Object.values(availability.pendingJewelModifiers ?? {}).reduce((n, v) => n + v, 0),
   }
   return Object.fromEntries(Object.entries(counts).filter(([, count]) => count > 0))
 }
@@ -265,13 +239,30 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
   const bindings = acquisitionCoverage(registrations,
     read(new URL('../frontend/src/features/crafting/materialVerification.json', import.meta.url)),
     catalog('manual-reveal'), catalog('augment-crafting'), availability)
-  const blockers = releaseBlockers(review, availability, patch.externalChecks.prosperosCoin.executionGaps)
+  const { elementalFluxConversions, prosperosCoin } = patch.externalChecks
+  if (elementalFluxConversions.missingExecutionEvidence.length)
+    assert.deepEqual(new Set(availability.fluxes.map(row => row.name)),
+      new Set(Object.keys(elementalFluxConversions.items)), 'Unaccounted Flux evidence')
+  const pendingIds = new Set(availability.pendingBases.map(row => row.metadataId))
+  for (const row of candidate.bases)
+    if (row.status === 'changed' && !registrationById.has(row.metadataId))
+      assert(pendingIds.has(row.metadataId), 'Unregistered change missing: ' + row.metadataId)
+  const changes = new Set([...availability.baseChanges, ...availability.pendingBases].map(row => row.metadataId))
+  for (const row of [...candidate.bases, ...candidate.pending])
+    if (row.status === 'changed') assert(changes.has(row.metadataId), 'Unaccounted change: ' + row.metadataId)
+  verifyPendingPools(availability, ordinaryPoolEvidence)
+  const upgrades = recipeCandidates(published, patch.externalChecks.runeforging.recipes)
+  const emptyReviews = read(new URL('../docs/v1.0/verified-reveal-pools.json', import.meta.url)).reviewedEmpty
+  const unreviewed = synchronize(fileURLToPath(new URL('..', import.meta.url)))
+  const blockers = releaseBlockers(review, availability, patch.externalChecks.prosperosCoin.executionGaps,
+    unreviewed, emptyReviews)
   console.log('Unresolved release evidence:', JSON.stringify(blockers))
   if (mode === '--release-check') assert.equal(Object.keys(blockers).length, 0, 'Release evidence is incomplete')
   if (mode === '--write') writeFileSync(output, JSON.stringify({
     ...candidate, rosterComparison, materialComparison, publishedIdComparison,
     registeredWithoutPublishedId, ordinaryPoolEvidence,
-    bindings, blockers, identityStatus: review.statuses, outsideIndex: review.additional,
+    bindings, upgrades, unreviewed, emptyReviews, availability, elementalFluxConversions, prosperosCoin,
+    blockers, identityStatus: review.statuses, outsideIndex: review.additional,
   }, null, 2) + '\n', { flag: 'wx' })
   const matched = candidate.bases.filter((base) => base.status === 'changed').length
   const unmatched = candidate.pending.filter((base) => base.status === 'unmatched').length

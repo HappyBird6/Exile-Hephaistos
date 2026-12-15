@@ -7,8 +7,10 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 import com.fasterxml.jackson.databind.node.ArrayNode;
 import com.fasterxml.jackson.databind.node.ObjectNode;
 import com.poe2craft.craftingsupport.search.application.AutomaticSearchService;
+import com.poe2craft.craftingsupport.search.application.MethodSearchProtocol;
 import com.poe2craft.craftingsupport.search.application.MethodSearchService;
 import com.poe2craft.craftingsupport.search.application.PathSearchProtocol.Probability;
+import com.poe2craft.craftingsupport.search.application.PriorReleaseSearchCatalog;
 import com.poe2craft.craftingsupport.search.infrastructure.AutomaticCurrencyPolicyLoader;
 import com.poe2craft.craftingsupport.search.infrastructure.BundledSearchRuntimeFactory;
 import com.poe2craft.craftingsupport.search.infrastructure.LocalAutomaticJobRepository;
@@ -142,6 +144,29 @@ class PriorReleaseAutomaticResultTest {
     var actual = json.readTree(json.writeValueAsBytes(readOnlyJob(bytes)));
     for (var field : java.util.List.of("complete", "operations", "nodes", "methods", "candidates"))
       assertThat(actual.required(field)).as(field).isEqualTo(expected.required(field));
+  }
+
+  /** 동일한 Solar 입력에 98edb8c9에서 추출한 규칙과 목표 서명을 적용한 복원 계약이다. */
+  @Test
+  void opensPreLegacyRuneCatalogOnlyForItsOriginalGoalVersion() throws Exception {
+    var request = (ObjectNode) json.readTree(fixture("automatic-12839c87")).required("request");
+    ((ObjectNode) request.at("/start/provenance"))
+        .put(
+            "rulesetIdentity",
+            "reviewed-equipment-1.0-v3-95041964ecce6682582f735a4f6ae9d548d76e6c8d4ea4c508904a4659614cf5");
+    var goal = (ObjectNode) request.required("goal");
+    goal.put(
+        "catalogVersion",
+        "hephaistos-goal-v1-1c93ca1d018d30b1f72316c71f171a7ad9919937e1a7b1a17ca96fe7612eed7d");
+    var saved = json.treeToValue(request, MethodSearchProtocol.Create.class);
+    assertThat(PriorReleaseSearchCatalog.supports(saved)).isTrue();
+    assertThat(PriorReleaseSearchCatalog.open(saved).catalog().base().id())
+        .isEqualTo(saved.start().item().baseItemId());
+    goal.put("catalogVersion", "different");
+    var incompatible = json.treeToValue(request, MethodSearchProtocol.Create.class);
+    org.assertj.core.api.Assertions.assertThatThrownBy(
+            () -> PriorReleaseSearchCatalog.open(incompatible))
+        .isInstanceOf(IllegalArgumentException.class);
   }
 
   @Test

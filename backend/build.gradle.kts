@@ -59,7 +59,11 @@ dependencies {
     add(codegen.implementationConfigurationName, "org.testcontainers:postgresql")
 }
 
-tasks.withType<Test>().configureEach { useJUnitPlatform() }
+tasks.withType<Test>().configureEach {
+    useJUnitPlatform()
+    // Current and archived 1.0 catalogs coexist during session restoration tests.
+    maxHeapSize = "2g"
+}
 val integrationTestTask = tasks.register<Test>("integrationTest") {
     description = "Runs required PostgreSQL/Redis and application integration checks (Docker required)."
     group = "verification"

@@ -56,7 +56,8 @@ public final class CatalogReleaseAvailability {
 
   /** 결과는 수동 적용할 수 있지만 확정된 추첨 근거를 기다리는 재료다. */
   public static boolean materialProbabilityPending(String baseId, String actionId) {
-    return contains("confirmedMaterialByBase", baseId, actionId);
+    return contains("confirmedMaterialByBase", baseId, actionId)
+        && !contains("verifiedDrawsByBase", baseId, actionId);
   }
 
   private static boolean contains(String field, String key, String value) {

@@ -70,7 +70,7 @@ class BaseRegistryParityTest {
     var service = cfg.workbenchService(catalog, cfg.workbenchSimulator(catalog, engine));
     var result = new TreeMap<String, Object>();
     var expected =
-        M.readTree(getClass().getResourceAsStream("/base-registry-runtime-baseline.json"));
+        M.readTree(getClass().getResourceAsStream("/base-registry-runtime-98edb8c9.json"));
     org.junit.jupiter.api.Assertions.assertEquals(125, expected.size());
     for (var it = expected.fieldNames(); it.hasNext(); ) {
       var key = it.next();
@@ -129,7 +129,7 @@ class BaseRegistryParityTest {
       }
       result.put(key, record);
       org.junit.jupiter.api.Assertions.assertEquals(
-          expected.get(key), M.valueToTree(record), key + ": pre-refactor behavior changed");
+          expected.get(key), M.valueToTree(record), key + ": 1.0 baseline behavior changed");
     }
     org.junit.jupiter.api.Assertions.assertEquals(expected, M.valueToTree(result));
   }

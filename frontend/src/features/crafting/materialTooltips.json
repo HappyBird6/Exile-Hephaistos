@@ -2961,21 +2961,21 @@
   "Lesser_Stone_Rune": {
     "name": "Lesser Stone Rune",
     "lines": [
-      "Gloves: +50 to Stun Threshold",
-      "Boots: +50 to Stun Threshold",
-      "Helmets: +50 to Stun Threshold",
-      "Body Armours: +50 to Stun Threshold",
-      "Wands: Gain additional Stun Threshold equal to 10% of maximum Energy Shield",
+      "Gloves: +50 to Stun and Ailment Threshold",
+      "Boots: +50 to Stun and Ailment Threshold",
+      "Helmets: +50 to Stun and Ailment Threshold",
+      "Body Armours: +50 to Stun and Ailment Threshold",
+      "Wands: Add 10% of maximum Energy Shield to your Stun Threshold",
       "Bows: Causes 20% increased Stun Buildup",
       "Crossbows: Causes 20% increased Stun Buildup",
       "One Hand Maces: Causes 20% increased Stun Buildup",
       "Two Hand Maces: Causes 20% increased Stun Buildup",
       "Quarterstaves: Causes 20% increased Stun Buildup",
       "Spears: Causes 20% increased Stun Buildup",
-      "Staves: Gain additional Stun Threshold equal to 10% of maximum Energy Shield",
+      "Staves: Add 10% of maximum Energy Shield to your Stun Threshold",
       "Talismans: Causes 20% increased Stun Buildup",
-      "Shields: +50 to Stun Threshold",
-      "Bucklers: +50 to Stun Threshold",
+      "Shields: +50 to Stun and Ailment Threshold",
+      "Bucklers: +50 to Stun and Ailment Threshold",
       "One Hand Swords: Causes 20% increased Stun Buildup",
       "Two Hand Swords: Causes 20% increased Stun Buildup",
       "Daggers: Causes 20% increased Stun Buildup",
@@ -2986,21 +2986,21 @@
   "Stone_Rune": {
     "name": "Stone Rune",
     "lines": [
-      "Gloves: +75 to Stun Threshold",
-      "Boots: +75 to Stun Threshold",
-      "Helmets: +75 to Stun Threshold",
-      "Body Armours: +75 to Stun Threshold",
-      "Wands: Gain additional Stun Threshold equal to 12% of maximum Energy Shield",
+      "Gloves: +80 to Stun and Ailment Threshold",
+      "Boots: +80 to Stun and Ailment Threshold",
+      "Helmets: +80 to Stun and Ailment Threshold",
+      "Body Armours: +80 to Stun and Ailment Threshold",
+      "Wands: Add 12% of maximum Energy Shield to your Stun Threshold",
       "Bows: Causes 30% increased Stun Buildup",
       "Crossbows: Causes 30% increased Stun Buildup",
       "One Hand Maces: Causes 30% increased Stun Buildup",
       "Two Hand Maces: Causes 30% increased Stun Buildup",
       "Quarterstaves: Causes 30% increased Stun Buildup",
       "Spears: Causes 30% increased Stun Buildup",
-      "Staves: Gain additional Stun Threshold equal to 12% of maximum Energy Shield",
+      "Staves: Add 12% of maximum Energy Shield to your Stun Threshold",
       "Talismans: Causes 30% increased Stun Buildup",
-      "Shields: +75 to Stun Threshold",
-      "Bucklers: +75 to Stun Threshold",
+      "Shields: +80 to Stun and Ailment Threshold",
+      "Bucklers: +80 to Stun and Ailment Threshold",
       "One Hand Swords: Causes 30% increased Stun Buildup",
       "Two Hand Swords: Causes 30% increased Stun Buildup",
       "Daggers: Causes 30% increased Stun Buildup",
@@ -3011,21 +3011,21 @@
   "Greater_Stone_Rune": {
     "name": "Greater Stone Rune",
     "lines": [
-      "Gloves: +100 to Stun Threshold",
-      "Boots: +100 to Stun Threshold",
-      "Helmets: +100 to Stun Threshold",
-      "Body Armours: +100 to Stun Threshold",
-      "Wands: Gain additional Stun Threshold equal to 14% of maximum Energy Shield",
+      "Gloves: +110 to Stun and Ailment Threshold",
+      "Boots: +110 to Stun and Ailment Threshold",
+      "Helmets: +110 to Stun and Ailment Threshold",
+      "Body Armours: +110 to Stun and Ailment Threshold",
+      "Wands: Add 14% of maximum Energy Shield to your Stun Threshold",
       "Bows: Causes 40% increased Stun Buildup",
       "Crossbows: Causes 40% increased Stun Buildup",
       "One Hand Maces: Causes 40% increased Stun Buildup",
       "Two Hand Maces: Causes 40% increased Stun Buildup",
       "Quarterstaves: Causes 40% increased Stun Buildup",
       "Spears: Causes 40% increased Stun Buildup",
-      "Staves: Gain additional Stun Threshold equal to 14% of maximum Energy Shield",
+      "Staves: Add 14% of maximum Energy Shield to your Stun Threshold",
       "Talismans: Causes 40% increased Stun Buildup",
-      "Shields: +100 to Stun Threshold",
-      "Bucklers: +100 to Stun Threshold",
+      "Shields: +110 to Stun and Ailment Threshold",
+      "Bucklers: +110 to Stun and Ailment Threshold",
       "One Hand Swords: Causes 40% increased Stun Buildup",
       "Two Hand Swords: Causes 40% increased Stun Buildup",
       "Daggers: Causes 40% increased Stun Buildup",
@@ -3036,21 +3036,21 @@
   "Perfect_Stone_Rune": {
     "name": "Perfect Stone Rune",
     "lines": [
-      "Gloves: +125 to Stun Threshold",
-      "Boots: +125 to Stun Threshold",
-      "Helmets: +125 to Stun Threshold",
-      "Body Armours: +125 to Stun Threshold",
-      "Wands: Gain additional Stun Threshold equal to 16% of maximum Energy Shield",
+      "Gloves: +140 to Stun and Ailment Threshold",
+      "Boots: +140 to Stun and Ailment Threshold",
+      "Helmets: +140 to Stun and Ailment Threshold",
+      "Body Armours: +140 to Stun and Ailment Threshold",
+      "Wands: Add 16% of maximum Energy Shield to your Stun Threshold",
       "Bows: Causes 50% increased Stun Buildup",
       "Crossbows: Causes 50% increased Stun Buildup",
       "One Hand Maces: Causes 50% increased Stun Buildup",
       "Two Hand Maces: Causes 50% increased Stun Buildup",
       "Quarterstaves: Causes 50% increased Stun Buildup",
       "Spears: Causes 50% increased Stun Buildup",
-      "Staves: Gain additional Stun Threshold equal to 16% of maximum Energy Shield",
+      "Staves: Add 16% of maximum Energy Shield to your Stun Threshold",
       "Talismans: Causes 50% increased Stun Buildup",
-      "Shields: +125 to Stun Threshold",
-      "Bucklers: +125 to Stun Threshold",
+      "Shields: +140 to Stun and Ailment Threshold",
+      "Bucklers: +140 to Stun and Ailment Threshold",
       "One Hand Swords: Causes 50% increased Stun Buildup",
       "Two Hand Swords: Causes 50% increased Stun Buildup",
       "Daggers: Causes 50% increased Stun Buildup",
@@ -4227,7 +4227,7 @@
     "name": "Idol of Maxarius",
     "lines": [
       "Body Armours: +1 Charm Slots",
-      "Sceptres: Flasks gain 0.2 charges per Second"
+      "Sceptres: Flasks gain 0.3 charges per Second"
     ],
     "sourceUrl": "https://poe2db.tw/us/Idol_of_Maxarius"
   },
@@ -4268,7 +4268,18 @@
     "name": "Idol of Thruldana",
     "lines": [
       "Martial Weapon: 25% reduced Poison Duration, Targets can be affected by +1 of your Poisons at the same time",
-      "Sceptres: Allies in your Presence deal 13 to 27 added Attack Chaos Damage"
+      "Sceptres: Allies in your Presence deal 13 to 27 added Attack Chaos Damage",
+      "Bows: Poisons you inflict deal Damage 10% slower, Targets can be affected by +1 of your Poisons at the same time",
+      "Crossbows: Poisons you inflict deal Damage 10% slower, Targets can be affected by +1 of your Poisons at the same time",
+      "One Hand Maces: Poisons you inflict deal Damage 10% slower, Targets can be affected by +1 of your Poisons at the same time",
+      "Two Hand Maces: Poisons you inflict deal Damage 10% slower, Targets can be affected by +1 of your Poisons at the same time",
+      "Quarterstaves: Poisons you inflict deal Damage 10% slower, Targets can be affected by +1 of your Poisons at the same time",
+      "Spears: Poisons you inflict deal Damage 10% slower, Targets can be affected by +1 of your Poisons at the same time",
+      "Talismans: Poisons you inflict deal Damage 10% slower, Targets can be affected by +1 of your Poisons at the same time",
+      "One Hand Swords: Poisons you inflict deal Damage 10% slower, Targets can be affected by +1 of your Poisons at the same time",
+      "Two Hand Swords: Poisons you inflict deal Damage 10% slower, Targets can be affected by +1 of your Poisons at the same time",
+      "Daggers: Poisons you inflict deal Damage 10% slower, Targets can be affected by +1 of your Poisons at the same time",
+      "Traps: Poisons you inflict deal Damage 10% slower, Targets can be affected by +1 of your Poisons at the same time"
     ],
     "sourceUrl": "https://poe2db.tw/us/Idol_of_Thruldana"
   },
@@ -4493,7 +4504,7 @@
   "Legacy_of_Bristleboar": {
     "name": "Legacy of Bristleboar",
     "lines": [
-      "Body Armours: Gain 10 Rage when Critically Hit by an Enemy, Gain 5 Rage when Hit by an Enemy"
+      "Body Armours: Every Rage also grants 1 Life Regeneration per second, Gain 5 Rage when Hit by an Enemy"
     ],
     "sourceUrl": "https://poe2db.tw/us/Legacy_of_Bristleboar"
   },
@@ -4584,14 +4595,14 @@
   "Legacy_of_Edyrns_Tusks": {
     "name": "Legacy of Edyrn's Tusks",
     "lines": [
-      "Body Armours: 50% chance to inflict Bleeding on Hit, 50% reduced Slowing Potency of Debuffs on You"
+      "Body Armours: 120 to 160 Physical Thorns damage"
     ],
     "sourceUrl": "https://poe2db.tw/us/Legacy_of_Edyrns_Tusks"
   },
   "Legacy_of_Elevore": {
     "name": "Legacy of Elevore",
     "lines": [
-      "Helmets: Charms gain 1 charge per Second, +1 Charm Slots"
+      "Helmets: Use a Random Charm when you Deflect a Hit"
     ],
     "sourceUrl": "https://poe2db.tw/us/Legacy_of_Elevore"
   },
@@ -4759,7 +4770,7 @@
   "Legacy_of_The_Blood_Thorn": {
     "name": "Legacy of The Blood Thorn",
     "lines": [
-      "Quarterstaves: Adds 4 to 8 Physical Damage, Causes Bleeding on Hit"
+      "Quarterstaves: Adds 10 to 17 Physical Damage"
     ],
     "sourceUrl": "https://poe2db.tw/us/Legacy_of_The_Blood_Thorn"
   },
@@ -4780,7 +4791,7 @@
   "Legacy_of_The_Smiling_Knight": {
     "name": "Legacy of The Smiling Knight",
     "lines": [
-      "Helmets: Aggravate Bleeding on targets you Critically Hit with Attacks"
+      "Helmets: 50% chance to Aggravate Bleeding on targets you Critically Hit with Attacks"
     ],
     "sourceUrl": "https://poe2db.tw/us/Legacy_of_The_Smiling_Knight"
   },
@@ -4829,7 +4840,7 @@
   "Legacy_of_Wanderlust": {
     "name": "Legacy of Wanderlust",
     "lines": [
-      "Boots: Your speed is unaffected by Slows"
+      "Boots: 66% reduced Slowing Potency of Debuffs on You"
     ],
     "sourceUrl": "https://poe2db.tw/us/Legacy_of_Wanderlust"
   },

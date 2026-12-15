@@ -444,11 +444,11 @@ describe('Crafting workbench', async () => {
           }),
         )
         await waitFor(() => expect(click).toHaveBeenCalledOnce())
-        fireEvent.click(
-          screen.getByRole('button', {
-            name: 'Discard recovery copy · Long recovery',
-          }),
-        )
+        const discard = screen.getByRole('button', {
+          name: 'Discard recovery copy · Long recovery',
+        })
+        await waitFor(() => expect(discard).toBeEnabled())
+        fireEvent.click(discard)
         expect(
           screen.queryByRole('button', {
             name: 'Export session · Long recovery',

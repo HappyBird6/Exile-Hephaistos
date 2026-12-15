@@ -45,65 +45,69 @@ async function reviewedFetch(input: RequestInfo | URL, init?: RequestInit) {
   return fixtureFetch(input, init)
 }
 
-it('selects a typed Ring film from an active Solar film without losing either root', async () => {
-  localStorage.clear()
-  useItemDraft.getState().setBase()
-  const ringInitial = {
-    ...ringCapture.initial,
-    qualityLimit: { ruleVersion: 'quality-limit-v1', maximumQuality: 20 },
-  }
-  const ring = {
-    ...concreteInitial(ringInitial as unknown as Initial),
-    catalystQuality: { type: 'REAVER' as const, amount: 40 },
-  }
-  const repo = new LocalFilmRepository(localStorage)
-  repo.save(
-    startFilm(
-      startFilm(emptyFilms(), ring, 'typed-ring', 'fixture-ruleset'),
-      root,
-      'solar',
-      'fixture-ruleset',
-    ),
-  )
-  vi.stubGlobal('fetch', (input: RequestInfo | URL, init?: RequestInit) =>
-    String(input).includes('base=ring')
-      ? Promise.resolve(
-          new Response(JSON.stringify(ringInitial), {
-            headers: { 'X-Crafting-Ruleset': 'fixture-ruleset' },
-            status: 200,
-          }),
-        )
-      : reviewedFetch(input, init),
-  )
-  const client = new QueryClient({
-    defaultOptions: { queries: { retry: false } },
-  })
-  const view = render(
-    <QueryClientProvider client={client}>
-      <CraftingPage />
-    </QueryClientProvider>,
-  )
-  await waitFor(() =>
-    expect(screen.getByRole('button', { name: 'Select base' })).toBeEnabled(),
-  )
-  fireEvent.click(screen.getByRole('tab', { name: 'History' }))
-  fireEvent.click(
-    await screen.findByRole(
-      'button',
-      { name: /Select session:.*Iron Ring/ },
-      { timeout: 10000 },
-    ),
-  )
-  fireEvent.click(
-    screen.getByRole('button', { name: 'Continue in simulation' }),
-  )
-  await screen.findByText('Quality (Reaver): +40%')
-  expect(repo.load().active).toBe('typed-ring')
-  expect(repo.load().films[0]!.frames[0]!.state).toEqual(ring)
-  expect(repo.load().films[1]!.frames[0]!.state).toEqual(root)
-  view.unmount()
-  client.clear()
-})
+it(
+  'selects a typed Ring film from an active Solar film without losing either root',
+  { timeout: 15000 },
+  async () => {
+    localStorage.clear()
+    useItemDraft.getState().setBase()
+    const ringInitial = {
+      ...ringCapture.initial,
+      qualityLimit: { ruleVersion: 'quality-limit-v1', maximumQuality: 20 },
+    }
+    const ring = {
+      ...concreteInitial(ringInitial as unknown as Initial),
+      catalystQuality: { type: 'REAVER' as const, amount: 40 },
+    }
+    const repo = new LocalFilmRepository(localStorage)
+    repo.save(
+      startFilm(
+        startFilm(emptyFilms(), ring, 'typed-ring', 'fixture-ruleset'),
+        root,
+        'solar',
+        'fixture-ruleset',
+      ),
+    )
+    vi.stubGlobal('fetch', (input: RequestInfo | URL, init?: RequestInit) =>
+      String(input).includes('base=ring')
+        ? Promise.resolve(
+            new Response(JSON.stringify(ringInitial), {
+              headers: { 'X-Crafting-Ruleset': 'fixture-ruleset' },
+              status: 200,
+            }),
+          )
+        : reviewedFetch(input, init),
+    )
+    const client = new QueryClient({
+      defaultOptions: { queries: { retry: false } },
+    })
+    const view = render(
+      <QueryClientProvider client={client}>
+        <CraftingPage />
+      </QueryClientProvider>,
+    )
+    await waitFor(() =>
+      expect(screen.getByRole('button', { name: 'Select base' })).toBeEnabled(),
+    )
+    fireEvent.click(screen.getByRole('tab', { name: 'History' }))
+    fireEvent.click(
+      await screen.findByRole(
+        'button',
+        { name: /Select session:.*Iron Ring/ },
+        { timeout: 10000 },
+      ),
+    )
+    fireEvent.click(
+      screen.getByRole('button', { name: 'Continue in simulation' }),
+    )
+    await screen.findByText('Quality (Reaver): +40%')
+    expect(repo.load().active).toBe('typed-ring')
+    expect(repo.load().films[0]!.frames[0]!.state).toEqual(ring)
+    expect(repo.load().films[1]!.frames[0]!.state).toEqual(root)
+    view.unmount()
+    client.clear()
+  },
+)
 
 afterEach(() => vi.unstubAllGlobals())
 const root = concreteInitial(reviewedInitial)

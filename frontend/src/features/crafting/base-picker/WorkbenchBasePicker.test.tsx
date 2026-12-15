@@ -39,9 +39,12 @@ it.each(locales)(
       expect(screen.queryByText(name)).not.toBeInTheDocument()
     }
     expect(
-      within(screen.getByRole('dialog')).getByRole('button', {
-        name: translate('ui.select_base', {}, locale),
-      }),
+      within(screen.getByRole('dialog').querySelector('footer')!).getByRole(
+        'button',
+        {
+          name: translate('ui.select_base', {}, locale),
+        },
+      ),
     ).toBeEnabled()
   },
   15000,
@@ -260,7 +263,7 @@ it('uses the visible phone viewport and keeps confirmation outside scrolling con
     expect(dialog.style.height).toBe('484px')
     expect(dialog.style.top).toBe('28px')
     expect(
-      within(dialog)
+      within(dialog.querySelector('footer')!)
         .getByRole('button', { name: 'Select base' })
         .closest('footer'),
     ).not.toBeNull()

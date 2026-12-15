@@ -124,30 +124,14 @@ public final class GoalCatalogIndex {
     } catch (NoSuchAlgorithmException e) {
       throw new IllegalStateException(e);
     }
-    indexed
-        .values()
-        .forEach(
-            c -> {
-              signature.append(c.metadata()).append(c.base());
-              c.modifiers().values().stream()
-                  .sorted(Comparator.comparing(ModifierDefinition::id))
-                  .forEach(
-                      d -> {
-                        signature
-                            .append(d.id())
-                            .append(d.name())
-                            .append(d.layer())
-                            .append(d.affixType())
-                            .append(d.familyIds().stream().sorted().toList())
-                            .append(d.requiredItemLevel())
-                            .append(d.weight())
-                            .append(d.tier())
-                            .append(d.text())
-                            .append(d.stats())
-                            .append(d.tags().stream().sorted().toList())
-                            .append(d.sourceUrl());
-                      });
-            });
+    // 한 인덱스 안에서 여러 베이스가 공유하는 동일 옵션의 UTF-8 조각만 재사용한다.
+    var encoded = new IdentityHashMap<ModifierDefinition, byte[]>();
+    for (var catalog : indexed.values()) {
+      signature.append(catalog.metadata()).append(catalog.base());
+      catalog.modifiers().values().stream()
+          .sorted(Comparator.comparing(ModifierDefinition::id))
+          .forEach(d -> signature.digest.update(encoded.computeIfAbsent(d, Signature::encode)));
+    }
     version = "hephaistos-goal-v1-" + signature.finish();
   }
 
@@ -467,6 +451,25 @@ public final class GoalCatalogIndex {
     Signature append(Object part) {
       digest.update(String.valueOf(part).getBytes(StandardCharsets.UTF_8));
       return this;
+    }
+
+    // 기존 서명과 동일하게 각 필드를 구분자 없이 순서대로 직렬화한다.
+    static byte[] encode(ModifierDefinition d) {
+      return new StringBuilder()
+          .append(d.id())
+          .append(d.name())
+          .append(d.layer())
+          .append(d.affixType())
+          .append(d.familyIds().stream().sorted().toList())
+          .append(d.requiredItemLevel())
+          .append(d.weight())
+          .append(d.tier())
+          .append(d.text())
+          .append(d.stats())
+          .append(d.tags().stream().sorted().toList())
+          .append(d.sourceUrl())
+          .toString()
+          .getBytes(StandardCharsets.UTF_8);
     }
 
     String finish() {

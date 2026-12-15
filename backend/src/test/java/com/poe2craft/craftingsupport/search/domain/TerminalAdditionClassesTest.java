@@ -1,6 +1,7 @@
 package com.poe2craft.craftingsupport.search.domain;
 
 import static org.assertj.core.api.Assertions.*;
+import static org.mockito.Mockito.*;
 
 import com.poe2craft.craftingsupport.goal.domain.GoalFilter.Status;
 import com.poe2craft.craftingsupport.search.domain.ExactMethodRunner.Exit;
@@ -154,6 +155,12 @@ class TerminalAdditionClassesTest {
 
   @Test
   void deadEndReopensTheStartingItemForAnExaltedFinish() {
+    // 실제 정책은 카오스 경로로 먼저 목표에 도달한다. 이 시나리오는 엑잘만 남은 막다른 경로를 만든다.
+    var policy = spy(this.policy);
+    doReturn(this.policy.candidates().stream().filter(c -> c.id().equals("EXALTED")).toList())
+        .when(policy)
+        .candidates();
+    var kernel = additionsOnly(this.kernel);
     var root = tiny.item(ItemState.Rarity.RARE, List.of());
     var planner =
         new GoalDirectedPlanner(kernel, both(), AutomaticCraftingAction.candidates(policy));
@@ -259,6 +266,33 @@ class TerminalAdditionClassesTest {
     };
   }
 
+  @Test
+  void desecrationPreventsAnAdditionOnlyProof() {
+    var item = source(1);
+    var actions = kernel.desecrationActions(item);
+    assertThat(actions).isNotEmpty();
+    var alternatives = new ArrayList<>(choices);
+    actions.forEach(
+        action -> alternatives.add(new GoalDirectedPlanner.Choice(List.of(), List.of(action))));
+    assertThat(
+            TerminalAdditionClasses.prove(
+                item,
+                false,
+                progress,
+                alternatives,
+                kernel,
+                ignored -> Optional.of(Exit.GOAL),
+                100))
+        .isEmpty();
+  }
+
+  // 훼손을 제외한 합성 입력에서만 종단 옵션 추가의 동치류와 복원을 검증한다.
+  private AutomaticCraftingKernel additionsOnly(AutomaticCraftingKernel original) {
+    var k = spy(original);
+    doReturn(List.of()).when(k).desecrationActions(any());
+    return k;
+  }
+
   private AutomaticCraftingKernel wideKernel() {
     var b = tiny.definition("b", ModifierDefinition.AffixType.SUFFIX, 3, 100, 3);
     var catalog = tiny.catalog(List.of(tiny.implicit, tiny.a, b));
@@ -273,7 +307,7 @@ class TerminalAdditionClassesTest {
 
   @Test
   void restoresRunningRepresentativeAndAliasesWithoutDuplicatingExecution() {
-    var k = wideKernel();
+    var k = additionsOnly(wideKernel());
     try (var graph =
         new AutomaticMethodGraph(
             tiny.item(ItemState.Rarity.RARE, List.of()),
