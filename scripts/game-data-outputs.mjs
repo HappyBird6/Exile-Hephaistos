@@ -783,10 +783,11 @@ export function gameDataOutputs(versionDirectory) {
     // The two reviewed entries retain the same target order in every locale.
     if (id === 'Fox_Idol' || id === 'Rune_of_Acrobatics') {
       const targets = id === 'Fox_Idol' ? ['Body Armours', 'Sceptres'] : ['Bows', 'Boots']
-      assert.equal(term.lines.length, targets.length, id)
       term.lines = targets.map((target, index) => {
-        const label = term.lines[index].split(': ')[0]
-        assert(label && texts[target], id)
+        // Translation overrides may replace every description with a single line.
+        const label = term.lines[index]?.match(/^([^:]+): /)?.[1] ??
+          (target === 'Bows' ? 'Weapon' : target)
+        assert(texts[target], id)
         return label + ': ' + texts[target]
       })
       return
