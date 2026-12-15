@@ -86,7 +86,14 @@ it('switches the selected current day at Korean midnight', async () => {
     await vi.advanceTimersByTimeAsync(20)
   })
   expect(screen.queryByLabelText('Hour')).not.toBeInTheDocument()
-  expect(screen.getByRole('img')).toHaveTextContent('20:00')
+  const chart = screen.getByRole('img')
+  expect(chart).toHaveTextContent('20:00')
+  expect(chart).toHaveTextContent('14:00 KST')
+  expect(chart.querySelectorAll('title')).toHaveLength(7)
+  expect(chart.querySelector('rect[height="140"]')).toHaveAttribute(
+    'x',
+    String(48 + 840 * (702 / 1440)),
+  )
   expect(screen.getByLabelText('Date (Korea)')).toHaveAttribute(
     'min',
     '2026-11-04',

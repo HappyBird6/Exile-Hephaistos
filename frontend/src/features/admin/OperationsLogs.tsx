@@ -220,13 +220,14 @@ export function OperationsLogs({
     setDraft((f) => ({ ...f, [key]: value }))
     setPage(1)
   }
+  const byMinute = new Map(data?.minutes.map((point) => [point.minute, point]))
   const points = Array.from({ length: 1440 }, (_, i) => {
       const minute =
         String(Math.floor(i / 60)).padStart(2, '0') +
         ':' +
         String(i % 60).padStart(2, '0')
       return (
-        data?.minutes.find((p) => p.minute === minute) ?? {
+        byMinute.get(minute) ?? {
           minute,
           requests: 0,
           errors: 0,
@@ -319,6 +320,15 @@ export function OperationsLogs({
                     </g>
                   ))}
                   {points.map((p, i) => {
+                    // Empty minutes have no visible bars. Keep their positions and four-hour ticks.
+                    if (
+                      i % 240 !== 0 &&
+                      !p.requests &&
+                      !p.errors &&
+                      !p.limited &&
+                      !p.average_ms
+                    )
+                      return null
                     const x = 48 + i * (702 / 1440),
                       scale = 140 / max
                     return (
